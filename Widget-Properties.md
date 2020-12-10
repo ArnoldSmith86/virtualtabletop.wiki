@@ -102,3 +102,28 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | text      | ""                  | The text displayed on the label. |
 | editable  | false               | If this is set to true, players can edit the _text_ while playing. |
 | twoRowBottomAlign | false       | This is a pretty hack way to make the label resemble playingcards.io holder labels.<br />If the text does not span two rows, a padding-top value is applied to make it bottom aligned.<br />The problem is that labels are always a <textarea>. That will probably change. |
+
+# Pile
+
+Piles are multiple cards with a handle to move, shuffle or flip all of them.
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| x, y      | 4                   | Just a different default. It's 4 because the _dropOffsetX/Y_ on _holders_ is 4 by default. |
+| height, width | 1               | Just a different default. This is set to its first child when it is created on the fly. |
+| movable   | false               | Just a different default. |
+| layer     | -2                  | Just a different default. Above boards and holders but below everything else. |
+| typeClasses | "widget pile"     | Just a different default. Without "pile" the handle probably totally breaks. |
+| alignChildren | true            | This is a _holder_ property but if this is false, the pile would not properly stack its children/cards. |
+| inheritChildZ | true            | Just a different default. For the player the pile is just a "virtual" object so it should inherit the Z value of its children. |
+
+# Spinner
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| height, width | 110             | Just a different default. Non-square spinners probably break in horrible ways. |
+| movable   | false               | Just a different default. |
+| typeClasses | "widget spinner"  | Just a different default. Without "spinner" the spinner will die a horrible death. |
+| options   | [1,2,3,4,5,6]       | The different values the spinner can output. The default is equivalent to a normal die. |
+| value     | "🎲"                | The current value of the spinner that is displayed on top of it. Changed when clicking/spinning it. |
+| angle     | 0                   | The angle of the arrow in degrees. It determines the _value_ but if you edit the widget directly, they can differ until someone spins the spinner again. Right is 0, Bottom is 90. |
