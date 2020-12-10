@@ -1,6 +1,6 @@
 The room is 1600x1000px. It is then scaled to completely cover the browser window (while keeping the aspect ratio). So all pixel values in the properties are in relation to those 1600x1000.
 
-If you are familiar with the playingcards.io JSON format, you might be looking for _counters_ and _hands_. _Hands_ are just a _holder_ with a few properties preset. _Counters_ are just a preset with _labels_ and _buttons_.
+If you are familiar with the playingcards.io JSON format, you might be looking for _boards_, _counters_ and _hands_. _Hands_ are just a _holder_ with a few properties preset. _Counters_ are just a preset with _labels_ and _buttons_. _Boards_ are just _BasicWidgets_.
 
 # Global properties for every widget
 
@@ -28,3 +28,77 @@ Please note that some widget types override the global default value. See tables
 | parent    | null                | This is null if the widget is directly on the main room surface. Or it is the _id_ of another widget. |
 | owner     | null                | If this is not null, it is the name of a player (see player list overlay). If it is a player name, this widget will only be visible for this player. See _childrenPerOwner_ of _holder_.<br />This makes the hand only show your own cards. |
 | dropOffsetX, dropOffsetY | 0    | IF this widget gets another widget as child, the child will get these _x_,_y_ coordinates relative to the widget. |
+
+# BasicWidget
+
+This is a somewhat generic widget. It can be used to add an image but it also has some more complex features.
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| text      | ""                  | Text that will be displayed on the widget. Use _css_ to change size and other properties.<br />See the unicode images at the bottom of the "Game Pieces" column in the "Add widget" overlay as examples. |
+| layer     | 1                   | Just a different default. Puts the widget above cards (assuming this will be used mostly for tokens / game pieces).<br />The "Upload board" button sets this to -4. |
+| classes   | ""                  | The same global default. But the default game pieces are implemented using classes: "classicPiece", "checkersPiece" and "pinPiece". |
+| color     | "black"             | The color can be any value supported by CSS. It is exposed as the CSS variable --color and is used by the game piece classes. |
+| faces     | [ {} ]              | When clicking the widget, it cycles through its faces. This property is an array of objects that each contain widget properties. This way you can override any property of the widget.<br />Right now you should make sure that if you use a property in one face definition, you set that same property in all the other face definitions as well.<br />An example for this is the default checkers piece that changed its _classes_ on click. |
+| activeFace | 0                  | The index of the _faces_ array that is currently active. This is what changes when you click the widget. |
+
+# Button
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| width, height | 80              | Just a different default. |
+| typeClasses | "widget button"   | Just a different default. This gives the button its default appearance. Removing the class "button" MIGHT also break its functionality. |
+| layer     | -1                  | Just a different default. Puts the button below cards/tokens. |
+| movable   | false               | Just a different default. |
+| text      | ""                  | The text displayed on the button. |
+| classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
+| clickRoutine | []               | This is what happens when you click the button. This will be its own wiki page. |
+
+# Card
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| width     | 103                 | Just a different default. |
+| height    | 160                 | Just a different default. |
+| typeClasses | "widget card"     | Just a different default. This gives the card its default appearance. Without the class "card" the objects defined in the _deck_ will not display properly. |
+| activeFace | 0                  | The index of the currently visible card face. This is what changes when you click the card (or flip the card using a button). The faces are defined in the _deck_. |
+| deck      | null                | This is the _id_ of a _deck_.<br />Leaving this null will probably break or at least make the card REALLY useless.<br />If you want to create a card without a deck, consider using a _BasicWidget_. |
+
+# Deck
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| width, height | 86              | Just a different default. |
+| typeClasses | "widget deck"     | Just a different default. This gives the deck its default appearance and hides it in non-edit mode. |
+| cardDefaults | {}               | An object of any properties that will be "added" to all the cards belonging to this deck. See _cards_. |
+| faceTemplates | []              | The definition of how the different faces of the cards look like. This will be its own wiki page. |
+| cardTypes | {}                  | The definition of all different card types. This will be its own wiki page. |
+
+# Holder
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| width     | 111                 | Just a different default. It's the default _card_ _width_ plus two times _dropOffsetX_. |
+| height    | 168                 | Just a different default. It's the default _card_ _height_ plus two times _dropOffsetY_. |
+| movable   | false               | Just a different default. |
+| layer     | -3                  | Just a different default. Above boards but below everything else. |
+| typeClasses | "widget holder"   | Just a different default. This gives the holder its default appearance. No guarantees if you change this. |
+| dropTarget | { "type": "card" } | This defines what widgets can be put into this holder. It can check any property of the potential child.<br />The default is that any _card_ works. A good example would be using _deck_ instead. |
+| dropOffsetX, dropOffsetY | 4    | Just a different default. |
+| alignChildren | true            | If set to false, a new child will not be aligned to the holder. So you can have a hand area where the player can put widgets wherever he wants. |
+| childrenPerOwner | false        | If set to true, a new child will have its _owner_ set to the player dragging the child.<br />This is set to true when you add a new hand. |
+| onEnter   | {}                  | A set of properties that is applied to new children when they enter this holder.<br />For example setting the _activeFace_ to 1 so cards flip to their front face when putting them into the hand. |
+| onLeave   | {}                  | See _onEnter_. Only applied when the child leaves the holder. |
+| stackOffsetX, stackOffsetY | 0  | If _alignChildren_ is true, the first child will get _dropOffsetX_ as its _x_; the second child will get _dropOffsetX_+_stackOffsetX_ as its _x_ and so forth. So this is the offset between children (cards) for example in the _hand_. See _overlap_ for an exception. |
+
+# Label
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| height    | 20                  | Just a different default. |
+| movable   | false               | Just a different default. |
+| layer     | -2                  | Just a different default. Above boards and holders but below everything else. |
+| typeClasses | "widget label"    | Just a different default. Without "label" it will be weird. Because _editable_. |
+| text      | ""                  | The text displayed on the label. |
+| editable  | false               | If this is set to true, players can edit the _text_ while playing. |
+| twoRowBottomAlign | false       | This is a pretty hack way to make the label resemble playingcards.io holder labels.<br />If the text does not span two rows, a padding-top value is applied to make it bottom aligned.<br />The problem is that labels are always a <textarea>. That will probably change. |
