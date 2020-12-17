@@ -22,6 +22,7 @@ Please note that some widget types override the global default value. See tables
 | css       | ""                  | Custom CSS that will be added to the widget. For example "border-radius: 100%; background: red". |
 | movable   | true                | If set to false, the widget will only be movable in edit mode. |
 | movableInEdit | true            | If set to false, the widget will not be movable in edit mode.<br />This is sometimes useful for child widgets of more complex widget groups. For example buttons of counters. |
+| grid      | []                  | This is an array of "snap to grid" definitions. Each object in the array must have _x_ and _y_ (distance between two objects).<br />Optionally it can contain _minX/Y_ and _maxX/Y_ to limit where the grid takes effect.<br />It can also have _rotation_ to force the widget's _rotation_ at that snap point and _offsetX/Y_ for offsetting the complete grid. |
 | enlarge   | false               | This can be false or a number. If it's a number, the widget will show an enlarged version of itself as an overlay. The number is the scale. So a 3 says that the enlarged version is 3x the size of the widget. |
 | overlap   | true                | If set to false, this widget will override the _stackOffsetX/Y_ of a _holder_ so that it will be completely visible. |
 | ignoreOnLeave | false           | If set to true, this widget will ignore the _onLeave_ property of a _holder_.<br />In practice this let's you choose if a card will be flipped to its back side when leaving the hand. |
