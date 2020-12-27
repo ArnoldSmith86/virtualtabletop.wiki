@@ -1,67 +1,343 @@
-These are all the different functions of a button with their properties:
+Buttons can be used to automate tasks.
+
+This complete example would add 1 to the value of the label:
 
 ```JS
 {
+  "type": "label",
+  "id": "myLabel1",
+  "value": 0
+},
+
+{
   "type": "button",
+  "id": "myButton1",
   "clickRoutine": [
     {
-      "func": "FLIP",
-      "holder": "<widgetID>", // holder, from and to in any operation can also be arrays of IDs
-      "count": 2, // optional, default is 0 (0 is treated as 999999)
-      "face": 0, // optional, default is undefined (undefined and null treated as 'flip to next face')
-      "applyVariables": [ // optional, can be used in any operation to set values from INPUT to its parameters
-        {
-          "parameter": "owned",
-          "variable": "owned"
-        }
-      ]
-    },
-    {
-      "func": "INPUT",
-      "header": "Recalling cards...", // optional, default is "Button Input"
-      "fields": [
-        {
-          "type": "text",
-          "text": "You're about to recall all cards belonging into this holder. Are you sure?"
-        },
-        {
-          "type": "checkbox",
-          "label": "Recall player-owned cards",
-          "variable": "owned"
-        }
-      ]
-    },
-    {
       "func": "LABEL",
-      "label": "<widgetID>",
-      "value": 4, // optional, default is 0,
-      "mode": "set" // optional, default is "set" (valid are also "dec" and "inc" - empty values ("", 0, false, null) are treated as "set" - everything else is treated as "inc")
-    },
-    {
-      "func": "MOVE",
-      "from": "<widgetID>",
-      "to": "<widgetID>",
-      "count": 2, // optional, default is 1 (0 is treated as 999999)
-      "face": 0 // optional, ignored if undefined or null
-    },
-    {
-      "func": "MOVEXY",
-      "from": "<widgetID>",
-      "count": 2, // optional, default is 1 (0 is treated as 999999)
-      "face": 0, // optional, ignored if undefined or null
-      "x": 100, // optional, default is 0
-      "y": 100, // optional, default is 0
-      "z": 100 // optional, default is current widget Z
-    },
-    {
-      "func": "RECALL",
-      "holder": "<widgetID>",
-      "owned": false // optional, default is true (everything but false is treated as true)
-    },
-    {
-      "func": "SHUFFLE",
-      "holder": "<widgetID>"
+      "label": "myLabel1",
+      "value": 1,
+      "mode": "inc"
     }
   ]
+}
+```
+
+The property _clickRoutine_ is an array of any number of operations.
+
+There are two sets of operations the buttons can do. There are high level functions that make it easy to work with cards and then there are low level functions that are harder to work with but that give a lot of power to do almost anything.
+
+The code of the button and its functions can be found [here](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
+
+# High level functions
+
+These functions mainly work with cards inside a holder.
+
+## FLIP
+
+This function flips cards inside a holder. If no parameter _face_ is given, they will just be flipped to their next face; otherwise the face will be set to the given number (for "normal" cards, 0 would be the back and 1 would be the front).
+
+The parameter _count_ can be used to limit the count of cards. If it's 0 or left out, all cards in the given _holder_ will be affected.
+
+```JS
+{
+  "func": "FLIP",
+  "holder": "<widgetID>",
+  "count": 2,
+  "face": 0
+}
+```
+
+## LABEL
+
+This function changes the contents of a _label_.
+
+The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
+
+The _value_ parameter can be a string or a number and if left out, it will default to 0.
+
+```JS
+{
+  "func": "LABEL",
+  "label": "<widgetID>",
+  "value": 4,
+  "mode": "set"
+}
+```
+
+## MOVE
+
+This function moves cards _from_ one holder _to_ another.
+
+The parameter _count_ (how many cards) defaults to 1 and if set to 0, it will move all cards.
+
+The parameter _face_ can optionally set the face of the moved card to the given value (see FLIP). If it is left out, the cards will be left as they are.
+
+```JS
+{
+  "func": "MOVE",
+  "from": "<widgetID>",
+  "to": "<widgetID>",
+  "count": 2,
+  "face": 0
+}
+```
+
+## MOVEXY
+
+This function is very similar to MOVE but there's no _to_ parameter.
+
+Instead there are parameters _x_ (default 0), _y_ (default 0) and _z_ (if left out the _z_ property of the widgets will not be changed).
+
+The function will set the _parent_ property of affected widgets to _null_, putting them directly onto the room surface (not in any holder) and then it moves them to the given coordinates.
+
+```JS
+{
+  "func": "MOVEXY",
+  "from": "<widgetID>",
+  "count": 2,
+  "face": 0,
+  "x": 100,
+  "y": 100,
+  "z": 100
+}
+```
+
+## RECALL
+
+This function gets a _holder_ as parameter.
+
+If the _holder_ has a deck as a child, all cards belonging to that deck will be moved to the holder.
+
+Technically, every widget that has its _deck_ property set to the _id_ of that deck will be moved but if you want to recall other widgets than cards, you should probably look into the low level functions below.
+
+The parameter _owned_ controls if cards belonging to a player (in their hand) should be recalled as well. The default is _true_, so all cards of the deck would be moved.
+
+```JS
+{
+  "func": "RECALL",
+  "holder": "<widgetID>",
+  "owned": false
+}
+```
+
+## SHUFFLE
+
+This function shuffles all cards in the given _holder_.
+
+```JS
+{
+  "func": "SHUFFLE",
+  "holder": "<widgetID>"
+}
+```
+
+## SORT
+
+This function sorts all cards in the given _holder_.
+
+The parameter _key_ tells the function how to sort the cards. Each card (or other widgets) should contain this key (it can be a key with a custom name that has no other function). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or define the key inside the actual card widget (which you can't edit using the in-game editor).
+
+The parameter _reverse_ can be set to _true_ (default is _false_) in order to reverse the sort.
+
+```JS
+{
+  "func": "SORT",
+  "holder": "<widgetID>",
+  "key": "label",
+  "reverse": true
+}
+```
+
+## ROTATE
+
+This function rotates cards inside a holder. If no parameter _angle_ is given, they will be rotated clockwise by 90°.
+
+The parameter _count_ can be used to limit the count of cards. If it's 0, all cards in the given _holder_ will be affected. The default is 1.
+
+```JS
+{
+  "func": "ROTATE",
+  "holder": "<widgetID>",
+  "count": 2,
+  "angle": 180
+}
+```
+
+# Low level functions
+
+The idea of the low level functions is to give the freedom to do anything. There are probably some important gaps right now but those will probably be filled.
+
+With these functions you are working on two sets of variables:
+
+1. _Collections_: named sets of widgets you can operate on (in every function this defaults to DEFAULT)
+2. _Variables_: named variables that can hold strings or numbers
+
+Functions COUNT, GET, INPUT and RANDOM put values into the _variables_.
+
+Function SELECT puts sets of widgets into the _collections_.
+
+Functions CLICK and SET interact with a _collection_.
+
+The _variables_ can be used to set any parameter in any of the button functions (even the high level ones):
+
+```JS
+{
+  "func": "RECALL",
+  "holder": "<widgetID>",
+  "applyVariables": [
+    {
+      "variable": "myVariableName",
+      "parameter": "owned"
+    }
+  ]
+}
+```
+
+In this example the _variable_ _myVariableName_ would determine whether or not player owned cards would be recalled by setting the parameter _owned_.
+
+## CLICK
+
+This function simply simulates a mouse click on every widget in the given _collection_ (or DEFAULT).
+
+```JS
+{
+  "func": "CLICK",
+  "collection": "myCollectionName"
+}
+```
+
+## COUNT
+
+This function counts the widgets in a _collection_ (default DEFAULT) and puts the result into a _variable_ (default COUNT).
+
+```JS
+{
+  "func": "COUNT",
+  "collection": "myCollectionName",
+  "variable": "myVariableName"
+}
+```
+
+## GET
+
+This function reads a given _property_ (default _id_) of the first widget in a _collection_ (default DEFAULT) and puts the result into a _variable_ (defaults to the _property_ parameter).
+
+```JS
+{
+  "func": "GET",
+  "collection": "myCollectionName",
+  "property": "width",
+  "variable": "myVariableName"
+}
+```
+
+## INPUT
+
+This function shows an overlay with input controls so you can ask the user for input.
+
+The parameter _header_ contains the text displayed at the top of the overlay.
+
+The parameter _fields_ contains an array of input field definitions. Currently these _type_s are supported:
+
+* _text_: just display text; no input
+* _checkbox_: on or off, true or false
+* _color_: an HTML color picker - should give you hex color codes you can use for coloring gaming pieces
+* _number_: an HTML number input field for integers
+* _string_: an HTML input field for any string
+
+Most of them have parameters _label_ (the text description next to the input), _value_ (the default/preset value) and _variable_ (that's the _variable_ where the input will end up). All possible parameters are given in the example below.
+
+```JS
+{
+  "func": "INPUT",
+  "header": "A header text for the overlay.",
+  "fields": [
+    {
+      "type": "text",
+      "text": "Stay a while and listen!"
+    },
+    {
+      "type": "checkbox",
+      "label": "Do you want to shuffle?",
+      "variable": "shuffle"
+    },
+    {
+      "type": "color",
+      "label": "Which color do you like?",
+      "variable": "myColor",
+      "value": "#000000"
+    },
+    {
+      "type": "number",
+      "label": "Which number do you like?",
+      "variable": "myNumber",
+      "value": 10,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "type": "string",
+      "label": "Credit card?",
+      "variable": "myCard",
+      "value": "555-2483 63"
+    }
+  ]
+}
+```
+
+## RANDOM
+
+This function creates a random integer and puts it into a _variable_ (default RANDOM).
+
+The parameters _min_ (default 1) and _max_ (default 10) set the lowest and highest number that will be generated respectively.
+
+```JS
+{
+  "func": "RANDOM",
+  "variable": "myVariableName",
+  "min": 0,
+  "max": 5
+}
+```
+
+## SELECT
+
+This function creates a set of widgets and puts them into a _collection_ so that other functions can work on those widgets.
+
+The parameter _source_ tells it where to get the initial set. The default value "all" uses an array of all widgets in the current room. Any other value will be treated as a _collection_ name.
+
+The parameters _property_ (default "parent"), _relation_ (default "==") and _value_ (default null) form the condition matched against all the widgets from _source_. Only widgets that match this condition get to the next step. Valid values for _relation_ are "<", "<=", "==" (which actually translates to Javascript "==="), "!=", ">=" and ">".
+
+The parameter _max_ can be used to only select the first N widgets of the resulting set.
+
+The parameter _collection_ (default is DEFAULT) tells the function where to store the result and the parameter _mode_ tells it to either _set_ the collection to the result or _add_ it to its current value.
+
+```JS
+{
+  "func": "SELECT",
+  "source": "all",
+  "property": "width",
+  "relation": ">=",
+  "value": 50,
+  "max": 5,
+  "collection": "myCollectionName",
+  "mode": "set"
+}
+```
+
+## SET
+
+This function sets a _property_ (default "parent") on all widgets of _collection_ (default DEFAULT) to _value_.
+
+The parameter _relation_ (default "=") can be set to "+" or "-" in order to add or subtract the given _value_ to/from the _property_ of the widget.
+
+```JS
+{
+  "func": "SET",
+  "collection": "myCollectionName",
+  "property": "width",
+  "relation": "+",
+  "value": 100
 }
 ```
