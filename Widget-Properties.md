@@ -2,6 +2,16 @@ The room is 1600x1000px. It is then scaled to completely cover the browser windo
 
 If you are familiar with the playingcards.io JSON format, you might be looking for _boards_, _counters_ and _hands_. _Hands_ are just a _holder_ with a few properties preset. _Counters_ are just a preset with _labels_ and _buttons_. _Boards_ are just _BasicWidgets_.
 
+- [Global properties for every widget](#global-properties-for-every-widget)
+- [BasicWidget](#basicwidget)
+- [Button](#button)
+- [Card](#card)
+- [Deck](#deck)
+- [Holder](#holder)
+- [Label](#label)
+- [Pile](#pile)
+- [Spinner](#spinner)
+
 # Global properties for every widget
 
 Please note that some widget types override the global default value. See tables below.
