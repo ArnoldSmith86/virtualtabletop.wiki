@@ -29,6 +29,24 @@ There are two sets of operations the buttons can do. There are high level functi
 
 The code of the button and its functions can be found [here](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
 
+- [High level functions](#high-level-functions)
+  * [FLIP](#flip)
+  * [LABEL](#label)
+  * [MOVE](#move)
+  * [MOVEXY](#movexy)
+  * [RECALL](#recall)
+  * [SHUFFLE](#shuffle)
+  * [SORT](#sort)
+  * [ROTATE](#rotate)
+- [Low level functions](#low-level-functions)
+  * [CLICK](#click)
+  * [COUNT](#count)
+  * [GET](#get)
+  * [INPUT](#input)
+  * [RANDOM](#random)
+  * [SELECT](#select)
+  * [SET](#set)
+
 # High level functions
 
 These functions mainly work with cards inside a holder.
