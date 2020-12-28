@@ -158,6 +158,8 @@ This function sorts all widgets in the given _holder_.
 
 The parameter _key_ tells the function how to sort the widgets. Each card (or other widgets) should contain this key (it can be a key with a custom name that has no other function). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or define the key inside the actual card widget (which you can't edit using the in-game editor).
 
+Important: The property referenced in _key_ is used in a string comparison. So if you want to compare numbers, make sure they are padded by zeros ("2" > "11" but "02" < "11").
+
 The parameter _reverse_ can be set to _true_ (default is _false_) in order to reverse the sort.
 
 ```JS
