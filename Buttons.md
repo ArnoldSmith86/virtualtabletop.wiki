@@ -201,7 +201,9 @@ Function SELECT puts a set of widget references into a _collection_.
 
 Functions CLICK and SET interact with a _collection_.
 
-_Variables_ can be used to set parameters in any of the button functions (noth low level and the high level), by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of objects with properties "variable" and "parameter":
+## applyVariables
+
+_Variables_ can be used to set parameters in any of the button functions (both low level and high level), by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of objects with properties "variable" and "parameter":
 
 ```JS
 {
@@ -227,6 +229,10 @@ _Variables_ can be used to set parameters in any of the button functions (noth l
 ```
 
 In this example the _variable_ _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
+
+## skip
+
+_Variables_ can be applied to a property _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
 
 ## CLICK
 
