@@ -1,6 +1,6 @@
-Buttons can be used to automate tasks.
+Buttons are used to automate tasks.
 
-This complete example would add 1 to the value of the label:
+This complete example adds 1 to the value of the label:
 
 ```JS
 {
@@ -23,11 +23,11 @@ This complete example would add 1 to the value of the label:
 }
 ```
 
-The property _clickRoutine_ is an array of any number of operations.
+The property _clickRoutine_ is an array of any number of operations. When a button is activated, operations are performed in the order in which they are defined.
 
 There are two sets of operations the buttons can do. There are high level functions that make it easy to work with cards and then there are low level functions that are harder to work with but that give a lot of power to do almost anything.
 
-The code of the button and its functions can be found [here](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
+The client-side implementation of button and its functions can be found [here](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
 
 - [High level functions](#high-level-functions)
   * [FLIP](#flip)
@@ -49,7 +49,7 @@ The code of the button and its functions can be found [here](https://github.com/
 
 # High level functions
 
-These functions mainly work with cards inside a holder.
+These functions mainly work with cards inside a holder, but can operate on widgets of any type.
 
 ## FLIP
 
@@ -85,11 +85,11 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 
 ## MOVE
 
-This function moves cards _from_ one holder _to_ another.
+This function moves widgets _from_ one holder _to_ another.
 
-The parameter _count_ (how many cards) defaults to 1 and if set to 0, it will move all cards.
+The parameter _count_ (how many widgets) defaults to 1 and if set to 0, it will move all widgets.
 
-The parameter _face_ can optionally set the face of the moved card to the given value (see FLIP). If it is left out, the cards will be left as they are.
+The parameter _face_ can optionally set the face of the moved card to the given value (see FLIP). If it is left out, the widgets will be left as they are.
 
 ```JS
 {
@@ -108,6 +108,8 @@ This function is very similar to MOVE but there's no _to_ parameter.
 Instead there are parameters _x_ (default 0), _y_ (default 0) and _z_ (if left out the _z_ property of the widgets will not be changed).
 
 The function will set the _parent_ property of affected widgets to _null_, putting them directly onto the room surface (not in any holder) and then it moves them to the given coordinates.
+
+Please note that the affected widgets will form _piles_ just like with a normal move. They will not be placed into any _holders_ though even if the coordinates match perfectly. Use _MOVE_ for that.
 
 ```JS
 {
@@ -129,7 +131,7 @@ If the _holder_ has a deck as a child, all cards belonging to that deck will be 
 
 Technically, every widget that has its _deck_ property set to the _id_ of that deck will be moved but if you want to recall other widgets than cards, you should probably look into the low level functions below.
 
-The parameter _owned_ controls if cards belonging to a player (in their hand) should be recalled as well. The default is _true_, so all cards of the deck would be moved.
+The parameter _owned_ controls if cards belonging to a player (in their hand) should be recalled as well. The default is _true_, causing all cards of the deck to be moved.
 
 ```JS
 {
@@ -141,7 +143,7 @@ The parameter _owned_ controls if cards belonging to a player (in their hand) sh
 
 ## SHUFFLE
 
-This function shuffles all cards in the given _holder_.
+This function shuffles all widgets in the given _holder_.
 
 ```JS
 {
@@ -152,9 +154,9 @@ This function shuffles all cards in the given _holder_.
 
 ## SORT
 
-This function sorts all cards in the given _holder_.
+This function sorts all widgets in the given _holder_.
 
-The parameter _key_ tells the function how to sort the cards. Each card (or other widgets) should contain this key (it can be a key with a custom name that has no other function). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or define the key inside the actual card widget (which you can't edit using the in-game editor).
+The parameter _key_ tells the function how to sort the widgets. Each card (or other widgets) should contain this key (it can be a key with a custom name that has no other function). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or define the key inside the actual card widget (which you can't edit using the in-game editor).
 
 The parameter _reverse_ can be set to _true_ (default is _false_) in order to reverse the sort.
 
@@ -169,9 +171,9 @@ The parameter _reverse_ can be set to _true_ (default is _false_) in order to re
 
 ## ROTATE
 
-This function rotates cards inside a holder. If no parameter _angle_ is given, they will be rotated clockwise by 90°.
+This function rotates widgets inside a holder. If no parameter _angle_ is given, they will be rotated clockwise by 90°.
 
-The parameter _count_ can be used to limit the count of cards. If it's 0, all cards in the given _holder_ will be affected. The default is 1.
+The parameter _count_ can be used to limit the count of widgets. If it's 0, all widgets in the given _holder_ will be affected. The default is 1.
 
 ```JS
 {
@@ -184,22 +186,32 @@ The parameter _count_ can be used to limit the count of cards. If it's 0, all ca
 
 # Low level functions
 
-The idea of the low level functions is to give the freedom to do anything. There are probably some important gaps right now but those will probably be filled.
+The idea of the low level functions is to give the freedom to do anything.
 
 With these functions you are working on two sets of variables:
 
-1. _Collections_: named sets of widgets you can operate on (in every function this defaults to DEFAULT)
+1. _Collections_: named sets of widgets you can operate on (in every function that takes a _collection_ the default name for the _collection_ is "DEFAULT")
 2. _Variables_: named variables that can hold strings or numbers
 
 Functions COUNT, GET, INPUT and RANDOM put values into the _variables_.
 
-Function SELECT puts sets of widgets into the _collections_.
+Function SELECT puts a set of widget references into a _collection_.
 
 Functions CLICK and SET interact with a _collection_.
 
-The _variables_ can be used to set any parameter in any of the button functions (even the high level ones):
+_Variables_ can be used to set parameters in any of the button functions (noth low level and the high level), by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of objects with properties "variable" and "parameter":
 
 ```JS
+{
+  "func": "INPUT",
+  "fields": [
+    {
+      "type": "checkbox",
+      "label": "Owned?",
+      "variable": "myVariableName"
+    }
+  ]
+},
 {
   "func": "RECALL",
   "holder": "<widgetID>",
@@ -212,11 +224,11 @@ The _variables_ can be used to set any parameter in any of the button functions 
 }
 ```
 
-In this example the _variable_ _myVariableName_ would determine whether or not player owned cards would be recalled by setting the parameter _owned_.
+In this example the _variable_ _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
 
 ## CLICK
 
-This function simply simulates a mouse click on every widget in the given _collection_ (or DEFAULT).
+This function invokes a mouse click on every widget in the given _collection_ (or DEFAULT).
 
 ```JS
 {
@@ -321,15 +333,15 @@ The parameters _min_ (default 1) and _max_ (default 10) set the lowest and highe
 
 ## SELECT
 
-This function creates a set of widgets and puts them into a _collection_ so that other functions can work on those widgets.
+This function creates a set of references to widgets and puts them into a _collection_ so that other functions can work on those widgets.
 
-The parameter _source_ tells it where to get the initial set. The default value "all" uses an array of all widgets in the current room. Any other value will be treated as a _collection_ name.
+The parameter _source_ tells it where to get the initial set. The default value "all" uses an array of references to all widgets in the current room. Any other value is treated as a _collection_ name.
 
-The parameters _property_ (default "parent"), _relation_ (default "==") and _value_ (default null) form the condition matched against all the widgets from _source_. Only widgets that match this condition get to the next step. Valid values for _relation_ are "<", "<=", "==" (which actually translates to Javascript "==="), "!=", ">=" and ">".
+The parameters _property_ (default "parent"), _relation_ (default "==") and _value_ (default null) form the condition matched against all the widgets from _source_. Only widgets that match this condition are selected. Valid values for _relation_ are "<", "<=", "==" (which actually translates to Javascript "==="), "!=", ">=" and ">".
 
-The parameter _max_ can be used to only select the first N widgets of the resulting set.
+The parameter _max_ can be used to only select the first N widgets from the original set.
 
-The parameter _collection_ (default is DEFAULT) tells the function where to store the result and the parameter _mode_ tells it to either _set_ the collection to the result or _add_ it to its current value.
+The parameter _collection_ (default is DEFAULT) tells the function where to store the result and the parameter _mode_ tells it to either _set_ the collection to the result or _add_ it to its current set (default is _add_).
 
 ```JS
 {
@@ -346,7 +358,7 @@ The parameter _collection_ (default is DEFAULT) tells the function where to stor
 
 ## SET
 
-This function sets a _property_ (default "parent") on all widgets of _collection_ (default DEFAULT) to _value_.
+This function sets a _property_ (default "parent") on all widgets of _collection_ (default DEFAULT) to _value_ (default: null).
 
 The parameter _relation_ (default "=") can be set to "+" or "-" in order to add or subtract the given _value_ to/from the _property_ of the widget.
 
