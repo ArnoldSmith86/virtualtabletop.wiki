@@ -259,13 +259,18 @@ This function counts the widgets in a _collection_ (default DEFAULT) and puts th
 
 ## GET
 
-This function reads a given _property_ (default _id_) of the first widget in a _collection_ (default DEFAULT) and puts the result into a _variable_ (defaults to the _property_ parameter).
+This function reads a given _property_ (default _id_) of the widgets in a _collection_ (default DEFAULT) and puts the result into a _variable_ (defaults to the _property_ parameter).
+
+If _aggregation_ is "first" (the default), the value will be read from the first widget in the collection.
+
+If _aggregation_ is "sum", the value will be read from all widgets in the collection and the sum will be placed into the variable.
 
 ```JS
 {
   "func": "GET",
   "collection": "myCollectionName",
   "property": "width",
+  "aggregation": "sum",
   "variable": "myVariableName"
 }
 ```
