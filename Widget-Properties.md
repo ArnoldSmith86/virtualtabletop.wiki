@@ -66,6 +66,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | text      | ""                  | The text displayed on the button. |
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickRoutine | []               | This is what happens when you click the button. See [[Buttons]]. |
+| debug     | false               | If this is true the button will show an overlay with its variables and collections after each operation. |
 
 # Card
 

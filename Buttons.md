@@ -47,6 +47,10 @@ The client-side implementation of button and its functions can be found [here](h
   * [SELECT](#select)
   * [SET](#set)
 
+# Debug
+
+Buttons have a property _debug_. If you set it to true, you will get an overlay after each click that lets you see how the button state changed after each operation.
+
 # High level functions
 
 These functions mainly work with cards inside a holder, but can operate on widgets of any type.
