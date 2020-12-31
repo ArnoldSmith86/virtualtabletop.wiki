@@ -284,7 +284,7 @@ The parameter _header_ contains the text displayed at the top of the overlay.
 The parameter _fields_ contains an array of input field definitions. Currently these _type_s are supported:
 
 * _text_: just display text; no input
-* _checkbox_: on or off, true or false
+* _checkbox_: true or false (correspondingly: checked, not-checked; default: false)
 * _color_: an HTML color picker - should give you hex color codes you can use for coloring gaming pieces
 * _number_: an HTML number input field for integers
 * _string_: an HTML input field for any string
@@ -303,7 +303,8 @@ Most of them have parameters _label_ (the text description next to the input), _
     {
       "type": "checkbox",
       "label": "Do you want to shuffle?",
-      "variable": "shuffle"
+      "variable": "shuffle",
+      "value": true
     },
     {
       "type": "color",
