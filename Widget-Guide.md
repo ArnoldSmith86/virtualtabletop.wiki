@@ -15,7 +15,7 @@ To better illustrate their usage, it's helpful to consider typical pieces you fi
 
 * Writable objects (e.g. paper/cardboard with blank areas to write on). A writable object is typically represented by a _Label_ because this widget type allows players to write and update the label text.
 
-* 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a _BasicWidget_, a _Card_or a _Holder_. Use _Cards_ when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a _Holder_ when you need the object to have one more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
+* 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a _BasicWidget_, a _Card_ or a _Holder_. Use _Cards_ when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a _Holder_ when you need the object to have one more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
 
 * Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a _Spinner_ or a _Card_. Use _Cards_ if you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that _Cards_ in VTT can have more than two sides/faces, so a typical die could be represented by a 6-sided _Card_ which can be flipped to a random side.
 
