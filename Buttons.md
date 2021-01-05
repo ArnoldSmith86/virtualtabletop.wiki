@@ -42,10 +42,10 @@ The client-side implementation of button and its functions can be found [here](h
   * [COUNT](#count)
   * [GET](#get)
   * [INPUT](#input)
+  * [LABEL](#label)
   * [RANDOM](#random)
   * [SELECT](#select)
   * [SET](#set)
-  * [LABEL](#label)
 
 # Debug
 
@@ -236,7 +236,7 @@ _Variables_ can be applied to a property _skip_ for every function (both low lev
 
 This function invokes a mouse click on every widget in the given _collection_ (or DEFAULT).
 
-The only widgets that respond to a click are _buttons_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
+The only widgets that respond to a click are _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
 
 ```JS
 {
@@ -332,6 +332,23 @@ Most of them have parameters _label_ (the text description next to the input), _
 }
 ```
 
+## LABEL
+
+This function changes the contents (_text_ property) of a _label_.
+
+The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
+
+The _value_ parameter can be a string or a number and if left out, it will default to 0.
+
+```JS
+{
+  "func": "LABEL",
+  "label": "<labelID>",
+  "value": 4,
+  "mode": "set"
+}
+```
+
 ## RANDOM
 
 This function creates a random integer and puts it into a _variable_ (default RANDOM).
@@ -385,23 +402,5 @@ The parameter _relation_ (default "=") can be set to "+" or "-" in order to add 
   "property": "width",
   "relation": "+",
   "value": 100
-}
-```
-
-
-## LABEL
-
-This function changes the contents (_text_ property) of a _label_.
-
-The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
-
-The _value_ parameter can be a string or a number and if left out, it will default to 0.
-
-```JS
-{
-  "func": "LABEL",
-  "label": "<labelID>",
-  "value": 4,
-  "mode": "set"
 }
 ```
