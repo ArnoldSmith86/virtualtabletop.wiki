@@ -184,3 +184,18 @@ Example:
   "owner": [ "Arnold", "Raphael" ]
 }
 ```
+
+# CLICK parameter count
+
+[Pull Request #48](https://github.com/ArnoldSmith86/virtualtabletop/pull/48)
+
+If you use buttons as functions, you can use this parameter to click them multiple times. This makes it possible to read the count of clicks from a variable.
+
+Example:
+
+```JSON
+{
+  "func": "CLICK",
+  "count": 4
+}
+```
