@@ -199,3 +199,9 @@ Example:
   "count": 4
 }
 ```
+
+# "Split pile"
+
+[Pull Request #49](https://github.com/ArnoldSmith86/virtualtabletop/pull/49)
+
+Click the number on top of a pile, enter the desired number of cards and click `Split pile`. The selected number of cards will be separated from the pile and moved 60px above it.
