@@ -14,9 +14,13 @@ Adds a new operation `COMPUTE`. Can be used to change the contents of variables 
   "variable": "result"
 }
 ```
-## Valid `operation`s
+## Valid operations
 
-### [Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators)
+<details>
+
+
+<summary>Operators</summary>
+
 - `+`
 - `-`
 - `*`
@@ -33,16 +37,19 @@ Adds a new operation `COMPUTE`. Can be used to change the contents of variables 
 - `||`
 - `!`
 
-### [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators>
+</details>
+
+<details>
+<summary>Math</summary>
+
 - hypot
 - max
 - min
 - pow
-
 - sin
 - cos
 - tan
-
 - abs
 - cbrt
 - ceil
@@ -55,7 +62,6 @@ Adds a new operation `COMPUTE`. Can be used to change the contents of variables 
 - sign
 - sqrt
 - trunc
-
 - E
 - LN2
 - LN10
@@ -65,15 +71,18 @@ Adds a new operation `COMPUTE`. Can be used to change the contents of variables 
 - SQRT1_2
 - SQRT2
 
-### [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-- length
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math>
+</details>
 
+<details>
+<summary>String</summary>
+
+- length
 - toLowerCase
 - toUpperCase
 - trim
 - trimStart
 - trimEnd
-
 - charAt
 - charCodeAt
 - codePointAt
@@ -92,33 +101,35 @@ Adds a new operation `COMPUTE`. Can be used to change the contents of variables 
 - startsWith
 - toLocaleLowerCase
 - toLocaleUpperCase
-
 - replace
 - replaceAll
 - substr
 
-### [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String>
+</details>
+
+<details>
+<summary>Array</summary>
+
 - length
 - from
 - isArray
-
 - concatArray
-
 - pop
 - reverse
 - shift
 - sort
-
 - findIndex
 - includes
 - indexOf
 - join
 - lastIndexOf
-
 - slice
-
 - push
 - unshift
+
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
+</details>
 
 # Holder property dropLimit
 
