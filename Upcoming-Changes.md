@@ -111,6 +111,8 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Ob
 <details>
 <summary>Array</summary>
 
+- getIndex
+- setIndex
 - length
 - from
 - isArray
