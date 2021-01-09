@@ -368,7 +368,7 @@ Note that the rotation is _relative_ to the current rotation. For now, you will 
 This function identifies widgets that match the given criteria and stores the resulting widget references as a _collection_ for use in subsequent operations.
 
 Parameters:
-* source: _all_ or _collection name_ - specifies the input source for the selection process (_all_ refers to widgets on the floor, i.e. outside any holder)
+* source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_, which refers to widgets on the floor, i.e. outside any holder)
 * property: _property name_ - specifices the property to match against the criteria
 * relation: < / <= / == / != / >= / > - specifies the comparator
 * value: _any type_ - specifies the value to compare against (defaults to null)
