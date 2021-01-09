@@ -1,253 +1,129 @@
-Buttons are used to automate tasks.
+## Functions Overview
+VTT offers the following functions (in alphabetical order) for buttons:
 
-This complete example adds 1 to the value of the label:
+* [CLICK](#click) to trigger a mouse-click on an object
+* [COUNT](#count) to determine the size of a _collection_
+* [FLIP](#flip) to flip objects to their next face
+* [GET](#get) to get the property value an an object
+* [INPUT](#input) to get a response from the user
+* [LABEL](#label) to change the text of objects
+* [MOVE](#move) to move objects into a holder
+* [MOVEXY](#movexy) to move objects to or on the floor (i.e. outside any holders)
+* [RANDOM](#random) to determine a random number
+* [RECALL](#recall) to move back cards into the holder they are related to
+* [ROTATE](#rotate) to change the rotation of objects
+* [SELECT](#select) to create a _collection_ of objects for subsequent operations
+* [SET](#set) to change an object's property
+* [SHUFFLE](#shuffle) to rearrange the stacking order of objects randomly
+* [SORT](#sort) to rearrange the stacking order of objects by order
+
+Special parameters:
+* [applyVariables](#applyVariables) to use a variable for any property in the operation
+* [skip](#skip) to skip the operation under the given condition
+
+
+[Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
+
+## Introduction
+
+Buttons and Holders allow to perform a configurable sequence (a "routine") of "operations", such as dealing cards or flipping cards to a specific side. The property _clickRoutine_ contains a list of operations. When a button is triggered, operations are performed in the order in which they are listed.
+
+Here's how flipping the top card of a holder to it's back side ("face") would look like in a button:
 
 ```JS
 {
-  "type": "label",
-  "id": "myLabel1",
-  "value": 0
-},
-
-{
   "type": "button",
-  "id": "myButton1",
+  "text": "Small Board Offscreen",
   "clickRoutine": [
     {
-      "func": "LABEL",
-      "label": "myLabel1",
-      "value": 1,
-      "mode": "inc"
+      "func": "FLIP",
+      "holder": "<holderID>",
+      "count": 1,
+      "face": 0
     }
-  ]
+  ],
+  "x": 758,
+  "y": 721,
+  "z": 11,
+  "id": "2zye",
+  "layer": 1
 }
 ```
 
-The property _clickRoutine_ is an array of any number of operations. When a button is activated, operations are performed in the order in which they are defined.
-
-There are two sets of operations the buttons can do. There are high level functions that operate on the content of holders and then there are low level functions that are harder to work with but that give a lot of power to do almost anything.
-
-The client-side implementation of button and its functions can be found [here](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
-
-- [High level functions](#high-level-functions)
-  * [FLIP](#flip)
-  * [MOVE](#move)
-  * [MOVEXY](#movexy)
-  * [RECALL](#recall)
-  * [SHUFFLE](#shuffle)
-  * [SORT](#sort)
-  * [ROTATE](#rotate)
-- [Low level functions](#low-level-functions)
-  * [CLICK](#click)
-  * [COUNT](#count)
-  * [GET](#get)
-  * [INPUT](#input)
-  * [LABEL](#label)
-  * [RANDOM](#random)
-  * [SELECT](#select)
-  * [SET](#set)
-
-# Debug
-
-Buttons have a property _debug_. If you set it to true, you will get an overlay after each click that lets you see how the button state changed after each operation.
-
-# High level functions
-
-These functions are primarily intended to affect cards, but work on widgets of any type in the holder. Note that even though the code examples show only a single holderID, the operation also accepts an array of holder IDs.
-
-```JS
-  "holder": ["<holderID>","<holderID>","<holderID>"]
-```
-
-## FLIP
-
-This function flips cards and basic widgets inside a holder to the given number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("ordered" or "random").
-
-The parameter _count_ (how many widgets) defaults to 1 and if set to 0, it will flip all widgets.
-
+Each operation needs to be told the specific context in which it operates, so if you wanted to flip AND rotate the top card of a holder, the clickRoutine would be:
 
 ```JS
 {
   "func": "FLIP",
   "holder": "<holderID>",
-  "count": 2,
+  "count": 1,
   "face": 0
-}
-```
-
-## MOVE
-
-This function moves widgets _from_ one holder _to_ another.
-
-The parameter _count_ (how many widgets) defaults to 1 and if set to 0, it will move all widgets.
-
-The parameter _face_ can optionally set the face of the moved card to the given value (see FLIP). If it is left out, the widgets will be left as they are.
-
-```JS
-{
-  "func": "MOVE",
-  "from": "<holderID>",
-  "to": "<holderID>",
-  "count": 2,
-  "face": 0
-}
-```
-
-## MOVEXY
-
-This function is very similar to MOVE but there's no _to_ parameter.
-
-Instead there are parameters _x_ (default 0), _y_ (default 0) and _z_ (if left out the _z_ property of the widgets will not be changed).
-
-The function will set the _parent_ property of affected widgets to _null_, putting them directly onto the room surface (not in any holder) and then it moves them to the given coordinates.
-
-The parameter _count_ (how many widgets) defaults to 1 and if set to 0, it will move all widgets.
-
-Please note that the affected widgets will form _piles_ just like with a normal move. They will not be placed into any _holders_ though even if the coordinates match perfectly. Use _MOVE_ for that.
-
-```JS
-{
-  "func": "MOVEXY",
-  "from": "<holderID>",
-  "count": 2,
-  "face": 0,
-  "x": 100,
-  "y": 100,
-  "z": 100
-}
-```
-
-## RECALL
-
-If the _holder_ has a deck as a child, all cards belonging to that deck will be moved to the holder (in no particular order).
-
-Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
-
-The parameter _owned_ controls if cards belonging to a player (in their hand) should be recalled as well. The default is _true_, causing all cards of the deck to be moved.
-
-```JS
-{
-  "func": "RECALL",
-  "holder": "<holderID>",
-  "owned": false
-}
-```
-
-## SHUFFLE
-
-This function "shuffles" all widgets in the given _holder_.
-
-It randomizes the _z_ position (arrangement order) only, so if widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that automatically align their content in a pile.
-
-```JS
-{
-  "func": "SHUFFLE",
-  "holder": "<holderID>"
-}
-```
-
-## SORT
-
-This function sorts all widgets in the given _holder_.
-
-It changes the _z_ position (arrangement order) only, so if widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that automatically align their content in a pile.
-
-The parameter _key_ tells the function how to sort the widgets. Each to-be-sorted widget should contain this key (it can be a key with a custom name that has no other function). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or inside the actual widget (which you can't edit using the in-game editor).
-
-Important: The property referenced in _key_ is used in a string comparison. So if you want to compare numbers, make sure they are padded by zeros ("2" > "11" but "02" < "11").
-
-The parameter _reverse_ can be set to _true_ (default is _false_) in order to reverse the sort.
-
-```JS
-{
-  "func": "SORT",
-  "holder": "<holderID>",
-  "key": "label",
-  "reverse": true
-}
-```
-
-## ROTATE
-
-This function rotates widgets inside a holder. If no parameter _angle_ is given, they will be rotated clockwise by 90°.
-
-The parameter _count_ (how many widgets) defaults to 1 and if set to 0, it will move all widgets.
-
-Note that the rotation is _relative_ to the current rotation. You would need to use a low-level function to set an absolute rotation.
-
-```JS
+},
 {
   "func": "ROTATE",
   "holder": "<holderID>",
-  "count": 2,
-  "angle": 180
+  "count": 1,
+  "angle": 90
 }
 ```
 
-# Low level functions
+Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, functions allow you to specify a _collection_ or a _holder_ property. You create (or extend) a _collection_ using the SELECT function.
 
-The idea of the low level functions is to give the freedom to do anything.
+* Use the _holder_ property when you want to work with the _content_ of one or more holders
+* Use the _collection_ property when you want to work with the widgets themselves, rather than their content
 
-With these functions you are working on two sets of variables:
-
-1. _Collections_: named sets of widgets you can operate on (in every function that takes a _collection_ the default name for the _collection_ is "DEFAULT")
-2. _Variables_: named variables that can hold strings or numbers
-
-Functions COUNT, GET, INPUT and RANDOM put values into the _variables_.
-
-Function SELECT puts a set of widget references into a _collection_.
-
-Functions CLICK and SET interact with a _collection_.
-
-## applyVariables
-
-_Variables_ can be used to set parameters in any of the button functions (both low level and high level), by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of objects with properties "variable" and "parameter":
+To illustrate the difference:
 
 ```JS
+//Rotate the content of a holder, leaving the holder as-is
 {
-  "func": "INPUT",
-  "fields": [
-    {
-      "type": "checkbox",
-      "label": "Owned?",
-      "variable": "myVariableName"
-    }
-  ]
+    "func": "ROTATE"
+    "holder": "<holderID>"
+    "angle": 90
+}
+
+//Rotate the holder itself
+{
+    "func": "SELECT",
+    "property": "id",
+    "value": "<holderID>"
 },
 {
-  "func": "RECALL",
-  "holder": "<widgetID>",
-  "applyVariables": [
-    {
-      "variable": "myVariableName",
-      "parameter": "owned"
-    }
-  ]
+    "func": "ROTATE"
+    "angle": 90
 }
+
+//Note that this is not working code, but just an illustration of principles
 ```
 
-In this example the _variable_ _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
+If you'd like to better understand a button routine, you may want to set the _debug_ property of the button to true in order to get an overlay after each click that lets you see how the button state changed after each operation.
 
-## skip
-
-_Variables_ can be applied to a property _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
+---
 
 ## CLICK
 
-This function invokes a mouse click on every widget in the given _collection_ (or DEFAULT).
+This function clicks objects as if they were clicked by a player.
 
-The only widgets that respond to a click are _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
+Widgets that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
+
+Parameters:
+* collection: _collection name_ - specifies the collection of objects to click (defaults to DEFAULT collection)
+~~* count: _number_ - specifies how many times the click is triggered (defaults to 1)~~ - _not yet supported_
 
 ```JS
 {
   "func": "CLICK",
-  "collection": "myCollectionName"
+  "collection": "myCollectionName",
 }
 ```
 
 ## COUNT
 
-This function counts the amount of widget references in a _collection_ (default DEFAULT) and puts the result into a _variable_ (default COUNT).
+This function determines the size of a _collection_ and stores the result in a _variable_.
+
+Parameters:
+* collection: _collection name_ - specifies the collection of objects to click (defaults to DEFAULT collection)
+* variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 ```JS
 {
@@ -257,15 +133,34 @@ This function counts the amount of widget references in a _collection_ (default 
 }
 ```
 
+## FLIP
+
+This function flips cards and basic widgets to the given face number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("ordered" or "random").
+
+Parameters:
+* holder: _holderID_ (or an array) - specifies the holder that contains the objects to flip
+* ~~collection: _collection name_~~ - _not yet supported_
+* count: _number_ - limits the amount of flipped objects (defaults to 1 if omitted; use 0 to indicate no limit)
+* face: _number_ - specifies the target face number. When omitted, flips to the next or a random face as configured in the objects _faceCycle_ property
+
+```JS
+{
+  "func": "FLIP",
+  "holder": "<holderID>",
+  "count": 0,
+  "face": 0
+}
+```
+
 ## GET
 
-This function reads a given _property_ (default _id_) of the widgets in a _collection_ (default DEFAULT) and puts the result into a _variable_ (defaults to the _property_ parameter).
+This function reads a given _property_ (default _id_) of a single widget - or determines an aggregated property value of multiple objects in a _collection_ and stores the result in a _variable_.
 
-If _aggregation_ is "first" (the default), the value will be read from the first widget in the collection.
-
-If _aggregation_ is "sum", the value will be read from all widgets in the collection and the sum will be placed into the variable.
-
-Note that only the "top-level" widgets in the collection are considered, so if the collection contains holders, then only the given property of the holder is read.
+Parameters:
+* collection: _collection name_ - specifies the collection of objects to click (defaults to DEFAULT collection)
+* property: _property name_
+* variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
+* aggregation: _first / sum_ (_more options to come_) - specifies how the value be determined for multiple objects (defaults to "first")
 
 ```JS
 {
@@ -281,17 +176,22 @@ Note that only the "top-level" widgets in the collection are considered, so if t
 
 This function shows an overlay with input controls so you can ask the user for input.
 
-The parameter _header_ contains the text displayed at the top of the overlay.
+Parameters:
+* header: _text_ - specifies the header text displayed at the top of the overlay.
+* fields: _array of field definitions_ - specifies what type of input field to display and where to store the returned input
 
-The parameter _fields_ contains an array of input field definitions. Currently these _type_s are supported:
-
-* _text_: just display text; no input
-* _checkbox_: true or false (correspondingly: checked, not-checked; default: false)
-* _color_: an HTML color picker - should give you hex color codes you can use for coloring gaming pieces
-* _number_: an HTML number input field for integers
-* _string_: an HTML input field for any string
-
-Most of them have parameters _label_ (the text description next to the input), _value_ (the default/preset value) and _variable_ (that's the _variable_ where the input will end up). All possible parameters are given in the example below.
+Field Definition Parameters:
+* type: 
+  * text: _displays text_ - stores nothing
+  * checkbox: _displays a checkbox_ - stores true or false
+  * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces)
+  * number: _displays a number input field_ - stores integer value
+  * string: _displays a text input field_ - stores a string
+* label: _text_ - to be displayed next to the input field
+* value: _various_ the initial value for the input field(for checkbox: true = checked, false = not-checked; defaults to false)
+* min: _number_ - the lowest allowed value for a number input field
+* max: _number_ - the highest allowed value for a number input field
+* variable: _variable name_ - specifies the variable to store the value/result in
 
 ```JS
 {
@@ -334,7 +234,14 @@ Most of them have parameters _label_ (the text description next to the input), _
 
 ## LABEL
 
-This function changes the contents (_text_ property) of a _label_.
+This function changes the text (property) of objects (only widgets of type _Label_ for now).
+
+Parameters:
+* label: _labelId_ - specifies the object to be affected
+* ~~collection: _collection name_~~ - _not yet supported_
+* mode: _set / inc / dec_ - specifies how the value should be treated (defaults to set)
+* value: _string_ or _number_ - specifies the value to be applied (defaults to 0)
+
 
 The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
 
@@ -344,37 +251,132 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 {
   "func": "LABEL",
   "label": "<labelID>",
-  "value": 4,
-  "mode": "set"
+  "mode": "set",
+  "value": 4
+}
+```
+
+## MOVE
+
+This function moves objects into a target holder.
+
+Parameters:
+* from: _holderID_ (or an array) - specifies the holder that contains the objects to move
+* ~~collection: _collection name_~~ - _not yet supported_
+* to: _holderID_ (or an array) - specifies the holder that objects should be moved into
+* count: _number_ - limits the amount of moved objects (defaults to 1 if omitted; use 0 to indicate no limit)
+
+The parameter _face_ can optionally set the face of the moved objects to the given value (see FLIP). If omitted, the objects will be left as they are.
+
+```JS
+{
+  "func": "MOVE",
+  "from": "<holderID>",
+  "to": "<holderID>",
+  "count": 0
+}
+```
+
+## MOVEXY
+
+This function moves objects to a specific position on the floor (i.e. outside any holders). In case the objects are currently contained in a another object (e.g. pile or holder), they will be moved out before being moved to the given coordinates.
+
+Parameters:
+* from: _holderID_ (or an array) - specifies the holder that contains the objects to move
+* ~~collection: _collection name_~~ - _not yet supported_
+* count: _number_ - limits the amount of moved objects (defaults to 1 if omitted; use 0 to indicate no limit)
+* x: _number_ - the x position on the floor (defaults to 0)
+* y: _number_ - the y position on the floor (defaults to 0)
+
+The parameter _z_ can optionally set the z-order of the object. If omitted, the z-order will be determined automatically.
+
+The parameter _face_ can optionally set the face of the moved objects to the given value (see FLIP). If omitted, the objects will be left as they are.
+
+Please note that the moved widgets can form _piles_ as if they were moved by players. They will NOT be placed into any _holders_ though, even if the coordinates match perfectly. Use _MOVE_ for that.
+
+```JS
+{
+  "func": "MOVEXY",
+  "from": "<holderID>",
+  "count": 2,
+  "face": 0,
+  "x": 100,
+  "y": 100,
+  "z": 100
 }
 ```
 
 ## RANDOM
 
-This function creates a random integer and puts it into a _variable_ (default RANDOM).
+This function creates a random integer and stores it in a _variable_.
 
-The parameters _min_ (default 1) and _max_ (default 10) set the lowest and highest number that will be generated respectively.
+Parameters:
+* min: _number_ - the lowest allowed value for a random number (defaults to 1)
+* max: _number_ - the highest allowed value for a random number (defaults to 10)
+* variable: _variable name_ - specifies the variable to store the value/result in (defaults to variable "RANDOM")
+ 
 
 ```JS
 {
   "func": "RANDOM",
-  "variable": "myVariableName",
   "min": 0,
-  "max": 5
+  "max": 5,
+  "variable": "myVariableName"
+}
+```
+
+## RECALL
+
+This functions moves cards back into the holder they are associated with via _deck_. All cards belonging to that deck will be moved to the holder. _Do not use this operation on holders that have no deck!_
+
+Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
+
+Parameters:
+* holder: _holderID_ (or an array) - specifies the holder that contains the objects to recall
+* owned: _true/false_ - determines whether cards belonging to a player (in their hand) are affected as well. The default is _true_, causing all cards of the deck to be moved.
+
+```JS
+{
+  "func": "RECALL",
+  "holder": "<holderID>",
+  "owned": false
+}
+```
+
+## ROTATE
+
+This function changes the rotation of objects. 
+
+Parameters:
+* holder: _holderID_ (or an array) - specifies the holder that contains the objects to rotate
+* ~~collection: _collection name_~~ - _not yet supported_
+* angle: _number_ - specifies by how many degrees the objects will be rotated (positive numbers indicate clockwise rotation; defaults to 90)
+* count: _number_ - limits the amount of moved objects (defaults to 1 if omitted; use 0 to indicate no limit)
+
+Note that the rotation is _relative_ to the current rotation. For now, you will need to use _set_ to rotate to a specific angle.
+
+```JS
+{
+  "func": "ROTATE",
+  "holder": "<holderID>",
+  "count": 1,
+  "angle": 90
 }
 ```
 
 ## SELECT
 
-This function creates a set of references to widgets and stores them as a _collection_ so that other functions can work on those widgets.
+This function identifies objects that match the given criteria and stores the resulting object references as a _collection_ for use in subsequent operations.
 
-The parameter _source_ tells it where to get the initial set. The default value "all" uses an array of references to all immediate children widgets of the current room. Any other value is treated as a _collection_ name.
+Parameters:
+* source: _all_ or _collection name_ - specifies the input source for the selection process (_all_ refers to objects on the floor, i.e. outside any holder)
+* property: _property name_ - specifices the property to match against the criteria
+* relation: < / <= / == / != / >= / > - specifies the comparator
+* value: _any type_ - specifies the value to compare against (defaults to null)
+* max: _number_ - limits the amount of selected objects from source (defaults to 0 if omitted, indicating no limit)
+* collection: _collection name_ - specifies the collection to be created/changed (defaults to DEFAULT collection)
+* mode: _set_ / _add_  - "set" replaces any previously stored objects in a collection, whereas "add" extends the collection
 
-The parameters _property_ (default "parent"), _relation_ (default "==") and _value_ (default null) define the criterion against which the widgets referenced in _source_ are matched. Valid values for _relation_ are "<", "<=", "==" (which actually translates to Javascript "==="), "!=", ">=" and ">".
-
-The parameter _max_ can be used to restrict the selection to the first N widgets from the original set. It defaults to no restriction (i.e. all widgets).
-
-The parameter _collection_ (default is DEFAULT) tells the function where to store the widget references and the parameter _mode_ tells it to either _set_ the collection to the references (effectively replacing any previously stored references) or _add_ them (default is _add_).
 
 ```JS
 {
@@ -391,9 +393,13 @@ The parameter _collection_ (default is DEFAULT) tells the function where to stor
 
 ## SET
 
-This function sets a _property_ (default "parent") on the widgets referenced in a _collection_ (default DEFAULT) to _value_ (default: null).
+This function changes the given objects' property.
 
-The parameter _relation_ (default "=") can be set to "+" or "-" in order to add or subtract the given _value_ to/from the _property_ of the widget.
+Parameters:
+* collection: _collection name_ - specifies the collection of objects to be affected (defaults to DEFAULT collection)
+* property: _property name_ - specifices the property to be affected (defaults to "parent")
+* relation: _=_ / _-_ / _+_ / - specifies whether the values will be added, substracted or set
+* value: _any type_ - specifies the value to compare against (defaults to null)
 
 ```JS
 {
@@ -404,3 +410,84 @@ The parameter _relation_ (default "=") can be set to "+" or "-" in order to add 
   "value": 100
 }
 ```
+
+## SHUFFLE
+
+This function "shuffles" objects, i.e. randomizes their stacking order (_z position_)
+
+If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
+
+Parameters:
+* holder: _holderID_ (or an array) - specifies the holder that contains the objects to shuffle
+* ~~collection: _collection name_~~ - _not yet supported_
+
+```JS
+{
+  "func": "SHUFFLE",
+  "holder": "<holderID>"
+}
+```
+
+## SORT
+
+This function rearranges objects, i.e. it changes their stacking order (_z position_) according to the given sort criteria.
+
+When sorted objects have identical values, they retain their relative stacking order.
+
+If objects with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
+
+Parameters:
+* holder: _holderID_ (or an array) - specifies the holder that contains the objects to sort
+* ~~collection: _collection name_~~ - _not yet supported_
+* key: _propery name_ - specifies the objects property by which the order should be determined
+* reverse: _true/false_ - specifies the sort direction (false: from lowest to highest, true: from highest to lowest; defaults to false)
+
+Note that the _key_ property can point to a custom property specifically created for sorting purposes (e.g. "rank"). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or inside the actual widget (which you can't edit using the in-game editor).
+
+Important: The property referenced in _key_ is used in a string comparison. So if you want to compare numbers, make sure they are padded with zeros ("02" or "002" rather than "2", because a string value of "11" is considered to be less than "2", as the first character of the string is of lower value).
+
+```JS
+{
+  "func": "SORT",
+  "holder": "<holderID>",
+  "key": "<propertyName>",
+  "reverse": false
+}
+```
+
+## Special Parameters:
+
+### applyVariables
+
+_Variables_ can be used to populate parameters in any operations, by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of objects with properties "variable" and "parameter":
+
+```JS
+{
+  "func": "INPUT",
+  "fields": [
+    {
+      "type": "checkbox",
+      "label": "Owned?",
+      "variable": "myVariableName"
+    }
+  ]
+},
+{
+  "func": "RECALL",
+  "holder": "<widgetID>",
+  "applyVariables": [
+    {
+      "variable": "myVariableName",
+      "parameter": "owned"
+    }
+  ]
+}
+```
+
+In this example the _variable_ _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
+
+### skip
+
+_Variables_ can be applied to a property _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
+
+Currently, skip is the only way to realize conditional operations, but we're working on an improvement.
