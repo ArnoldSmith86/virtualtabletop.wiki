@@ -165,12 +165,6 @@ Example:
 }
 ```
 
-# Reverse initial order of SORT
-
-[Pull Request #40](https://github.com/ArnoldSmith86/virtualtabletop/pull/40)
-
-This changes the behaviour of `SORT`. The difference is that if multiple widgets have the same value in the property referenced by `key`, their order relative to each other shouldn't be reversed after sorting anymore.
-
 # Widget property owner supports arrays
 
 [Pull Request #43](https://github.com/ArnoldSmith86/virtualtabletop/pull/43)
