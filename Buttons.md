@@ -18,7 +18,7 @@ VTT offers the following functions (in alphabetical order) for buttons:
 * [SORT](#sort) to rearrange the stacking order of objects by order
 
 Special parameters:
-* [applyVariables](#applyVariables) to use a variable for any property in the operation
+* [applyVariables](#applyVariables) to use a variable for any parameter in the operation
 * [skip](#skip) to skip the operation under the given condition
 
 
@@ -67,10 +67,10 @@ Each operation needs to be told the specific context in which it operates, so if
 }
 ```
 
-Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, functions allow you to specify a _collection_ or a _holder_ property. You create (or extend) a _collection_ using the SELECT function.
+Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, functions allow you to specify a _collection_ or a _holder_ parameter. You create (or extend) a _collection_ using the SELECT function.
 
-* Use the _holder_ property when you want to work with the _content_ of one or more holders
-* Use the _collection_ property when you want to work with the widgets themselves, rather than their content
+* Use the _holder_ parameter when you want to work with the _content_ of one or more holders
+* Use the _collection_ parameterwhen you want to work with the objects themselves, rather than their content
 
 To illustrate the difference:
 
@@ -104,7 +104,7 @@ If you'd like to better understand a button routine, you may want to set the _de
 
 This function clicks objects as if they were clicked by a player.
 
-Widgets that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
+Objects that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
 
 Parameters:
 * collection: _collection name_ - specifies the collection of objects to click (defaults to DEFAULT collection)
@@ -154,7 +154,7 @@ Parameters:
 
 ## GET
 
-This function reads a given _property_ (default _id_) of a single widget - or determines an aggregated property value of multiple objects in a _collection_ and stores the result in a _variable_.
+This function reads a given _property_ (default _id_) of a single object - or determines an aggregated property value of multiple objects in a _collection_ and stores the result in a _variable_.
 
 Parameters:
 * collection: _collection name_ - specifies the collection of objects to click (defaults to DEFAULT collection)
@@ -292,7 +292,7 @@ The parameter _z_ can optionally set the z-order of the object. If omitted, the 
 
 The parameter _face_ can optionally set the face of the moved objects to the given value (see FLIP). If omitted, the objects will be left as they are.
 
-Please note that the moved widgets can form _piles_ as if they were moved by players. They will NOT be placed into any _holders_ though, even if the coordinates match perfectly. Use _MOVE_ for that.
+Please note that the moved objects can form _piles_ as if they were moved by players. They will NOT be placed into any _holders_ though, even if the coordinates match perfectly. Use _MOVE_ for that.
 
 ```JS
 {
@@ -329,7 +329,7 @@ Parameters:
 
 This functions moves cards back into the holder they are associated with via _deck_. All cards belonging to that deck will be moved to the holder. _Do not use this operation on holders that have no deck!_
 
-Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
+Note that cards are the only objects with a deck property. In case you add this property to other objects, they would be affected by this operation as well.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the objects to recall
@@ -415,7 +415,7 @@ Parameters:
 
 This function "shuffles" objects, i.e. randomizes their stacking order (_z position_)
 
-If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
+If objects with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the objects to shuffle
@@ -442,7 +442,7 @@ Parameters:
 * key: _propery name_ - specifies the objects property by which the order should be determined
 * reverse: _true/false_ - specifies the sort direction (false: from lowest to highest, true: from highest to lowest; defaults to false)
 
-Note that the _key_ property can point to a custom property specifically created for sorting purposes (e.g. "rank"). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or inside the actual widget (which you can't edit using the in-game editor).
+Note that the _key_ parameter can point to a custom property specifically created for sorting purposes (e.g. "rank"). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or inside the actual object (which you can't edit using the in-game editor).
 
 Important: The property referenced in _key_ is used in a string comparison. So if you want to compare numbers, make sure they are padded with zeros ("02" or "002" rather than "2", because a string value of "11" is considered to be less than "2", as the first character of the string is of lower value).
 
@@ -474,7 +474,7 @@ _Variables_ can be used to populate parameters in any operations, by using an op
 },
 {
   "func": "RECALL",
-  "holder": "<widgetID>",
+  "holder": "<holderID>",
   "applyVariables": [
     {
       "variable": "myVariableName",
@@ -488,6 +488,6 @@ In this example the _variable_ _myVariableName_ is used to control whether or no
 
 ### skip
 
-_Variables_ can be applied to a property _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
+_Variables_ can be applied to a parameter _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
 
 Currently, skip is the only way to realize conditional operations, but we're working on an improvement.
