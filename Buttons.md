@@ -1,10 +1,10 @@
 ## Functions Overview
 VTT offers the following functions (in alphabetical order) for buttons:
 
-* [CLICK](#click) to trigger a mouse-click on a widget
+* [CLICK](#click) to trigger a mouse-click on widgets
 * [COUNT](#count) to determine the size of a _collection_
 * [FLIP](#flip) to flip widgets to their next face
-* [GET](#get) to get the property value of a widget
+* [GET](#get) to get the property value of widgets
 * [INPUT](#input) to get a response from the user
 * [LABEL](#label) to change the text of widgets
 * [MOVE](#move) to move widgets into a holder
@@ -13,7 +13,7 @@ VTT offers the following functions (in alphabetical order) for buttons:
 * [RECALL](#recall) to move back cards into the holder they are related to
 * [ROTATE](#rotate) to change the rotation of widgets
 * [SELECT](#select) to create a _collection_ of widgets for subsequent operations
-* [SET](#set) to change a widget's property
+* [SET](#set) to change the property value of widgets
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
 * [SORT](#sort) to rearrange the stacking order of widgets by order
 
