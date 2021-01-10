@@ -1,4 +1,4 @@
-## Guide to the use of Widgets
+## Introduction to Widgets
 
 VTT uses _widgets_ as a visual representation of objects you need for playing a particular game. Commonly used widget types are:
 * **BasicWidget**
