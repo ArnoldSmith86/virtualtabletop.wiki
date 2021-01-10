@@ -108,11 +108,13 @@ widgets that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, 
 
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
+* count: _number_ - specifies how many times the click is triggered (defaults to 1)
 
 ```JS
 {
   "func": "CLICK",
   "collection": "myCollectionName",
+  "count": 2
 }
 ```
 
