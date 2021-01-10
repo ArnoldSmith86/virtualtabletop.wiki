@@ -11,14 +11,7 @@ VTT offers the following widgets (in alphabetical order):
 
 ## Introduction to Widgets
 
-VTT uses _widgets_ as a visual representation of objects you need for playing a particular game. Commonly used widget types are:
-* **BasicWidget**
-* **Card**
-* **Holder**
-* **Spinner**
-* **Label**
-
-To better illustrate their usage, it's helpful to consider typical pieces you find in a game box:
+VTT uses _widgets_ as a visual representation of objects you need for playing a particular game. To better illustrate their usage, it's helpful to consider typical pieces you find in a game box:
 
 * Boards. A board is typically represented as a _BasicWidget_ as it's mostly just a background image. Many boards have designated areas to place cards on. Represent these areas with _Holders_, which are drop-zones that automatically align cards dragged onto them. They can be configured with a background image, but also be made transparent or invisible as needed.
 
