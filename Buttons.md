@@ -2,6 +2,7 @@
 VTT offers the following functions (in alphabetical order) for buttons:
 
 * [CLICK](#click) to trigger a mouse-click on widgets
+* [COMPUTE](#compute) to determine a value based on computations
 * [COUNT](#count) to determine the size of a _collection_
 * [FLIP](#flip) to flip widgets to their next face
 * [GET](#get) to get the property value of widgets
@@ -117,6 +118,144 @@ Parameters:
   "func": "CLICK",
   "collection": "myCollectionName",
   "count": 2
+}
+```
+
+## COMPUTE
+
+This function performs a computation with up to three operands and stores the result in a variable.
+
+Parameters:
+* operation: _special_ - any one of the supported operations (see below)
+* variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COMPUTE").
+* operand1: _number_, _string_ or _array_ (defaults to 1)
+* operand2: _number_, _string_ or _array_ (defaults to 1)
+* operand3: _number_, _string_ or _array_ (defaults to 1)
+
+<details>
+<summary>General operations</summary>
+
+- `+`
+- `-`
+- `*`
+- `**`
+- `/`
+- `%`
+- `<`
+- `<=`
+- `==`
+- `!=`
+- `>=`
+- `>`
+- `&&`
+- `||`
+- `!`
+
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators>
+</details>
+
+<details>
+<summary>Math operations</summary>
+
+- hypot
+- max
+- min
+- pow
+- sin
+- cos
+- tan
+- abs
+- cbrt
+- ceil
+- exp
+- floor
+- log
+- log10
+- log2
+- round
+- sign
+- sqrt
+- trunc
+- E
+- LN2
+- LN10
+- LOG2E
+- LOG10E
+- PI
+- SQRT1_2
+- SQRT2
+
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math>
+</details>
+
+<details>
+<summary>String operations</summary>
+
+- length
+- toLowerCase
+- toUpperCase
+- trim
+- trimStart
+- trimEnd
+- charAt
+- charCodeAt
+- codePointAt
+- concat
+- includes
+- endsWith
+- indexOf
+- lastIndexOf
+- localeCompare
+- match
+- padEnd
+- padStart
+- repeat
+- search
+- split
+- startsWith
+- toLocaleLowerCase
+- toLocaleUpperCase
+- replace
+- replaceAll
+- substr
+
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String>
+</details>
+
+<details>
+<summary>Array operations</summary>
+
+- getIndex
+- setIndex
+- length
+- from
+- isArray
+- concatArray
+- pop
+- reverse
+- shift
+- sort
+- findIndex
+- includes
+- indexOf
+- join
+- lastIndexOf
+- slice
+- push
+- unshift
+
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
+</details>
+
+
+```JS
+{
+  "func": "COMPUTE",
+  "operation": "+",
+  "operand1": 2,
+  "operand2": 3,
+  "operand3": 3,
+  "variable": "result"
 }
 ```
 
