@@ -102,9 +102,11 @@ If you'd like to better understand a button routine, you may want to set the _de
 
 ## CLICK
 
-This function clicks widgets as if they were clicked by a player.
+This function clicks widgets as if they were clicked by a player. 
 
-widgets that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
+Widgets that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
+
+When a collection is applied with the count parameter, each object in the collection is clicked once before repeating the procedure.
 
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
