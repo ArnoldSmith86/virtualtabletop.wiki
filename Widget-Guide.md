@@ -1,3 +1,14 @@
+VTT offers the following widgets (in alphabetical order):
+
+* [BasicWidget](#basicwidget)
+* [Button](#button)
+* [Card](#card)
+* [Deck](#deck)
+* [Holder](#holder)
+* [Label](#label)
+* [Pile](#pile)
+* [Spinner](#spinner)
+
 ## Introduction to Widgets
 
 VTT uses _widgets_ as a visual representation of objects you need for playing a particular game. Commonly used widget types are:
@@ -26,3 +37,27 @@ Note that _Cards_ are related to two other widget types:
 * **Deck**. In contrast to _Piles_, a _Deck_ doesn't "contain" _Cards_, it "defines" them. Think of _Cards_ as blank pieces of cardboard. The _Deck_ defines what image is shown on the card sides and how many cards of the same type should exist in the game. A standard deck with 52 playing cards has 52 individual card definitions, but many game boxes come with multiple cards of identical look, and that's where _Deck_ definitions become useful.
 
 Last but not least, VTT offers **Button** widgets which can be configured to execute one or more actions, such as moving _Cards_ or updating a _Label_.
+
+## BasicWidget
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#basicWidget) for now
+
+## Button
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#button) for now
+
+## Card
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#card) for now
+
+## Deck
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#deck) for now
+
+## Holder
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#holder) for now
+
+## Label
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#label) for now
+
+## Pile
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#pile) for now
+
+## Spinner
+see [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#spinner) for now
