@@ -66,3 +66,40 @@ Example:
 [Pull Request #49](https://github.com/ArnoldSmith86/virtualtabletop/pull/49)
 
 Click the number on top of a pile, enter the desired number of cards and click `Split pile`. The selected number of cards will be separated from the pile and moved 60px above it.
+
+# ROTATE parameter mode
+
+[Pull Request #74](https://github.com/ArnoldSmith86/virtualtabletop/pull/74)
+
+`ROTATE` can now be set to `add` to (default) or `set` the rotation of a widget.
+
+Example:
+
+```JSON
+{
+  "func": "ROTATE",
+  "holder": "myHolder",
+  "mode": "set",
+  "angle": 90
+}
+```
+
+# SELECT now supports relation in, SELECT parameter type
+
+[Pull Request #75](https://github.com/ArnoldSmith86/virtualtabletop/pull/75)
+
+With `SELECT` you can now specify `"relation": "in"` and it will select all widgets that have their given `property` in the array you specify with parameter `value`.
+
+There's also a new shortcut parameter `type` that let's you quickly filter by widget type **in addition** to the `property`-`relation`-`value` combo.
+
+Example:
+
+```JSON
+{
+  "func": "SELECT",
+  "type": "card",
+  "property": "cardType",
+  "relation": "in",
+  "value": [ "type1", "type2" ]
+}
+```
