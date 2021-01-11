@@ -628,6 +628,41 @@ _Variables_ can be used to populate parameters in any operations, by using an op
 
 In this example the _variable_ _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
 
+Here is another example, in which the text property of a label is read and then applied to the height property of a button:
+
+```JS
+{
+  "func": "SELECT",
+  "property": "id",
+  "value": "<labelID>"
+},
+{
+  "func": "GET",
+  "property": "text",
+},
+{
+  "func": "SELECT",
+  "property": "id",
+  "value": "<buttonId>",
+  "mode": "set"
+},
+{
+  "func": "SET",
+  "property": "height",
+  "applyVariables": [
+    {
+      "parameter": "value",
+      "variable": "text"
+    }
+  ]
+}
+```
+Step-by-step explanation:
+1) The _SELECT_ sets the context for subsequent operations, namely a widget with _id_ \<labelID\>. As it doesn't use a _collection_ parameter, it stores the reference in the default collection "DEFAULT".
+2) The _GET_ reads the _text_ property of a widget. As it doesn't use a _collection_ parameter, it uses default collection "DEFAULT", which contains the reference to the label. _GET_ also doesn't use a _variable_ parameter, so the value is stored in a default variable name, which is named after the property name used in _GET_ - in this case "text"
+3) The _SELECT_ switches context to a different widget, identified via the _id_ parameter. Again, it doesn't use a _collection_ parameter, so the reference is stored in "DEFAULT". However, it needs to use the _mode_ parameter with "set" otherwise, the reference would be added to the "DEFAULT" collection (as that's the default mode).
+4) The _SET_ updates the _height_ property of a widget, again referring to the widget referenced in the "DEFAULT" collection (as no _collection_ is given). Normally, _SET_ would use a _value_ parameter to provide a value. By using the _applyVariables_ parameter, however, the _value_ parameter is instead populated with the contents of the variable "text".
+
 ### skip
 
 _Variables_ can be applied to a parameter _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
