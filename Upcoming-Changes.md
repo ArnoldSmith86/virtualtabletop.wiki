@@ -1,3 +1,34 @@
+# SELECT resolves piles
+
+[Pull Request #87](https://github.com/ArnoldSmith86/virtualtabletop/pull/87)
+
+When a SELECT points to a pile widget, it doesn't add a pile reference to the Collection, but instead references the cards within the pile.
+
+# ROTATE allows to add or set the rotation of a widget
+
+[Pull Request #66](https://github.com/ArnoldSmith86/virtualtabletop/pull/66)
+
+New Parameter:
+* mode: _add_ / _set_ - specifies whether the current rotation is set to the given angle or increased/decreased by the angle (defaults to add)
+{
+  "func": "ROTATE",
+  "holder": "<holderID>",
+  "mode": "set",
+  "angle": 90
+}
+
+# SELECT mode defaults to "set"
+
+[Pull Request #83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
+
+The current default "add" caused a lot of confusion, so the default is going to be changed to "set" instead.
+
+# Improvements to the order in which widgets are moved with MOVE and MOVEXY
+
+[Pull Request #84](https://github.com/ArnoldSmith86/virtualtabletop/pull/84)
+
+This PR deals with the question whether cards should be moved one by one or in bulk, as the outcome is quite different in terms of the resulting stacking order. Quite likely, a _mode_ parameter will be introduced to allow for more flexibility.
+
 # Holder property dropLimit
 
 [Pull Request #38](https://github.com/ArnoldSmith86/virtualtabletop/pull/38)
