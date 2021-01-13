@@ -1,9 +1,3 @@
-# SELECT resolves piles
-
-[Pull Request #87](https://github.com/ArnoldSmith86/virtualtabletop/pull/87)
-
-When a SELECT points to a pile widget, it doesn't add a pile reference to the Collection, but instead references the cards within the pile.
-
 # ROTATE allows to add or set the rotation of a widget
 
 [Pull Request #66](https://github.com/ArnoldSmith86/virtualtabletop/pull/66)
