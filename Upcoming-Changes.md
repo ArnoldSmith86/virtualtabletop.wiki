@@ -1,3 +1,9 @@
+# Button widget with pre-defined variable activePlayers
+
+[Pull Request #93](https://github.com/ArnoldSmith86/virtualtabletop/pull/93)
+
+This adds the variable activePlayers to all buttons, which can be useful for automation purposes.
+
 # ROTATE allows to add or set the rotation of a widget
 
 [Pull Request #66](https://github.com/ArnoldSmith86/virtualtabletop/pull/66)
