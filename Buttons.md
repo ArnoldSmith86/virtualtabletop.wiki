@@ -510,7 +510,7 @@ Note that the rotation is _relative_ to the current rotation. For now, you will 
 
 This function identifies widgets that match the given criteria and stores the resulting widget references as a _collection_ for use in subsequent operations.
 
-When the criteria match any _pile_ widgets, it doesn't add pile references to the Collection, but the piles' content instead.
+Note that when selecting _piles_ (e.g. by selecting _all_ from the "floor"), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
 
 Parameters:
 * source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_, which refers to widgets on the floor, i.e. outside any holder)
