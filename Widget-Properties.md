@@ -54,6 +54,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | color     | "black"             | The color can be any value supported by CSS. It is exposed as the CSS variable `--color` and is used by the game piece classes. |
 | faces     | [ {} ]              | When clicking a widget, it cycles through its faces (the only way to prevent this would be putting an invisible widget on top of it). This property is an array of objects that each contain widget properties. This way you can override any property of the widget. Example: `[{ "classes": "checkersPiece" }, { "classes": "checkersPiece crowned" }]`<br />Make sure that when you use a property in one face definition, you set that same property in all the other face definitions as well. For example if you override the property _image_ in face 0, but not in face 1, it won't be removed when switching to face 1.<br />An example for this is the default checkers piece that adds the class "crowned" to its _classes_ on click. |
 | activeFace | 0                  | The index of the _faces_ array that is currently active. This is what changes when you click the widget. |
+| faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 
 # Button
 
@@ -76,6 +77,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | height    | 160                 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Typically, this is set using deck's _cardDefaults_. |
 | typeClasses | "widget card"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the card its default appearance. Without the class "card" the objects defined in the _deck_ will not display properly. Use _classes_ or _css_ to customize its appearance. |
 | activeFace | 0                  | The index of the currently visible card face. This is what changes when you click the card (or flip the card using a button). The faces are defined in the _deck_. |
+| faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 | deck      | null                | This is the _id_ of a _deck_.<br />Leaving this null will probably break or at least make the card REALLY useless.<br />If you want to create a card without a deck, consider using a _BasicWidget_. |
 
 # Deck
