@@ -1,3 +1,9 @@
+# Card FaceTemplate supports css property
+
+[Pull Request #121](https://github.com/ArnoldSmith86/virtualtabletop/pull/121)
+
+This adds css property to faceTemplate elements and faceTemplate.objects elements. Also adds rotation property to faceTemplate.objects elements. Should behave similarly to these properties in widgets.
+
 # Button widget with pre-defined variable activePlayers
 
 [Pull Request #93](https://github.com/ArnoldSmith86/virtualtabletop/pull/93)
