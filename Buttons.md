@@ -494,15 +494,15 @@ Parameters:
 * ~~collection: _collection name_~~ - _not yet supported_
 * angle: _number_ - specifies by how many degrees the widgets will be rotated (positive numbers indicate clockwise rotation; defaults to 90)
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
-
-Note that the rotation is _relative_ to the current rotation. For now, you will need to use _set_ to rotate to a specific angle.
+* mode: _set_ or _add_ - specifies whether the rotation is changed by or set to the given angle (defaults to add)
 
 ```JS
 {
   "func": "ROTATE",
   "holder": "<holderID>",
   "count": 1,
-  "angle": 90
+  "angle": 90,
+  "mode": "add"
 }
 ```
 
