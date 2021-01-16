@@ -10,19 +10,6 @@ This adds css property to faceTemplate elements and faceTemplate.objects element
 
 This adds the variable activePlayers to all buttons, which can be useful for automation purposes.
 
-# ROTATE allows to add or set the rotation of a widget
-
-[Pull Request #66](https://github.com/ArnoldSmith86/virtualtabletop/pull/66)
-
-New Parameter:
-* mode: _add_ / _set_ - specifies whether the current rotation is set to the given angle or increased/decreased by the angle (defaults to add)
-{
-  "func": "ROTATE",
-  "holder": "<holderID>",
-  "mode": "set",
-  "angle": 90
-}
-
 # SELECT mode defaults to "set"
 
 [Pull Request #83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
