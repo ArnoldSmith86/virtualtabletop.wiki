@@ -264,7 +264,7 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Ob
 This function determines the size of a _collection_ and stores the result in a _variable_.
 
 Parameters:
-* collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
+* collection: _collection name_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 ```JS
