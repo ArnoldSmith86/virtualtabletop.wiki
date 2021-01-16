@@ -123,14 +123,15 @@ Parameters:
 
 ## COMPUTE
 
-This function performs a computation with up to three operands and stores the result in a variable.
+This function performs a computation with the given operands and stores the result in a variable.
 
 Parameters:
 * operation: _special_ - any one of the supported operations (see below)
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COMPUTE").
 * operand1: _number_, _string_ or _array_ (defaults to 1)
 * operand2: _number_, _string_ or _array_ (defaults to 1)
-* operand3: _number_, _string_ or _array_ (defaults to 1)
+
+Note that `slice` and `substr` make use of an `operand3` parameter (which defaults to 1).
 
 <details>
 <summary>General operations</summary>
