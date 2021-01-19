@@ -35,3 +35,12 @@ Any interaction from the player is triggered through [mousehandling.js](https://
 These functions then evaluate game logic, change properties using the function `p` which in turn trigger `sendPropertyUpdate`. All of these changes of one player interaction are collected in a `delta` that gets send to the server in [sendDelta](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/serverstate.js). On the server it is applied to the current room state and also broadcast to all other players. The initiating player skips the server roundtrip and immediately calls `receiveDelta` with the delta it just sent. All other players call the same function when they receive the delta.
 
 The function `receiveDelta` then calls `applyDelta` on all affected widgets. All the `apply*` functions in the widgets take care that changes from the deltas get applied to the actual DOM objects the player can see.
+
+# Conflict resolution
+
+Conflict resolution is currently being done like this:
+
+1. The server (and clients) contain a state (the JSON of the room) and a deltaID for every room.
+2. Whenever the client sends a new delta (any changes to the state), it adds that it's based on its last known deltaID.
+3. If the server receives a delta from a player that is not based on the latest deltaID, it checks if any intermediate deltas change the same widget. If none does, the delta is accepted.
+4. If two deltas do contain changes for the same widget, the one that gets to the server second triggers a complete state refresh for that client. This might be noticeable by a white flicker while the complete room is recreated.
