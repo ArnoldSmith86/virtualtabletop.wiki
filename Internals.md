@@ -8,11 +8,11 @@ It keeps its configuration in [package.json](https://github.com/ArnoldSmith86/vi
 
 The configuration file also contains `scripts` which tells `npm` what to do when you type `npm start`, `npm test` or any of the other commands.
 
-The main command for starting the server in a development environment is `npm debug` which sets `NOCOMPRESS=1` and then starts the project with [nodemon](https://nodemon.io/). `NOCOMPRESS` disables minification of client-side Javascript code so that the debugger in browsers (`F12`) are actually useful. `nodemon` watches for changes in the project files and automatically restarts the server if any were detected.
+The main command for starting the server in a development environment is `npm run debug` which sets `NOCOMPRESS=1` and then starts the project with [nodemon](https://nodemon.io/). `NOCOMPRESS` disables minification of client-side Javascript code so that the debugger in browsers (`F12`) are actually useful. `nodemon` watches for changes in the project files and automatically restarts the server if any were detected.
 
 # Server
 
-The server is started by typing `npm debug`.
+The server is started by typing `npm run debug`.
 
 Internally, `npm` calls `nodejs server.mjs`. [server.mjs](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs) is the main entry point. Its main purpose is to start an HTTP server using [Express](http://expressjs.com/).
 
