@@ -1,3 +1,8 @@
+# Skip supports variable names and has opposite OnlyIf
+[Pull Request #140](https://github.com/ArnoldSmith86/virtualtabletop/pull/140)
+
+This allows skip to be used without applyVariables. Also adds `onlyif` parameter which works exactly like skip but skips the operation when the variable does NOT evaluate to `true`. In case both are used, skip takes precedence.
+
 # Card FaceTemplate supports css property
 
 [Pull Request #121](https://github.com/ArnoldSmith86/virtualtabletop/pull/121)
