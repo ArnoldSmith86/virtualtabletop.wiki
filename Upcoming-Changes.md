@@ -1,3 +1,7 @@
+# Widgets preserve text white space
+[Pull Request #178](https://github.com/ArnoldSmith86/virtualtabletop/pull/178)
+This presents white space characters on all widget text using css property `white-space:pre-wrap`.
+
 # Skip supports variable names and has opposite OnlyIf
 [Pull Request #140](https://github.com/ArnoldSmith86/virtualtabletop/pull/140)
 
