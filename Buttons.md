@@ -497,7 +497,7 @@ Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to rotate
 * ~~collection: _collection name_~~ - _not yet supported_
 * angle: _number_ - specifies by how many degrees the widgets will be rotated (positive numbers indicate clockwise rotation; defaults to 90)
-* count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
+* count: _number_ - limits the amount of rotated widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * mode: _set_ or _add_ - specifies whether the rotation is changed by or set to the given angle (defaults to add)
 
 ```JS
@@ -517,7 +517,7 @@ This function identifies widgets that match the given criteria and stores the re
 Note that when selecting _piles_ (e.g. by selecting _all_ from the "floor"), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
 
 Parameters:
-* source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_, which refers to widgets on the floor, i.e. outside any holder)
+* source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_)
 * type: _widget type_ - limits the selection to widgets of the given type (defaults to _all_)
 * property: _property name_ - specifices the property to match against the criteria
 * relation: < / <= / == / != / >= / > / in - specifies the comparator
@@ -558,7 +558,7 @@ Parameters:
 * collection: _collection name_ - specifies the collection of widgets to be affected (defaults to DEFAULT collection)
 * property: _property name_ - specifices the property to be affected (defaults to "parent")
 * relation: _=_ / _-_ / _+_ / - specifies whether the values will be added, substracted or set
-* value: _any type_ - specifies the value to compare against (defaults to null)
+* value: _any type_ - specifies the value to apply (defaults to null)
 
 ```JS
 {
