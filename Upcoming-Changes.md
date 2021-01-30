@@ -13,12 +13,6 @@ This allows skip to be used without applyVariables. Also adds `onlyif` parameter
 
 This adds css property to faceTemplate elements and faceTemplate.objects elements. Also adds rotation property to faceTemplate.objects elements. Should behave similarly to these properties in widgets.
 
-# Button widget with pre-defined variable activePlayers
-
-[Pull Request #93](https://github.com/ArnoldSmith86/virtualtabletop/pull/93)
-
-This adds the variable activePlayers to all buttons, which can be useful for automation purposes.
-
 # SELECT mode defaults to "set"
 
 [Pull Request #83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
@@ -84,25 +78,5 @@ Example:
   "holder": "myHolder",
   "mode": "set",
   "angle": 90
-}
-```
-
-# SELECT now supports relation in, SELECT parameter type
-
-[Pull Request #75](https://github.com/ArnoldSmith86/virtualtabletop/pull/75)
-
-With `SELECT` you can now specify `"relation": "in"` and it will select all widgets that have their given `property` in the array you specify with parameter `value`.
-
-There's also a new shortcut parameter `type` that let's you quickly filter by widget type **in addition** to the `property`-`relation`-`value` combo.
-
-Example:
-
-```JSON
-{
-  "func": "SELECT",
-  "type": "card",
-  "property": "cardType",
-  "relation": "in",
-  "value": [ "type1", "type2" ]
 }
 ```
