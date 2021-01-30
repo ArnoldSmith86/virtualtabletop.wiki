@@ -22,6 +22,10 @@ Special parameters:
 * [applyVariables](#applyVariables) to use a variable for any parameter in the operation
 * [skip](#skip) to skip the operation under the given condition
 
+Pre-defined variables:
+* `playerName` - name of the player clicking the button
+* `playerColor` - color of player clicking the button
+* `activePlayers` - list of active players' names in room
 
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
 
