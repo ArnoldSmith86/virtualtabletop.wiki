@@ -518,9 +518,10 @@ Note that when selecting _piles_ (e.g. by selecting _all_ from the "floor"), the
 
 Parameters:
 * source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_, which refers to widgets on the floor, i.e. outside any holder)
+* type: _widget type_ - limits the selection to widgets of the given type (defaults to _all_)
 * property: _property name_ - specifices the property to match against the criteria
-* relation: < / <= / == / != / >= / > - specifies the comparator
-* value: _any type_ - specifies the value to compare against (defaults to null)
+* relation: < / <= / == / != / >= / > / in - specifies the comparator
+* value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
 * max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
 * collection: _collection name_ - specifies the collection to be created/changed (defaults to DEFAULT collection)
 * mode: _set_ / _add_  - "set" replaces any previously stored widgets in a collection, whereas "add" extends the collection
@@ -536,6 +537,16 @@ Parameters:
   "max": 5,
   "collection": "myCollectionName",
   "mode": "set"
+}
+```
+
+```
+{
+  "func": "SELECT",
+  "type": "card",
+  "property": "cardType",
+  "relation": "in",
+  "value": [ "type1", "type2" ]
 }
 ```
 
