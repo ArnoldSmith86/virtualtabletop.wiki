@@ -25,58 +25,8 @@ The current default "add" caused a lot of confusion, so the default is going to 
 
 This PR deals with the question whether cards should be moved one by one or in bulk, as the outcome is quite different in terms of the resulting stacking order. Quite likely, a _mode_ parameter will be introduced to allow for more flexibility.
 
-# Holder property dropLimit
-
-[Pull Request #38](https://github.com/ArnoldSmith86/virtualtabletop/pull/38)
-
-Adds a new property `dropLimit` to holders. If the player drags a widget the holder will not be a valid drop target if it already contains more or equal the amount of widgets than what is defined in `dropLimit`.
-
-The default is `-1` and treated as "no limit".
-
-Example:
-
-```JSON
-{
-  "type": "holder",
-  "dropLimit": 1
-}
-```
-
-# Widget property owner supports arrays
-
-[Pull Request #43](https://github.com/ArnoldSmith86/virtualtabletop/pull/43)
-
-Changes the `owner` property to allow multiple owners (for example two people press a button "I'm Spymaster" in Codenames and they both see the secret card).
-
-This only becomes useful in combination with pull request #26 because that includes array operations.
-
-Example:
-
-```JSON
-{
-  "owner": [ "Arnold", "Raphael" ]
-}
-```
-
 # "Split pile"
 
 [Pull Request #49](https://github.com/ArnoldSmith86/virtualtabletop/pull/49)
 
 Click the number on top of a pile, enter the desired number of cards and click `Split pile`. The selected number of cards will be separated from the pile and moved 60px above it.
-
-# ROTATE parameter mode
-
-[Pull Request #74](https://github.com/ArnoldSmith86/virtualtabletop/pull/74)
-
-`ROTATE` can now be set to `add` to (default) or `set` the rotation of a widget.
-
-Example:
-
-```JSON
-{
-  "func": "ROTATE",
-  "holder": "myHolder",
-  "mode": "set",
-  "angle": 90
-}
-```
