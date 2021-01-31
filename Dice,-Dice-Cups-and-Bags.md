@@ -9,7 +9,7 @@ Dice can be represented in VTT as Spinners, Cards or BasicWidgets, each having t
 | 05  | should allow to be flipped anywhere on the surface (instead of holder only)                       | yes     | yes        |             |
 | 06  | should look like regular dice (for look & feel)                                                   | no      | yes        |             |
 | 07  | should be small (optimized for space)                                                             | no      | yes        |             |
-| 08  | should allow to flip to next side by clicking (simulating setting dice)                           | no      | yes        |             |
+| 08  | should allow to flip to next side by clicking (simulating setting dice)                           | no      | no         |             |
 | 09  | should allow to flip to specific side by clicking (simulating setting dice)                       | no      | no         |             |
 | 10  | should allow players to recognize when dice are being flipped by clicking (simulating a "roll")   | yes     | limited    |             |
 | 11  | should allow to prevent stacking in piles                                                         | yes     | upcoming   |             |
