@@ -15,9 +15,6 @@ Dice can be represented in VTT as Spinners, Cards or BasicWidgets, each having t
 | 11  | should allow to prevent stacking in piles                                                         | yes     | upcoming   | yes         |
 | 12  | should allow for stacking (in order to drag multiple dice to another position)                    | no      | yes        | no          |
 | 13  | should allow for dice to be flipped in bulk by clicking (simulating rolling a handful of dice)    | no      | no         | no          |
-| 14  | should allow to be toggled visible/hidden for all (simulating dice cups)                          | *       | *          | *           |
-| 15  | should allow to be toggled visible/hidden for other players (simulating "peeking" into dice cups) | *       | *          | *           |
-| 16  | should allow to be moved into and (randomly) drawn out of a dice bag                              | *       | *          | *           |
 
 ## Dice Cups and Bags
 Some games make use of dice cups or bags, which have their own requirements:
