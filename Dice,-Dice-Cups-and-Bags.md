@@ -12,7 +12,7 @@ Dice can be represented in VTT as Spinners, Cards or BasicWidgets, each having t
 | 08  | should allow players to either roll or set dice to specific side (simulating setting dice)        | no       | no         | no          |
 | 09  | should allow players to recognize when dice are being flipped by clicking (simulating a "roll")   | yes      | limited    | limited     |
 | 10  | should allow to prevent stacking in piles                                                         | yes      | upcoming   | yes         |
-| 11  | should allow for stacking (in order to drag multiple dice to another position)                    | upcoming | yes        | upcoming    |
+| 11  | should allow for stacking (e.g. in order to drag multiple dice to another position)               | upcoming | yes        | upcoming    |
 
 ## Dice Cups and Bags
 Some games make use of dice cups or bags, which have their own requirements:
