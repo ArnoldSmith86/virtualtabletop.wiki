@@ -9,7 +9,7 @@ VTT offers the following functions (in alphabetical order) for buttons:
 * [INPUT](#input) to get a response from the user
 * [LABEL](#label) to change the text of widgets
 * [MOVE](#move) to move widgets into a holder
-* [MOVEXY](#movexy) to move widgets to or on the floor (i.e. outside any holders)
+* [MOVEXY](#movexy) to move widgets to or on the surface (i.e. outside any holders)
 * [RANDOM](#random) to determine a random number
 * [RECALL](#recall) to move back cards into the holder they are related to
 * [ROTATE](#rotate) to change the rotation of widgets
@@ -425,14 +425,14 @@ The parameter _face_ can optionally set the face of the moved widgets to the giv
 
 ## MOVEXY
 
-This function moves widgets to a specific position on the floor (i.e. outside any holders). In case the widgets are currently contained in a another widget (e.g. pile or holder), they will be moved out before being moved to the given coordinates.
+This function moves widgets to a specific position on the surface (i.e. outside any holders). In case the widgets are currently contained in a another widget (e.g. pile or holder), they will be moved out before being moved to the given coordinates.
 
 Parameters:
 * from: _holderID_ (or an array) - specifies the holder that contains the widgets to move
 * ~~collection: _collection name_~~ - _not yet supported_
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
-* x: _number_ - the x position on the floor (defaults to 0)
-* y: _number_ - the y position on the floor (defaults to 0)
+* x: _number_ - the x position on the surface (defaults to 0)
+* y: _number_ - the y position on the surface (defaults to 0)
 
 The parameter _z_ can optionally set the z-order of the widget. If omitted, the z-order will be determined automatically.
 
@@ -514,7 +514,7 @@ Parameters:
 
 This function identifies widgets that match the given criteria and stores the resulting widget references as a _collection_ for use in subsequent operations.
 
-Note that when selecting _piles_ (e.g. by selecting _all_ from the "floor"), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
+Note that when selecting _piles_ (e.g. by selecting _all_ from the surface), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
 
 Parameters:
 * source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_)
