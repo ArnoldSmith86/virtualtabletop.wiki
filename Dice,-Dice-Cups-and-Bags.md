@@ -9,12 +9,10 @@ Dice can be represented in VTT as Spinners, Cards or BasicWidgets, each having t
 | 05  | should allow to be flipped anywhere on the surface (instead of holder only)                       | yes     | yes        | yes         |
 | 06  | should look like regular dice (for look & feel)                                                   | no      | yes        | yes         |
 | 07  | should be small (optimized for space)                                                             | no      | yes        | yes         |
-| 08  | should allow to flip to next side by clicking (simulating setting dice)                           | no      | no         | no          |
-| 09  | should allow to flip to specific side by clicking (simulating setting dice)                       | no      | no         | no          |
-| 10  | should allow players to recognize when dice are being flipped by clicking (simulating a "roll")   | yes     | limited    | limited     |
-| 11  | should allow to prevent stacking in piles                                                         | yes     | upcoming   | yes         |
-| 12  | should allow for stacking (in order to drag multiple dice to another position)                    | no      | yes        | no          |
-| 13  | should allow for dice to be flipped in bulk by clicking (simulating rolling a handful of dice)    | no      | no         | no          |
+| 08  | should allow players to either roll or set dice to specific side (simulating setting dice)        | no      | no         | no          |
+| 09  | should allow players to recognize when dice are being flipped by clicking (simulating a "roll")   | yes     | limited    | limited     |
+| 10  | should allow to prevent stacking in piles                                                         | yes     | upcoming   | yes         |
+| 11  | should allow for stacking (in order to drag multiple dice to another position)                    | no      | yes        | no          |
 
 ## Dice Cups and Bags
 Some games make use of dice cups or bags, which have their own requirements:
@@ -25,10 +23,11 @@ Dice Cups
 * should allow to "shake" the contained dice while hiding their active face from everyone
 * should allow players to recognize when the dice cup is "shaken"
 * should allow individual players (e.g. the "owner") to (temporarily) "peek" into the dice cup
+* should allow to be movable (or not) by players
 
 Dice Bags
 * should allow to move dice into the bag, thereby hiding them from view and further individual manipulation
 * should allow to (randomly) draw dice from the bag, thereby revealing them with a random active face
 * should allow to immediately place the drawn dice somewhere (surface/holder)
-
+* should allow to be movable (or not) by players
 (to be continued)
