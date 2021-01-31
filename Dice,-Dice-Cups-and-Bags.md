@@ -4,7 +4,7 @@ Dice can be represented in VTT as Spinners, Cards or BasicWidgets, each having t
 | --- | ------------------------------------------------------------------------------------------------- | ------- | ---------- | ----------- |
 | 01  | should have various amount of sides/faces (e.g. 6-sided as well as 20-sided)                      | yes     | yes        | yes         |
 | 02  | should have individual faces with text and/or images                                              | limited | yes        | yes         |
-| 03  | should allow their "value" (of "active" face) to be read for use in operations                    | yes     | face# only*| face# only* |
+| 03  | should allow their "value" (of "active" face) to be read for use in operations                    | yes     | face# only*| yes         |
 | 04  | should allow to flip to random side by clicking (simluating rolling dice)                         | yes     | yes        | yes         |
 | 05  | should allow to be flipped anywhere on the surface (instead of holder only)                       | yes     | yes        | yes         |
 | 06  | should look like regular dice (for look & feel)                                                   | no      | yes        | yes         |
