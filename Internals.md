@@ -12,7 +12,7 @@ The main command for starting the server in a development environment is `npm ru
 
 # Server
 
-The server is started by typing `npm run debug`.
+The server is started by typing `npm run debug`. On windows, type `SET NOCOMPRESS=1` in a terminal prior to starting the server with `npm start`.
 
 Internally, `npm` calls `nodejs server.mjs`. [server.mjs](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs) is the main entry point. Its main purpose is to start an HTTP server using [Express](http://expressjs.com/).
 
