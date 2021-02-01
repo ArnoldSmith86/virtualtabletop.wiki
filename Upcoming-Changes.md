@@ -1,11 +1,36 @@
+# Improve applyVariables
+[Pull Request #180](https://github.com/ArnoldSmith86/virtualtabletop/pull/180)
+
+Adds extra functionality to applyVariables:
+* When using `property` instead of variable, you can specify the widget ID and one the widget's state properties (e.g. x, y , z, id, etc.) and apply that value to the parameter.
+* When using `template` instead of variable, you can use variable names as placeholders with curly braces in a text, which will then be replaced by the variables value (mostly suitable for LABEL operations).
+
+```
+"applyVariables": [
+{
+  "property": "y",
+  "widget": "widgetID",
+  "parameter": "yposition"
+},
+{
+  "template": "name: {playerName}",
+  "parameter": "value"
+}
+]
+```
+
+# Add thisID variable and thisButton collection to defaults for buttons
+[Pull Request #175](https://github.com/ArnoldSmith86/virtualtabletop/pull/175)
+Buttons can refer to themselves in operations using `thisID` as a variable name and `thisButton` as a collection name.
+
 # Widgets preserve text white space
 [Pull Request #178](https://github.com/ArnoldSmith86/virtualtabletop/pull/178)
 This presents white space characters on all widget text using css property `white-space:pre-wrap`.
 
-# Skip supports variable names and has opposite OnlyIf
+# Skip supports variable names and changes to skipIF and doIF
 [Pull Request #140](https://github.com/ArnoldSmith86/virtualtabletop/pull/140)
 
-This allows skip to be used without applyVariables. Also adds `onlyif` parameter which works exactly like skip but skips the operation when the variable does NOT evaluate to `true`. In case both are used, skip takes precedence.
+This allows skip to be used without applyVariables. Also introduces a name change to `skipIF`, complemented by `doif` which works exactly like `skipIF` but skips the operation when the variable does NOT evaluate to `true`. In case both are used, `skipIF` takes precedence.
 
 # Card FaceTemplate supports css property
 
