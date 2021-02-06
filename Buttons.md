@@ -19,7 +19,7 @@ VTT offers the following functions (in alphabetical order) for buttons:
 * [SORT](#sort) to rearrange the stacking order of widgets by order
 
 Special parameters:
-* [applyVariables](#applyVariables) to use a variable for any parameter in the operation
+* [applyVariables](#applyVariables) to substitute any parameter in the operation
 * [skip](#skip) to skip the operation under the given condition
 
 Pre-defined variables:
@@ -624,9 +624,9 @@ Important: The property referenced in _key_ is used in a string comparison. So i
 
 _Variables_ can be used to populate parameters in any operations, by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of key-value pairs, namely:
 
-* _variable_ & _parameter_ - passes a variable value to the parameter
-* _property_ & _parameter_ (with optional _widget_) - passes a property value (of a given widget) to the parameter
-* _template_ & _parameter_ - passes a string with injected variable values to the parameter
+* _variable_ & _parameter_ - allows to use a variable value for a parameter
+* _property_ & _parameter_ (with optional _widget_) - allows to use any widget property value for a parameter
+* _template_ & _parameter_ - allows to use variable names as placeholders in a text, which will then be replaced by the variables value
 
 Here are some examples for the use of each type:
 
