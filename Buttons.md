@@ -26,6 +26,10 @@ Pre-defined variables:
 * `playerName` - name of the player clicking the button
 * `playerColor` - color of player clicking the button
 * `activePlayers` - list of active players' names in room
+* `thisId` - ID of the clicked button
+
+Pre-defined collections:
+* `thisButton` - a collection with the clicked button widget itself
 
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
 
@@ -618,7 +622,15 @@ Important: The property referenced in _key_ is used in a string comparison. So i
 
 ### applyVariables
 
-_Variables_ can be used to populate parameters in any operations, by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of widgets with properties "variable" and "parameter":
+_Variables_ can be used to populate parameters in any operations, by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of key-value pairs, namely:
+
+* _variable_ & _parameter_ - passes a variable value to the parameter
+* _property_ & _parameter_ (with optional _widget_) - passes a property value (of a given widget) to the parameter
+* _template_ & _parameter_ - passes a string with injected variable values to the parameter
+
+Here are some examples for the use of each type:
+
+#### variable & parameter
 
 ```JS
 {
@@ -674,11 +686,53 @@ Here is another example, in which the text property of a label is read and then 
   ]
 }
 ```
+
 Step-by-step explanation:
 1) The _SELECT_ sets the context for subsequent operations, namely a widget with _id_ \<labelID\>. As it doesn't use a _collection_ parameter, it stores the reference in the default collection "DEFAULT".
 2) The _GET_ reads the _text_ property of a widget. As it doesn't use a _collection_ parameter, it uses default collection "DEFAULT", which contains the reference to the label. _GET_ also doesn't use a _variable_ parameter, so the value is stored in a default variable name, which is named after the property name used in _GET_ - in this case "text"
 3) The _SELECT_ switches context to a different widget, identified via the _id_ parameter. Again, it doesn't use a _collection_ parameter, so the reference is stored in "DEFAULT". However, it needs to use the _mode_ parameter with "set" otherwise, the reference would be added to the "DEFAULT" collection (as that's the default mode).
 4) The _SET_ updates the _height_ property of a widget, again referring to the widget referenced in the "DEFAULT" collection (as no _collection_ is given). Normally, _SET_ would use a _value_ parameter to provide a value. By using the _applyVariables_ parameter, however, the _value_ parameter is instead populated with the contents of the variable "text".
+
+#### property & parameter
+
+If no _widget_ is given, the property refers to the clicked button itself. 
+
+```
+{
+  "func": "COMPUTE",
+  "operation": "-",
+  "applyVariables": [
+  {
+    "widget": "widgetID",
+    "property": "y",
+    "parameter": "operand1"
+  },
+  {
+    "property": "y",
+    "parameter": "operand2"
+  }
+  ]
+}
+```
+
+This example calculates the difference between the y position of _widgetID_ and itself (the clicked button). It takes the _y_ property of `widgetID` as the first operand and its own _y_ property as the second operand for the calculation.
+
+#### template & parameter:
+
+```
+{
+  "func": "LABEL",
+  "label": "labelID",
+  "applyVariables": [
+    {
+      "template": "name: {playerName}",
+      "parameter": "value"
+    }
+  ]
+}
+```
+
+This example sets a label text to a new value, reflecting the current value of the variable _playerName_.
 
 ### skip
 
