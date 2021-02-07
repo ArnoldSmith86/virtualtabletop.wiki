@@ -734,14 +734,14 @@ This example calculates the difference between the y position of _widgetID_ and 
   "label": "labelID",
   "applyVariables": [
     {
-      "template": "name: {playerName}",
+      "template": "hello {playerName}, you have color {playerColor} - enjoy the game!",
       "parameter": "value"
     }
   ]
 }
 ```
 
-This example sets a label text to a new value, reflecting the current value of the variable _playerName_. You can use multiple placeholders together, such as `"hello {firstName} {lastName}"`.
+This example sets a label text to a new value, using the current value of the variables _playerName_ and _playerColor_.
 
 ### skip
 
