@@ -1,5 +1,5 @@
 ## Functions Overview
-VTT offers the following functions (in alphabetical order) for buttons:
+VTT offers the following functions (in alphabetical order) for buttons and any widget with _routines_:
 
 * [CLICK](#click) to trigger a mouse-click on widgets
 * [COMPUTE](#compute) to determine a value based on computations
@@ -622,7 +622,16 @@ Important: The property referenced in _key_ is used in a string comparison. So i
 
 ### applyVariables
 
-_Variables_ can be used to populate parameters in any operations, by using an optional parameter: _applyVariables_. _ApplyVariables_ takes an array of key-value pairs, namely:
+If a variable holds a value that you wish to use as an operand of a button function, then writing for example
+```JS
+{
+    "func": "SET",
+    "height": "myVariable"
+}
+```
+will not work as expected, since the height of the widgets in the collection will be set to the string `"myVariable"` rather than to the value contained in `myVariable`. The _applyVariables_ special function allows to apply the value of such a variable.
+
+_applyVariables_ uses multiple operands. One is always used to specify the _parameter_ to be populated, such as `"parameter": "height"` in the case of the example above. The other operand(s) depend on where you want to take the value from, a variable, a widget property or a string with variable placeholders:
 
 * _variable_ & _parameter_ - allows to use a variable value for a parameter
 * _property_ & _parameter_ (with optional _widget_) - allows to use any widget property value for a parameter
@@ -630,7 +639,7 @@ _Variables_ can be used to populate parameters in any operations, by using an op
 
 Here are some examples for the use of each type:
 
-#### variable & parameter
+#### parameter & variable
 
 ```JS
 {
@@ -655,7 +664,7 @@ Here are some examples for the use of each type:
 }
 ```
 
-In this example the _variable_ _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
+In this example the_variable _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
 
 Here is another example, in which the text property of a label is read and then applied to the height property of a button:
 
@@ -693,7 +702,7 @@ Step-by-step explanation:
 3) The _SELECT_ switches context to a different widget, identified via the _id_ parameter. Again, it doesn't use a _collection_ parameter, so the reference is stored in "DEFAULT". However, it needs to use the _mode_ parameter with "set" otherwise, the reference would be added to the "DEFAULT" collection (as that's the default mode).
 4) The _SET_ updates the _height_ property of a widget, again referring to the widget referenced in the "DEFAULT" collection (as no _collection_ is given). Normally, _SET_ would use a _value_ parameter to provide a value. By using the _applyVariables_ parameter, however, the _value_ parameter is instead populated with the contents of the variable "text".
 
-#### property & parameter
+#### parameter & property
 
 If no _widget_ is given, the property refers to the clicked button itself. 
 
@@ -717,7 +726,7 @@ If no _widget_ is given, the property refers to the clicked button itself.
 
 This example calculates the difference between the y position of _widgetID_ and itself (the clicked button). It takes the _y_ property of `widgetID` as the first operand and its own _y_ property as the second operand for the calculation.
 
-#### template & parameter:
+#### parameter & template
 
 ```
 {
@@ -732,7 +741,7 @@ This example calculates the difference between the y position of _widgetID_ and 
 }
 ```
 
-This example sets a label text to a new value, reflecting the current value of the variable _playerName_.
+This example sets a label text to a new value, reflecting the current value of the variable _playerName_. You can use multiple placeholders together, such as `"hello {firstName} {lastName}"`.
 
 ### skip
 
