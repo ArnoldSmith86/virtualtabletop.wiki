@@ -629,13 +629,20 @@ If a variable holds a value that you wish to use as an operand of a button funct
     "height": "myVariable"
 }
 ```
-will not work as expected, since the height of the widgets in the collection will be set to the string `"myVariable"` rather than to the value contained in `myVariable`. The _applyVariables_ special function allows to apply the value of such a variable.
+will not work as expected, since the height of the widgets in the collection will be set to the string `"myVariable"` rather than to the value contained in `myVariable`. The _applyVariables_ special function allows to apply the value of such a variable as illustrated here:
+```JS
+{
+    "func": "SET",
+    "applyVariables": [
+        {
+          "parameter": "height",
+          "variable": "myVariable"
+        }
+    ]
+}
+```
 
-_applyVariables_ uses multiple operands. One is always used to specify the _parameter_ to be populated, such as `"parameter": "height"` in the case of the example above. The other operand(s) depend on where you want to take the value from, a variable, a widget property or a string with variable placeholders:
-
-* _variable_ & _parameter_ - allows to use a variable value for a parameter
-* _property_ & _parameter_ (with optional _widget_) - allows to use any widget property value for a parameter
-* _template_ & _parameter_ - allows to use variable names as placeholders in a text, which will then be replaced by the variables value
+_applyVariables_ uses two (or three) operands. One is always used to specify the _parameter_ to be populated, such as `"parameter": "height"` in the case of the example above. The other operand depend on whether you want to take the value from a _variable_, a widget _property_ or a _template_ (a string with one or more placeholders for variables).
 
 Here are some examples for the use of each type:
 
