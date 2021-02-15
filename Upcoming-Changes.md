@@ -1,3 +1,10 @@
+# ExImprovements to click routines
+[Pull Request #197](https://github.com/ArnoldSmith86/virtualtabletop/pull/197)
+
+This allows any widget to have a `clickRoutine` and allows to use new routines (`changeRoutine`, `enterRoutine`, `leaveRoutine`) that are executed when a widget's property is changed or when a widget is added/removed (for holders). It also allows widgets to have additional custom Routines (e.g. `myRoutine`) that can be called using the new `CALL` operation. 
+
+The `CALL` operation allows to run another routine in the same (or some other) widget. The called routine inherits variables and collections and can be executed in a loop (imitating a `for i=1 to n` command). It can be used as a function that eventually returns (optionally with a value) to the calling routine or as a jumping point to another routine (imitating if/else branches with the use of the skip parameter).
+
 # New JSON Editor
 [Pull Request #176](https://github.com/ArnoldSmith86/virtualtabletop/pull/176)
 
