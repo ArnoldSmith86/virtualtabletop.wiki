@@ -1,4 +1,4 @@
-# ExImprovements to click routines
+# Improvements to click routines
 [Pull Request #197](https://github.com/ArnoldSmith86/virtualtabletop/pull/197)
 
 This allows any widget to have a `clickRoutine` and allows to use new routines (`changeRoutine`, `enterRoutine`, `leaveRoutine`) that are executed when a widget's property is changed or when a widget is added/removed (for holders). It also allows widgets to have additional custom Routines (e.g. `myRoutine`) that can be called using the new `CALL` operation. 
