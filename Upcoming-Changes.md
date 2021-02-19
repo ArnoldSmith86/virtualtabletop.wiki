@@ -29,11 +29,6 @@ This removes piles from the widget hierarchy and instead puts a property pile wi
 [Pull Request #178](https://github.com/ArnoldSmith86/virtualtabletop/pull/178)
 This presents white space characters on all widget text using css property `white-space:pre-wrap`.
 
-# Skip supports variable names and changes to skipIF and doIF
-[Pull Request #140](https://github.com/ArnoldSmith86/virtualtabletop/pull/140)
-
-This allows skip to be used without applyVariables. Also introduces a name change to `skipIF`, complemented by `doif` which works exactly like `skipIF` but skips the operation when the variable does NOT evaluate to `true`. In case both are used, `skipIF` takes precedence.
-
 # Card FaceTemplate supports css property
 
 [Pull Request #121](https://github.com/ArnoldSmith86/virtualtabletop/pull/121)
