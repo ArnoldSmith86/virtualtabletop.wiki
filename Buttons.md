@@ -750,6 +750,35 @@ This example calculates the difference between the y position of _widgetID_ and 
 
 This example sets a label text to a new value, using the current value of the variables _playerName_ and _playerColor_.
 
+#### Example for applyVariables in the INPUT operation
+```
+{
+  "func": "INPUT",
+  "header": "Card Draw",
+  "fields": [
+    {
+      "type": "number",
+      "label": "How many cards to draw",
+      "variable": "myNumber",
+      "value": 2,
+      "min": 1,
+      "max": 10
+    }
+  ]
+},
+{
+  "func": "MOVE",
+  "from": "<holderId1>",
+  "to": "<holderId2>",
+  "applyVariables": [
+    {
+      "variable": "myNumber",
+      "parameter": "count"
+    }
+  ]
+}
+```
+
 ### skip
 
 _Variables_ can be applied to a parameter _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
