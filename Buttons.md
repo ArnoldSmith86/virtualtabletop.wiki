@@ -360,9 +360,12 @@ Field Definition Parameters:
     },
     {
       "type": "color",
-      "label": "Which color do you like?",
+      "label": "Which color would you like?",
       "variable": "myColor",
-      "value": "#000000"
+      "applyVariables": [{
+           "parameter": "value",
+           "variable": "playerColor"
+      }]
     },
     {
       "type": "number",
@@ -749,35 +752,6 @@ This example calculates the difference between the y position of _widgetID_ and 
 ```
 
 This example sets a label text to a new value, using the current value of the variables _playerName_ and _playerColor_.
-
-#### Example for applyVariables in the INPUT operation
-```
-{
-  "func": "INPUT",
-  "header": "Card Draw",
-  "fields": [
-    {
-      "type": "number",
-      "label": "How many cards to draw",
-      "variable": "myNumber",
-      "value": 2,
-      "min": 1,
-      "max": 10
-    }
-  ]
-},
-{
-  "func": "MOVE",
-  "from": "<holderId1>",
-  "to": "<holderId2>",
-  "applyVariables": [
-    {
-      "variable": "myNumber",
-      "parameter": "count"
-    }
-  ]
-}
-```
 
 ### skip
 
