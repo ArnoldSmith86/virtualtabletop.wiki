@@ -2,8 +2,10 @@
 VTT offers the following functions (in alphabetical order) for buttons and any widget with _routines_:
 
 * [CLICK](#click) to trigger a mouse-click on widgets
+* [CLONE](#clone) to duplicate a widget
 * [COMPUTE](#compute) to determine a value based on computations
 * [COUNT](#count) to determine the size of a _collection_
+* [DELETE](#delete) to delete a widget
 * [FLIP](#flip) to flip widgets to their next face
 * [GET](#get) to get the property value of widgets
 * [INPUT](#input) to get a response from the user
@@ -126,6 +128,44 @@ Parameters:
   "func": "CLICK",
   "collection": "myCollectionName",
   "count": 2
+}
+```
+
+## CLONE
+
+This function creates copies of all widgets in a given collection, replicating all properties of the original (except for _id_). Optionally, new properties can be added to each clone, and the location of the clones can be offset from the location of the original.
+
+In addition, each clone is given a property `clonedFrom: <id of original>`.
+
+Note that if widgets in the source collection have children, those children will _not_ be cloned.
+
+Parameters:
+* source: _collection name_ - specifies the input source for the cloning process (defaults to _DEFAULT_)
+* count: _number_ - the number of copies of each original to create (default: 1)
+* xOffset: _number_ - the x offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
+* yOffset: _number_ - the y offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
+* properties: _array of properties_ - properties to be set in each cloned widget. Note that `applyVariables` can be used inside `properties`.
+* collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_)
+
+
+```JS
+{
+  "func": "CLONE",
+  "source": "myCollection",
+  "xOffset": 20,
+  "yOffset": 20,
+  "properties": [
+    {
+      "css": "background-color:red",
+      "applyVariables": [
+        { 
+          "parameter": "width",
+          "variable": "myComputedWidth"
+        }
+      ]
+    }
+  ],
+  "collection": "myClones"
 }
 ```
 
@@ -280,6 +320,23 @@ Parameters:
   "func": "COUNT",
   "collection": "myCollectionName",
   "variable": "myVariableName"
+}
+```
+
+## DELETE
+
+This function removes all widgets in a given collection. It is primarily intended to remove cloned widgets, but can be used for any purpose.
+
+Note that this function does _not_ delete any children of the widgets being deleted; any such children will be changed to be on the tabletop rather than in their now-deleted parent.
+
+Parameters:
+* collection: _collection name_ - specifies the collection containing the widgets to be deleted (defaults to _DEFAULT_)
+
+
+```JS
+{
+  "func": "DELETE",
+  "collection": "myCollection"
 }
 ```
 
