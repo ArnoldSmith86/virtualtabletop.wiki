@@ -78,7 +78,7 @@ Each operation needs to be told the specific context in which it operates, so if
 }
 ```
 
-Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, functions allow you to specify a _collection_ or a _holder_ parameter. You create (or extend) a _collection_ using the SELECT function.
+Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, some functions allow you to specify a _collection_ or a _holder_ parameter. You create (or extend) a _collection_ using the SELECT function.
 
 * Use the _holder_ parameter when you want to work with the _content_ of one or more holders
 * Use the _collection_ parameter when you want to work with the widgets themselves, rather than their content
