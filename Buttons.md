@@ -342,14 +342,14 @@ Parameters:
 
 ## FLIP
 
-This function flips cards and basic widgets to the given face number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("ordered", "backward" or "random").
+This function flips cards and basic widgets to the given face number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("forward", "backward" or "random").
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to flip (optional)
 * collection: _collection name_ - specifies the collection of widgets to flip (default to DEFAULT collection)
 * count: _number_ - limits the amount of flipped widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * face: _number_ - specifies the target face number. When omitted, flips to the next or a random face as configured in the widgets _faceCycle_ property
-* faceCycle: _ordered_/_backward_/_random_ - allows to temporarily override the faceCycle property for this operation
+* faceCycle: _forward_/_backward_/_random_ - allows to temporarily override the faceCycle property for this operation
 
 ```JS
 {
