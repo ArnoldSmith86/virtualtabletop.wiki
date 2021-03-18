@@ -101,7 +101,7 @@ Holders are marked areas on a board you can put cards (or other widgets if you o
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 | layer     | -3                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards but below everything else. |
 | typeClasses | "widget holder"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the holder its default appearance. No guarantees if you change this. |
-| dropTarget | { "type": "card" } | This defines what widgets can be put into this holder. It can check any property of the potential child.<br />The default is that any _card_ works. A good example would be using _deck_ instead. |
+| dropTarget | { "type": "card" } | This defines what widgets can be put into this holder and what widgets are affected by button operations using this holder. It can check any property of the potential child.<br />The default is that any _card_ works. A good example would be using _deck_ instead. |
 | dropLimit | -1 (no limit) | The holder will not act as a valid drop target if adding the widgets would exceed the limit |
 | dropOffsetX, dropOffsetY | 4    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 | alignChildren | true            | If set to false, a new child will not be aligned to the holder. So you can have a hand area where the player can put widgets wherever he wants. |
