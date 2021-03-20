@@ -315,6 +315,7 @@ This function determines the size of a _collection_ and stores the result in a _
 
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
+* holder: _holder id_ - (or an array) - specifies the holder that contains the widgets to count (optional)
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 ```JS
@@ -458,9 +459,9 @@ This function changes the text (property) of widgets (only widgets of type _Labe
 
 Parameters:
 * label: _labelId_ - specifies the widget to be affected
-* ~~collection: _collection name_~~ - _not yet supported_
-* mode: _set / inc / dec_ - specifies how the value should be treated (defaults to set)
-* value: _string_ or _number_ - specifies the value to be applied (defaults to 0)
+* collection: _collection name_ - specifies the collection of widgets to change (default to DEFAULT collection)
+* mode: _set_ / _inc / _dec_ - specifies how the value should be treated (defaults to set)
+* value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_ or 1 for _inc_/_dec_)
 
 
 The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
@@ -630,7 +631,7 @@ This function changes the given widgets' property.
 
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to be affected (defaults to DEFAULT collection)
-* property: _property name_ - specifices the property to be affected (defaults to "parent")
+* property: _property name_ - specifies the property to be affected (defaults to "parent")
 * relation: _=_ / _-_ / _+_ / - specifies whether the values will be added, substracted or set
 * value: _any type_ - specifies the value to apply (defaults to null)
 
