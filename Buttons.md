@@ -632,16 +632,26 @@ This function changes the given widgets' property.
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to be affected (defaults to DEFAULT collection)
 * property: _property name_ - specifies the property to be affected (defaults to "parent")
-* relation: _=_ / _-_ / _+_ / - specifies whether the values will be added, substracted or set
-* value: _any type_ - specifies the value to apply (defaults to null)
+* relation: _'=' or any operation_ - specifies whether the values will be set or computed using the given operation
+* value: _any type_ - specifies the value to apply (defaults to null, used as operand2 in COMPUTE operations)
 
 ```JS
 {
   "func": "SET",
   "collection": "myCollectionName",
   "property": "width",
-  "relation": "+",
+  "relation": "=",
   "value": 100
+}
+```
+
+```JS
+{
+  "func": "SET",
+  "collection": "myCollectionName",
+  "property": "height",
+  "relation": "+",
+  "value": 20
 }
 ```
 
