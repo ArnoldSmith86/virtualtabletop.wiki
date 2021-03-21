@@ -375,7 +375,7 @@ Parameters:
 This function reads a given _property_ (default _id_) of a single widget - or determines an aggregated property value of multiple widgets in a _collection_ and stores the result in a _variable_.
 
 Parameters:
-* collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection). GET always works on the first widget of a collection.
+* collection: _collection name_ - specifies the collection of widgets to use (defaults to DEFAULT collection). GET always works on the first widget of a collection.
 * property: _property name_
 * variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
 * aggregation: _first / sum_ (_more options to come_) - specifies how the value be determined for multiple widgets (defaults to "first")
