@@ -649,6 +649,18 @@ Parameters:
 {
   "func": "SET",
   "collection": "myCollectionName",
+  "property": "dropTarget",
+  "relation": "=",
+  "value": {
+    "type": "card"
+  }
+}
+```
+
+```JS
+{
+  "func": "SET",
+  "collection": "myCollectionName",
   "property": "height",
   "relation": "+",
   "value": 20
