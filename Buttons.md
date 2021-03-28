@@ -654,6 +654,17 @@ Parameters:
   "value": 20
 }
 ```
+SET can also be used to set the value of more complex objects and not just simple values.  For example, to change the dropTarget:
+
+```JS
+{
+  "func": "SET",
+  "property": "dropTarget",
+  "value": {
+    "type": "card"
+  }
+}
+```
 
 ## SHUFFLE
 
