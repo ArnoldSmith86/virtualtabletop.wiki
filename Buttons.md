@@ -460,8 +460,8 @@ This function changes the text (property) of widgets (only widgets of type _Labe
 Parameters:
 * label: _labelId_ - specifies the widget to be affected
 * collection: _collection name_ - specifies the collection of widgets to change (default to DEFAULT collection)
-* mode: _set_ / _inc / _dec_ - specifies how the value should be treated (defaults to set)
-* value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_ or 1 for _inc_/_dec_)
+* mode: _set_ / _inc / _dec_ / _append_ - specifies how the value should be treated (defaults to set)
+* value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_/_append_ or 1 for _inc_/_dec_)
 
 
 The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
