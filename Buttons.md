@@ -649,24 +649,12 @@ Parameters:
 {
   "func": "SET",
   "collection": "myCollectionName",
-  "property": "dropTarget",
-  "relation": "=",
-  "value": {
-    "type": "card"
-  }
-}
-```
-
-```JS
-{
-  "func": "SET",
-  "collection": "myCollectionName",
   "property": "height",
   "relation": "+",
   "value": 20
 }
 ```
-SET can also be used to set the value of more complex objects and not just simple values.  For example, to change the dropTarget:
+SET can also be used to set the value of more complex objects and not just simple values. For example, to set the dropTarget:
 
 ```JS
 {
