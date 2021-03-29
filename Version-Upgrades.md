@@ -12,7 +12,7 @@ Breaking Changes / Required Actions: none
 The default mode for SELECT button operations is changed to "set" (used to be "add"). If your v1 based JSON isn't already configured to use a specific mode, it will be changed to specifically use the "add" mode in order to ensure the game logic does not break.
 
 Example change when _no_ mode had been specified:
-```
+```JS
 v1
 {
   "func": "SELECT",
@@ -34,4 +34,34 @@ v2
   "mode": "add"
 }
 ```
+
+## v3
+Breaking Changes / Required Actions: none
+
+The LABEL button operation works on labels as well as buttons and basicWidgets, so the `label` parameter is renamed to `widget`.
+
+```JS
+v1-v2
+{
+  "func": "LABEL",
+  "label": "myid",
+  "value": "my text"
+}
+
+v3
+{
+  "func": "LABEL",
+  "widget": "myid",
+  "value": "my text"
+}
 ```
+
+## v4
+Breaking Changes / Required Actions: set the operands in COMPUTE operations to 1 instead of relying on the default values
+
+The COMPUTE operation is no longer using a default value of 1 for each operand. If your v1-v3 based JSON isn't already configured to use a specific value for operands 1-3, the COMPUTE operation may generate no valid (or an unexpected) result.
+
+## v5
+Breaking Changes / Required Actions: none (unless you're using applyVariables for a `count` parameter)
+
+The default value of the `count` (or `max`) parameter in all button operations is set to 999999 (i.e. "unlimited") instead of sometimes 0 or 1. Also, a value of 0 is interpreted as "none" instead of "all (unlimited)". If your v1-v4 based JSON isn't already configured to use a specific value for `count`, it will be changed to _null_ (i.e. removed) or 1 (depending on the operation's former default value) in order to ensure the game logic does not break. The `max` parameter in SELECT is renamed to `count` for sake of consistency.
