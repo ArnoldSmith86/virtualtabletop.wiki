@@ -41,6 +41,7 @@ And keep in mind that any of these properties (except _id_ and _type_) will be u
 | parent    | null                | This is null if the widget is directly on the main room surface. Or it is the _id_ of another widget. |
 | owner     | null                | If this is not null, it is the name of a player (see player list overlay) or an array of player names. This widget will only be visible for the specified player(s). See _childrenPerOwner_ of _holder_.<br />This makes the hand only show your own cards. |
 | dropOffsetX, dropOffsetY | 0    | IF this widget gets another widget as child, the child will get these _x_,_y_ coordinates relative to the widget. |[basic](https://virtualtabletop.io/#{%22load%22%3A%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Holders.vtt%23VTT%2Fiqy3.json%22}), [advanced](https://virtualtabletop.io/#{%22load%22%3A%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Holders.vtt%23VTT%2Ffnpu.json%22})
+| clickable | false               | When set to false, the widget will ignore clicking (manually as well as via CLICK operation) |
 
 # BasicWidget
 
@@ -55,7 +56,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | faces     | [ {} ]              | When clicking a widget, it cycles through its faces (the only way to prevent this would be putting an invisible widget on top of it). This property is an array of objects that each contain widget properties. This way you can override any property of the widget. Example: `[{ "classes": "checkersPiece" }, { "classes": "checkersPiece crowned" }]`<br />Make sure that when you use a property in one face definition, you set that same property in all the other face definitions as well. For example if you override the property _image_ in face 0, but not in face 1, it won't be removed when switching to face 1.<br />An example for this is the default checkers piece that adds the class "crowned" to its _classes_ on click. |
 | activeFace | 0                  | The index of the _faces_ array that is currently active. This is what changes when you click the widget. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
-| clickable | true                | When set to false, the widget will no longer react to clicking |
+
 
 # Button
 
@@ -69,7 +70,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickRoutine | []               | This is what happens when you click the button. See [[Buttons]]. |
 | debug     | false               | If this is true the button will show an overlay with its variables and collections after each operation. |
-| clickable | true                | When set to false, the button will no longer react to clicking |
+| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
 # Card
 
@@ -81,7 +82,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | activeFace | 0                  | The index of the currently visible card face. This is what changes when you click the card (or flip the card using a button). The faces are defined in the _deck_. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 | deck      | null                | This is the _id_ of a _deck_.<br />Leaving this null will probably break or at least make the card REALLY useless.<br />If you want to create a card without a deck, consider using a _BasicWidget_. |
-| clickable | true                | When set to false, the card will no longer react to clicking |
+| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
 # Deck
 
@@ -152,4 +153,4 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | backgroundCSS | ""              | Custom CSS that will be added to the generated background SVG (the _options_). |
 | spinnerCSS | ""                 | Custom CSS that will be added to the spinning arrow (the arrow itself is the background-image). |
 | valueCSS  | ""                  | Custom CSS that will be added to the overlay circle that shows the current value. |
-| clickable | true                | When set to false, the spinner will no longer react to clicking |
+| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
