@@ -57,11 +57,16 @@ v3
 ```
 
 ## v4
-Breaking Changes / Required Actions: set the operands in COMPUTE operations to 1 instead of relying on the default values
+Breaking Changes / Required Actions: set operands in COMPUTE operations to 1 instead of relying on the default value of 1
 
 The COMPUTE operation is no longer using a default value of 1 for each operand. If your v1-v3 based JSON isn't already configured to use a specific value for operands 1-3, the COMPUTE operation may generate no valid (or an unexpected) result.
 
 ## v5
 Breaking Changes / Required Actions: none (unless you're using applyVariables for a `count` parameter)
 
-The default value of the `count` (or `max`) parameter in all button operations is set to 999999 (i.e. "unlimited") instead of sometimes 0 or 1. Also, a value of 0 is interpreted as "none" instead of "all (unlimited)". If your v1-v4 based JSON isn't already configured to use a specific value for `count`, it will be changed to _null_ (i.e. removed) or 1 (depending on the operation's former default value) in order to ensure the game logic does not break. The `max` parameter in SELECT is renamed to `count` for sake of consistency.
+The default value of the `count` (or `max`) parameter in nearly all button operations is set to 999999 (i.e. "unlimited") instead of sometimes 0 or 1. Also, a value of 0 is interpreted as "none" instead of "all (unlimited)". If your v1-v4 based JSON isn't already configured to use a specific value for `count`, it will be changed to _null_ (i.e. removed) or 1 (depending on the operation's former default value) in order to ensure the game logic does not break. The `max` parameter in SELECT is renamed to `count` for sake of consistency. The only button operation that continues to use 1 as a default value for `count` if CLICK.
+
+## v6
+Breaking Changes / Required Actions: none
+
+The collection `thisButton` is renamed to `thisWidget` as clickRoutines are no longer limited to buttons.
