@@ -15,7 +15,7 @@ VTT uses _widgets_ as a visual representation of objects you need for playing a 
 
 * Boards. A board is typically represented as a _BasicWidget_ as it's mostly just a background image. Many boards have designated areas to place cards on. Represent these areas with _Holders_, which are drop-zones that automatically align cards dragged onto them. They can be configured with a background image, but also be made transparent or invisible as needed.
 
-* Tokens (e.g. "flat" game pieces made out of cardboard or plastic). A token is typically represented as a _BasicWidget_, _Label_ or a _Card_. Use _BasicWidgets_ if all you need is to display an image. Use _Labels_ when you need to display some text. Use _Cards_ when you need the tokens to be stackable in a pile, so players can see how many are stacked together and move them as a group.
+* Tokens (e.g. "flat" game pieces made out of cardboard or plastic). A token is typically represented as a _BasicWidget_ or a _Card_. Use _BasicWidgets_ if all you need is to display an image and/or text. Use _Cards_ when you need the tokens to be stackable in a pile, so players can see how many are stacked together and move them as a group.
 
 * Writeable objects (e.g. paper/cardboard with blank areas to write on). A writeable object is typically represented by a _Label_ because this widget type allows players to write and update the label text.
 
