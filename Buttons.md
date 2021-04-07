@@ -1,6 +1,7 @@
 ## Functions Overview
 VTT offers the following functions (in alphabetical order) for buttons and any widget with _routines_:
 
+* [CALL](#call) to execute a (sub-)routine
 * [CLICK](#click) to trigger a mouse-click on widgets
 * [CLONE](#clone) to duplicate a widget
 * [COMPUTE](#compute) to determine a value based on computations
@@ -37,14 +38,14 @@ Pre-defined collections:
 
 ## Introduction
 
-Buttons and Holders allow to perform a configurable sequence (a "routine") of "operations", such as dealing cards or flipping cards to a specific side. The property _clickRoutine_ contains a list of operations. When a button is triggered, operations are performed in the order in which they are listed.
+Widgets allow to perform a configurable sequence (a "routine") of "operations", such as dealing cards or flipping cards to a specific side. The property _clickRoutine_ contains a list of operations that is performed in step-by-step order when the widget is clicked.
 
 Here's how flipping the top card of a holder to it's back side ("face") would look like in a button:
 
 ```JS
 {
   "type": "button",
-  "text": "Small Board Offscreen",
+  "text": "Flip holder",
   "clickRoutine": [
     {
       "func": "FLIP",
@@ -56,8 +57,7 @@ Here's how flipping the top card of a holder to it's back side ("face") would lo
   "x": 758,
   "y": 721,
   "z": 11,
-  "id": "2zye",
-  "layer": 1
+  "id": "2zye"
 }
 ```
 
@@ -113,11 +113,114 @@ If you'd like to better understand a button routine, you may want to set the _de
 
 ---
 
+## CALL
+
+This function allows to run a custom routine defined in the same or another widget. It is most useful for "bundling" a sequence of operations that you want to use several times in order to avoid redundancy and improve readability. 
+
+All collections and variables that exist at the time when the call is made are inherited by the sub-routine. Additional variables can be set ad-hoc using the _arguments_ parameter.
+
+To return a value from the sub-routine to the calling routine, it must be stored in a variable called "result". Any other variables or collections used within the sub-routine are "forgotten" at the end of the sub-routine, so the calling routine continues in an unaltered state (with the exception of the variable designated for passing values).
+
+Parameters:
+* routine: _routine name_ - specifies the name of the routine to execute (routine names must end with "Routine")
+* widget: _widget id_ - specifies the widget that contains the routine (defaults to the current widget)
+* return: _true/false_ - if set to true, the called routine acts as a sub-routine which will return to the current routine (defaults to _true_)
+* variable: _variable name_ - this variable stores the value passed from the called sub-routine (defaults to "result") 
+* arguments: _JSON object_ - any properties of this object are passed as variables to the called routine (optional)
+
+```JS
+{
+  "type": "button",
+  "text": "Click me",
+  "clickRoutine": [
+    {
+      "func": "CALL",
+      "routine": "randomValueRoutine",
+      "arguments": { 
+        "min": -90,
+        "max": 90
+      }
+    },
+    {
+      "func": "ROTATE",
+      "holder": "<holderID>",
+      "count": 999,
+      "applyVariables": 
+      [{
+        "variable": "result",
+        "parameter": "angle"
+      }]
+    }
+  ],
+  "randomValueRoutine": [
+    {
+      "func": "COMPUTE",
+      "operation": "-",
+      "applyVariables": [
+        {
+          "variable": "max",
+          "parameter": "operand1"
+        },
+        {
+          "variable": "min",
+          "parameter": "operand2"
+        }
+      ],
+      "variable": "range"
+    },
+    {
+      "func": "COMPUTE",
+      "operation": "random",
+      "variable": "r"
+    },
+    {
+      "func": "COMPUTE",
+      "operation": "*",
+      "applyVariables": [
+        {
+          "variable": "r",
+          "parameter": "operand1"
+        },
+        {
+          "variable": "range",
+          "parameter": "operand2"
+        }
+      ],
+      "variable": "r"
+    },
+    {
+      "func": "COMPUTE",
+      "operation": "round",
+      "applyVariables":
+        [{
+          "variable": "r",
+          "parameter": "operand1"
+        }]
+    },
+    {
+      "func": "COMPUTE",
+      "operation": "+",
+      "applyVariables":
+        [{
+          "variable": "r",
+          "parameter": "operand1"
+        }],
+      "operand2": 1,
+      "variable": "result"
+    }
+  ],
+  "x": 758,
+  "y": 721,
+  "z": 11,
+  "id": "2zye"
+}
+```
+
+This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it to the _clickRoutine_, in which it is then used for the ROTATE operation.
+
 ## CLICK
 
 This function clicks widgets as if they were clicked by a player. 
-
-Widgets that respond to a mouse click are: _buttons_, _basic widgets_, _cards_, _spinners_ and _piles_ (showing an overlay of choices).
 
 When a collection is applied with the count parameter, each object in the collection is clicked once before repeating the procedure.
 
