@@ -1,3 +1,8 @@
+# Collections for MOVE and MOVEXY
+[Pull Request #373](https://github.com/ArnoldSmith86/virtualtabletop/pull/373)
+
+This allows the use of the `collection` parameter as an alternative to the `holder` parameter and is part of an on-going effort to support collections in all operations.
+
 # Bulk Uploading of Card Images
 [Pull Request #369](https://github.com/ArnoldSmith86/virtualtabletop/pull/369)
 
