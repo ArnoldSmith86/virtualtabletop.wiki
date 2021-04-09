@@ -1,7 +1,3 @@
-# Proposed guidelines for use and privacy policy. Please edit and comment.
-
-I recommend this ultimately replace the "About" page available through the blue menu icons on VTT
-
 ## About VirtualTabletop.io
 This project is licensed under GPLv3 and is [available on GitHub](https://github.com/ArnoldSmith86/virtualtabletop).
 
