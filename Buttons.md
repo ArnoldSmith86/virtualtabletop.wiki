@@ -429,7 +429,7 @@ This function determines the size of a _collection_ and stores the result in a _
 
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
-* holder: _holder id_ - (or an array) - specifies the holder that contains the widgets to count (optional)
+* holder: _holder id_ - specifies the holder that contains the widgets to count (optional)
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 ```JS
@@ -572,7 +572,7 @@ Field Definition Parameters:
 This function changes the text (property) of widgets (only widgets of type _Label_ for now).
 
 Parameters:
-* label: _labelId_ - specifies the widget to be affected
+* label: _labelId_ (or an array) - specifies the widget(s) to be affected
 * collection: _collection name_ - specifies the collection of widgets to change (default to DEFAULT collection)
 * mode: _set_ / _inc / _dec_ / _append_ - specifies how the value should be treated (defaults to set)
 * value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_/_append_ or 1 for _inc_/_dec_)
@@ -667,7 +667,7 @@ This functions moves cards back into the holder they are associated with via _de
 Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
 
 Parameters:
-* holder: _holderID_ (or an array) - specifies the holder that contains the widgets to recall
+* holder: _holderID_ - specifies the holder that contains the widgets to recall
 * owned: _true/false_ - determines whether cards belonging to a player (in their hand) are affected as well. The default is _true_, causing all cards of the deck to be moved.
 
 ```JS
