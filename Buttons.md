@@ -596,9 +596,9 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 This function moves widgets into a target holder.
 
 Parameters:
-* from: _holderID_ (or an array) - specifies the holder that contains the widgets to move
+* from: _holderID_ (or an array) - specifies the holder(s) that contains the widgets to move
 * ~~collection: _collection name_~~ - _not yet supported_
-* to: _holderID_ (or an array) - specifies the holder that widgets should be moved into
+* to: _holderID_ - specifies the holder that widgets should be moved into
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 
 The parameter _face_ can optionally set the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
