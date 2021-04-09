@@ -29,3 +29,10 @@ Anyone that knows the URL of the room that you are using may come in to the room
 Know who you are playing with.  The platform is unmoderated and no one controls what may happen. Anything you do or share is your own responsibility.
 
 If you are under the age of majority in the location you are from, be sure to comply with the rules for accessing online material that apply to you.
+
+## Privacy Policy
+VTT.io does not collect any personal identification information.
+
+VTT.io does collect information about the internet protocol (IP) address that you are accessing the site from. VTT.io does not routinely analyze or use that information, but it is stored in logs and is available if necessary.
+
+VTT.io does not use cookies.
