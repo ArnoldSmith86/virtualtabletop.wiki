@@ -35,5 +35,5 @@ VirtualTabletop.io does not ask for or collect any personal identification infor
 
 VirtualTabletop.io does not use cookies.
 
-VirtualTabletop.io does, however, collect the "player name" and keeps maintains that in local storage on the user's device.  The player name defaults to a number, but is customizable to any user entered data. VirtualTabletop.io does not analyze or use that information except to display it on the screen while accessing the website.
+VirtualTabletop.io does, however, collect the "player name" and keeps that in local storage on the user's device.  The player name defaults to a number, but is customizable to any user entered data. VirtualTabletop.io does not analyze or use that information except to display it on the screen while accessing the website.
 
