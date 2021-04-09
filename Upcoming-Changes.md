@@ -1,4 +1,4 @@
-# Bulk Loading of Card Images
+# Bulk Uploading of Card Images
 [Pull Request #369](https://github.com/ArnoldSmith86/virtualtabletop/pull/369)
 
 This allows to bulk upload image files to create a custom deck. The "Add Widget" overlay shows a new "holder with empty deck" preset. In Edit Mode, you can edit the deck and find a "Upload Card Image(s)" button that allows you to select multiple files which will be automatically added to the deck.
