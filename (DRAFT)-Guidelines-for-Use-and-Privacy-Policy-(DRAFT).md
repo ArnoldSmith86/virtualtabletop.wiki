@@ -23,6 +23,9 @@ The copyright attribution information for all games and other resources in the p
 
 ## Online Gameplay
 This is an open-source, free to use platform.
+
 Anyone that knows the URL of the room that you are using may come in to the room at any time and take any action, including playing or changing games in the room or deleting games. Keep a personal backup of everything that you care about.
+
 Know who you are playing with.  The platform is unmoderated and no one controls what may happen. Anything you do or share is your own responsibility.
+
 If you are under the age of majority in the location you are from, be sure to comply with the rules for accessing online material that apply to you.
