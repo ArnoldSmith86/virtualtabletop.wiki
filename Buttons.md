@@ -311,30 +311,30 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_a
 <details>
 <summary>Math operations</summary>
 
-- hypot
-- max
-- min
-- pow
-- sin
-- cos
-- tan
 - abs
 - cbrt
 - ceil
+- cos
 - exp
 - floor
+- hypot
 - log
 - log10
 - log2
+- max
+- min
+- pow
 - round
 - sign
+- sin
 - sqrt
+- tan
 - trunc
 - E
-- LN2
 - LN10
-- LOG2E
+- LN2
 - LOG10E
+- LOG2E
 - PI
 - SQRT1_2
 - SQRT2
@@ -345,33 +345,35 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Ob
 <details>
 <summary>String operations</summary>
 
-- length
-- toLowerCase
-- toUpperCase
-- trim
-- trimStart
-- trimEnd
 - charAt
 - charCodeAt
 - codePointAt
 - concat
-- includes
 - endsWith
+- includes
 - indexOf
 - lastIndexOf
+- length
 - localeCompare
 - match
 - padEnd
 - padStart
+- parseFloat
 - repeat
+- replace
+- replaceAll
 - search
 - split
 - startsWith
+- substr
+- toFixed
 - toLocaleLowerCase
 - toLocaleUpperCase
-- replace
-- replaceAll
-- substr
+- toLowerCase
+- toUpperCase
+- trim
+- trimEnd
+- trimStart
 
 See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String>
 </details>
@@ -379,26 +381,35 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Ob
 <details>
 <summary>Array operations</summary>
 
-- getIndex
-- setIndex
-- length
-- from
-- isArray
 - concatArray
-- pop
-- reverse
-- shift
-- sort
 - findIndex
+- from
+- getIndex
 - includes
 - indexOf
+- isArray
 - join
 - lastIndexOf
-- slice
+- length
+- pop
 - push
+- reverse
+- setIndex
+- shift
+- slice
+- sort
 - unshift
 
 See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
+</details>
+
+<details>
+<summary>Randomizer operations</summary>
+
+- randInt
+- randRange
+
+See <https://www.w3schools.com/python/ref_random_randint.asp> and <https://www.w3schools.com/python/ref_random_randrange.asp>
 </details>
 
 
