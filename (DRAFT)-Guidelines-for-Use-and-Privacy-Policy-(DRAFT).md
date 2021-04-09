@@ -3,7 +3,7 @@
 I recommend this ultimately replace the "About" page available through the blue menu icons on VTT
 
 ## About VirtualTabletop.io
-This project is licensed under GPLv3 and is [available on GitHub](https://github.com/ArnoldSmith86/virtualtabletop)
+This project is licensed under GPLv3 and is [available on GitHub](https://github.com/ArnoldSmith86/virtualtabletop).
 
 Come join our [Discord server](https://discord.gg/CEZz7wny9T).
 
@@ -21,5 +21,8 @@ The copyright attribution information for all games and other resources in the p
 * [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 * [CC0 (Public Domain)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-### This is an open-source, free to use platform.
-### 
+## Online Gameplay
+This is an open-source, free to use platform.
+Anyone that knows the URL of the room that you are using may come in to the room at any time and take any action, including playing or changing games in the room or deleting games. Keep a personal backup of everything that you care about.
+Know who you are playing with.  The platform is unmoderated and no one controls what may happen. Anything you do or share is your own responsibility.
+If you are under the age of majority in the location you are from, be sure to comply with the rules for accessing online material that apply to you.
