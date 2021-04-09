@@ -7,7 +7,7 @@ This project is licensed under GPLv3 and is [available on GitHub](https://github
 
 Come join our [Discord server](https://discord.gg/CEZz7wny9T).
 
-So far I spent 58.68 € of my personal money to run this site and received 141.70 € in donations. Thank you very much, that should pay for the server for a few months. Please consider donating using PayPal to donate@virtualtabletop.io. 😀
+So far 58.68 € of personal money has been spent to run this site. Donations have totaled 141.70 €. Thank you very much for you generosity. There are sufficient funds available to pay for the server for a few months. Please consider donating using PayPal to donate@virtualtabletop.io. 😀
 
 ## Copyright Attribution
 The default card deck was created by Adrian Kennard and released under CC0 Public Domain license: [https://www.me.uk/cards/](https://www.me.uk/cards/).
