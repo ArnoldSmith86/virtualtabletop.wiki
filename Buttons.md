@@ -284,7 +284,7 @@ Parameters:
 * operand1: _number_, _string_ or _array_ (defaults to 1)
 * operand2: _number_, _string_ or _array_ (defaults to 1)
 
-Note that `slice` and `substr` make use of an `operand3` parameter (which defaults to 1).
+Note that `slice`, `substr`, and optionally `randRange` make use of an `operand3` parameter (which defaults to 1).
 
 <details>
 <summary>General operations</summary>
@@ -410,6 +410,14 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Ob
 - randRange
 
 See <https://www.w3schools.com/python/ref_random_randint.asp> and <https://www.w3schools.com/python/ref_random_randrange.asp>
+</details>
+<details>
+<summary>Randomizer operations</summary>
+
+- parseFloat
+- toFixed
+
+See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat> and <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed>
 </details>
 
 
