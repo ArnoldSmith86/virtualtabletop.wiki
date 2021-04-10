@@ -412,7 +412,7 @@ See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Ob
 See <https://www.w3schools.com/python/ref_random_randint.asp> and <https://www.w3schools.com/python/ref_random_randrange.asp>
 </details>
 <details>
-<summary>Randomizer operations</summary>
+<summary>Miscellaneous operations</summary>
 
 - parseFloat
 - toFixed
