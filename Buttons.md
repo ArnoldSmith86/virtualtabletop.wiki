@@ -586,7 +586,7 @@ Parameters:
 * value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_/_append_ or 1 for _inc_/_dec_)
 
 
-The _mode_ can be one of "set", "inc" and "dec" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
+The _mode_ can be one of "set", "inc", "dec", and "append" (if left out, it will default to "set"). Setting it to "inc" or "dec" will always treat the current value as a number (defaulting to 0 if it is not).
 
 The _value_ parameter can be a string or a number and if left out, it will default to 0.
 
