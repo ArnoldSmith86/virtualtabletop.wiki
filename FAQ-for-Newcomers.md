@@ -78,6 +78,24 @@ Finally, and be careful with this one, you can mouse over the current game and c
 
 </details>
 
+<details>
+<summary>How do I manage the games and variants in my room?</summary>
+
+See some of the previous questions above about how to add or save games. To remove games completely, go to the Edit games menu by clicking on the chess pieces game list icon and then the "Edit" button for the game you want. Then scroll to the bottom and look for the blue "Remove" button.  This will immediately remove the game completely from your library without further prompt. It is permanently gone at that point and can only be retrieved by adding it back from the public library or a .vtt file.
+
+If you just want to remove a variant, in the Edit game menu, look for the blue "Remove variant" button that is just below the large block of white space for the variant you want to remove. Click that button and the variant will be permanently and instantly removed.
+
+</details>
+
+<details>
+<summary>How do I save a backup copy of my room offline?</summary>
+
+There are two ways to do this.  If you want to save everything in your room exactly as it is, click on the chess pieces game list icon and then find the large plus sign in the graphical table. Mouse over it then click on the blue "Download all" button. This will create a .vttc file that has all the games in the room.
+
+If you just want to save a single game or variant, go to the Edit games menu by clicking on the chess pieces game list icon and then the "Edit" button for the game you want. To save all variants, scroll to the bottom and click the blue "Download" button. To save just one variant, click the blue "Download variant" button below the large block of white space for the variant you want to save.
+
+</details>
+
 
 ## Creating
 
