@@ -2,7 +2,7 @@
 
 This wiki will give you answers to many common questions, including those involving the interface.  We know the user interface needs work. It is on our project list. For now, we have been focused on bringing as much capability as possible to the substantive aspects of the website. If you want to help with the user interface, see [Helping](#Helping). This wiki is divided into 3 sections:
 
-[Playing](#Playing) - For questions about how to play games and use the rooms  
+[Playing](#Playing) - For questions about how to play games and use the rooms. This section also contains helpful information about how to use the interface to save, download, and remove games. It is easy to accidentally overwrite or delete a game, even for experienced users. Read this part of the FAQ carefully.
 [Creating](#Creating) - For questions about how to customize, design, and develop your own games  
 [Helping](#Helping) - For questions about how to get involved in the project  
 
