@@ -75,7 +75,7 @@ Some games display player names in the position they have chosen to "sit" in by 
 </details>
 
 <details>
-<summary>Can I save a game that is in progress?</summary>
+<summary>Can I save a game that is in progress? (User interface instructions Part 1)</summary>
 
 Yes. There are three ways you can do this. All three ways begin by clicking on the chess pieces game list icon. First, you can create a new game within the same room by clicking on the large plus sign at the end of the graphical table. Then click on the blue "Save room state" button. This will open the Edit game menu. The only thing you must do is, at the bottom, click on the blue "Save" icon. You can also, optionally, give the game a name, enter information about the game in the large white space for the variant.
 
@@ -86,7 +86,7 @@ Finally, and be careful with this one, you can mouse over the current game and c
 </details>
 
 <details>
-<summary>How do I manage the games and variants in my room?</summary>
+<summary>How do I manage the games and variants in my room? (User interface instructions Part 2)</summary>
 
 See some of the previous questions above about how to add or save games. To remove games completely, go to the Edit games menu by clicking on the chess pieces game list icon and then the "Edit" button for the game you want. Then scroll to the bottom and look for the blue "Remove" button.  This will immediately remove the game completely from your library without further prompt. It is permanently gone at that point and can only be retrieved by adding it back from the public library or a .vtt file.
 
@@ -95,7 +95,7 @@ If you just want to remove a variant, in the Edit game menu, look for the blue "
 </details>
 
 <details>
-<summary>How do I save a backup copy of my room offline?</summary>
+<summary>How do I save a backup copy of my room offline? (User interface instructions Part 3)</summary>
 
 There are two ways to do this.  If you want to save everything in your room exactly as it is, click on the chess pieces game list icon and then find the large plus sign in the graphical table. Mouse over it then click on the blue "Download all" button. This will create a .vttc file that has all the games in the room.
 
