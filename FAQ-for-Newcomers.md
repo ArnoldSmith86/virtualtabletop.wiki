@@ -103,6 +103,13 @@ If you just want to save a single game or variant, go to the Edit games menu by 
 
 </details>
 
+<details>
+<summary>I experienced a problem while playing a game. What should I do?</summary>
+
+Have you tried turning it off and on? Seriously, sometimes just refreshing the browser will fix a few simple problems. If that doesn't work, you can ask for assistance in the #help channel of our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]].
+
+</details>
+
 ## Creating
 
 <details>
@@ -204,7 +211,9 @@ We need people to help write tutorials.  If you had to figure something out on y
 
 We also need people to edit the wikis. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the #wiki channel if you want to help.
 
-And we are always looking to expand our public library. Build a game that meets those criteria and submit it.
+We are always looking to expand our public library. Build a game that meets those criteria and submit it.
+
+We also have meetings about once a week to discuss the project. Look in the #meetings room for details and feel free to join us.
 
 </details>
 
