@@ -20,6 +20,13 @@ Finally, if you have been given a link such as [https://virtualtabletop.io/libra
 </details>
 
 <details>
+<summary>Do I need to run my own copy of the program?</summary>
+
+No. Everything the average user needs is available on the VirtualTabletop.io website. The code is, however, open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available [in another wiki page](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals).
+
+</details>
+
+<details>
 <summary>How is the public library organized?</summary>
 
 The library is sorted alphabetically using the "Similar to" column.  For right now, there is no way to sort the results.
@@ -96,8 +103,64 @@ If you just want to save a single game or variant, go to the Edit games menu by 
 
 </details>
 
-
 ## Creating
+
+<details>
+<summary>I want to make my own game. What resources are available to help me?</summary>
+
+Start by:
+* Reviewing games in the public library and looking at their JSON
+* Reading the other wiki pages devoted to explaining how the code and how the JSON works. The [[Creating Games]] page will get you started
+* Look at the tutorials (and the JSON code in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room.
+
+</details>
+
+<details>
+<summary>Do I have to know how to program?</summary>
+
+No. VirtualTabletop.io runs mostly on JavaScript, a little CSS, and some HTML. But games are all built in JavaScript Object Notation ([JSON](https://www.json.org/json-en.html)). While it doesn't hurt to have some knowledge of how computers work, if you can follow the examples in the resources listed in the answer to the previous question, you can adapt the JSON to suit your needs.
+
+</details>
+
+<details>
+<summary>What if I need more help?</summary>
+
+Post your questions in the [#help channel](https://discord.com/channels/770758631146782780/793626590848352306) on our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]].
+
+</details>
+
+<details>
+<summary>I'm ready to get started.  What should I do?</summary>
+
+Make sure you know how to open, play, save, update, download, and remove games. See the questions and answers in the [Playing](#Playing) section above.
+
+If you want to start with a pre-existing game, then just load that game up.
+
+If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the chess pieces, Game list icon and you will be presented with an empty room. If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room. You can find one at https://virtualtabletop.io/EmptyRoom.
+
+</details>
+
+<details>
+<summary>How do I add items to my room?</summary>
+
+To add new items to the room, click on the blue and white plus sign "Add widget" button on the main toolbar. From there, you can add several types of widgets (we refer to anything in the room as a widget, although some have special names and properties). Most of the items are self explanatory and you can add any of them by just clicking on the representative image.
+
+On the far right, you will see a column labeled "Custom." Click the "Upload board" button to load a file that will default to a full-screen background image (with a negative layer number so it will be "below" other objects in the room).  Click on the "Upload token" button to upload any image you want to use in the room. Click on the "Add custom widget" button to open a light JSON editor that starts with nothing more than one entry.
+
+If you see an image in another game you want, you don't have to upload it again.  You just need the file location/URL. For example, to use one of the red marbles from Chinese Checkers, you could put "image": "/assets/1885401927_2961" in your JSON. If you want to download a copy of the image to edit or save for other purposes, just include that information in the URL like this: https://virtualtabletop.io/assets/1885401927_2961.
+
+</details>
+
+<details>
+<summary>How do I edit the JSON?</summary>
+
+There are three ways.  First, you can click on the blue and white icon on the main toolbar that looks like a pencil on paper labeled "Edit mode." This will change the view of the room to the edit mode view. From there, click on any object in the room and an Edit widget JSON menu will pop up. From there you can edit the JSON directly by typing in any changes. To leave the edit screen without making any changes, press the Escape key. To keep changes, click on the "Update widget" button at the bottom of the screen. At the bottom, you can also duplicate the widget or remove it by pressing the appropriate button.
+
+Second, from the same Edit widget JSON screen, in the text above the JSON, click on the hyperlinked text "an advanced editor." This will take you to something we informally call the Ghetto editor. Using Ghetto is a bit complicated and is beyond the scope of this introduction.  Ghetto is also not fully supported in VirtualTabletop.io. It can be useful for precise aligning of widgets, mass duplication or deletion of widgets, and using very powerful (and potentially disastrous) macros to make large scale changes to widgets. Casual game creators probably do not need to use Ghetto.
+
+Third, the most powerful and popular edit mode, the JSON editor, can be accessed by pressing Ctrl-J. Initially, the editor will show the IDs of every widget in the room. If you click on one of those widget names, it will then open the JSON for that widget. To access this menu again, click on the square blue icon at the top right of the screen. You can also access the JSON in the graphical depiction of the room by Ctrl-clicking the widget. If there are multiple widgets stacked on top of one another, then use the specified function key to access the JSON for the widget you want. From there, you can edit the JSON text directly, use Ctrl letter/number combinations to automatically add properties, or click on the name of the property as those are actually buttons. You'll get the hang of it.
+
+</details>
 
 ## Helping
 
