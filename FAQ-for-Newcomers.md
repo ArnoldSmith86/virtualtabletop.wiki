@@ -1,6 +1,10 @@
 # Frequently Asked Questions (FAQ) for Newcomers
 
-This wiki will give you answers to many common questions, including those involving the interface.  We know the user interface needs work. It is on our project list. If you want to help with the user interface, see [Helping](#Helping).
+This wiki will give you answers to many common questions, including those involving the interface.  We know the user interface needs work. It is on our project list. For now, we have been focused on bringing as much capability as possible to the substantive aspects of the website. If you want to help with the user interface, see [Helping](#Helping). This wiki is divided into 3 sections:
+
+[Playing](#Playing) - For questions about how to play games and use the rooms  
+[Creating](#Creating) - For questions about how to customize, design and develop your own games  
+[Helping](#Helping) - For questions about how to get involved in the project  
 
 ## Playing
 
@@ -40,6 +44,17 @@ No.  Anyone can enter any room and do anything in that room that you can do.
 <summary>What information do I need to give my friends so they can join me in the room?</summary>
 
 Just provide them the full URL (either the random 4-digit characters or the custom URL you created).
+
+</details>
+
+<details>
+<summary>Can I have multiple games in the same room?</summary>
+
+Yes. Once the room is created, on the far left of the screen (on most devices, but it may be on the bottom of the screen on some devices), click on the icon with the chess pieces. This brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
+
+From this screen, you can also select another game to play. Mouse over the game you want, then choose one of the variants and click on the grey box with the blue play icon. Variants are different variations of the same game (usually based on the number of players or on expansion packs for the game).
+
+Once you click on the blue play icon, your new game will load. All progress or changes from the previous game will be lost and the next time you go to that game, it will start from its default saved state. If you made a mistake and want to keep playing the same game, press the Escape key or click on the chess pieces icon again.
 
 </details>
 
