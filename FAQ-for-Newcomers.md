@@ -1,8 +1,8 @@
 # Frequently Asked Questions (FAQ) for Newcomers
 
-This wiki will give you answers to many common questions, including those involving the interface.  We know the user interface needs work. It is on our project list. If you want to help with the user interface, see [Helping with Development](#Helping).
+This wiki will give you answers to many common questions, including those involving the interface.  We know the user interface needs work. It is on our project list. If you want to help with the user interface, see [Helping](#Helping).
 
-## Playing Games
+## Playing
 
 <details>
 <summary>How do I play a game?</summary>
@@ -44,9 +44,9 @@ Just provide them the full URL (either the random 4-digit characters or the cust
 </details>
 
 
-## Creating Games
+## Creating
 
-## Helping with Development
+## Helping
 
 
 
