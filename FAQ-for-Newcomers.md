@@ -3,10 +3,10 @@
 This wiki will give you answers to many common questions, including those involving the interface.  We know the user interface needs work. It is on our project list. For now, we have been focused on bringing as much capability as possible to the substantive aspects of the website. If you want to help with the user interface, see [Helping](#Helping). This wiki is divided into 3 sections:
 
 [Playing](#Playing) - For questions about how to play games and use the rooms  
-[Creating](#Creating) - For questions about how to customize, design and develop your own games  
+[Creating](#Creating) - For questions about how to customize, design, and develop your own games  
 [Helping](#Helping) - For questions about how to get involved in the project  
 
-## Playing
+## Playing Games
 
 <details>
 <summary>How do I play a game?</summary>
@@ -55,6 +55,26 @@ Yes. Once the room is created, on the far left of the screen (on most devices, b
 From this screen, you can also select another game to play. Mouse over the game you want, then choose one of the variants and click on the grey box with the blue play icon. Variants are different variations of the same game (usually based on the number of players or on expansion packs for the game).
 
 Once you click on the blue play icon, your new game will load. All progress or changes from the previous game will be lost and the next time you go to that game, it will start from its default saved state. If you made a mistake and want to keep playing the same game, press the Escape key or click on the chess pieces icon again.
+
+</details>
+
+<details>
+<summary>How does the player list work?</summary>
+
+Click on the blue and white icon that looks like people from the far left (or bottom) of the screen. The player list shows all unique player IDs of everyone that has been in the room. Currently active, in the room, players are in bold, bright text. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color, by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+
+Some games display player names in the position they have chosen to "sit" in by clicking on an object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
+
+</details>
+
+<details>
+<summary>Can I save a game that is in progress?</summary>
+
+Yes. There are three ways you can do this. All three ways begin by clicking on the chess pieces game list icon. First, you can create a new game within the same room by clicking on the large plus sign at the end of the graphical table. Then click on the blue "Save room state" button. This will open the Edit game menu. The only thing you must do is, at the bottom, click on the blue "Save" icon. You can also, optionally, give the game a name, enter information about the game in the large white space for the variant, and do other things that are explained in more detail in [Creating](#Creating).
+
+Second, you can mouse over the current game and click on the blue "Edit" button. This takes you to the same Edit game screen as before. However, instead of using the save button, you will want to find the text right above that saying "Add variant." From there, click on the "Use current room state" blue button. This will add a variant into the same room. From there you can enter information about the variant into the text boxes. When done, click on the blue "Save" button.
+
+Finally, and be careful with this one, you can mouse over the current game and click on the blue "Edit" button to go back to the same Edit game screen. From there, look for the text "Attribution" and then click on the "Update variant using current room state" blue button. As soon as you do that, the default saved/starting state of the game will be overwritten with the current room state. This cannot be reversed except by uploading a new version of the room from the public library or .vtt file.
 
 </details>
 
