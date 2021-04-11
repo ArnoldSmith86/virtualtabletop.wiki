@@ -22,21 +22,21 @@ Finally, if you have been given a link such as [https://virtualtabletop.io/libra
 <details>
 <summary>Do I need to run my own copy of the program?</summary>
 
-No. Everything the average user needs is available on the VirtualTabletop.io website. The code is, however, open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available [in another wiki page](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals).
+No. Everything the average user needs is available on the VirtualTabletop.io website. The code is, however, open source and available for more advanced users to download, tweak, and run their own game servers if they want.  More information about that is available in [[Internals]].
 
 </details>
 
 <details>
 <summary>How is the public library organized?</summary>
 
-The library is sorted alphabetically using the "Similar to" column.  For right now, there is no way to sort the results.
+The library is sorted alphabetically using the "Similar to" column.  For right now, there are no other ways to sort the results.
 
 </details>
 
 <details>
 <summary>How can I create a custom URL for my room?</summary>
 
-Type in the first part of the URL (https://virtualtable.io/).  After that, just enter whatever text you want to use as the URL for your room.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room.
+Type in the first part of the URL (https://virtualtabletop.io/).  After that, just enter whatever text you want to use as the URL for your room. For example, https://virtualtabletop.io/Icons.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room.
 
 </details>
 
@@ -68,7 +68,7 @@ Once you click on the blue play icon, your new game will load. All progress or c
 <details>
 <summary>How does the player list work?</summary>
 
-Click on the blue and white icon that looks like people from the far left (or bottom) of the screen. The player list shows all unique player IDs of everyone that has been in the room. Currently active, in the room, players are in bold, bright text. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color, by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+Click on the blue and white icon that looks like people from the far left (or bottom) of the screen. The player list shows all unique player IDs of everyone that has been in the room. Currently active, in the room, players are in bold, bright text. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
 Some games display player names in the position they have chosen to "sit" in by clicking on an object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
@@ -77,7 +77,7 @@ Some games display player names in the position they have chosen to "sit" in by 
 <details>
 <summary>Can I save a game that is in progress?</summary>
 
-Yes. There are three ways you can do this. All three ways begin by clicking on the chess pieces game list icon. First, you can create a new game within the same room by clicking on the large plus sign at the end of the graphical table. Then click on the blue "Save room state" button. This will open the Edit game menu. The only thing you must do is, at the bottom, click on the blue "Save" icon. You can also, optionally, give the game a name, enter information about the game in the large white space for the variant, and do other things that are explained in more detail in [Creating](#Creating).
+Yes. There are three ways you can do this. All three ways begin by clicking on the chess pieces game list icon. First, you can create a new game within the same room by clicking on the large plus sign at the end of the graphical table. Then click on the blue "Save room state" button. This will open the Edit game menu. The only thing you must do is, at the bottom, click on the blue "Save" icon. You can also, optionally, give the game a name, enter information about the game in the large white space for the variant.
 
 Second, you can mouse over the current game and click on the blue "Edit" button. This takes you to the same Edit game screen as before. However, instead of using the save button, you will want to find the text right above that saying "Add variant." From there, click on the "Use current room state" blue button. This will add a variant into the same room. From there you can enter information about the variant into the text boxes. When done, click on the blue "Save" button.
 
@@ -116,9 +116,9 @@ Have you tried turning it off and on? Seriously, sometimes just refreshing the b
 <summary>I want to make my own game. What resources are available to help me?</summary>
 
 Start by:
-* Reviewing games in the public library and looking at their JSON
-* Reading the other wiki pages devoted to explaining how the code and how the JSON works. The [[Creating Games]] page will get you started
-* Look at the tutorials (and the JSON code in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room.
+* Reviewing games in the public library and looking at their JSON.
+* Reading the other wiki pages devoted to explaining how the code and how the JSON works. The [[Creating Games]] page will get you started.
+* Look at the tutorials (and the JSON in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room.
 
 </details>
 
@@ -143,7 +143,7 @@ Make sure you know how to open, play, save, update, download, and remove games. 
 
 If you want to start with a pre-existing game, then just load that game up.
 
-If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the chess pieces, Game list icon and you will be presented with an empty room. If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room. You can find one at https://virtualtabletop.io/EmptyRoom.
+If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the chess pieces Game list icon and you will be presented with an empty room. If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room. You can find one at https://virtualtabletop.io/EmptyRoom.
 
 </details>
 
@@ -161,7 +161,7 @@ If you see an image in another game you want, you don't have to upload it again.
 <details>
 <summary>How do I edit the JSON?</summary>
 
-There are three ways.  First, you can click on the blue and white icon on the main toolbar that looks like a pencil on paper labeled "Edit mode." This will change the view of the room to the edit mode view. From there, click on any object in the room and an Edit widget JSON menu will pop up. From there you can edit the JSON directly by typing in any changes. To leave the edit screen without making any changes, press the Escape key. To keep changes, click on the "Update widget" button at the bottom of the screen. At the bottom, you can also duplicate the widget or remove it by pressing the appropriate button.
+There are three ways.  First, you can click on the blue and white icon on the main toolbar that looks like a pencil on paper labeled "Edit mode." This will change the view of the room to the edit mode view. From there, click on any object in the room and an Edit widget JSON menu will pop up. From there you can edit the JSON directly by typing in any changes. To leave the edit screen without making any changes, press the Escape key. To keep changes, click on the "Update widget" button at the bottom of the screen. At the bottom, you can also duplicate the widget or remove it by pressing the appropriate button. If you want to reposition items on the board, you can click and drag on some (by default) on the main playing screen.  Some will move (by default) only in this edit mode. And others will not move (by default) in either mode. See [[Widget Properties]] for more information about that.
 
 Second, from the same Edit widget JSON screen, in the text above the JSON, click on the hyperlinked text "an advanced editor." This will take you to something we informally call the Ghetto editor. Using Ghetto is a bit complicated and is beyond the scope of this introduction.  Ghetto is also not fully supported in VirtualTabletop.io. It can be useful for precise aligning of widgets, mass duplication or deletion of widgets, and using very powerful (and potentially disastrous) macros to make large scale changes to widgets. Casual game creators probably do not need to use Ghetto.
 
@@ -174,9 +174,9 @@ Third, the most powerful and popular edit mode, the JSON editor, can be accessed
 
 Save often! Create a new variant after making significant changes. That way you have something to go back to if everything gets messed up. Also, download a personal copy of the .vtt file just as often.
 
-If you need help and post a question in Discord, share a link to a room.  But not the room you are actually working it. Have a spare, second room available for people to come in and tinker with your problem.
+If you need help and post a question in Discord, share a link to a room, but not the room you are actually working in. Have a spare, second room available for people to come in and tinker with your problem.
 
-Also, when asking for help in Discord, it's okay to ask "can I do x?" But it is better to explain what you are trying to accomplish and then ask about how to do something. The more experience room creators may have an alternative solution that you weren't thinking about and explaining the background will help that thought process.
+Also, when asking for help in Discord, it's okay to ask "can I do x?" But it is better to explain what you are trying to accomplish and then ask about how to do something. The more experienced room creators may have an alternative solution that you weren't thinking about and explaining the background will help with that thought process.
 
 </details>
 
