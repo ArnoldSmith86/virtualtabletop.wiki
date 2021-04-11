@@ -1,1 +1,32 @@
-Welcome to the virtualtabletop wiki!
+Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the right. Below is an explanation of the kind of information you will find in each topic.
+
+## Table of Contents
+
+### [[Buttons]]  
+Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
+
+### [[Creating Games]]  
+A quick reference guide to some of the resources available for creating games.
+
+### [[Dice, Dice Cups and Bags]]  
+Some information about the role these features can and might some day play on the website.
+
+### [[FAQ for Newcomers]]  
+Read this to get answers to common questions about playing games, creating games, and helping with the VirtualTabletop.io project.
+
+### [[Guidelines for Use and Privacy Policy]]  
+Self-explanatory.
+
+### [[Internals]]  
+Information about how the server and client code work and interact.
+
+### [[Upcoming Changes]]  
+Shows what projects are in the works, generally for near-term improvements. Longer-range projects are discussed in various places in Discord, GitHub, and live meetings.
+
+### [[URL Properties]]  
+Information that helps explain how to create special links to rooms.
+
+### [[Version Upgrades]]  
+Sometimes, changes will be made to the underlying code that may break existing games. We will do our best to mitigate that and gracefully transition games from one version to the next. Look here for information about what steps may be required for game creators.
+
+
