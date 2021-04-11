@@ -22,6 +22,27 @@ The library is sorted alphabetically using the "Similar to" column.  For right n
 
 </details>
 
+<details>
+<summary>How can I create a custom URL for my room?</summary>
+
+Type in the first part of the URL (https://virtualtable.io/).  After that, just enter whatever text you want to use as the URL for your room.  URL names are case sensitive.  If the room already exists, you will be taken to that existing room.
+
+</details>
+
+<details>
+<summary>Is there any way to protect what is in my room or limit access to specific players?</summary>
+
+No.  Anyone can enter any room and do anything in that room that you can do.
+
+</details>
+
+<details>
+<summary>What information do I need to give my friends so they can join me in the room?</summary>
+
+Just provide them the full URL (either the random 4-digit characters or the custom URL you created).
+
+</details>
+
 
 ### Creating Games
 
