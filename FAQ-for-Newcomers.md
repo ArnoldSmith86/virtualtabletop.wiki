@@ -163,6 +163,15 @@ Third, the most powerful and popular edit mode, the JSON editor, can be accessed
 </details>
 
 <details>
+<summary>Any additional tips from the pros?</summary>
+
+Save often! Create a new variant after making significant changes. That way you have something to go back to if everything gets messed up. Also, download a personal copy of the .vtt file just as often.
+
+If you need help and post a question in Discord, share a link to a room.  But not the room you are actually working it. Have a spare, second room available for people to come in and tinker with your problem.
+
+Also, when asking for help in Discord, it's okay to ask "can I do x?" But it is better to explain what you are trying to accomplish and then ask about how to do something. The more experience room creators may have an alternative solution that you weren't thinking about and explaining the background will help that thought process.
+
+<details>
 <summary>Can I make a game for the public library?</summary>
 
 Yes! Read the [Public Library Guidelines](https://github.com/ArnoldSmith86/virtualtabletop-library/wiki/Public-Library-Guidelines). Post any questions or links to games you want comments about in the #public-library channel on Discord.
