@@ -162,7 +162,34 @@ Third, the most powerful and popular edit mode, the JSON editor, can be accessed
 
 </details>
 
+<details>
+<summary>Can I make a game for the public library?</summary>
+
+Yes! Read the [Public Library Guidelines](https://github.com/ArnoldSmith86/virtualtabletop-library/wiki/Public-Library-Guidelines). Post any questions or links to games you want comments about in the #public-library channel on Discord.
+
+</details>
+
+<details>
+<summary>My game isn't for the public library but I still want to share it. How can I do that?</summary>
+
+Post the room or .vtt file in the #sharing-games channel on Discord.
+
+</details>
+
 ## Helping
 
+<details>
+<summary>What areas can I help in?</summary>
 
+Probably more than anything else, right now we need help with the user interface. If you have any experience in that area and want to help, let us know on the #general channel Discord.
+
+If you can program in JavaScript and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
+
+Even if you don't know JavaScript, you can help by joining GitHub and reviewing and commenting on issues (highlighting bugs or requested features) and pull requests (used to make changes to the code).
+
+We need people to help write tutorials.  If you had to figure something out on your own and you did, then turn that into a tutorial. Contact us on the #tutorials channel in Discord for advice and support.
+
+We also need people to edit the wikis. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the #wiki channel if you want to help.
+
+</details>
 
