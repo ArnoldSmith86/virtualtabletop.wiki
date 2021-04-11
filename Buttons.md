@@ -580,7 +580,7 @@ Field Definition Parameters:
 This function changes the text (property) of widgets (only widgets of type _Label_ for now).
 
 Parameters:
-* label: _labelId_ (or an array) - specifies the widget(s) to be affected
+* label: _labelID_ (or an array) - specifies the widget(s) to be affected
 * collection: _collection name_ - specifies the collection of widgets to change (default to DEFAULT collection)
 * mode: _set_ / _inc / _dec_ / _append_ - specifies how the value should be treated (defaults to set)
 * value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_/_append_ or 1 for _inc_/_dec_)
