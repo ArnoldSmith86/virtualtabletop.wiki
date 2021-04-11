@@ -176,14 +176,14 @@ Also, when asking for help in Discord, it's okay to ask "can I do x?" But it is 
 <details>
 <summary>Can I make a game for the public library?</summary>
 
-Yes! Read the [Public Library Guidelines](https://github.com/ArnoldSmith86/virtualtabletop-library/wiki/Public-Library-Guidelines). Post any questions or links to games you want comments about in the #public-library channel on Discord.
+Yes! Read the [Public Library Guidelines](https://github.com/ArnoldSmith86/virtualtabletop-library/wiki/Public-Library-Guidelines). Post any questions or links to games you want comments about in the [#public-library](https://discord.com/channels/770758631146782780/789103957938012171) channel on Discord.
 
 </details>
 
 <details>
 <summary>My game isn't for the public library but I still want to share it. How can I do that?</summary>
 
-Post the room or .vtt file in the #sharing-games channel on Discord.
+Post the room or .vtt file in the [#sharing-games](https://discord.com/channels/770758631146782780/799024436506132501) channel on Discord.
 
 </details>
 
@@ -192,7 +192,7 @@ Post the room or .vtt file in the #sharing-games channel on Discord.
 <details>
 <summary>What areas can I help in?</summary>
 
-Probably more than anything else, right now we need help with the user interface. If you have any experience in that area and want to help, let us know on the #general channel Discord.
+Probably more than anything else, right now we need help with the user interface. If you have any experience in that area and want to help, let us know on the [#general](https://discord.com/channels/770758631146782780/770758631146782783) channel Discord.
 
 If you can program in JavaScript and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
 
@@ -202,7 +202,7 @@ Report any bugs you find. It's best to do that by creating an issue in GitHub, b
 
 We need people to help write tutorials.  If you had to figure something out on your own and you did, then turn that into a tutorial. Contact us on the #tutorials channel in Discord for advice and support.
 
-We also need people to edit the wikis. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the #wiki channel if you want to help.
+We also need people to edit the wikis. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the [#wiki](https://discord.com/channels/770758631146782780/795657499520663622) channel if you want to help.
 
 And we are always looking to expand our public library. Build a game that meets those criteria and submit it.
 
