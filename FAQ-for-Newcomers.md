@@ -183,7 +183,7 @@ Also, when asking for help in Discord, it's okay to ask "can I do x?" But it is 
 <details>
 <summary>Can I make a game for the public library?</summary>
 
-Yes! Read the [Public Library Guidelines](https://github.com/ArnoldSmith86/virtualtabletop-library/wiki/Public-Library-Guidelines). Post any questions or links to games you want comments about in the #public-library channel on Discord.
+Yes! Read the [[Public Library Guidelines]]. Post any questions or links to games you want comments about in the #public-library channel on Discord.
 
 </details>
 
