@@ -171,6 +171,8 @@ If you need help and post a question in Discord, share a link to a room.  But no
 
 Also, when asking for help in Discord, it's okay to ask "can I do x?" But it is better to explain what you are trying to accomplish and then ask about how to do something. The more experience room creators may have an alternative solution that you weren't thinking about and explaining the background will help that thought process.
 
+</details>
+
 <details>
 <summary>Can I make a game for the public library?</summary>
 
