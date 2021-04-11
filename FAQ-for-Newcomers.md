@@ -199,21 +199,21 @@ Post the room or .vtt file in the #sharing-games channel on Discord.
 <details>
 <summary>What areas can I help in?</summary>
 
-Probably more than anything else, right now we need help with the user interface. If you have any experience in that area and want to help, let us know in the #general channel Discord.
+Probably more than anything else, right now we need help with the **user interface**. If you have any experience in that area and want to help, let us know in the #general channel Discord.
 
-If you can program in JavaScript and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
+If you can **program in JavaScript** and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
 
-Even if you don't know JavaScript, you can help by joining GitHub and reviewing and commenting on issues (highlighting bugs or requested features) and pull requests (used to make changes to the code).
+Even if you don't know JavaScript, you can help by **joining GitHub and reviewing and commenting** on issues (highlighting bugs or requested features) and pull requests (used to make changes to the code).
 
-Report any bugs you find. It's best to do that by creating an issue in GitHub, but even if you haven't joined GitHub, you can report in any appropriate channel in Discord.
+**Report any bugs** you find. It's best to do that by creating an issue in GitHub, but even if you haven't joined GitHub, you can report in any appropriate channel in Discord.
 
-We need people to help write tutorials.  If you had to figure something out on your own and you did, then turn that into a tutorial. Contact us on the #tutorials channel in Discord for advice and support.
+We need people to help **write tutorials**.  If you had to figure something out on your own and you did, then turn that into a tutorial. Contact us on the #tutorials channel in Discord for advice and support.
 
-We also need people to edit the wikis. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the #wiki channel if you want to help.
+We also need people to **edit the wikis**. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the #wiki channel if you want to help.
 
-We are always looking to expand our public library. Build a game that meets those criteria and submit it.
+We are always looking to **expand our public library**. Build a game that meets those criteria and submit it.
 
-We also have meetings about once a week to discuss the project. Look in the #meetings room for details and feel free to join us.
+We also have **meetings about once a week** to discuss the project. Look in the #meetings room for details and feel free to join us.
 
 </details>
 
