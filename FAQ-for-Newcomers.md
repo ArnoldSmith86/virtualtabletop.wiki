@@ -4,7 +4,12 @@
 
 ### Playing Games
 
-1. How do I play a game?
+<details>
+<summary>1. How do I play a game</summary>
+* Paragraph 1
+* Another paragraph
+</details>
+
 
 ### Creating Games
 
