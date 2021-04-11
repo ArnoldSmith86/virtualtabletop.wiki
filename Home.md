@@ -29,4 +29,10 @@ Information that helps explain how to create special links to rooms.
 ### [[Version Upgrades]]  
 Sometimes, changes will be made to the underlying code that may break existing games. We will do our best to mitigate that and gracefully transition games from one version to the next. Look here for information about what steps may be required for game creators.
 
+### [[Widget Guide]]  
+General information about the types of widgets available to game creators.
+
+### [[Widget Properties]]  
+More specific information about the various default and customizable properties of widgets.
+
 
