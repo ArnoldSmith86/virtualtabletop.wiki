@@ -170,6 +170,17 @@ Third, the most powerful and popular edit mode, the JSON editor, can be accessed
 </details>
 
 <details>
+<summary>How do I upload and edit cards?</summary>
+
+If you have a deck from PCIO, you can import the PCIO file into VirtualTabletop.io and edit it from there.
+
+***To upload card decks in VirtualTabletop.io, first add an empty card holder widget (the middle one in the first column). Then go to the edit mode by clicking the blue and white icon on the main toolbar that looks like a pencil on paper. Click on the circle with two overlapping rectangles and the number 0 in it (representing a deck with 0 cards). In the edit widget menu that appears, you can then click on the button that says "Upload Card Image(s)." From here, you can bulk upload multiple images that you want to appear on the faces of your cards. After upload, you can see each card listed and can adjust the number of each type of cards individually in the "Count" column, or by pressing the "All -1" or "All +1" buttons towards the bottom of the screen.  To edit the back image of the card, the sizes of the cards, or to add any text to the cards, click on the "Advanced: manually edit JSON" button at the bottom of the screen (you can also do this by using the Ctrl-J JSON editor).  
+
+***Note: this technique for bulk upload of cards will only work once PR #369 is merged in GitHub.  This will likely be completed in mid-April.
+
+</details>
+
+<details>
 <summary>Any additional tips from the pros?</summary>
 
 Save often! Create a new variant after making significant changes. That way you have something to go back to if everything gets messed up. Also, download a personal copy of the .vtt file just as often.
