@@ -210,7 +210,7 @@ Post the room or .vtt file in the #sharing-games channel on Discord.
 <details>
 <summary>What areas can I help in?</summary>
 
-Probably more than anything else, right now we need help with the **user interface**. If you have any experience in that area and want to help, let us know in the #general channel Discord.
+Probably more than anything else, right now we need help with the **user interface**. If you want to help, let us know in the #general channel Discord.
 
 If you can **program in JavaScript** and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
 
