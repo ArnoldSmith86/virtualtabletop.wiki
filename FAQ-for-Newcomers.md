@@ -55,7 +55,7 @@ Just provide them the full URL (either the random 4-digit characters or the cust
 </details>
 
 <details>
-<summary>Can I have multiple games in the same room?</summary>
+<summary>Can I have multiple games in the same room? (User interface instructions Part 1)</summary>
 
 Yes. Once the room is created, on the far left of the screen (on most devices, but it may be on the bottom of the screen on some devices), click on the icon with the chess pieces. This brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
 
@@ -66,7 +66,7 @@ Once you click on the blue play icon, your new game will load. All progress or c
 </details>
 
 <details>
-<summary>How does the player list work?</summary>
+<summary>How does the player list work? (User interface instructions Part 2)</summary>
 
 Click on the blue and white icon that looks like people from the far left (or bottom) of the screen. The player list shows all unique player IDs of everyone that has been in the room. Currently active, in the room, players are in bold, bright text. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
@@ -75,7 +75,7 @@ Some games display player names in the position they have chosen to "sit" in by 
 </details>
 
 <details>
-<summary>Can I save a game that is in progress? (User interface instructions Part 1)</summary>
+<summary>Can I save a game that is in progress? (User interface instructions Part 3)</summary>
 
 Yes. There are three ways you can do this. All three ways begin by clicking on the chess pieces game list icon. First, you can create a new game within the same room by clicking on the large plus sign at the end of the graphical table. Then click on the blue "Save room state" button. This will open the Edit game menu. The only thing you must do is, at the bottom, click on the blue "Save" icon. You can also, optionally, give the game a name, enter information about the game in the large white space for the variant.
 
@@ -86,7 +86,7 @@ Finally, and be careful with this one, you can mouse over the current game and c
 </details>
 
 <details>
-<summary>How do I manage the games and variants in my room? (User interface instructions Part 2)</summary>
+<summary>How do I manage the games and variants in my room? (User interface instructions Part 4)</summary>
 
 See some of the previous questions above about how to add or save games. To remove games completely, go to the Edit games menu by clicking on the chess pieces game list icon and then the "Edit" button for the game you want. Then scroll to the bottom and look for the blue "Remove" button.  This will immediately remove the game completely from your library without further prompt. It is permanently gone at that point and can only be retrieved by adding it back from the public library or a .vtt file.
 
@@ -95,7 +95,7 @@ If you just want to remove a variant, in the Edit game menu, look for the blue "
 </details>
 
 <details>
-<summary>How do I save a backup copy of my room offline? (User interface instructions Part 3)</summary>
+<summary>How do I save a backup copy of my room offline? (User interface instructions Part 5)</summary>
 
 There are two ways to do this.  If you want to save everything in your room exactly as it is, click on the chess pieces game list icon and then find the large plus sign in the graphical table. Mouse over it then click on the blue "Download all" button. This will create a .vttc file that has all the games in the room.
 
@@ -118,7 +118,7 @@ Have you tried turning it off and on? Seriously, sometimes just refreshing the b
 Start by:
 * Reviewing games in the public library and looking at their JSON.
 * Reading the other wiki pages devoted to explaining how the code and how the JSON works. The [[Creating Games]] page will get you started.
-* Look at the tutorials (and the JSON in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room.
+* Look at the tutorials (and the JSON in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room. Also, please do not modify these tutorials or add or delete any tutorials from that room.
 
 </details>
 
@@ -167,6 +167,8 @@ Second, from the same Edit widget JSON screen, in the text above the JSON, click
 
 Third, the most powerful and popular edit mode, the JSON editor, can be accessed by pressing Ctrl-J. Initially, the editor will show the IDs of every widget in the room. If you click on one of those widget names, it will then open the JSON for that widget. To access this menu again, click on the square blue icon at the top right of the screen. You can also access the JSON in the graphical depiction of the room by Ctrl-clicking the widget. If there are multiple widgets stacked on top of one another, then use the specified function key to access the JSON for the widget you want. From there, you can edit the JSON text directly, use Ctrl letter/number combinations to automatically add properties, or click on the name of the property as those are actually buttons. You'll get the hang of it.
 
+There is arguably a fourth way as well, but one with limited utility. You can edit the JSON in an offline text editor, or some programming developer tool that color codes various features. This would be useful, for example, in cutting and pasting significant amounts of code between JSON files or for mass searching and replacing of properties or names. To use this option, open the .vtt file using a zip extractor and then you will see the JSON file in the main directory.
+
 </details>
 
 <details>
@@ -174,7 +176,7 @@ Third, the most powerful and popular edit mode, the JSON editor, can be accessed
 
 If you have a deck from PCIO, you can import the PCIO file into VirtualTabletop.io and edit it from there.
 
-***To upload card decks in VirtualTabletop.io, first add an empty card holder widget (the middle one in the first column). Then go to the edit mode by clicking the blue and white icon on the main toolbar that looks like a pencil on paper. Click on the circle with two overlapping rectangles and the number 0 in it (representing a deck with 0 cards). In the edit widget menu that appears, you can then click on the button that says "Upload Card Image(s)." From here, you can bulk upload multiple images that you want to appear on the faces of your cards. After upload, you can see each card listed and can adjust the number of each type of cards individually in the "Count" column, or by pressing the "All -1" or "All +1" buttons towards the bottom of the screen.  To edit the back image of the card, the sizes of the cards, or to add any text to the cards, click on the "Advanced: manually edit JSON" button at the bottom of the screen (you can also do this by using the Ctrl-J JSON editor).  
+***To upload card decks in VirtualTabletop.io, first add an empty card holder widget (the middle one in the first column). Then go to the edit mode by clicking the blue and white icon on the main toolbar that looks like a pencil on paper. Click on the circle with two overlapping rectangles and the number 0 in it (representing a deck with 0 cards). In the edit widget menu that appears, you can then click on the button that says "Upload Card Image(s)." From here, you can bulk upload multiple images that you want to appear on the faces of your cards. After upload, you can see each card listed and can adjust the number of each type of cards individually in the "Count" column, or by pressing the "All -1" or "All +1" buttons towards the bottom of the screen.  To edit the back image of the card, the sizes of the cards, or to add any text to the cards, click on the "Advanced: manually edit JSON" button at the bottom of the screen (you can also do this by using the Ctrl-J JSON editor). Don't forget to click on "Update" to save your changes.
 
 ***Note: this technique for bulk upload of cards will only work once PR #369 is merged in GitHub.  This will likely be completed in mid-April.
 
@@ -210,7 +212,7 @@ Post the room or .vtt file in the #sharing-games channel on Discord.
 <details>
 <summary>What areas can I help in?</summary>
 
-Probably more than anything else, right now we need help with the **user interface**. If you want to help, let us know in the #general channel Discord.
+Probably more than anything else, right now we need help with the **user interface**. If you want to help, let us know in the #general channel in Discord.
 
 If you can **program in JavaScript** and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
 
