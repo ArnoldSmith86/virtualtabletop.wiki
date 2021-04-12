@@ -6,7 +6,7 @@ This wiki will give you answers to many common questions, including those involv
 [Creating](#Creating) - For questions about how to customize, design, and develop your own games  
 [Helping](#Helping) - For questions about how to get involved in the project  
 
-## Playing Games
+## Playing
 
 <details>
 <summary>How do I play a game?</summary>
