@@ -11,7 +11,7 @@ This allows to bulk upload image files to create a custom deck. The "Add Widget"
 # IF operation
 [Pull Request #365](https://github.com/ArnoldSmith86/virtualtabletop/pull/365)
 
-This introduces a new operation which checks a condition (a variable that is evaluated as true or false) and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
+This introduces a new operation which checks a condition that is evaluated as true or false, and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
 
 # Collections for ROTATE, SHUFFLE and SORT
 [Pull Request #350](https://github.com/ArnoldSmith86/virtualtabletop/pull/350)
