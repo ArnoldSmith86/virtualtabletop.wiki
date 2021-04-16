@@ -42,7 +42,7 @@ v2
 
 These upgrades have not happened yet and their contents and order might still change.
 
-This is just a rough roadmap of what 
+This is just a rough roadmap of what we have in mind
 
 ## v3
 Breaking Changes / Required Actions: **none**
