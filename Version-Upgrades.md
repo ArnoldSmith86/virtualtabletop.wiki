@@ -7,7 +7,8 @@ We will try our best to make the migration process painless for you, so existing
 
 
 ## v2
-Breaking Changes / Required Actions: **none***
+Breaking Changes / Required Actions: **none***<br>
+Pull Request: [#83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
 
 The default `mode` for `SELECT` button operations is changed to `"set"` (it used to be `"add"`). If your v1 based JSON isn't already configured to use a specific mode, it will be changed to specifically use the `"add"` `mode` in order to ensure the game logic does not break.
 
