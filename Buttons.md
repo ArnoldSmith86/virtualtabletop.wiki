@@ -9,6 +9,7 @@ VTT offers the following functions (in alphabetical order) for buttons and any w
 * [DELETE](#delete) to delete a widget
 * [FLIP](#flip) to flip widgets to their next face
 * [GET](#get) to get the property value of widgets
+* [IF](#if) to execute operations based on a condition
 * [INPUT](#input) to get a response from the user
 * [LABEL](#label) to change the text of widgets
 * [MOVE](#move) to move widgets into a holder
@@ -512,6 +513,58 @@ Parameters:
   "variable": "myVariableName"
 }
 ```
+
+## IF
+
+This function checks a condition (e.g. is x >= 10 ?) that is evaluated as true or false, and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
+
+Typically, you specify one or two operands (like _x_ and _10_ in the example above) and their relation (like _>=_). Alternatively, you can use the `condition` parameter to evaluate something that is computed outside the IF operation. 
+
+Any variables or collections of the main routine are also available in the then/else routines and are affected by their operations as usual.
+
+Parameters:
+* condition: _number or string_ - a value that is evaluated as true or false (currently only useful in combination with applyVariables)
+* relation: _==_ / _!=_ / _<_ / _<=_ / _>=_ / _>_ - the comparison operator for operand 1 & 2 (defaults to ==)
+* operand1: _number or string_ - the value being compared to operand2 (currently only useful in combination with applyVariables)
+* operand2: _number or string_ - the value to compare against (omitted to compare against `null`)
+* thenRoutine: _routine_ - the routine to execute if the condition evaluated as true
+* elseRoutine: _routine_ - the routine to execute if the condition evaluated as false
+
+```JS
+"clickRoutine": [
+    {
+      "func": "IF",
+      "applyVariables": [
+        {
+          "parameter": "operand1",
+          "variable": "aNumber"
+        }
+      ],
+      "relation": ">=",
+      "operand2": 4,
+      "thenRoutine": [
+        {
+          "func": "SELECT",
+          "property": "id",
+          "mode": "set",
+          "value": "flipThis"
+        }
+      ],
+      "elseRoutine": [
+        {
+          "func": "SELECT",
+          "property": "id",
+          "mode": "set",
+          "value": "flipThat"
+        }
+      ]
+    },
+    {
+      "func": "FLIP"
+    }
+]
+```
+This example checks if the variable aNumber is equal or greater than 4. If yes, it selects widget "flipThis", else widget "flipThat". It then flips the selected widget.
 
 ## INPUT
 
