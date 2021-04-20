@@ -500,7 +500,8 @@ Parameters:
 * collection: _collection name_ - specifies the collection of widgets to use (defaults to DEFAULT collection). GET always works on the first widget of a collection.
 * property: _property name_
 * variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
-* aggregation: _first / sum_ (_more options to come_) - specifies how the value be determined for multiple widgets (defaults to "first")
+* aggregation: _first / last / sum / average / median / min / max / array_ - specifies how the value is determined for multiple widgets (defaults to "first")
+* skipMissing: _true / false_ - allows to skip properties that have no value (not even "" or 0)
 
 ```JS
 {
