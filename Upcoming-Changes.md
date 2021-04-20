@@ -3,11 +3,6 @@
 
 This allows the use of the `collection` parameter as an alternative to the `holder` parameter and is part of an on-going effort to support collections in all operations.
 
-# IF operation
-[Pull Request #365](https://github.com/ArnoldSmith86/virtualtabletop/pull/365)
-
-This introduces a new operation which checks a condition that is evaluated as true or false, and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
-
 # Collections for ROTATE, SHUFFLE and SORT
 [Pull Request #350](https://github.com/ArnoldSmith86/virtualtabletop/pull/350)
 
