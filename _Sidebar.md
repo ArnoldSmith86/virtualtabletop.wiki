@@ -9,7 +9,7 @@
  - ### [[Dice, Dice Cups and Bags]]
 
 ### Read Me - Newcomers
- - ### [[FAQ]]    
+ - ### [[FAQ for Newcomers]]    
  - ### [[Guidelines for Use and Privacy Policy]]  
 
 ### Upcoming Changes
