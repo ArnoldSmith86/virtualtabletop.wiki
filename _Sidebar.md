@@ -1,7 +1,7 @@
 ### [[Home]]
 
-### * [[Creating Games]]
-
+### * How To Guides
+ - ### [[Creating Games]]  
  - ### [[Functions]] 
  - ### [[Widget Guide]]  
  - ### [[Widget Properties]]  
