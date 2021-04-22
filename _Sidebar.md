@@ -1,6 +1,6 @@
 ### [[Home]]
 
-### * How To Guides
+### 1. How To Guides
  - ### [[Creating Games]]  
  - ### [[Functions]] 
  - ### [[Widget Guide]]  
@@ -8,15 +8,15 @@
  - ### [[Public Library Guidelines]] 
  - ### [[Dice, Dice Cups and Bags]]
 
-### * Read Me - Newcomers
+### 2. Read Me - Newcomers
  - ### [[FAQ for Newcomers]]    
  - ### [[Guidelines for Use and Privacy Policy]]  
 
-### * Upcoming Changes
+### 3. Upcoming Changes
  - ### [[Upcoming Changes]]    
  - ### [[Version Upgrades]]  
 
-### * Technical Details
+### 4. Technical Details
  - ### [[Docker]]  
  - ### [[Internals]]  
  - ### [[TestCafé]]  
