@@ -2,8 +2,8 @@ Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the
 
 ## Table of Contents
 
-### [[Buttons]]  
-Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
+### Buttons  
+Looking for the information that used to be under Buttons? It has moved to [[Functions]]
 
 ### [[Creating Games]]  
 A quick reference guide to some of the resources available for creating games.
@@ -16,6 +16,9 @@ Explains how to run VirtualTabletop in a Docker container.
 
 ### [[FAQ for Newcomers]]  
 Read this to get answers to common questions about playing games, creating games, and helping with the VirtualTabletop.io project.
+
+### [[Functions]]
+Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
 
 ### [[Guidelines for Use and Privacy Policy]]  
 Self-explanatory.
