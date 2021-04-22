@@ -1022,4 +1022,4 @@ This example sets a label text to a new value, using the current value of the va
 
 _Variables_ can be applied to a parameter _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
 
-Currently, skip is the only way to realize conditional operations, but we're working on an improvement.
+Skip was the first way to realize conditional operations, so many games use that.  However, since the IF function was introduced, room designers should consider using IF as it has more functionality and is more intuitive.
