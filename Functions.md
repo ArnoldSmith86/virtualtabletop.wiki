@@ -501,7 +501,7 @@ These operations work only with a pre-existing variable that contains an array. 
 <details>
 <summary>Functions  </summary> 
 
-- `randInt` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2. This is essentially the same as the [[RANDOM]] function but is inside the COMPUTE structure
+- `randInt` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2. This is essentially the same as the [RANDOM](#random) function but this is inside the COMPUTE structure
 - `randRange` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2, but the maximum endpoint is excluded. Also, optionally, use operand3 to limit the return to a step increment (such as 2, 5, etc.)
 </details>
 
