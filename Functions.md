@@ -110,7 +110,7 @@ To illustrate the difference:
 
 When working with holders, it is important to understand the concept of `dropTarget`: By default, a holder only accepts Cards to be dropped into the holder. You can set `dropTarget` to some other criteria or to empty in order to have the holder accept any type of widget. When using button operations that operate on a holder as a source (e.g. FLIP, MOVE, etc.), only those widgets that match the `dropTarget` are affected, leaving the other widgets inside the holder (where they could still be affected by players).
 
-If you'd like to better understand a button routine, you may want to set the _debug_ property of the button to true in order to get an overlay after each click that lets you see how the button state changed after each operation.
+If you'd like to better understand a routine, you may want to set the _debug_ property of the widget to true in order to get an overlay after a click that lets you see how the variables & collections state changed after each operation.
 
 ---
 
