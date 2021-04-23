@@ -284,141 +284,248 @@ Parameters:
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COMPUTE").
 * operand1: _number_, _string_ or _array_ (defaults to 1)
 * operand2: _number_, _string_ or _array_ (defaults to 1)
+* operand3: _number_, _string_ or _array_ (defaults to 1), only used for some COMPUTE functions (see below)
 
-Note that `slice`, `substr`, and optionally `randRange` make use of an `operand3` parameter (which defaults to 1).
+### General Operations
 
 <details>
-<summary>General operations</summary>
+<summary>Basic Math  </summary>  
 
-- `+`
-- `-`
-- `*`
-- `**`
-- `/`
-- `%`
-- `<`
-- `<=`
-- `==`
-- `!=`
-- `>=`
-- `>`
-- `&&`
-- `||`
-- `!`
-
-See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators>
+These operations work with numbers only and if the operands contain a string, the operations returns 0 (except for addition)  
+- `+` Addition. If the operands are strings, they will be concatenated   
+- `-` Subtraction  
+- `*` Multiplication  
+- `**` Exponent  
+- `/` Division  
+- `%` Remainder. Returns the integer remainder of dividing operand1 by operand2  
 </details>
 
 <details>
-<summary>Math operations</summary>
+<summary>Comparison  </summary>  
 
-- abs
-- cbrt
-- ceil
-- cos
-- exp
-- floor
-- hypot
-- log
-- log10
-- log2
-- max
-- min
-- pow
-- round
-- sign
-- sin
-- sqrt
-- tan
-- trunc
-- E
-- LN10
-- LN2
-- LOG10E
-- LOG2E
-- PI
-- SQRT1_2
-- SQRT2
-
-See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math>
+These operations work with numbers and strings
+- `<` Less than. Returns true if operand1 is less than operand2
+- `<=` Less than or equal. Returns true if operand1 is less than or equal to operand2
+- `==` Equal. Returns true if both operands are equal
+- `!=` Not equal. Returns true if both operands are not equal
+- `>=` Greater than or equal. Returns true if operand1 is greater than or equal to operand2
+- `>` Greater than. Returns true if operand1 is greater than operand2
 </details>
 
 <details>
-<summary>String operations</summary>
+<summary>Logical Comparison  </summary>    
 
-- charAt
-- charCodeAt
-- codePointAt
-- concat
-- endsWith
-- includes
-- indexOf
-- lastIndexOf
-- length
-- localeCompare
-- match
-- padEnd
-- padStart
-- parseFloat
-- repeat
-- replace
-- replaceAll
-- search
-- split
-- startsWith
-- substr
-- toFixed
-- toLocaleLowerCase
-- toLocaleUpperCase
-- toLowerCase
-- toUpperCase
-- trim
-- trimEnd
-- trimStart
+These operations work with numbers and strings
+- `&&` Logical AND. Returns true if both operands are true
+- `||` Logical OR. Returns true if either operand is true
+- `!` Logical NOT. Returns true if operand1 can not be converted to true
+</details>
+
+<details>
+<summary>For additional information  </summary>    
+
+<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators>
+</details>
+
+### Math Operations  
+
+<details>
+<summary>Static Values  </summary>
+
+These operations return a static value and do not use any operands
+- `E` Euler's constant (~2.718)
+- `LN10` Natural logarithm of 10 (~2.303)
+- `LN2` Natural logarithm of 2 (~.693)
+- `LOG10E` Base-10 logarithm of E (~.434)
+- `LOG2E` Base-2 logarithm of E (~1.443)
+- `PI` Returns the ratio of a circle's circumference to its diameter (~3.14159)
+- `SQRT1_2` Returns the square root of 1/2 (~.707)
+- `SQRT2` Returns the square root of 2 (~1.414)
+</details>
+
+<details>
+<summary>Single Operand  </summary>    
+
+These operations work only with operand1
+- `abs` Returns absolute value
+- `cbrt` Returns cube root
+- `ceil` Returns the smallest integer greater than or equal to operand1
+- `cos` Returns the cosine
+- `exp` Returns E**operand1, where E is Euler's constant (approximately 2.718, the base of the natural logarithm)
+- `floor` Returns the largest integer less than or equal to operand1
+- `log` Returns the natural logarithm
+- `log10` Returns the base-10 logarithm
+- `log2` Returns the base-2 logarithm
+- `round` Returns the value rounded to the nearest integer
+- `sign` Returns the sign (possible values are 1, 0, -1)
+- `sin` Returns the sine
+- `sqrt` Returns the positive square root
+- `tan` Returns the tangent
+- `trunc` Returns the integer portion of operand1 after removing fractions
+</details>
+
+<details>
+<summary>Two Operands  </summary>    
+
+These operations work with operand1 and operand2
+- `hypot` Returns the square root of the sum of the squares of the operands
+- `max` Returns the larger of the operands
+- `min` Returns the smaller of the operands
+- `pow` Returns base operand1 to the exponent power operand2 (operand1 ** operand2)
+</details>
+
+<details>
+<summary>For additional information  </summary>
+
+<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math>
+</details>
+
+### String Operations  
+
+<details>
+<summary>Single Operand  </summary>
+
+These operations work only with operand1
+
+- `length` Returns an integer reflecting the length of the string; empty strings are 0. Note: if the string contains uncommon UTF-16 characters, the length may not match the actual number of characters in the string as some uncommon ones use up two length units
+- `toLocaleLowerCase` Converts operand1 to lower case with respect to current locale settings
+- `toLocaleUpperCase` Converts operand1 to uper case with respect to current locale settings
+- `toLowerCase` Converts operand1 to lower case
+- `toUpperCase` Converts operand1 to upper case
+- `trim` Removes whitespace from the beginning and end
+- `trimEnd` Removes whitespace from the end
+- `trimStart` Removes whitespace from the beginning
+</details>
+
+<details>
+<summary>Two Operands  </summary>
+
+These operations work with operand1 and operand2
+
+- `charAt` Returns the character in operand1 at index position operand2
+- `charCodeAt` Returns a number (UTF-16 code unit value) in operand1 at index position operand2
+- `codePointAt` Returns a nonnegative integer that is the code point value of the UTL-16 encoded code point in operand1 at position operand2 
+- `concat` Combines the text of operand1 and operand2 and returns a new string
+- `endsWith` Returns true if operand1 ends with the string of operand2
+- `includes` Returns true if operand1 contains the string of operand2
+- `indexOf` Searches operand1 and returns the first index position of the string in operand2; returns -1 if not found
+- `lastIndexOf` Searches operand1 and returns the last index position of the string in operand2; returns -1 if not found
+- `localeCompare` Compares operand1 with operand2 and returns a negative number if operand2 comes before operand1 alphabetically, returns a positive number if operand2 is before operand1, and 0 if they are the same
+- `match` Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or 0 if no match was found
+- `padEnd` ?????
+- `padStart` ?????
+- `repeat` Takes operand1 and repeats it operand2 number of times and returns a new string
+- `search` Searches operand1 for the first occurrence of the string in operand2 and returns the index position, or -1 if no match was found
+- `split` Takes operand2 and uses it to split operand1 into an array of strings split at each point where operand2 occurs
+- `startsWith` Returns true if operand1 starts with the string in operand2
+</details>
+
+<details>
+<summary>Three Operands  </summary>
+
+These operations work with operand1, operand2, and operand3  
+
+- `replace` Searches operand1 for the first occurrence of the string in operand2 and replaces it with the string in operand3
+- `replaceAll` Searches operand1 for all occurrences of the string in operand2 and replaces them with the string in operand3
+- `slice` Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and through the index position in operand3 
+- `substr` Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and continuing for the number of characters in operand3
+</details>
+
+<details>
+<summary>For additional information  </summary>
 
 See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String>
 </details>
 
+### Array operations
+
 <details>
-<summary>Array operations</summary>
+<summary>Single Operand  </summary>    
 
-- concatArray
-- findIndex
-- from
-- getIndex
-- includes
-- indexOf
-- isArray
-- join
-- lastIndexOf
-- length
-- pop
-- push
-- reverse
-- setIndex
-- shift
-- slice
-- sort
-- unshift
+These operations work only with operand1
 
-See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
+- `from` Builds an array from the list of strings in operand1
+- `isArray` Returns true if operand1 is an array; even if the array is empty, this will still return as true
+- `join` Returns a string by joining all elements of the array in operand1
+- `length` Returns the number of elements in an array
+- `pop` Returns and removes the last element of the array in operand1
+- `reverse` Returns a new array after reversing the order of the elements of the array in operand1 (first becomes last, last becomes first)
+- `shift` Returns and removes the first element of the array in operand1
+- `sort` Returns a new array after sorting the elements of the array in operand1 alphabetically
+
 </details>
 
 <details>
-<summary>Randomizer operations</summary>
+<summary>Two Operands  </summary>    
 
-- randInt
-- randRange
+These operations work with operand1 and operand2
 
-See <https://www.w3schools.com/python/ref_random_randint.asp> and <https://www.w3schools.com/python/ref_random_randrange.asp>
+- `concatArray` Takes the array (or string) in operand1 and attaches the array (or string) in operand2 and returns a new array; if both operands are simply strings, then the result is a concatenated string and not an array
+- `findIndex` ?????
+- `getIndex` Returns the element in the array in operand1 at index position operand2
+- `includes` Returns true if the array in operand1 contains the string in operand2
+- `indexOf` Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
+- `lastIndexOf` Returns the last index number of the array in operand1 that contains the string in operand2, or -1 if no match
+
 </details>
+
 <details>
-<summary>Miscellaneous operations</summary>
+<summary>Three Operands  </summary>
 
-- parseFloat
-- toFixed
+This operation works with operand1, operand2, and operand3
 
-See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat> and <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed>
+- `slice` Returns a new array consisting of the elements of the array in operand1 from index position operand2 to index position operand3
+
+</details>
+
+<details>
+<summary>Operands Plus Variable  </summary>    
+
+These operations work only with a pre-existing variable that contains an array. Unlike most other operations that use operand2 to influence operand1, for these operations, you use the operands to influence the "variable" parameter in COMPUTE. There will be an error if variable does not already contain an array. The functions `push` and `unshift` use only operand1 whereas `setIndex` uses both operand1 and operand2.
+
+- `push` Adds the string in operand1 as the last element in the array in variable
+- `unshift` Adds the string in operand1 as the first element in the array in variable
+- `setIndex` Adds the string in operand2 as the nth (operand1) element in the array in variable. If the number in operand1 is larger than the existing length, then null elements will be added between the end of the initial array and the new array created by inserting operand2
+
+
+</details>
+
+<details>
+<summary>For additional information  </summary>
+
+<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
+</details>
+
+### Randomizer operations
+
+<details>
+<summary>Functions  </summary> 
+
+- `randInt` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2. This is essentially the same as the RANDOM function but is inside the COMPUTE structure
+- `randRange` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2, but the maximum endpoint is excluded. Also, optionally, use operand3 to limit the return to a step increment (such as 2, 5, etc.)
+</details>
+
+<details>
+<summary>For additional information  </summary>
+
+<https://www.w3schools.com/python/ref_random_randint.asp>  
+<https://www.w3schools.com/python/ref_random_randrange.asp>
+</details>
+
+### Miscellaneous operations
+
+<details>
+<summary>Functions  </summary> 
+
+- `parseFloat` Returns a floating point number from string in operand1 (used to convert something like .7 to 0.7) 
+- `toFixed` Takes the number in operand1 and limits the number of decimal places to the number in operand2
+</details>
+
+<details>
+<summary>For additional information  </summary>
+
+<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat>  
+<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed>
 </details>
 
 
