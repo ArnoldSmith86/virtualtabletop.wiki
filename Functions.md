@@ -35,7 +35,7 @@ Pre-defined variables:
 Pre-defined collections:
 * `thisButton` - a collection with the clicked button widget itself
 
-[Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/button.js).
+[Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
 ## Introduction
 
