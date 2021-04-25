@@ -446,7 +446,6 @@ These operations work only with operand1
 
 - `from` Builds an array from the list of strings in operand1
 - `isArray` Returns true if operand1 is an array; even if the array is empty, this will still return as true
-- `join` Returns a string by joining all elements of the array in operand1
 - `length` Returns the number of elements in an array
 - `pop` Returns and removes the last element of the array in operand1
 - `reverse` Returns a new array after reversing the order of the elements of the array in operand1 (first becomes last, last becomes first)
@@ -465,6 +464,7 @@ These operations work with operand1 and operand2
 - `getIndex` Returns the element in the array in operand1 at index position operand2
 - `includes` Returns true if the array in operand1 contains the string in operand2
 - `indexOf` Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
+- `join` Returns a string by joining all elements of the array in operand1 with the connector (such as a comma) in operand2
 - `lastIndexOf` Returns the last index number of the array in operand1 that contains the string in operand2, or -1 if no match
 
 </details>
