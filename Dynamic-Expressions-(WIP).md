@@ -48,12 +48,10 @@ var c = ${a.1} // sets c to 'o' (index 1 of variable a)
 Variables can be set to the property value of a widget. This requires the use of a special syntax (`${PROPERTY name OF 'widget_id'}`):
 ```
 var a = ${PROPERTY x} // sets a to the x value of this widget
-var b = ${PROPERTY x OF 'abcd'} // sets a to the x value of widget with id 'abcd'
+var b = ${PROPERTY x OF abcd} // sets a to the x value of widget with id 'abcd'
 var prop_name = 'x'
 var prop_widget = 'abcd'
 var c = ${PROPERTY $prop_name OF $prop_widget} // sets a to the x value of widget with id 'abcd'
-
-var d = ${PROPERTY x OF abcd} // WRONG!!! **this statement will produce an error**
 ```
 
 Expressions can make simple comparisons using `== / != / < / <= / > / >=`
@@ -101,7 +99,7 @@ Non-existant operations, variable names, properties or array indeces are substit
 var a = nonexistant // a is set to 1
 var b = ${nonexistant_variable_name} // b is set to 1
 var c = ${PROPERTY nonexistant_property_name} // c is set to null
-var d = ${PROPERTY x OF 'nonexistant_widget_id'} // d is set to null
+var d = ${PROPERTY x OF nonexistant_widget_id} // currently produces an error
 var e = ${foo.999999} // e is set to 1 if variable foo does not have a valid index of 999999
 var f = ${foo.bar} // f is set to 1 as bar is not a valid index
 ```
