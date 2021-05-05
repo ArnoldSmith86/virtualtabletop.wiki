@@ -18,21 +18,29 @@ Dynamic Expressions can be used in operation parameters as well as in variable d
 **NOTE: Expressions are case-sensitive!**
 
 ## Variable Declaration (Creation)
-A variable is declared with the keyword "var" followed by the variable name (alphanumeric with optional underscore), an optional index, the '=' sign and an expression:
+A variable is declared with the keyword "var" followed by the variable name, an optional index, the '=' sign and an expression. It is recommended to only use alphanumeric characters (including underscore or dash) for variable names:
 ```
 var a = 2 // sets variable a to 2
 var b.1 = 3 // sets index 1 of variable b to 3
-var b.$a = 4 // sets index 2 (variable a) of variable b to 4
+var aName = 4 // sets variable aName to 4
 var my_name = 5 // sets variable my_name to 5
+var other-name = 6 // sets variable other-name to 5
+```
+
+The variable name or index can also be expressed using another variable:
+```
+var a = 'abc'
+var $a = 1 // sets variable abc (defined by variable a) to 1
+var b.$abc = 2 // sets index 1 (defined by variable abc) of variable b to 2
 ```
 
 ### Simple Expressions
-A variable can be assigned to a value of any JSON type:
+A variable can be assigned to a value of most common JavaScript types:
 ```
 var a = 1 // integer
 var b = 1.05 // number
 var c = null // null value
-var d = 'abcd' // string
+var d = 'abcd' // string (use 
 var e = true // boolean
 var f = [] // array (not working yet)
 var g = {} // object (not working yet)
@@ -72,7 +80,7 @@ Expressions can use a single operator keyword for advanced computations, using 1
 ```
 var a = 'split.me.up' split '.' // sets variable a to the array ['split', 'me', 'up']
 var b = ${a.0} concat 'me' // sets variable b to 'splitme'
-var c = 'hello world' substr 1 5 // sets variable c to 'hello'
+var c = 'hello world' substr 0 5 // sets variable c to 'hello'
 ```
 
 An alternative syntax allows to put the operation keyword before the 1-3 operands, i.e. `operation op1 op2 op3`
