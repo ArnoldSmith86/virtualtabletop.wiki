@@ -502,8 +502,8 @@ These operations work only with a pre-existing variable that contains an array. 
 <summary>Functions  </summary> 
 
 - `randInt` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2. This is essentially the same as the [RANDOM](#random) function but this is inside the COMPUTE structure
-- `randRange` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2, but the maximum endpoint is excluded. Also, optionally, use operand3 to limit the return to a step increment (such as 2, 5, etc.)  
-- `random` Returns a random number between 0 and 1. This does not use operands
+- `randRange` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2, but the maximum endpoint is excluded. Also, optionally, use operand3 to limit the return to a step increment (such as 2, 5, etc.)
+- `random` Returns a random number between 0 and 1. This does not use operands.
 </details>
 
 <details>
@@ -585,7 +585,7 @@ This function flips cards and basic widgets to the given face number (for "norma
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to flip (optional)
-* collection: _collection name_ - specifies the collection of widgets to flip (default to DEFAULT collection)
+* collection: _collection name_ - specifies the collection of widgets to flip (defaults to DEFAULT collection)
 * count: _number_ - limits the amount of flipped widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * face: _number_ - specifies the target face number. When omitted, flips to the next or a random face as configured in the widgets _faceCycle_ property
 * faceCycle: _forward_/_backward_/_random_ - allows to temporarily override the faceCycle property for this operation
@@ -748,7 +748,7 @@ This function changes the text (property) of widgets (only widgets of type _Labe
 
 Parameters:
 * label: _labelID_ (or an array) - specifies the widget(s) to be affected
-* collection: _collection name_ - specifies the collection of widgets to change (default to DEFAULT collection)
+* collection: _collection name_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
 * mode: _set_ / _inc / _dec_ / _append_ - specifies how the value should be treated (defaults to set)
 * value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_/_append_ or 1 for _inc_/_dec_)
 
@@ -859,7 +859,7 @@ This function changes the rotation of widgets.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to rotate
-* ~~collection: _collection name_~~ - _not yet supported_
+* collection: _collection name_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
 * angle: _number_ - specifies by how many degrees the widgets will be rotated (positive numbers indicate clockwise rotation; defaults to 90)
 * count: _number_ - limits the amount of rotated widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * mode: _set_ or _add_ - specifies whether the rotation is changed by or set to the given angle (defaults to add)
@@ -889,7 +889,7 @@ Parameters:
 * max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
 * collection: _collection name_ - specifies the collection to be created/changed (defaults to DEFAULT collection)
 * mode: _set_ / _add_  - "set" replaces any previously stored widgets in a collection, whereas "add" extends the collection
-
+* sortBy: allows to sort the collection with a _key_ and _reverse_ option (see [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions/_edit#sort)) - the collection is sorted AFTER adding elements to it
 
 ```JS
 {
@@ -911,6 +911,19 @@ Parameters:
   "property": "cardType",
   "relation": "in",
   "value": [ "type1", "type2" ]
+}
+```
+
+```
+{
+  "func": "SELECT",
+  "property": "parent",
+  "value": "holderID",
+  "mode": "set",
+  "sortBy": {
+    "key": "z",
+    "reverse": true
+  }
 }
 ```
 
@@ -963,7 +976,7 @@ If widgets with various rotations and types happen to be in a holder, they will 
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to shuffle
-* ~~collection: _collection name_~~ - _not yet supported_
+* collection: _collection name_ - specifies the collection of widgets to shuffle (defaults to DEFAULT collection)
 
 ```JS
 {
@@ -982,20 +995,25 @@ If widgets with various rotations and types happen to be in a holder, they will 
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to sort
-* ~~collection: _collection name_~~ - _not yet supported_
-* key: _propery name_ - specifies the widgets property by which the order should be determined
+* collection: _collection name_ - specifies the collection of widgets to sort (defaults to DEFAULT collection)
+* key: _property name_ - specifies the widgets property by which the order should be determined
 * reverse: _true/false_ - specifies the sort direction (false: from lowest to highest, true: from highest to lowest; defaults to false)
+* locales: _special_ - see [locales argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_locales)
+* options: _special_ - see [options argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_options)
 
 Note that the _key_ parameter can point to a custom property specifically created for sorting purposes (e.g. "rank"). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or inside the actual widget (which you can't edit using the in-game editor).
 
-Important: The property referenced in _key_ is used in a string comparison. So if you want to compare numbers, make sure they are padded with zeros ("02" or "002" rather than "2", because a string value of "11" is considered to be less than "2", as the first character of the string is of lower value).
+Important: The property referenced in _key_ applies a standard string comparison. So if you want to compare numeric strings, either ensure they are padded with zeros ("02" or "002" rather than "2", because a string value of "11" is considered to be less than "2", as the first character of the string is of lower value) or use the "numeric" option as in the following example:
 
 ```JS
 {
   "func": "SORT",
   "holder": "<holderID>",
   "key": "<propertyName>",
-  "reverse": false
+  "reverse": false,
+  "options": {
+    "numeric": true
+  }
 }
 ```
 
