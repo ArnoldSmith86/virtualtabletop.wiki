@@ -5,6 +5,9 @@ Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the
 ### Buttons  
 Looking for the information that used to be under Buttons? It has moved to [[Functions]]
 
+### [[Chat]]  
+A guide on how to add a chat feature to rooms.
+
 ### [[Creating Games]]  
 A quick reference guide to some of the resources available for creating games.
 
