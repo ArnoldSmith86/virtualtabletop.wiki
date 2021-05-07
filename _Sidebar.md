@@ -6,6 +6,7 @@
  - ### [[Widget Guide]]  
  - ### [[Widget Properties]]  
  - ### [[Public Library Guidelines]] 
+ - ### [[Chat]]  
  - ### [[Dice, Dice Cups and Bags]]
 
 ### 2. Read Me - Newcomers
