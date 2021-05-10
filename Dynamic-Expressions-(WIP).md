@@ -17,6 +17,29 @@ Dynamic Expressions can be used in operation parameters as well as in variable d
 
 **NOTE: Expressions are case-sensitive!**
 
+## Formal Syntax
+
+Expressions take one of these forms:
+
+||Syntax|Example|
+--- | --- | ---
+||`var <varName> = <value>`|`var a = 12`|
+||`var <varName> = <operation>[ <value>][ <value>][ <value>]`|`var a = max 3 ${a}`|
+||`var <varName> = <value> <operation>[ <value>][ <value>]`|`var a = ${b} == ${c}`|
+||||
+|`<varName>`|`<identifier>\|<identifier>.<identifier>`|`a`, `$a`, `a.0`, `a.$b`, `$a.$b`|
+|`<identifier>`|series of letters and numbers which form the variable name or the index<br>each one can be prefixed by `$` which causes the actual variable name or index to be read from a variable|`a`, `$a`|
+||||
+|`<operation>`|a valid `operation` of the former `COMPUTE` (see [[Functions#compute]])|`+`, `==`, `substr`|
+||||
+|`<value>`|`null\|false\|true\|[]\|{}\|<number>\|<string>\|<variable>`|`4`, `-3.1`, `'hello world'`, `${PROPERTY parent}`|
+|`<number>`|an integer or decimal|`4`, `-3.1`|
+|`<string>`|a string in single quotes|`'example'`, `'new\\u00a0line'`|
+||||
+|`<variable>`|`${<varName>}\|${PROPERTY <identifier>[ OF <identifier>]}`|`${a}`, `${a.$b}`, `${PROPERTY parent}`|
+
+The `<variable>` part of the expressions can be used in any string in a routine.
+
 ## Variable Declaration (Creation)
 A variable is declared with the keyword "var" followed by the variable name, an optional index, the '=' sign and an expression. It is recommended to only use alphanumeric characters (including underscore or dash) for variable names:
 ```
