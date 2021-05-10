@@ -63,10 +63,10 @@ A variable can be assigned to a value of most common JavaScript types:
 var a = 1 // integer
 var b = 1.05 // number
 var c = null // null value
-var d = 'abcd' // string (use 
+var d = 'abcd' // string
 var e = true // boolean
-var f = [] // array (not working yet)
-var g = {} // object (not working yet)
+var f = [] // array
+var g = {} // object
 ```
 
 Variables can be set to the value of another variable. This requires the use of a special syntax (`${variable_name}`):
