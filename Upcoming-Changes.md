@@ -3,16 +3,6 @@
 
 This allows the use of the `collection` parameter as an alternative to the `holder` parameter and is part of an on-going effort to support collections in all operations.
 
-# Collections for ROTATE, SHUFFLE and SORT
-[Pull Request #350](https://github.com/ArnoldSmith86/virtualtabletop/pull/350)
-
-This allows the use of the `collection` parameter as an alternative to the `holder` parameter and is part of an on-going effort to support collections in all operations.
-
-# Improved sorting for SORT and SELECT
-[Pull Request #350](https://github.com/ArnoldSmith86/virtualtabletop/pull/350)
-
-This allows the SELECT operations to sort the collection by some widget property, so you could for instance ensure that the widgets in the collection are sorted by their z-order. Additionally, this PR introduces new sorting options for alphanumeric values, so you can for instance ensure that the string values "1","2" and "10" are sorted in numerical order rather than letter-by-letter (which would result in "1","10","2").
-
 # Card properties include properties of active face
 [Pull Request #348](https://github.com/ArnoldSmith86/virtualtabletop/pull/348)
 
