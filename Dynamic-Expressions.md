@@ -1,45 +1,18 @@
 # Dynamic Expressions
 
-Dynamic Expressions can be used in operation parameters as well as in variable declarations. Comments for variable declarations can be made using `//`
+Dynamic Expressions can be used to set/change variables. Comments can be made using `//`
 ```
   "clickRoutine": [
-    "var a = 'abcd' // sets variable a",
-    "// just a comment",
-    {
-      "func": "SELECT"
-      "property": "id"
-      "value": "${a}"
-    }
+    "var a = 'abcd' // sets variable a to 'abcd'",
+    "var b = max 2 10 // sets variable b to 10",
+    "// just a comment"
   ]
 ```
 
 **NOTE: Expressions are case-sensitive!**
 
-## Formal Syntax
-
-Expressions take one of these forms:
-
-||Syntax|Example|
---- | --- | ---
-||`var <varName> = <value>`|`var a = 12`|
-||`var <varName> = <operation>[ <value>][ <value>][ <value>]`|`var a = max 3 ${a}`|
-||`var <varName> = <value> <operation>[ <value>][ <value>]`|`var a = ${b} == ${c}`|
-||||
-|`<varName>`|`<identifier>\|<identifier>.<identifier>`|`a`, `$a`, `a.0`, `a.$b`, `$a.$b`|
-|`<identifier>`|series of letters and numbers which form the variable name or the index<br>each one can be prefixed by `$` which causes the actual variable name or index to be read from a variable|`a`, `$a`|
-||||
-|`<operation>`|a valid `operation` of the former `COMPUTE` (see [[Functions#compute]])|`+`, `==`, `substr`|
-||||
-|`<value>`|`null\|false\|true\|[]\|{}\|<number>\|<string>\|<variable>`|`4`, `-3.1`, `'hello world'`, `${PROPERTY parent}`|
-|`<number>`|an integer or decimal|`4`, `-3.1`|
-|`<string>`|a string in single quotes|`'example'`, `'new\\u00a0line'`|
-||||
-|`<variable>`|`${<varName>}\|${PROPERTY <identifier>[ OF <identifier>]}`|`${a}`, `${a.$b}`, `${PROPERTY parent}`|
-
-The `<variable>` part of the expressions can be used in any string in a routine.
-
-## Variable Declaration (Creation)
-A variable is declared with the keyword "var" followed by the variable name, an optional index, the '=' sign and an expression. It is recommended to only use alphanumeric characters (including underscore or dash) for variable names:
+## Variable Names
+A dynamic expression begins with the keyword "var" followed by the variable name, an optional index, the '=' sign and an expression. It is recommended to only use alphanumeric characters (including underscore or dash) for variable names:
 ```
 var a = 2 // sets variable a to 2
 var b.1 = 3 // sets index 1 of variable b to 3
@@ -51,8 +24,9 @@ var other-name = 6 // sets variable other-name to 6
 The variable name or index can also be expressed using another variable:
 ```
 var a = 'abc'
-var $a = 1 // sets variable abc (defined by variable a) to 1
-var b.$abc = 2 // sets index 1 (defined by variable abc) of variable b to 2
+var $a = 9 // sets variable abc (defined by variable a) to 9
+var b = 1
+var c.$b = 2 // sets index 1 (defined by variable b) of variable c to 2
 ```
 
 ### Simple Expressions
@@ -67,7 +41,7 @@ var f = [] // array
 var g = {} // object
 ```
 
-Variables can be set to the value of another variable. This requires the use of a special syntax (`${variable_name}`):
+Variables can be set to the value of another variable. This requires the use of a special syntax (`${variable_name.index}`):
 ```
 var a = 'foo'
 var b = ${a} // sets b to 'foo' (value of variable a)
@@ -80,13 +54,7 @@ var a = ${PROPERTY x} // sets a to the x value of this widget
 var b = ${PROPERTY x OF abcd} // sets a to the x value of widget with id 'abcd'
 var prop_name = 'x'
 var prop_widget = 'abcd'
-var c = ${PROPERTY $prop_name OF $prop_widget} // sets a to the x value of widget with id 'abcd'
-```
-
-Expressions can make simple comparisons using `== / != / < / <= / > / >=`
-```
-var a = ${foo} == 'yes' // sets variable a to true if variable foo equals 'yes'
-var b = ${small} < ${big} // sets variable a to true if variable small is less than variable big
+var c = ${PROPERTY $prop_name OF $prop_widget} // sets c to the x value of widget with id 'abcd'
 ```
 
 Expressions can use a single common operator such as `+ / - / * / etc.` for simple computations of 2 operands
@@ -95,6 +63,14 @@ var a = 1 + 2 // sets variable a to 3
 var b = 'read' + 'me' // sets variable b to 'readme'
 var c = 100 / 2 // sets variable c to 50
 var b = ${small} * ${big} // sets variable b to the product of the two variables 
+```
+
+Expressions allow for comparisons using `== / != / < / <= / > / >=` as well as logical operations (&& / || / !)
+```
+var a = ${foo} == 'yes' // sets variable a to true if variable foo equals 'yes'
+var b = ${small} < ${big} // sets variable a to true if variable small is less than variable big
+var c = $a && &b // sets variable c to true if both variable a and b are true
+var d = ! $c // sets variable d to true if variable c is false (or to false in the other case)
 ```
 
 Expressions can use a single operator keyword for advanced computations, using 1-3 operands in the form of `op1 operation op2 op3`
@@ -131,4 +107,38 @@ var c = ${PROPERTY nonexistant_property_name} // c is set to null
 var d = ${PROPERTY x OF nonexistant_widget_id} // d is set to null
 var e = ${foo.999999} // e is set to null if variable foo does not have a valid index of 999999
 var f = ${foo.bar} // f is set to null (as bar is not a valid index)
+```
+## Formal Syntax
+
+Expressions take one of these forms:
+
+||Syntax|Example|
+--- | --- | ---
+||`var <varName> = <value>`|`var a = 12`|
+||`var <varName> = <operation>[ <value>][ <value>][ <value>]`|`var a = max 3 ${a}`|
+||`var <varName> = <value> <operation>[ <value>][ <value>]`|`var a = ${b} == ${c}`|
+||||
+|`<varName>`|`<identifier>\|<identifier>.<identifier>`|`a`, `$a`, `a.0`, `a.$b`, `$a.$b`|
+|`<identifier>`|series of letters and numbers which form the variable name or the index<br>each one can be prefixed by `$` which causes the actual variable name or index to be read from a variable|`a`, `$a`|
+||||
+|`<operation>`|a valid `operation` of the former `COMPUTE` (see [[Functions#compute]])|`+`, `==`, `substr`|
+||||
+|`<value>`|`null\|false\|true\|[]\|{}\|<number>\|<string>\|<variable>`|`4`, `-3.1`, `'hello world'`, `${PROPERTY parent}`|
+|`<number>`|an integer or decimal|`4`, `-3.1`|
+|`<string>`|a string in single quotes|`'example'`, `'new\\u00a0line'`|
+||||
+|`<variable>`|`${<varName>}\|${PROPERTY <identifier>[ OF <identifier>]}`|`${a}`, `${a.$b}`, `${PROPERTY parent}`|
+
+The `<variable>` part of the expressions can be used in any string of routine operations (replacing the former `applyVariables` parameter):
+```
+{
+  "func": "SELECT"
+  "property": "id"
+  "value": "${a}"
+},
+{
+  "func": "LABEL",
+  "label": "${PROPERTY id OF abcd}",
+  "value": "hello ${playerName}"
+}
 ```
