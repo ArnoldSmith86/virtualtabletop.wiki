@@ -1,7 +1,5 @@
 # Dynamic Expressions
 
-**This is currently Work In Progress.**
-
 Dynamic Expressions can be used in operation parameters as well as in variable declarations. Comments for variable declarations can be made using `//`
 ```
   "clickRoutine": [
@@ -47,7 +45,7 @@ var a = 2 // sets variable a to 2
 var b.1 = 3 // sets index 1 of variable b to 3
 var aName = 4 // sets variable aName to 4
 var my_name = 5 // sets variable my_name to 5
-var other-name = 6 // sets variable other-name to 5
+var other-name = 6 // sets variable other-name to 6
 ```
 
 The variable name or index can also be expressed using another variable:
@@ -106,7 +104,7 @@ var b = ${a.0} concat 'me' // sets variable b to 'splitme'
 var c = 'hello world' substr 0 5 // sets variable c to 'hello'
 ```
 
-An alternative syntax allows to put the operation keyword before the 1-3 operands, i.e. `operation op1 op2 op3`
+The operation keyword can also be placed before the 1-3 operands to improve readability, i.e. `operation op1 op2 op3`
 ```
 var a = randomInt 2 5 // sets variable a to a random integer between 2 and 5
 var b = max ${a} 4 // sets variable b to the higher of the two numbers
@@ -125,18 +123,12 @@ var a // WRONG!!! (statement is ignored)
 var b = // WRONG!!! (statement is ignored)
 ```
 
-Non-existant operations, variable names, properties or array indeces are substituted by a value of 1 or null
+Non-existant operations, variable names, properties or array indexes are substituted by null
 ```
-var a = nonexistant // a is set to 1
-var b = ${nonexistant_variable_name} // b is set to 1
+var a = nonexistant // a is set to null
+var b = ${nonexistant_variable_name} // b is set to null
 var c = ${PROPERTY nonexistant_property_name} // c is set to null
-var d = ${PROPERTY x OF nonexistant_widget_id} // currently produces an error
-var e = ${foo.999999} // e is set to 1 if variable foo does not have a valid index of 999999
-var f = ${foo.bar} // f is set to 1 as bar is not a valid index
-```
-
-Operations require at least one operand
-```
-var a = random // WRONG!!!
-var a = random 13 // produces a random value between 0 and 1
+var d = ${PROPERTY x OF nonexistant_widget_id} // d is set to null
+var e = ${foo.999999} // e is set to null if variable foo does not have a valid index of 999999
+var f = ${foo.bar} // f is set to null (as bar is not a valid index)
 ```
