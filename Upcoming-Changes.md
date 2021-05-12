@@ -1,3 +1,19 @@
+# Complete overhaul of COMPUTE and applyVariables
+Pull Request: [#307](https://github.com/ArnoldSmith86/virtualtabletop/pull/307)
+
+The COMPUTE operation as well as the `applyVariables` parameter are removed and replaced by a new format that is very compact as well as easier to read and write. The RANDOM operation is replaced by the `randInt`function which behaves identically.
+
+```JS
+  "var a = 2 + 2 // simple compute for variable a",
+  "var r = randInt 1 ${myLimit} // compute with randInt function using a variable",
+{
+  "func": "LABEL",
+  "label": "abcd",
+  "value": "hello ${playerName}"
+},
+  "var difference = ${PROPERTY y of widgetId} - ${PROPERTY y} // compute with two properties, one of them of another widget"
+```
+
 # Collections for MOVE and MOVEXY
 [Pull Request #373](https://github.com/ArnoldSmith86/virtualtabletop/pull/373)
 
