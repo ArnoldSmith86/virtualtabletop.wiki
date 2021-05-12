@@ -4,7 +4,7 @@ Dynamic Expressions in routines can be used to set/change variables. Comments ca
 ```
   "clickRoutine": [
     "var a = 'abcd' // sets variable a to 'abcd'",
-    "var b = max 2 10 // sets variable b to 10",
+    "var b = randInt 1 6 // sets variable b to a random value between 1 and 6",
     "// just a comment"
   ]
 ```
