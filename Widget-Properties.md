@@ -168,11 +168,11 @@ Still being implemented in [test server](http://212.47.248.129:3408/) of [PR #40
 | width    | 74                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards and holders but below everything else. |
-| typeClasses | "widget timer"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "label" it will be weird. Because _editable_. |
-| milliseconds | 0                  | Time displayed by the timer. This value is converted to minutes and seconds |
-| precision | 1000               | Time in milliseconds between each update of the property "milliseconds". |
+| typeClasses | "widget timer"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "widget timer" the css for the timer will be the same as for a default widget. |
+| milliseconds | 0                  | Time displayed by the timer. This value is converted to minutes and seconds in the timer. |
+| precision | 1000               | Time, in milliseconds, between each update of the property "milliseconds." Values below 100 (1/10 of a second) will be converted to 100 although the user entered value will still be displayed |
 | paused | true | If set to false the timer will start running. |
-| alert | false               | Set to true end the timer exceeds the end time. Triggers changes to the timer's CSS.|
+| alert | false               | If set to true and if the timer reaches a set "end" time, then the timer's CSS will change to red.|
 | countdown | false               | If set to true the timer will countdown when activated. |
 | start | 0 | Time used by click routines to reset the timer. |
-| end | null | Time used as a reference to activate the alert property. |
+| end | null | Time, in milliseconds, used as a reference to activate the alert property. |
