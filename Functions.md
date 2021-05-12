@@ -30,7 +30,7 @@ Pre-defined variables:
 * `playerName` - name of the player clicking the button
 * `playerColor` - color of player clicking the button
 * `activePlayers` - list of active players' names in room
-* `thisId` - ID of the clicked button
+* `thisID` - ID of the clicked button
 
 Pre-defined collections:
 * `thisButton` - a collection with the clicked button widget itself
