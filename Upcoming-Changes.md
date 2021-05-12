@@ -14,6 +14,8 @@ The COMPUTE operation as well as the `applyVariables` parameter are removed and 
   "var difference = ${PROPERTY y of widgetId} - ${PROPERTY y} // compute with two properties, one of them of another widget"
 ```
 
+See [[Dynamic Expressions]] for further details
+
 # Collections for MOVE and MOVEXY
 [Pull Request #373](https://github.com/ArnoldSmith86/virtualtabletop/pull/373)
 
