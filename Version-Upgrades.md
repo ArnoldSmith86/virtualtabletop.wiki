@@ -7,7 +7,7 @@ We will try our best to make the migration process painless for you, so existing
 
 
 ## v2 (implemented 16/04/2021)
-Breaking Changes / Required Actions: **none***<br>
+Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
 
 The default `mode` for `SELECT` button operations is changed to `"set"` (it used to be `"add"`). If your v1 based JSON isn't already configured to use a specific mode, it will be changed to specifically use the `"add"` `mode` in order to ensure the game logic does not break.
@@ -38,26 +38,87 @@ v2
 }
 ```
 
+## v3
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#307](https://github.com/ArnoldSmith86/virtualtabletop/pull/307)
+
+The COMPUTE operation as well as the `applyVariables` parameter are removed and replaced by a new format that is very compact as well as easier to read and write. The RANDOM operation is replaced by the `randInt`function which behaves identically.
+
+```JS
+v1
+{
+  "func": "COMPUTE",
+  "variable": "a",
+  "operation": "+",
+  "operand1": 2,
+  "operand2": 2
+},
+{
+  "func": "RANDOM",
+  "variable": "r",
+  "min": 1,
+  "applyVariables": [
+    {
+      "parameter": "max",
+      "variable": "myLimit"
+    }]
+},
+{
+  "func": "LABEL",
+  "label": "abcd",
+  "applyVariables": [
+    {
+      "parameter": "value",
+      "template": "hello {playerName}"
+    }]
+},
+{
+  "func": "COMPUTE",
+  "variable: "difference",
+  "operation": "-",
+  "applyVariables": [
+  {
+    "widget": "widgetID",
+    "property": "y",
+    "parameter": "operand1"
+  },
+  {
+    "property": "y",
+    "parameter": "operand2"
+  }]
+}
+
+v2
+  "var a = 2 + 2",
+  "var r = randInt 1 ${myLimit}",
+{
+  "func": "LABEL",
+  "label": "abcd",
+  "value": "hello ${playerName}"
+},
+  "var difference = ${PROPERTY y of widgetId} - ${PROPERTY y}"
+```
+
 # Planned Version Upgrades
 
 These upgrades have not happened yet and their contents and order might still change.
 
 This is just a rough roadmap of what we have in mind
 
-## v3
-Breaking Changes / Required Actions: **none**
+## vX
+Breaking Changes / Required Actions: **none**<br>
 
 The LABEL button operation works on labels as well as buttons and basicWidgets, so the `label` parameter is renamed to `widget`.
 
 ```JS
-v1-v2
+Earlier versions:
 {
   "func": "LABEL",
   "label": "myid",
   "value": "my text"
 }
 
-v3
+New version:
 {
   "func": "LABEL",
   "widget": "myid",
@@ -65,17 +126,17 @@ v3
 }
 ```
 
-## v4
+## vX
 Breaking Changes / Required Actions: set operands in COMPUTE operations to 1 instead of relying on the default value of 1
 
-The COMPUTE operation is no longer using a default value of 1 for each operand. If your v1-v3 based JSON isn't already configured to use a specific value for operands 1-3, the COMPUTE operation may generate no valid (or an unexpected) result.
+The COMPUTE operation is no longer using a default value of 1 for each operand. If your JSON isn't already configured to use a specific value for operands 1-3, the COMPUTE operation may generate no valid (or an unexpected) result.
 
-## v5
+## vX
 Breaking Changes / Required Actions: none (unless you're using applyVariables for a `count` parameter)
 
-The default value of the `count` (or `max`) parameter in nearly all button operations is set to 999999 (i.e. "unlimited") instead of sometimes 0 or 1. Also, a value of 0 is interpreted as "none" instead of "all (unlimited)". If your v1-v4 based JSON isn't already configured to use a specific value for `count`, it will be changed to _null_ (i.e. removed) or 1 (depending on the operation's former default value) in order to ensure the game logic does not break. The `max` parameter in SELECT is renamed to `count` for sake of consistency. The only button operation that continues to use 1 as a default value for `count` if CLICK.
+The default value of the `count` (or `max`) parameter in nearly all button operations is set to 999999 (i.e. "unlimited") instead of sometimes 0 or 1. Also, a value of 0 is interpreted as "none" instead of "all (unlimited)". If your JSON isn't already configured to use a specific value for `count`, it will be changed to _null_ (i.e. removed) or 1 (depending on the operation's former default value) in order to ensure the game logic does not break. The `max` parameter in SELECT is renamed to `count` for sake of consistency. The only button operation that continues to use 1 as a default value for `count` if CLICK.
 
-## v6
+## vX
 Breaking Changes / Required Actions: none
 
 The collection `thisButton` is renamed to `thisWidget` as clickRoutines are no longer limited to buttons.
