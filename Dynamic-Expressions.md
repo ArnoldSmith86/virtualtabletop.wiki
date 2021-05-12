@@ -86,6 +86,8 @@ var a = randomInt 2 5 // sets variable a to a random integer between 2 and 5
 var b = max ${a} 4 // sets variable b to the higher of the two numbers
 ```
 
+**Coming soon: All supported operations are searchable and documented within the JSON Editor**
+
 ## Exception Handling
 Variable names in declarations cannot use a space or some other special character
 ```
