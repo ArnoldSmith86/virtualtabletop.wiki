@@ -11,6 +11,7 @@ If you are familiar with the playingcards.io JSON format, you might be looking f
 - [Label](#label)
 - [Pile](#pile)
 - [Spinner](#spinner)
+- [Timer](#timer)
 
 # Global properties for every widget
 
@@ -156,3 +157,22 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | lineColor | "'#d2d2d2'"                  | Changes the color of the lines that divides the options.  |
 | textColor | "#000000"                  | Changes the font color of the spinner's options.  |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
+
+# Timer
+
+Still being implemented in [test server](http://212.47.248.129:3408/) of [PR #408](https://github.com/ArnoldSmith86/virtualtabletop/pull/408)
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| height    | 36                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
+| width    | 74                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
+| movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
+| layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards and holders but below everything else. |
+| typeClasses | "widget timer"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "label" it will be weird. Because _editable_. |
+| milliseconds | 0                  | Time displayed by the timer. This value is converted to minutes and seconds |
+| precision | 1000               | Time in milliseconds between each update of the property "milliseconds". |
+| paused | true | If set to false the timer will start running. |
+| alert | false               | Set to true end the timer exceeds the end time. Triggers changes to the timer's CSS.|
+| countdown | false               | If set to true the timer will countdown when activated. |
+| start | 0 | Time used by click routines to reset the timer. |
+| end | null | Time used as a reference to activate the alert property. |
