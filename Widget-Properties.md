@@ -153,4 +153,6 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | backgroundCSS | ""              | Custom CSS that will be added to the generated background SVG (the _options_). |
 | spinnerCSS | ""                 | Custom CSS that will be added to the spinning arrow (the arrow itself is the background-image). |
 | valueCSS  | ""                  | Custom CSS that will be added to the overlay circle that shows the current value. |
+| lineColor | "'#d2d2d2'"                  | Changes the color of the lines that divides the options.  |
+| textColor | "#000000"                  | Changes the font color of the spinner's options.  |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
