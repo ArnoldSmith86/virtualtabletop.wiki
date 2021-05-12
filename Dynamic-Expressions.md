@@ -1,6 +1,6 @@
 # Dynamic Expressions
 
-Dynamic Expressions can be used to set/change variables. Comments can be made using `//`
+Dynamic Expressions in routines can be used to set/change variables. Comments can be made using `//`
 ```
   "clickRoutine": [
     "var a = 'abcd' // sets variable a to 'abcd'",
