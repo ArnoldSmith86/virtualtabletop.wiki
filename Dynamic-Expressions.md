@@ -69,7 +69,7 @@ Expressions allow for comparisons using `== / != / < / <= / > / >=` as well as l
 ```
 var a = ${foo} == 'yes' // sets variable a to true if variable foo equals 'yes'
 var b = ${small} < ${big} // sets variable a to true if variable small is less than variable big
-var c = $a && &b // sets variable c to true if both variable a and b are true
+var c = $a && $b // sets variable c to true if both variable a and b are true
 var d = ! $c // sets variable d to true if variable c is false (or to false in the other case)
 ```
 
