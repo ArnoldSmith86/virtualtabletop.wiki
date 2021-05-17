@@ -260,16 +260,14 @@ Parameters:
   "source": "myCollection",
   "xOffset": 20,
   "yOffset": 20,
-  "properties": [
-    {
+  "properties": {
       "css": "background-color:red",
       "applyVariables": [
         { 
           "parameter": "width",
           "variable": "myComputedWidth"
         }
-      ]
-    }
+     }
   ],
   "collection": "myClones"
 }
