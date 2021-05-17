@@ -267,8 +267,8 @@ Parameters:
           "parameter": "width",
           "variable": "myComputedWidth"
         }
-     }
-  ],
+      ]
+  },
   "collection": "myClones"
 }
 ```
