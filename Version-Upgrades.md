@@ -45,7 +45,7 @@ Pull Request: [#307](https://github.com/ArnoldSmith86/virtualtabletop/pull/307)
 The COMPUTE operation as well as the `applyVariables` parameter are removed and replaced by a new format that is very compact as well as easier to read and write. The RANDOM operation is replaced by the `randInt`function which behaves identically.
 
 ```JS
-v1
+v2
 {
   "func": "COMPUTE",
   "variable": "a",
@@ -61,7 +61,8 @@ v1
     {
       "parameter": "max",
       "variable": "myLimit"
-    }]
+    }
+  ]
 },
 {
   "func": "LABEL",
@@ -70,33 +71,35 @@ v1
     {
       "parameter": "value",
       "template": "hello {playerName}"
-    }]
+    }
+  ]
 },
 {
   "func": "COMPUTE",
   "variable: "difference",
   "operation": "-",
   "applyVariables": [
-  {
-    "widget": "widgetID",
-    "property": "y",
-    "parameter": "operand1"
-  },
-  {
-    "property": "y",
-    "parameter": "operand2"
-  }]
+    {
+      "widget": "widgetID",
+      "property": "y",
+      "parameter": "operand1"
+    },
+    {
+      "property": "y",
+      "parameter": "operand2"
+    }
+  ]
 }
 
-v2
-  "var a = 2 + 2",
-  "var r = randInt 1 ${myLimit}",
+v3
+"var a = 2 + 2",
+"var r = randInt 1 ${myLimit}",
 {
   "func": "LABEL",
   "label": "abcd",
   "value": "hello ${playerName}"
 },
-  "var difference = ${PROPERTY y of widgetId} - ${PROPERTY y}"
+"var difference = ${PROPERTY y of widgetId} - ${PROPERTY y}"
 ```
 
 # Planned Version Upgrades
