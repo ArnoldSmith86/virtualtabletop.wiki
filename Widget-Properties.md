@@ -17,7 +17,7 @@ If you are familiar with the playingcards.io JSON format, you might be looking f
 
 Please note that some widget types override the global default value. See tables below.
 
-And keep in mind that any of these properties (except _id_ and _type_) will be updated while playing the game. For example _x_, _y_ and _z_ when dragging widgets or _parent_ when moving a widget to a holder. But all of them can be changed using [[Buttons]].
+And keep in mind that any of these properties (except _id_ and _type_) will be updated while playing the game. For example _x_, _y_ and _z_ when dragging widgets or _parent_ when moving a widget to a holder. But all of them can be changed using [[Buttons|Functions]].
 
 | Property  | Default value       | Description           | Tutorial              |
 | --------  | ------------------- | --------------------- | --------------------- |
@@ -69,7 +69,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 | text      | ""                  | The text displayed on the button. |
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
-| clickRoutine | []               | This is what happens when you click the button. See [[Buttons]]. |
+| clickRoutine | []               | This is what happens when you click the button. See [[Functions]]. |
 | debug     | false               | If this is true the button will show an overlay with its variables and collections after each operation. |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
