@@ -6,7 +6,7 @@ We will try our best to make the migration process painless for you, so existing
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
 
-## v2 (implemented 16/04/2021)
+## v2 (implemented 2021-04-16)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
 
@@ -38,7 +38,7 @@ v2
 }
 ```
 
-## v3
+## v3 (implemented 2021-05-19)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#307](https://github.com/ArnoldSmith86/virtualtabletop/pull/307)
 
