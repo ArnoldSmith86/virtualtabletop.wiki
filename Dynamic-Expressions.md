@@ -82,7 +82,7 @@ var c = 'hello world' substr 0 5 // sets variable c to 'hello'
 
 The operation keyword can also be placed before the 1-3 operands to improve readability, i.e. `operation op1 op2 op3`
 ```
-var a = randomInt 2 5 // sets variable a to a random integer between 2 and 5
+var a = randInt 2 5 // sets variable a to a random integer between 2 and 5
 var b = max ${a} 4 // sets variable b to the higher of the two numbers
 ```
 
