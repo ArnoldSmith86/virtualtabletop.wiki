@@ -40,4 +40,4 @@ If you have problems installing or using the chat system, feedback about its ope
 
 The following is the JSON code you need to copy and paste using the first method for installing described above.  Just select and copy the code and paste as described above. Note, this link takes you outside ArnoldSmith86's virtualtabletop github repository to a different repository created for the purpose of making this particular piece of code easy to select and copy. This code will not run on its own (I mean, it starts with a comma) and is intended only to be copied and pasted as described above.
 
-https://github.com/96LawDawg/virtualtabletopchat/edit/main/Chat%20Room%20Code.json
+https://raw.githubusercontent.com/96LawDawg/virtualtabletopchat/main/Chat%20Room%20Code%20v1.1
