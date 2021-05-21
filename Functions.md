@@ -409,9 +409,9 @@ These operations work with operand1 and operand2
 - `indexOf` Searches operand1 and returns the first index position of the string in operand2; returns -1 if not found
 - `lastIndexOf` Searches operand1 and returns the last index position of the string in operand2; returns -1 if not found
 - `localeCompare` Compares operand1 with operand2 and returns a negative number if operand2 comes before operand1 alphabetically, returns a positive number if operand2 is before operand1, and 0 if they are the same
-- `match` Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or 0 if no match was found
-- `padEnd` ?????
-- `padStart` ?????
+- `match` Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or null if no match was found
+- `padEnd` Returns a string padded with spaces at the end
+- `padStart` Returns a string padded with spaces at the start
 - `repeat` Takes operand1 and repeats it operand2 number of times and returns a new string
 - `search` Searches operand1 for the first occurrence of the string in operand2 and returns the index position, or -1 if no match was found
 - `split` Takes operand2 and uses it to split operand1 into an array of strings split at each point where operand2 occurs
