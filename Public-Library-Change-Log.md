@@ -1,6 +1,6 @@
 The purpose of this page is to display a timeline of public library, tutorial, and assets changes.  If you have been away from VirtualTabletop for a while and want to see what is new, this page can help get you up to date.  You should also review the #updates channel on Discord as well as the wiki entries for [[Upcoming Changes]] and [[Version Upgrades]].
 
-The changes on the page are listed in reverse chronological order. Within each month and each category, the changes are generally listed in chronological order. An entry that just contains a name is a new addition.  An entry with a parenthetical after it shows either a new variant or some other significant reorganization of the library file. An entry with a double dash before and after is something that has been removed from the library. 
+The changes on the page are listed in reverse chronological order. Within each month and each category, the changes are generally listed in chronological order. An entry that just contains a name is a new addition.  An entry with a parenthetical after it shows either a new variant or some other significant reorganization of the library file. An entry with strikethrough test is something that has been removed from the library. 
 
 
 | Month/Year|Library|Tutorial|Asset|
