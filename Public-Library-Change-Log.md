@@ -8,7 +8,7 @@ The changes on the page are listed in reverse chronological order. Within each m
 |May 2021|Fireworks<br/>Magician<br/>Pairs|Functions: GET (major revisions)<br/>Button Appearance (CSS Shapes)<br/>JSON User Guide<br/>changeRoutine|Other Widgets (Coordinate Helper)|
 |April 2021|Don't Blow Up<br/>Nine Men's Morris<br/>Quad Line<br/>Quad Line 3d<br/>Backgammon<br/>Mancala|Functions: CALL<br/>Functions: IF|Marbles|
 |March 2021|It's Just a Game, Chill<br/>Whisky Cat<br/>Speedy Fruits|Spinners<br/>Master Button|Decks (Grim Pixel Art)<br/>--UN Unicode--<br/>Universal Game Symbols<br/>Dice (Jumping Dice)|
-|February 2021|Connex<br/>Medieval VNO<br/>--One--<br/>Dots<br/>Bus Driver<br/>Crafty|Dice<br/>Skip (Used Buttons)|Dice|
+|February 2021|Connex<br/>Medieval VNO<br/>~~One~~<br/>Dots<br/>Bus Driver<br/>Crafty|Dice<br/>Skip (Used Buttons)|Dice|
 |January 2021|Diced<br/>Poker<br/>Spin 5<br/>Go<br/>Freecell<br/>Flora<br/>The Team<br/>Downtown<br/>Bug Chess<br/>Ninety-Nine<br/>Durak<br/>Moving Walls<br/>Rummy Tiles<br/>Stratagem<br/>Undercover<br/>Undercover Duo<br/>Tantrums<br/>Bhukhar<br/>Blue<br/>Splendid|Functions: COMPUTE<br/>Functions: SORT<br/>Holders (Offset: Advanced)<br/>Hexagonal Cards<br/>Arrays|Decks<br/>UN Unicode<br/>Spinners|
 |December 2020|Chess<br/>One<br/>Dominos<br/>Tittle<br/>Alleys<br/>Reward<br/>Diplomacy<br/>Duel52<br/>Chinese Chess<br/>Wordy<br/>Chinese Checkers|Button Appearance<br/>Holders (Moving Boards Basic)<br/>Holders (Moving Boards Advanced)<br/>Skip||
 |Earlier/Unknown|Checkers |Grids<br/>Holders<br/>Functions: ROTATE<br/>Hands<br/>Functions: RANDOM<br/>Functions: SELECT<br/>Functions: GET<br/>Functions: CLICK|    |
