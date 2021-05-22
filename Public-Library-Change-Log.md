@@ -1,0 +1,15 @@
+The purpose of this page is to display a timeline of public library, tutorial, and assets changes.  If you have been away from VirtualTabletop for a while and want to see what is new, this page can help get you up to date.  You should also review the #updates channel on Discord as well as the wiki entries for ......
+
+The changes on the page are listed in reverse chronological order. Within each month and each category, the changes are generally listed in chronological order. An entry that just contains a name is a new addition.  An entry with a parenthetical after it shows either a new variant or some other significant reorganization of the library file. An entry with a double dash before and after is something that has been removed from the library. 
+
+
+| Month/Year|Library|Tutorial|Asset|
+| -------- | ------------ | ----------- | ----------- |
+|May 2021|Fireworks<br/>Magician<br/>Pairs|Functions: GET (major revisions)<br/>Button Appearance (CSS Shapes)<br/>JSON User Guide<br/>changeRoutine|Other Widgets (Coordinate Helper)|
+|April 2021|Don't Blow Up<br/>Nine Men's Morris<br/>Quad Line<br/>Quad Line 3d<br/>Backgammon<br/>Mancala|Functions: CALL<br/>Functions: IF|Marbles|
+|March 2021|It's Just a Game, Chill<br/>Whisky Cat<br/>Speedy Fruits|Spinners<br/>Master Button|Decks (Grim Pixel Art)<br/>--UN Unicode--<br/>Universal Game Symbols<br/>Dice (Jumping Dice)|
+|February 2021|Connex<br/>Medieval VNO<br/>--One--<br/>Dots<br/>Bus Driver<br/>Crafty|Dice<br/>Skip (Used Buttons)|Dice|
+|January 2021|Diced<br/>Poker<br/>Spin 5<br/>Go<br/>Freecell<br/>Flora<br/>The Team<br/>Downtown<br/>Bug Chess<br/>Ninety-Nine<br/>Durak<br/>Moving Walls<br/>Rummy Tiles<br/>Stratagem<br/>Undercover<br/>Undercover Duo<br/>Tantrums<br/>Bhukhar<br/>Blue<br/>Splendid|Functions: COMPUTE<br/>Functions: SORT<br/>Holders (Offset: Advanced)<br/>Hexagonal Cards<br/>Arrays|Decks<br/>UN Unicode<br/>Spinners|
+|December 2020|Chess<br/>One<br/>Dominos<br/>Tittle<br/>Alleys<br/>Reward<br/>Diplomacy<br/>Duel52<br/>Chinese Chess<br/>Wordy<br/>Chinese Checkers|Button Appearance<br/>Holders (Moving Boards Basic)<br/>Holders (Moving Boards Advanced)<br/>Skip||
+|Earlier/Unknown|Checkers |Grids<br/>Holders<br/>Functions: ROTATE<br/>Hands<br/>Functions: RANDOM<br/>Functions: SELECT<br/>Functions: GET<br/>Functions: CLICK|    |
+
