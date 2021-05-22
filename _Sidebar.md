@@ -14,9 +14,10 @@
  - ### [[FAQ for Newcomers]]    
  - ### [[Guidelines for Use and Privacy Policy]]  
 
-### 3. Upcoming Changes
+### 3. Changes
  - ### [[Upcoming Changes]]    
  - ### [[Version Upgrades]]  
+ - ### [[Public Library Change Log]]
 
 ### 4. Technical Details
  - ### [[Docker]]  
