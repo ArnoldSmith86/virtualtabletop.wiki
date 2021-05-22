@@ -32,6 +32,9 @@ Information about how the server and client code work and interact.
 ### [[Public Library Guidelines]]  
 Instructions for how to prepare games, tutorials, and assets for the public library as well as recommendations for how to make games as accessible as possible in all languages.
 
+### [[Public Library Change Log]]
+Shows a history of the additions, deletions, and major changes to public library rooms, tutorials, and assets.
+
 ### [[TestCafé]]
 Explains how to use TestCafé to verify that pull requests in GitHub are working as planned.  This information is only intended for those who use GitHub to create and merge pull requests.
 
