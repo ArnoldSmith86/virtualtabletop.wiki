@@ -164,12 +164,6 @@ When determining the value of a string, each such dynamic declaration is expande
 
 ## A note on valid string characters
 
-
-a-zA-Z0-9,.() _-
-a-zA-Z0-9 _- for widget and property names in ${PROPERTY p OF w}.
-a-zA-Z0-9_- (so without the space) for variable and index names.
-For strings this will probably be expanded quite a bit though.
-
 Valid characters for variable and index names are alphanumerics,  `_` (underscore), and `-` (hyphen).
 
 Valid characters for widget and property names expand the above list to include a space. Thus for example if have a property named `"my custom property"`, you can refer to `${PROPERTY my custom property}`. (It is recommended that you do not have custom properties containing the string `OF`!)
