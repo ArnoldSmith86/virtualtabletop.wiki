@@ -1,118 +1,114 @@
 # Dynamic Expressions
 
-Dynamic Expressions in routines can be used to set/change variables. Comments can be made using `//`
+Dynamic Expressions in routines can be used to set/change variables. These variables can then be used to dynamically determine the values of properties or values in the routine itself.
+
+## Variable declarations
+A dynamic expression is used to declare a variable, or to modify an existing variable or an indexed part of an existing variable, by using the `var` keyword followed by the variable name, an optional index, the `=` sign, and an expression. Only alphanumeric characters, underscore, and dash should be used in variable names. All variable names are case-sensitive.
+ 
 ```
-  "clickRoutine": [
-    "var a = 'abcd' // sets variable a to 'abcd'",
-    "var b = randInt 1 6 // sets variable b to a random value between 1 and 6",
-    "// just a comment"
-  ]
+"var a = 2 // sets variable a to 2",
+"var b.1 = 3 // sets index 1 of variable b to 3",
+"var aName = 4 // sets variable aName to 4",
+"var my_name = 5 // sets variable my_name to 5",
+"var other-name = 6 // sets variable other-name to 6"
+```
+Note that comments were made in the above variable declarations using '//'.
+
+The variable name or index can also be expressed using another variable, by prefixing the variable name with a dollar sign (`$`):
+```
+"var a = 'abc'",
+"var $a = 9 // sets variable abc (defined by variable a) to 9",
+"var b = 1",
+"var c.$b = 2 // sets index 1 (defined by variable b) of variable c to 2"
 ```
 
-**NOTE: Expressions are case-sensitive!**
-
-## Variable Names
-A dynamic expression begins with the keyword "var" followed by the variable name, an optional index, the '=' sign and an expression. It is recommended to only use alphanumeric characters (including underscore or dash) for variable names:
-```
-var a = 2 // sets variable a to 2
-var b.1 = 3 // sets index 1 of variable b to 3
-var aName = 4 // sets variable aName to 4
-var my_name = 5 // sets variable my_name to 5
-var other-name = 6 // sets variable other-name to 6
-```
-
-The variable name or index can also be expressed using another variable:
-```
-var a = 'abc'
-var $a = 9 // sets variable abc (defined by variable a) to 9
-var b = 1
-var c.$b = 2 // sets index 1 (defined by variable b) of variable c to 2
-```
-
-### Simple Expressions
 A variable can be assigned to a value of most common JavaScript types:
 ```
-var a = 1 // integer
-var b = 1.05 // number
-var c = null // null value
-var d = 'abcd' // string
-var e = true // boolean
-var f = [] // array
-var g = {} // object
+"var a = 1 // integer",
+"var b = 1.05 // number",
+"var c = null // null value",
+"var d = 'abcd' // string",
+"var e = true // boolean",
+"var f = [] // array",
+"var g = {} // object"
 ```
 
-Variables can be set to the value of another variable. This requires the use of a special syntax (`${variable_name.index}`):
+Variables can be set to the value of another variable. This requires the use of the syntax `${variable_name.index}`:
 ```
-var a = 'foo'
-var b = ${a} // sets b to 'foo' (value of variable a)
-var c = ${a.1} // sets c to 'o' (index 1 of variable a)
+"var a = 'foo'","
+"var b = ${a} // sets b to 'foo' (value of variable a)","
+"var c = ${a.1} // sets c to 'o' (index 1 of variable a)",
+"var d = 1",
+"var c = ${a.$d} // sets c to 'o' (index 1 of variable a)"
 ```
+Note that while referencing a variable on the left-hand side of an assignment uses the syntax `$variable_name`, on the right-hand side you must use brackets: `${variable_name}`. However, inner variable references (such as `$d` in the last line above) do not use brackets.
 
-Variables can be set to the property value of a widget. This requires the use of a special syntax (`${PROPERTY name OF 'widget_id'}`):
+Variables can also be set to the property value of a widget. This requires the use of the syntax `${PROPERTY name OF 'widget_id'}`:
 ```
-var a = ${PROPERTY x} // sets a to the x value of this widget
-var b = ${PROPERTY x OF abcd} // sets a to the x value of widget with id 'abcd'
-var prop_name = 'x'
-var prop_widget = 'abcd'
-var c = ${PROPERTY $prop_name OF $prop_widget} // sets c to the x value of widget with id 'abcd'
+"var a = ${PROPERTY x} // sets a to the x value of this widget",
+"var b = ${PROPERTY x OF abcd} // sets a to the x value of widget with id 'abcd'",
+"var prop_name = 'x'",
+"var prop_widget = 'abcd'",
+"var c = ${PROPERTY $prop_name OF $prop_widget} // sets c to the x value of widget with id 'abcd'",
 ```
 
 Expressions can use a single common operator such as `+ / - / * / etc.` for simple computations of 2 operands
 ```
-var a = 1 + 2 // sets variable a to 3
-var b = 'read' + 'me' // sets variable b to 'readme'
-var c = 100 / 2 // sets variable c to 50
-var b = ${small} * ${big} // sets variable b to the product of the two variables 
+"var a = 1 + 2 // sets variable a to 3",
+"var b = 'read' + 'me' // sets variable b to 'readme'",
+"var c = 100 / 2 // sets variable c to 50",
+"var b = ${small} * ${big} // sets variable b to the product of the two variables"
 ```
 
 Expressions allow for comparisons using `== / != / < / <= / > / >=` as well as logical operations (&& / || / !)
 ```
-var a = ${foo} == 'yes' // sets variable a to true if variable foo equals 'yes'
-var b = ${small} < ${big} // sets variable a to true if variable small is less than variable big
-var c = $a && $b // sets variable c to true if both variable a and b are true
-var d = ! $c // sets variable d to true if variable c is false (or to false in the other case)
+"var a = ${foo} == 'yes' // sets variable a to true if variable foo equals 'yes'",
+"var b = ${small} < ${big} // sets variable a to true if variable small is less than variable big",
+"var c = $a && $b // sets variable c to true if both variable a and b are true",
+"var d = ! $c // sets variable d to true if variable c is false (or to false in the other case)"
 ```
 
 Expressions can use a single operator keyword for advanced computations, using 1-3 operands in the form of `op1 operation op2 op3`
 ```
-var a = 'split.me.up' split '.' // sets variable a to the array ['split', 'me', 'up']
-var b = ${a.0} concat 'me' // sets variable b to 'splitme'
-var c = 'hello world' substr 0 5 // sets variable c to 'hello'
+"var a = 'split.me.up' split '.' // sets variable a to the array ['split', 'me', 'up']",
+"var b = ${a.0} concat 'me' // sets variable b to 'splitme'",
+"var c = 'hello world' substr 0 5 // sets variable c to 'hello'"
 ```
 
 The operation keyword can also be placed before the 1-3 operands to improve readability, i.e. `operation op1 op2 op3`
 ```
-var a = randInt 2 5 // sets variable a to a random integer between 2 and 5
-var b = max ${a} 4 // sets variable b to the higher of the two numbers
+"var a = randInt 2 5 // sets variable a to a random integer between 2 and 5",
+"var b = max ${a} 4 // sets variable b to the higher of the two numbers"
 ```
 
 **Coming soon: All supported operations are searchable and documented within the JSON Editor**
 
-## Exception Handling
-Variable names in declarations cannot use a space or some other special character
+### Error Handling
+
+Variable names in declarations cannot use a space or some other special character:
 ```
-var my name = 'abc' // WRONG!!! (statement is ignored)
-var my%name = 'abc' // WRONG!!! (statement is ignored)
+"var my name = 'abc' // WRONG!!! (statement is ignored)",
+"var my%name = 'abc' // WRONG!!! (statement is ignored)"
 ```
 
-Variable declarations require an expression
+Variable declarations require an expression:
 ```
-var a // WRONG!!! (statement is ignored)
-var b = // WRONG!!! (statement is ignored)
+"var a // WRONG!!! (statement is ignored)",
+"var b = // WRONG!!! (statement is ignored)"
 ```
 
-Non-existant operations, variable names, properties or array indexes are substituted by null
+Non-existent operations, variable names, properties or array indexes are substituted with null:
 ```
-var a = nonexistant // a is set to null
-var b = ${nonexistant_variable_name} // b is set to null
-var c = ${PROPERTY nonexistant_property_name} // c is set to null
-var d = ${PROPERTY x OF nonexistant_widget_id} // d is set to null
-var e = ${foo.999999} // e is set to null if variable foo does not have a valid index of 999999
-var f = ${foo.bar} // f is set to null (as bar is not a valid index)
+"var a = nonexistent // a is set to null",
+"var b = ${nonexistent_variable_name} // b is set to null",
+"var c = ${PROPERTY nonexistent_property_name} // c is set to null",
+"var d = ${PROPERTY x OF nonexistent_widget_id} // d is set to null",
+"var e = ${foo.999999} // e is set to null if variable foo does not have a valid index of 999999",
+"var f = ${foo.bar} // f is set to null (as bar is not a valid index)"
 ```
-## Formal Syntax
+### Declaration Syntax
 
-Expressions take one of these forms:
+Variable declarations take one of these forms:
 
 ||Syntax|Example|
 --- | --- | ---
@@ -131,16 +127,37 @@ Expressions take one of these forms:
 ||||
 |`<variable>`|`${<varName>}\|${PROPERTY <identifier>[ OF <identifier>]}`|`${a}`, `${a.$b}`, `${PROPERTY parent}`|
 
-The `<variable>` part of the expressions can be used in any string of routine operations (replacing the former `applyVariables` parameter):
+## Variable references
+
+Variables may be used in routines to dynamically determine the names of properties, values, and even functions. For example, consider the (somewhat bizarre) `clickRoutine` below:
 ```
-{
-  "func": "SELECT"
-  "property": "id"
-  "value": "${a}"
-},
-{
-  "func": "LABEL",
-  "label": "${PROPERTY id OF abcd}",
-  "value": "hello ${playerName}"
-}
+"clickRoutine": [
+    "var fname = 'func'",
+    "var fcn = 'SET'",
+    "var a = 'ropert'",
+    "var foo = ${a}",
+    "var bar = 'value'",
+    "var val = 'this'",
+    {
+      "${fname}": "${fcn}",
+      "collection": "thisButton",
+      "p${foo}y": "xyzzy",
+      "${bar}": "${val}IsTheValue"
+    }
+  ],
 ```
+After all substitutions get made, the result looks like this:
+```
+"clickRoutine": [
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "xyzzy",
+      "value": "thisIsTheValue"
+    }
+  ],
+```
+
+Thus the allowable dynamic syntax outside of the declaration context is much more general than within it, but the basic building blocks are the same. `${variable_name}` gives the value of the variable `variable_name`, and `${PROPERTY x OF foo}` gives the value of the `x` property of the widget whose id is `foo` (or of the current widget if the `OF` clause is omitted). 
+
+When determining the value of a string, each such dynamic declaration is expanded, and its contents inserted in its place in the string. Thus for example in the property-value pair `"p${foo}y": "xyzzy"`, `${foo}` is replaced by the value of `foo`, giving `"property": "xyzzy"`, and similarly for `"${val}IsTheValue"`. Note that while (as in the example above) it is possible to make the keyword `func` as well as the function name dynamically determined, this is discouraged, since it may make it difficult for conversion software to perform correctly in the future if needed.
