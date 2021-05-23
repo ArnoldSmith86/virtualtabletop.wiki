@@ -162,21 +162,63 @@ Thus the allowable dynamic syntax outside of the declaration context is much mor
 
 When determining the value of a string, each such dynamic declaration is expanded, and its contents inserted in its place in the string. Thus for example in the property-value pair `"p${foo}y": "xyzzy"`, `${foo}` is replaced by the value of `foo`, giving `"property": "xyzzy"`, and similarly for `"${val}IsTheValue"`. Note that while (as in the example above) it is possible to make the keyword `func` as well as the function name dynamically determined, this is discouraged, since it may make it difficult for conversion software to perform correctly in the future if needed.
 
+Finally, note that the `${...}` syntax can appear in nested expressions. For example, if you are defining `faceTemplates` you can use a dynamic substitution to set the width.
+
+### Edge cases and error handling
+
+Note that the sequence
+```
+    "var notso = false",
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "movable",
+      "value": "${notso}"
+    }
+```
+will actually set `movable` to `false`, not to `"false"`. However, the sequence
+```
+    "var notso = false",
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "myprop",
+      "value": "x${notso}y"
+    }
+```
+will set the custom property `myprop` to the string `"xfalsey"`. This is true for other meaningful values as well; for example, if a variable evaluates to `null` or is undefined, using it as the value of a property in a dynamic expression will generally result in the default value for that property being used. However, if the variable is used as part of a string, the value of the variable will be interpreted as a string:
+```
+    "var nullvar = null",
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "myprop",
+      "value": "x${nullvar}y"
+    },
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "myprop1",
+      "value": "x${undefinedvar}y"
+    }
+```
+results in `myprop` having the value `"xnully"` and `myprop1` having the value `"xy"`.
+
 ## A note on valid string characters
 
 Valid characters for variable and index names are alphanumerics,  `_` (underscore), and `-` (hyphen).
 
-Valid characters for widget identifiers and property names expand the above list to include a space. Thus for example if have a property named `"my custom property"`, you can refer to `${PROPERTY my custom property}`. (It is recommended that you do not have custom properties containing the string `OF`!)
+Valid characters for widget and property names expand the above list to include a space. Thus for example if have a property named `"my custom property"`, you can refer to `${PROPERTY my custom property}`. (It is recommended that you do not have custom properties containing the string `OF`!)
 
-Finally, valid characters for strings are alphanumerics, `,` (comma), `.` (period), `(` (left parenthesis), `)` (right parenthesis), space, `_` (underscore), and `-` (hyphen).
+Finally, valid haracters for strings are alphanumerics, `,` (comma), `.` (period), `(` (left parenthesis), `)` (right parenthesis), space, `_` (underscore), and `-` (hyphen).
 
-In addition to these characters, additional characters can be added by using Unicode escapes. In contexts not involving dynamic expressions, a normal Unicode escape such as `\u0024` for `$` is allowed.  However, in contexts where a dynamic expression is being evaluated, an extra backslash is required. Thus the above Unicode escape if written inside a variable declaration, or inside a `${...}`, it must be written `\\u0024`. So for example
+In addition to these characters, additional characters can be added by using Unicode escapes. In contexts not involving dynamic expressions, a normal Unicode escape such as `\u0024` for `$` is allowed (or you can just paste in the appropriate character).  However, in contexts where a dynamic expression is being evaluated, an extra backslash is required. Thus the above Unicode escape if written inside a variable declaration, or inside a `${...}`, it must be written `\\u0024`. So for example
 ```
 "\u0024": 1
 ```
 defines a property whose name is `$` and whose value is 1. Further, inside a routine,
 ```
-"var \\u0024 = '\\u2605'",
+"var \\u0024 = '\\u2605',
 {
   "func": "SET",
   "collection": "thisButton",
@@ -184,4 +226,4 @@ defines a property whose name is `$` and whose value is 1. Further, inside a rou
   "value": "${\\u0024}"
 }
 ```
-defines a property whose name is `$` and whose value is a star symbol, and then sets the text property of the button to that star symbol.
+sets the text property of the button to a star symbol.
