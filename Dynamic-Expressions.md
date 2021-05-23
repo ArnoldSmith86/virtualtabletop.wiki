@@ -161,3 +161,33 @@ After all substitutions get made, the result looks like this:
 Thus the allowable dynamic syntax outside of the declaration context is much more general than within it, but the basic building blocks are the same. `${variable_name}` gives the value of the variable `variable_name`, and `${PROPERTY x OF foo}` gives the value of the `x` property of the widget whose id is `foo` (or of the current widget if the `OF` clause is omitted). 
 
 When determining the value of a string, each such dynamic declaration is expanded, and its contents inserted in its place in the string. Thus for example in the property-value pair `"p${foo}y": "xyzzy"`, `${foo}` is replaced by the value of `foo`, giving `"property": "xyzzy"`, and similarly for `"${val}IsTheValue"`. Note that while (as in the example above) it is possible to make the keyword `func` as well as the function name dynamically determined, this is discouraged, since it may make it difficult for conversion software to perform correctly in the future if needed.
+
+## A note on valid string characters
+
+
+a-zA-Z0-9,.() _-
+a-zA-Z0-9 _- for widget and property names in ${PROPERTY p OF w}.
+a-zA-Z0-9_- (so without the space) for variable and index names.
+For strings this will probably be expanded quite a bit though.
+
+Valid characters for variable and index names are alphanumerics,  `_` (underscore), and `-` (hyphen).
+
+Valid characters for widget and property names expand the above list to include a space. Thus for example if have a property named `"my custom property"`, you can refer to `${PROPERTY my custom property}`. (It is recommended that you do not have custom properties containing the string `OF`!)
+
+Finally, valid haracters for strings are alphanumerics, `,` (comma), `.` (period), `(` (left parenthesis), `)` (right parenthesis), space, `_` (underscore), and `-` (hyphen).
+
+In addition to these characters, additional characters can be added by using Unicode escapes. In contexts not involving dynamic expressions, a normal Unicode escape such as `\u0024` for `$` is allowed.  However, in contexts where a dynamic expression is being evaluated, an extra backslash is required. Thus the above Unicode escape if written inside a variable declaration, or inside a `${...}`, it must be written `\\u0024`. So for example
+```
+"\u0024": 1
+```
+defines a property whose name is `$` and whose value is 1. Further, inside a routine,
+```
+"var \\u0024 = '\\u2605'",
+{
+  "func": "SET",
+  "collection": "thisButton",
+  "property": "text",
+  "value": "${\\u0024}"
+}
+```
+defines a property whose name is `$` and whose value is a star symbol, and then sets the text property of the button to that star symbol.
