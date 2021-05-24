@@ -41,7 +41,7 @@ Variables can be set to the value of another variable. This requires the use of 
 "var d = 1",
 "var c = ${a.$d} // sets c to 'o' (index 1 of variable a)"
 ```
-Note that while referencing a variable on the left-hand side of an assignment uses the syntax `$variable_name`, on the right-hand side you must use brackets: `${variable_name}`. However, inner variable references (such as `$d` in the last line above) do not use brackets.
+Note that while referencing a variable on the left-hand side of an assignment uses the syntax `$variable_name`, on the right-hand side you must use brackets: `${variable_name}`. However, inner variable references (such as `$d` in the last line above) do not use nested brackets.
 
 Variables can also be set to the property value of a widget. This requires the use of the syntax `${PROPERTY name OF 'widget_id'}`:
 ```
