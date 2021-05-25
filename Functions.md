@@ -1019,6 +1019,8 @@ Important: The property referenced in _key_ applies a standard string comparison
 
 ### applyVariables
 
+## NOTE: applyVariables has been deprecated. The following section will be deleted or modified following the switch to dynamic expressions.
+
 If a variable holds a value that you wish to use as an operand of a button function, then writing for example
 ```JS
 {
