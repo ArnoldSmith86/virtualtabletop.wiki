@@ -187,8 +187,8 @@ Note that the first character in a string has index 0.
     <summary> Creating strings</summary>
     
 - `concat`: Combines the text of operand1 and operand2 and returns a new string
-- `padEnd`: Returns a string consisting of operand1 padded with operand2 spaces at the end
-- `padStart`: Returns a string consisting of operand1 padded with operand2 spaces at the start
+- `padEnd`: Returns a string consisting of operand1 and if the string length is less than operand2, then adds spaces at the end to make the string the length of operand2
+- `padStart`:  Returns a string consisting of operand1 and if the string length is less than operand2, then adds spaces at the start to make the string the length of operand2
 - `repeat`: Takes operand1 and repeats it operand2 number of times and returns a new string
 - `split`: Takes operand2 and uses it to split operand1 into an array of strings split at each point where operand2 occurs
 - `slice`: Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and through the index position in operand3
