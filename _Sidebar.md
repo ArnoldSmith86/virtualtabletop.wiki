@@ -3,7 +3,8 @@
 ### 1. How To Guides
  - ### [[Creating Games]]  
  - ### [[Functions]] 
- - ### [[Dynamic Expressions]] 
+ - ### [[Dynamic Expressions]]
+ - ### [[Computations]]
  - ### [[Widget Guide]]  
  - ### [[Widget Properties]]  
  - ### [[Public Library Guidelines]] 
