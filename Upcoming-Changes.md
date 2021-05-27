@@ -251,7 +251,6 @@ Note that the first character in a string has index 0.
   
 - `isArray`: Returns true if operand1 is an array; even if the array is empty, this will still return as true
 - `length`: Returns the number of elements in an array
-- `pop`: Returns and removes the last element of the array in operand1
 - `getIndex`: Returns the element in the array in operand1 at index position operand2
 - `includes`: Returns true if the array in operand1 contains the string in operand2
 - `indexOf`: Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
@@ -262,7 +261,8 @@ Note that the first character in a string has index 0.
 <details>
   <summary> Modifying arrays</summary>
   
-- `shift`: Returns and removes the first element of the array in operand1
+- `pop`: Removes the last element of the array in operand1 and returns that element
+- `shift`: Removes the first element of the array in operand1 and returns that element
   </details>
   
 
