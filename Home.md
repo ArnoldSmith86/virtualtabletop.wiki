@@ -8,6 +8,9 @@ Looking for the information that used to be under Buttons? It has moved to [[Fun
 ### [[Chat]]  
 A guide on how to add a chat feature to rooms.
 
+### [[Computations]]
+Information regarding the available mathematical, string, and array functions.
+
 ### [[Creating Games]]  
 A quick reference guide to some of the resources available for creating games.
 
