@@ -81,6 +81,8 @@ The operation keyword can also be placed before the 1-3 operands to improve read
 "var b = max ${a} 4 // sets variable b to the higher of the two numbers"
 ```
 
+The supported operations for computation are discussed in detail in the section on [[Computations]].
+
 **Coming soon: All supported operations are searchable and documented within the JSON Editor**
 
 ### Error Handling
