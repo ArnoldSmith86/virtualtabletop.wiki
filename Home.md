@@ -9,7 +9,7 @@ Looking for the information that used to be under Buttons? It has moved to [[Fun
 A guide on how to add a chat feature to rooms.
 
 ### [[Computations]]
-Information regarding the available mathematical, string, and array functions.
+Information regarding the available mathematical, string, and array functions.  Also see the page on [[Dynamic Expressions]].
 
 ### [[Creating Games]]  
 A quick reference guide to some of the resources available for creating games.
@@ -19,6 +19,9 @@ Some information about the role these features can and might some day play on th
 
 ### [[Docker]]
 Explains how to run VirtualTabletop in a Docker container.
+
+### [[Dynamic Expressions]]
+Explains how to implement dynamic expressions, which are used in routines to set or change variables.  Also see the page on [[Computations]].
 
 ### [[FAQ for Newcomers]]  
 Read this to get answers to common questions about playing games, creating games, and helping with the VirtualTabletop.io project.
