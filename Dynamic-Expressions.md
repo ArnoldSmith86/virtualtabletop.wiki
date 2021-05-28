@@ -121,7 +121,7 @@ Variable declarations take one of these forms:
 |`<varName>`|`<identifier>\|<identifier>.<identifier>`|`a`, `$a`, `a.0`, `a.$b`, `$a.$b`|
 |`<identifier>`|series of letters and numbers which form the variable name or the index<br>each one can be prefixed by `$` which causes the actual variable name or index to be read from a variable|`a`, `$a`|
 ||||
-|`<operation>`|a valid `operation` of the former `COMPUTE` (see [[Functions#compute]])|`+`, `==`, `substr`|
+|`<operation>`|a valid `operation` of the former `COMPUTE` (described in [[Computations]])|`+`, `==`, `substr`|
 ||||
 |`<value>`|`null\|false\|true\|[]\|{}\|<number>\|<string>\|<variable>`|`4`, `-3.1`, `'hello world'`, `${PROPERTY parent}`|
 |`<number>`|an integer or decimal|`4`, `-3.1`|
