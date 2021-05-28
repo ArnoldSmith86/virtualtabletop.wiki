@@ -4,7 +4,6 @@ VTT offers the following functions (in alphabetical order) for buttons and any w
 * [CALL](#call) to execute a (sub-)routine
 * [CLICK](#click) to trigger a mouse-click on widgets
 * [CLONE](#clone) to duplicate a widget
-* [COMPUTE](#compute) to determine a value based on computations
 * [COUNT](#count) to determine the size of a _collection_
 * [DELETE](#delete) to delete a widget
 * [FLIP](#flip) to flip widgets to their next face
@@ -14,7 +13,6 @@ VTT offers the following functions (in alphabetical order) for buttons and any w
 * [LABEL](#label) to change the text of widgets
 * [MOVE](#move) to move widgets into a holder
 * [MOVEXY](#movexy) to move widgets to or on the surface (i.e. outside any holders)
-* [RANDOM](#random) to determine a random number
 * [RECALL](#recall) to move back cards into the holder they are related to
 * [ROTATE](#rotate) to change the rotation of widgets
 * [SELECT](#select) to create a _collection_ of widgets for subsequent operations
@@ -22,26 +20,27 @@ VTT offers the following functions (in alphabetical order) for buttons and any w
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
 * [SORT](#sort) to rearrange the stacking order of widgets by order
 
-Special parameters:
-* [applyVariables](#applyVariables) to substitute any parameter in the operation
-* [skip](#skip) to skip the operation under the given condition
+In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function is used in many existing games, but the `IF` statement now provides better functionality and is easier to understand. You should strongly consider using `IF` rather than `skip`.
 
-Pre-defined variables:
-* `playerName` - name of the player clicking the button
-* `playerColor` - color of player clicking the button
+Each routine begins with a number of predefined variables:
+* `playerName` - name of the player clicking the widget
+* `playerColor` - color of player clicking the widget
 * `activePlayers` - list of active players' names in room
-* `thisID` - ID of the clicked button
+* `thisID` - ID of the clicked widget
 
-Pre-defined collections:
-* `thisButton` - a collection with the clicked button widget itself
+Each routine begins with a predefined collection:
+* `thisButton` - a collection with the clicked widget itself
 
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
 ## Introduction
 
-Widgets allow to perform a configurable sequence (a "routine") of "operations", such as dealing cards or flipping cards to a specific side. The property _clickRoutine_ contains a list of operations that is performed in step-by-step order when the widget is clicked.
+A routine is a sequence of operations that is executed when a specific action happens. For example, you can define a _clickRoutine_ to be executed whenever a particular widget is clicked. You can also define a _thenRoutine_ and _elseRoutine_ for use in an `IF` statement (see below), arbitrarily named routines ending in the string _Routine_ for use with the `CALL` statement (see below), and _enterRoutine_ and _leaveRoutine_, which are executed when a widget enters or leaves the holder containing the definitions.
 
-Here's how flipping the top card of a holder to it's back side ("face") would look like in a button:
+An operation is either an invocation of one of the functions listed above, and detailed below, or it is a `"var"` statement. `"var"` statements and the dynamic expressions used below are employed to define and use variables inside a routine. They are described in detail in the section on [[Dynamic Expressions]].
+
+
+Here's what flipping the top card of a holder to its back side ("face") would look like in a button:
 
 ```JS
 {
@@ -62,7 +61,7 @@ Here's how flipping the top card of a holder to it's back side ("face") would lo
 }
 ```
 
-Each operation needs to be told the specific context in which it operates, so if you wanted to flip AND rotate the top card of a holder, the clickRoutine would be:
+Each operation needs to be told the specific context in which it operates, so if you wanted to flip AND rotate the top card of a holder, the _clickRoutine_ would be:
 
 ```JS
 {
@@ -108,15 +107,19 @@ To illustrate the difference:
 //Note that this is not working code, but just an illustration of principles
 ```
 
-When working with holders, it is important to understand the concept of `dropTarget`: By default, a holder only accepts Cards to be dropped into the holder. You can set `dropTarget` to some other criteria or to empty in order to have the holder accept any type of widget. When using button operations that operate on a holder as a source (e.g. FLIP, MOVE, etc.), only those widgets that match the `dropTarget` are affected, leaving the other widgets inside the holder (where they could still be affected by players).
+When working with holders, it is important to understand the concept of `dropTarget`: By default, a holder only allows Cards to be dropped into the holder. You can set `dropTarget` to some other criterion, or to empty in order to have the holder accept any type of widget. When using button operations that operate on a holder as a source (e.g. FLIP, MOVE, etc.), only those widgets that match the `dropTarget` are affected, leaving the other widgets inside the holder (where they could still be affected by players). You can also set `dropTarget` to a value that does not occur, thus preventing any drops into the holder.
 
-If you'd like to better understand a routine, you may want to set the _debug_ property of the widget to true in order to get an overlay after a click that lets you see how the variables & collections state changed after each operation.
+If you'd like to better understand a routine, you may want to set the _debug_ property of the widget to true in order to get an overlay after a click that lets you see how the variables & collections state changed after each operation. Note that at present the implementation of _debug_ has some restrictions:
+
+  * The only way to get debug information in a `CLICK`ed button is to set the debug flag in that button and in no others in its parent tree.
+
+  * When doing a `CALL`, if you want to get debug information from the called routine, you need to set _debug_ both in the widget containing that routine as well as in the top-level widget that results in the `CALL`.
 
 ---
 
 ## CALL
 
-This function allows to run a custom routine defined in the same or another widget. It is most useful for "bundling" a sequence of operations that you want to use several times in order to avoid redundancy and improve readability. 
+This function allows the execution of a custom routine defined in the same or another widget. It is most useful for "bundling" a sequence of operations that you want to use several times in order to avoid redundancy and improve readability. 
 
 All collections and variables that exist at the time when the call is made are inherited by the sub-routine. Additional variables can be set ad-hoc using the _arguments_ parameter.
 
@@ -146,69 +149,15 @@ Parameters:
       "func": "ROTATE",
       "holder": "<holderID>",
       "count": 999,
-      "applyVariables": 
-      [{
-        "variable": "result",
-        "parameter": "angle"
-      }]
+      "angle": "${result}"
     }
   ],
   "randomValueRoutine": [
-    {
-      "func": "COMPUTE",
-      "operation": "-",
-      "applyVariables": [
-        {
-          "variable": "max",
-          "parameter": "operand1"
-        },
-        {
-          "variable": "min",
-          "parameter": "operand2"
-        }
-      ],
-      "variable": "range"
-    },
-    {
-      "func": "COMPUTE",
-      "operation": "random",
-      "variable": "r"
-    },
-    {
-      "func": "COMPUTE",
-      "operation": "*",
-      "applyVariables": [
-        {
-          "variable": "r",
-          "parameter": "operand1"
-        },
-        {
-          "variable": "range",
-          "parameter": "operand2"
-        }
-      ],
-      "variable": "r"
-    },
-    {
-      "func": "COMPUTE",
-      "operation": "round",
-      "applyVariables":
-        [{
-          "variable": "r",
-          "parameter": "operand1"
-        }]
-    },
-    {
-      "func": "COMPUTE",
-      "operation": "+",
-      "applyVariables":
-        [{
-          "variable": "r",
-          "parameter": "operand1"
-        }],
-      "operand2": 1,
-      "variable": "result"
-    }
+    "var range = ${max} - ${min}",
+    "var r = random",
+    "var r = ${r} * ${range}",
+    "var r = round ${r}"
+    "var result = ${r} + ${min}"
   ],
   "x": 758,
   "y": 721,
@@ -217,7 +166,7 @@ Parameters:
 }
 ```
 
-This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it to the _clickRoutine_, in which it is then used for the ROTATE operation.
+This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it back to the _clickRoutine_, in which it is then used for the ROTATE operation.
 
 ## CLICK
 
@@ -250,7 +199,7 @@ Parameters:
 * count: _number_ - the number of copies of each original to create (default: 1)
 * xOffset: _number_ - the x offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
 * yOffset: _number_ - the y offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
-* properties: _array of properties_ - properties to be set in each cloned widget. Note that `applyVariables` can be used inside `properties`.
+* properties: _array of properties_ - properties to be set in each cloned widget.
 * collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_)
 
 
@@ -262,286 +211,13 @@ Parameters:
   "yOffset": 20,
   "properties": {
       "css": "background-color:red",
-      "applyVariables": [
-        { 
-          "parameter": "width",
-          "variable": "myComputedWidth"
-        }
-      ]
+      "width": "${myComputedWidth}"
   },
   "collection": "myClones"
 }
 ```
 
-## COMPUTE
 
-This function performs a computation with the given operands and stores the result in a variable.
-
-Parameters:
-* operation: _special_ - any one of the supported operations (see below)
-* variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COMPUTE").
-* operand1: _number_, _string_ or _array_ (defaults to 1)
-* operand2: _number_, _string_ or _array_ (defaults to 1)
-* operand3: _number_, _string_ or _array_ (defaults to 1), only used for some COMPUTE functions (see below)
-
-### General Operations
-
-<details>
-<summary>Basic Math  </summary>  
-
-These operations work with numbers only and if the operands contain a string, the operations returns 0 (except for addition)  
-- `+` Addition. If the operands are strings, they will be concatenated   
-- `-` Subtraction  
-- `*` Multiplication  
-- `**` Exponent  
-- `/` Division  
-- `%` Remainder. Returns the integer remainder of dividing operand1 by operand2  
-</details>
-
-<details>
-<summary>Comparison  </summary>  
-
-These operations work with numbers and strings
-- `<` Less than. Returns true if operand1 is less than operand2
-- `<=` Less than or equal. Returns true if operand1 is less than or equal to operand2
-- `==` Equal. Returns true if both operands are equal
-- `!=` Not equal. Returns true if both operands are not equal
-- `>=` Greater than or equal. Returns true if operand1 is greater than or equal to operand2
-- `>` Greater than. Returns true if operand1 is greater than operand2
-</details>
-
-<details>
-<summary>Logical Comparison  </summary>    
-
-These operations work with numbers and strings
-- `&&` Logical AND. Returns true if both operands are true
-- `||` Logical OR. Returns true if either operand is true
-- `!` Logical NOT. Returns true if operand1 can not be converted to true
-</details>
-
-<details>
-<summary>For additional information  </summary>    
-
-<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators>
-</details>
-
-### Math Operations  
-
-<details>
-<summary>Static Values  </summary>
-
-These operations return a static value and do not use any operands
-- `E` Euler's constant (~2.718)
-- `LN10` Natural logarithm of 10 (~2.303)
-- `LN2` Natural logarithm of 2 (~.693)
-- `LOG10E` Base-10 logarithm of E (~.434)
-- `LOG2E` Base-2 logarithm of E (~1.443)
-- `PI` Returns the ratio of a circle's circumference to its diameter (~3.14159)
-- `SQRT1_2` Returns the square root of 1/2 (~.707)
-- `SQRT2` Returns the square root of 2 (~1.414)
-</details>
-
-<details>
-<summary>Single Operand  </summary>    
-
-These operations work only with operand1
-- `abs` Returns absolute value
-- `cbrt` Returns cube root
-- `ceil` Returns the smallest integer greater than or equal to operand1
-- `cos` Returns the cosine
-- `exp` Returns E**operand1, where E is Euler's constant (approximately 2.718, the base of the natural logarithm)
-- `floor` Returns the largest integer less than or equal to operand1
-- `log` Returns the natural logarithm
-- `log10` Returns the base-10 logarithm
-- `log2` Returns the base-2 logarithm
-- `round` Returns the value rounded to the nearest integer
-- `sign` Returns the sign (possible values are 1, 0, -1)
-- `sin` Returns the sine
-- `sqrt` Returns the positive square root
-- `tan` Returns the tangent
-- `trunc` Returns the integer portion of operand1 after removing fractions
-</details>
-
-<details>
-<summary>Two Operands  </summary>    
-
-These operations work with operand1 and operand2
-- `hypot` Returns the square root of the sum of the squares of the operands
-- `max` Returns the larger of the operands
-- `min` Returns the smaller of the operands
-- `pow` Returns base operand1 to the exponent power operand2 (operand1 ** operand2)
-</details>
-
-<details>
-<summary>For additional information  </summary>
-
-<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math>
-</details>
-
-### String Operations  
-
-<details>
-<summary>Single Operand  </summary>
-
-These operations work only with operand1
-
-- `length` Returns an integer reflecting the length of the string; empty strings are 0. Note: if the string contains uncommon UTF-16 characters, the length may not match the actual number of characters in the string as some uncommon ones use up two length units
-- `toLocaleLowerCase` Converts operand1 to lower case with respect to current locale settings
-- `toLocaleUpperCase` Converts operand1 to uper case with respect to current locale settings
-- `toLowerCase` Converts operand1 to lower case
-- `toUpperCase` Converts operand1 to upper case
-- `trim` Removes whitespace from the beginning and end
-- `trimEnd` Removes whitespace from the end
-- `trimStart` Removes whitespace from the beginning
-</details>
-
-<details>
-<summary>Two Operands  </summary>
-
-These operations work with operand1 and operand2
-
-- `charAt` Returns the character in operand1 at index position operand2
-- `charCodeAt` Returns a number (UTF-16 code unit value) in operand1 at index position operand2
-- `codePointAt` Returns a nonnegative integer that is the code point value of the UTL-16 encoded code point in operand1 at position operand2 
-- `concat` Combines the text of operand1 and operand2 and returns a new string
-- `endsWith` Returns true if operand1 ends with the string of operand2
-- `includes` Returns true if operand1 contains the string of operand2
-- `indexOf` Searches operand1 and returns the first index position of the string in operand2; returns -1 if not found
-- `lastIndexOf` Searches operand1 and returns the last index position of the string in operand2; returns -1 if not found
-- `localeCompare` Compares operand1 with operand2 and returns a negative number if operand2 comes before operand1 alphabetically, returns a positive number if operand2 is before operand1, and 0 if they are the same
-- `match` Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or null if no match was found
-- `padEnd` Returns a string padded with spaces at the end
-- `padStart` Returns a string padded with spaces at the start
-- `repeat` Takes operand1 and repeats it operand2 number of times and returns a new string
-- `search` Searches operand1 for the first occurrence of the string in operand2 and returns the index position, or -1 if no match was found
-- `split` Takes operand2 and uses it to split operand1 into an array of strings split at each point where operand2 occurs
-- `startsWith` Returns true if operand1 starts with the string in operand2
-</details>
-
-<details>
-<summary>Three Operands  </summary>
-
-These operations work with operand1, operand2, and operand3  
-
-- `replace` Searches operand1 for the first occurrence of the string in operand2 and replaces it with the string in operand3
-- `replaceAll` Searches operand1 for all occurrences of the string in operand2 and replaces them with the string in operand3
-- `slice` Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and through the index position in operand3 
-- `substr` Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and continuing for the number of characters in operand3
-</details>
-
-<details>
-<summary>For additional information  </summary>
-
-See <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String>
-</details>
-
-### Array operations
-
-<details>
-<summary>Single Operand  </summary>    
-
-These operations work only with operand1
-
-- `from` Builds an array from the list of strings in operand1
-- `isArray` Returns true if operand1 is an array; even if the array is empty, this will still return as true
-- `length` Returns the number of elements in an array
-- `pop` Returns and removes the last element of the array in operand1
-- `reverse` Returns a new array after reversing the order of the elements of the array in operand1 (first becomes last, last becomes first)
-- `shift` Returns and removes the first element of the array in operand1
-- `sort` Returns a new array after sorting the elements of the array in operand1 alphabetically
-
-</details>
-
-<details>
-<summary>Two Operands  </summary>    
-
-These operations work with operand1 and operand2
-
-- `concatArray` Takes the array (or string) in operand1 and attaches the array (or string) in operand2 and returns a new array; if both operands are simply strings, then the result is a concatenated string and not an array
-- `findIndex` ?????
-- `getIndex` Returns the element in the array in operand1 at index position operand2
-- `includes` Returns true if the array in operand1 contains the string in operand2
-- `indexOf` Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
-- `join` Returns a string by joining all elements of the array in operand1 with the connector (such as a comma) in operand2
-- `lastIndexOf` Returns the last index number of the array in operand1 that contains the string in operand2, or -1 if no match
-
-</details>
-
-<details>
-<summary>Three Operands  </summary>
-
-This operation works with operand1, operand2, and operand3
-
-- `slice` Returns a new array consisting of the elements of the array in operand1 from index position operand2 to index position operand3
-
-</details>
-
-<details>
-<summary>Operands Plus Variable  </summary>    
-
-These operations work only with a pre-existing variable that contains an array. Unlike most other operations that use operand2 to influence operand1, for these operations, you use the operands to influence the "variable" parameter in COMPUTE. There will be an error if variable does not already contain an array. The functions `push` and `unshift` use only operand1 whereas `setIndex` uses both operand1 and operand2.
-
-- `push` Adds the string in operand1 as the last element in the array in variable
-- `unshift` Adds the string in operand1 as the first element in the array in variable
-- `setIndex` Adds the string in operand2 as the nth (operand1) element in the array in variable. If the number in operand1 is larger than the existing length, then null elements will be added between the end of the initial array and the new array created by inserting operand2
-
-
-</details>
-
-<details>
-<summary>For additional information  </summary>
-
-<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
-</details>
-
-### Randomizer operations
-
-<details>
-<summary>Functions  </summary> 
-
-- `randInt` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2. This is essentially the same as the [RANDOM](#random) function but this is inside the COMPUTE structure
-- `randRange` Returns random integer in range between (and including) minimum of operand1 and maximum of operand2, but the maximum endpoint is excluded. Also, optionally, use operand3 to limit the return to a step increment (such as 2, 5, etc.)
-- `random` Returns a random number between 0 and 1. This does not use operands.
-</details>
-
-<details>
-<summary>For additional information  </summary>
-
-<https://www.w3schools.com/python/ref_random_randint.asp>  
-<https://www.w3schools.com/python/ref_random_randrange.asp>
-</details>
-
-### Miscellaneous operations
-
-<details>
-<summary>Functions  </summary> 
-
-- `parseFloat` Returns a floating point number from string in operand1 (used to convert something like .7 to 0.7) 
-- `toFixed` Takes the number in operand1 and limits the number of decimal places to the number in operand2
-</details>
-
-<details>
-<summary>For additional information  </summary>
-
-<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat>  
-<https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toFixed>
-</details>
-
-
-</details>
-
-### Simple example
-See the tutorials for some additional examples
-
-```JS
-{
-  "func": "COMPUTE",
-  "operation": "+",
-  "operand1": 2,
-  "operand2": 3,
-  "variable": "result"
-}
-```
 
 ## COUNT
 
@@ -634,9 +310,9 @@ Typically, you specify one or two operands (like _x_ and _10_ in the example abo
 Any variables or collections of the main routine are also available in the then/else routines and are affected by their operations as usual.
 
 Parameters:
-* condition: _number or string_ - a value that is evaluated as true or false (currently only useful in combination with applyVariables)
+* condition: _number or string_ - a value that is evaluated as true or false
 * relation: _==_ / _!=_ / _<_ / _<=_ / _>=_ / _>_ - the comparison operator for operand 1 & 2 (defaults to ==)
-* operand1: _number or string_ - the value being compared to operand2 (currently only useful in combination with applyVariables)
+* operand1: _number or string_ - the value being compared to operand2
 * operand2: _number or string_ - the value to compare against (omitted to compare against `null`)
 * thenRoutine: _routine_ - the routine to execute if the condition evaluated as true
 * elseRoutine: _routine_ - the routine to execute if the condition evaluated as false
@@ -645,12 +321,7 @@ Parameters:
 "clickRoutine": [
     {
       "func": "IF",
-      "applyVariables": [
-        {
-          "parameter": "operand1",
-          "variable": "aNumber"
-        }
-      ],
+      "operand1": "${aNumber}",
       "relation": ">=",
       "operand2": 4,
       "thenRoutine": [
@@ -717,10 +388,7 @@ Field Definition Parameters:
       "type": "color",
       "label": "Which color would you like?",
       "variable": "myColor",
-      "applyVariables": [{
-           "parameter": "value",
-           "variable": "playerColor"
-      }]
+      "value": "${playerColor}"
     },
     {
       "type": "number",
@@ -811,25 +479,6 @@ Please note that the moved widgets can form _piles_ as if they were moved by pla
   "x": 100,
   "y": 100,
   "z": 100
-}
-```
-
-## RANDOM
-
-This function creates a random integer and stores it in a _variable_.
-
-Parameters:
-* min: _number_ - the lowest allowed value for a random number (defaults to 1)
-* max: _number_ - the highest allowed value for a random number (defaults to 10)
-* variable: _variable name_ - specifies the variable to store the value/result in (defaults to variable "RANDOM")
- 
-
-```JS
-{
-  "func": "RANDOM",
-  "min": 0,
-  "max": 5,
-  "variable": "myVariableName"
 }
 ```
 
@@ -1015,142 +664,8 @@ Important: The property referenced in _key_ applies a standard string comparison
 }
 ```
 
-## Special Parameters:
-
-### applyVariables
-
-## NOTE: applyVariables has been deprecated. The following section will be deleted or modified following the switch to dynamic expressions.
-
-If a variable holds a value that you wish to use as an operand of a button function, then writing for example
-```JS
-{
-    "func": "SET",
-    "height": "myVariable"
-}
-```
-will not work as expected, since the height of the widgets in the collection will be set to the string `"myVariable"` rather than to the value contained in `myVariable`. The _applyVariables_ special function allows to apply the value of such a variable as illustrated here:
-```JS
-{
-    "func": "SET",
-    "applyVariables": [
-        {
-          "parameter": "height",
-          "variable": "myVariable"
-        }
-    ]
-}
-```
-
-_applyVariables_ uses two (or three) operands. One is always used to specify the _parameter_ to be populated, such as `"parameter": "height"` in the case of the example above. The other operand depend on whether you want to take the value from a _variable_, a widget _property_ or a _template_ (a string with one or more placeholders for variables).
-
-Here are some examples for the use of each type:
-
-#### parameter & variable
-
-```JS
-{
-  "func": "INPUT",
-  "fields": [
-    {
-      "type": "checkbox",
-      "label": "Owned?",
-      "variable": "myVariableName"
-    }
-  ]
-},
-{
-  "func": "RECALL",
-  "holder": "<holderID>",
-  "applyVariables": [
-    {
-      "variable": "myVariableName",
-      "parameter": "owned"
-    }
-  ]
-}
-```
-
-In this example the_variable _myVariableName_ is used to control whether or not player owned cards are recalled: _applyVariables_ sets _RECALL_'s parameter _owned_ to _myVariableName_'s value (which was set prior using the _INPUT_ function).
-
-Here is another example, in which the text property of a label is read and then applied to the height property of a button:
-
-```JS
-{
-  "func": "SELECT",
-  "property": "id",
-  "value": "<labelID>"
-},
-{
-  "func": "GET",
-  "property": "text",
-},
-{
-  "func": "SELECT",
-  "property": "id",
-  "value": "<buttonId>",
-  "mode": "set"
-},
-{
-  "func": "SET",
-  "property": "height",
-  "applyVariables": [
-    {
-      "parameter": "value",
-      "variable": "text"
-    }
-  ]
-}
-```
-
-Step-by-step explanation:
-1) The _SELECT_ sets the context for subsequent operations, namely a widget with _id_ \<labelID\>. As it doesn't use a _collection_ parameter, it stores the reference in the default collection "DEFAULT".
-2) The _GET_ reads the _text_ property of a widget. As it doesn't use a _collection_ parameter, it uses default collection "DEFAULT", which contains the reference to the label. _GET_ also doesn't use a _variable_ parameter, so the value is stored in a default variable name, which is named after the property name used in _GET_ - in this case "text"
-3) The _SELECT_ switches context to a different widget, identified via the _id_ parameter. Again, it doesn't use a _collection_ parameter, so the reference is stored in "DEFAULT". However, it needs to use the _mode_ parameter with "set" otherwise, the reference would be added to the "DEFAULT" collection (as that's the default mode).
-4) The _SET_ updates the _height_ property of a widget, again referring to the widget referenced in the "DEFAULT" collection (as no _collection_ is given). Normally, _SET_ would use a _value_ parameter to provide a value. By using the _applyVariables_ parameter, however, the _value_ parameter is instead populated with the contents of the variable "text".
-
-#### parameter & property
-
-If no _widget_ is given, the property refers to the clicked button itself. 
-
-```
-{
-  "func": "COMPUTE",
-  "operation": "-",
-  "applyVariables": [
-  {
-    "widget": "widgetID",
-    "property": "y",
-    "parameter": "operand1"
-  },
-  {
-    "property": "y",
-    "parameter": "operand2"
-  }
-  ]
-}
-```
-
-This example calculates the difference between the y position of _widgetID_ and itself (the clicked button). It takes the _y_ property of `widgetID` as the first operand and its own _y_ property as the second operand for the calculation.
-
-#### parameter & template
-
-```
-{
-  "func": "LABEL",
-  "label": "labelID",
-  "applyVariables": [
-    {
-      "template": "hello {playerName}, you have color {playerColor} - enjoy the game!",
-      "parameter": "value"
-    }
-  ]
-}
-```
-
-This example sets a label text to a new value, using the current value of the variables _playerName_ and _playerColor_.
-
-### skip
+## skip
 
 _Variables_ can be applied to a parameter _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
 
-Skip was the first way to realize conditional operations, so many games use that.  However, since the IF function was introduced, room designers should consider using IF as it has more functionality and is more intuitive.
+Skip was the first way to realize conditional operations, so many games use that.  However, since the IF function was introduced, this property is deprecated. Room designers should strongly consider using IF as it has more functionality and is more intuitive.
