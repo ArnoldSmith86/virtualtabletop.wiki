@@ -156,7 +156,6 @@ Parameters:
     "var range = ${max} - ${min}",
     "var r = random",
     "var r = ${r} * ${range}",
-    "var r = round ${r}"
     "var result = ${r} + ${min}"
   ],
   "x": 758,
@@ -166,7 +165,7 @@ Parameters:
 }
 ```
 
-This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it back to the _clickRoutine_, in which it is then used for the ROTATE operation.
+This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it back to the _clickRoutine_, in which it is then used for the ROTATE operation.  Note: for integer values, randInt or randRange would be easier to use.
 
 ## CLICK
 
