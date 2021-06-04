@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|June 2021|Tic-Tac-Toe-Tye<br/>Array (major revisions)<br/>Strings<br/>Comparisons<br/>Math<br/>State Dependent Routines<br/>Functions - IF (Used Buttons)<br/>~~Functions: COMPUTE~~<br/>~~Functions: COMPUTE - Array~~|)|
 |May 2021|Fireworks<br/>Magician<br/>Pairs<br/>Adedanha<br/>Liar's Dice|Functions: GET (major revisions)<br/>Button Appearance (CSS Shapes)<br/>JSON User Guide<br/>changeRoutine<br/>Timer<br/>Button Appearance (Introduction)<br/>~~Functions: RANDOM~~|Other Widgets (Coordinate Helper)|
 |April 2021|Don't Blow Up<br/>Nine Men's Morris<br/>Quad Line<br/>Quad Line 3d<br/>Backgammon<br/>Mancala|Functions: CALL<br/>Functions: IF|Marbles|
 |March 2021|It's Just a Game, Chill<br/>Whisky Cat<br/>Speedy Fruits|Spinners<br/>Master Button|Decks (Grim Pixel Art)<br/>~~UN Unicode~~<br/>Universal Game Symbols<br/>Dice (Jumping Dice)|
