@@ -1,3 +1,5 @@
+# Overview  
+
 The room is 1600x1000px. It is then scaled to completely cover the browser window (while keeping the aspect ratio). So all pixel values in the properties are in relation to those 1600x1000.
 
 If you are familiar with the playingcards.io JSON format, you might be looking for _boards_, _counters_ and _hands_. _Hands_ are just a _holder_ with a few properties preset. _Counters_ are just a preset with _labels_ and _buttons_. _Boards_ are just _BasicWidgets_.
