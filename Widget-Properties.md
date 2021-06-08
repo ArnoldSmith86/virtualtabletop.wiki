@@ -17,7 +17,7 @@ If you are familiar with the playingcards.io JSON format, you might be looking f
 
 Please note that some widget types override the global default value. See tables below.
 
-And keep in mind that any of these properties (except _id_ and _type_) will be updated while playing the game. For example _x_, _y_ and _z_ when dragging widgets or _parent_ when moving a widget to a holder. But all of them can be changed using [[Buttons|Functions]].
+And keep in mind that any of these properties (except _id_ and _type_) will be updated while playing the game. For example _x_, _y_ and _z_ when dragging widgets or _parent_ when moving a widget to a holder. But all of them can be changed using [[Functions|Functions]].
 
 | Property  | Default value       | Description           | Tutorial              |
 | --------  | ------------------- | --------------------- | --------------------- |
@@ -72,6 +72,17 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]]. |
 | debug     | false               | If this is true the button will show an overlay with its variables and collections after each operation. |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
+
+# Canvas
+
+Still in draft and being implemented in [test server](http://212.47.248.129:3444/) of [PR #444](https://github.com/ArnoldSmith86/virtualtabletop/pull/444)
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| activeColor | 1                 | The default color is VirtualTableTop blue (#1F5CA6).    |
+| colorMap | #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A, #F0F0F0 |  Using the button to cycle through the default color palette cycles through colors in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are planned, but the index values may be modified as needed.  |
+| resolution | 100                 | Controls size of pixels displayed on the canvas.    |
+| c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
 
 # Card
 
@@ -159,8 +170,6 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
 # Timer
-
-Still being implemented in [test server](http://212.47.248.129:3408/) of [PR #408](https://github.com/ArnoldSmith86/virtualtabletop/pull/408)
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
