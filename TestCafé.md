@@ -19,7 +19,7 @@ You can look at the output of the tests for nearly all commits to the repository
 You can run them on your local copy like this (note local server should be running in debug mode):
 
 ```
-user@host:virtualtabletop$ npm run debug
+user@host:virtualtabletop$ npm run debug &
 user@host:virtualtabletop$ npm run testcafe-firefox-headless
 
 > virtualtabletop@0.1.0 testcafe-firefox-headless
