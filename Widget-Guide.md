@@ -2,12 +2,16 @@ VTT offers the following widgets (in alphabetical order):
 
 * [BasicWidget](#basicwidget)
 * [Button](#button)
+* [Canvas](#canvas) - still in draft
 * [Card](#card)
 * [Deck](#deck)
 * [Holder](#holder)
 * [Label](#label)
 * [Pile](#pile)
 * [Spinner](#spinner)
+* [Timer](#timer)
+
+See the [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#Overview) page for more details.
 
 ## Introduction to Widgets
 
