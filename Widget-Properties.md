@@ -5,6 +5,7 @@ If you are familiar with the playingcards.io JSON format, you might be looking f
 - [Global properties for every widget](#global-properties-for-every-widget)
 - [BasicWidget](#basicwidget)
 - [Button](#button)
+- [Canvas](#canvas)
 - [Card](#card)
 - [Deck](#deck)
 - [Holder](#holder)
@@ -80,7 +81,7 @@ Still in draft and being implemented in [test server](http://212.47.248.129:3444
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | activeColor | 1                 | The default color is VirtualTableTop blue (#1F5CA6).    |
-| colorMap | #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A, #F0F0F0 |  Using the button to cycle through the default color palette cycles through colors in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are planned, but the index values may be modified as needed.  |
+| colorMap | #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A, #F0F0F0 |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are planned, but the index values may be modified as needed.  |
 | resolution | 100                 | Controls size of pixels displayed on the canvas.    |
 | c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
 
