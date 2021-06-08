@@ -16,7 +16,7 @@ This example loads the game `Dice` (a tutorial) from the public library, opens v
 
 You can look at the output of the tests for nearly all commits to the repository by clicking at the green checkmark, yellow dot or red cross next a commit and selecting the TestCafe test.
 
-You can run them on your local copy like this:
+You can run them on your local copy like this (note local server should be running in debug mode):
 
 ```
 user@host:virtualtabletop$ npm run debug
