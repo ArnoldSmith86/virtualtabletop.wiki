@@ -13,7 +13,7 @@ This wiki will give you answers to many common questions, including those involv
 
 In a modern browser or newish mobile device, go to [https://virtualtabletop.io](https://virtualtabletop.io). This will create a new "room" with a random 4-digit alphanumeric code as the URL. From there, you can scroll down and choose a game from the public library and click on the "Add" button.
 
-Alternatively, if you have an existing .vtt or .pcio file, you can upload it from the same screen using the blue "Upload files" button.
+Alternatively, if you have an existing .vtt or .pcio file, you can upload it from the same screen using the blue "Upload files" button. For .pcio files, some of their newer features have not been incorporated into VirtualTabletop.io yet. Compatibility is something we are always working on.
 
 Finally, if you have been given a link such as [https://virtualtabletop.io/library/Flora.vtt#VTT](https://virtualtabletop.io/library/Flora.vtt#VTT), you can input that by using the blue "Enter link" button.
 
