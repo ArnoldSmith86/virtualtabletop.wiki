@@ -7,6 +7,7 @@ VTT offers the following functions (in alphabetical order) for buttons and any w
 * [COUNT](#count) to determine the size of a _collection_
 * [DELETE](#delete) to delete a widget
 * [FLIP](#flip) to flip widgets to their next face
+* [FOREACH](#foreach) to iterate over an object, array, string, or collection
 * [GET](#get) to get the property value of widgets
 * [IF](#if) to execute operations based on a condition
 * [INPUT](#input) to get a response from the user
@@ -279,6 +280,83 @@ Parameters:
   "face": 0
 }
 ```
+## FOREACH
+
+This function allows for iteration over a collection, object, array, or string. The _loopRoutine_ parameter specifies the actions to be taken.
+
+If a parameter _in_ is present as `"in": "<element>"`, then `<element>` is assumed to be an object, an array, or a string. In each case, the _loopRoutine_ is provided with a _key_ and a _value_ on each call. For an object, each _key_ and _value_ is taken from the keys and values in the object. For an array  or a string, the _key_ is the 0-origin position of the element, and the _value_ is the element itself.
+
+If a parameter _collection_ is present, the _loopRoutine_ will be called once for each widget in the collection. The routine will receive a variable, _widgetID_, and a _DEFAULT_ collection that contains the one widget of the current iteration.
+
+If both _in_ and _collection_ parameters are provided, the _collection_ parameter is ignored. If neither parameter is supplied, the function will operate on the _DEFAULT_ collection.
+
+Note that the supplied values (_key_, _value_, _widgetID_, and the _DEFAULT_ collection) in the _loopRoutine_ are treated as local to that routine, and changes to them will not affect identically-named objects in the parent. However, any changes to other variables that are defined in the parent will survive the call and remain permanent.
+
+Here is a simple example:
+```
+  "clickRoutine": [
+    {
+      "func": "SELECT",
+      "property": "type",
+      "value": "button"
+    },
+    "var increment = 1",
+    {
+      "func": "FOREACH",
+      "loopRoutine": [
+        {
+          "func": "SET",
+          "property": "text",
+          "value": "${increment}"
+        },
+        "var increment = ${increment} + 1"
+      ]
+    }
+  ]
+  ```
+  Note that in this example, the variable `increment`, which is defined outside the `FOREACH`, is incremented in each iteration. The `text` property of each button is set to "1", and after the `FOREACH` terminates, the value of `increment` is 2.
+  
+As another example, suppose `<array>` is an array of strings.
+  ```
+  "clickRoutine": [
+    "var string = ''",
+    {
+      "func": "FOREACH",
+      "in": "<array>",
+      "loopRoutine": [
+        "var string = ${string} + ${value}"
+      ]
+    }
+  ]
+  ```
+  concatenates all the string in `<array>` and returns the result in the variable `string`.
+  
+  Finally, the routine
+  ```
+  "clickRoutine": [
+    {
+      "func": "SELECT",
+      "property": "myProperty",
+      "collection": "myCollection"
+    },
+    {
+      "func": "FOREACH",
+      "collection": "myCollection",
+      "loopRoutine": [
+        {
+          "func": "CALL",
+          "routine": "myRoutine",
+          "arguments":
+            {
+              "widget": "${widgetID}"
+            }
+        }
+      ]
+    }
+  ]
+  ```
+invokes the routine named `myRoutine` in the current widget, passing it in turn each widget in the collection `myCollection`.
+
 ## GET
 
 This function reads a given _property_ (default _id_) of a single widget - or determines an aggregated property value of multiple widgets in a _collection_ and stores the result in a _variable_.
