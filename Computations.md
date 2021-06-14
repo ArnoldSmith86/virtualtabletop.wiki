@@ -34,7 +34,8 @@ These operations work with numbers only.
 - `abs`: Returns absolute value of operand1
 - `cbrt`: Returns cube root of operand1
 - `ceil`: Returns the smallest integer greater than or equal to operand1
-- `cos`: Returns the cosine of operand1
+- `cos`: Returns the cosine (in degrees) of operand1
+- `acos`: Returns the arccosine (in degrees) of operand1
 - `exp`: Returns _E**operand1_, where E is Euler's constant (approximately 2.718, the base of the natural logarithm)
 - `floor`: Returns the largest integer less than or equal to operand1
 - `hypot`: Returns the square root of the sum of the squares of operand1 and operand2
@@ -46,9 +47,12 @@ These operations work with numbers only.
 - `pow`: Returns base operand1 to the exponent power operand2 (_operand1 ** operand2_)
 - `round`: Returns the value  of operand1 rounded to the nearest integer
 - `sign`: Returns the sign  of operand1 (possible values are 1, 0, -1)
-- `sin`: Returns the sine of operand1
+- `sin`: Returns the sine (in degrees) of operand1
+- `asin`: Returns the arcsine (in degrees) of operand1
 - `sqrt`: Returns the positive square root of operand1
 - `tan`: Returns the tangent of operand1
+- `atan`: Returns the arctangent (in degrees) of operand1
+- `atan2`: Returns the arctangent (in degrees) of operand1 (y-point) and operand2 (x-point)
 - `trunc`: Returns the integer portion of operand1 after removing fractions
 </details>
 
@@ -158,12 +162,13 @@ Note that the first character in a string has index 0.
 - `charCodeAt`: Returns a number (UTF-16 code unit value) in operand1 at index position operand2
 - `codePointAt`: Returns a nonnegative integer that is the code point value of the UTL-16 encoded code point in operand1 at position operand2 
 - `endsWith`: Returns true if operand1 ends with the string in operand2
+- `in`: Returns true if the string in operand1 is included in the string in operand2
 - `includes`: Returns true if operand1 contains the string in operand2
 - `indexOf`: Searches operand1 and returns the first index position of the string in operand2; returns -1 if not found
 - `lastIndexOf`: Searches operand1 and returns the last index position of the string in operand2; returns -1 if not found
 - `length`: Returns an integer reflecting the length of the string operand1; empty strings have length 0. Note: if the string contains uncommon UTF-16 characters, the length may not match the actual number of characters in the string as some uncommon ones use up two length units.
 - `localeCompare`: Compares operand1 with operand2 and returns a negative number if operand2 comes before operand1 alphabetically, returns a positive number if operand2 is before operand1, and 0 if they are the same
-- `match`: Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or null if no match was found
+- `match`: Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or null if no match was found (use flags in operand3, such as 'g' for a global search that returns all occurrences)
 - `search`: Searches operand1 for the first occurrence of the string in operand2 and returns the index position, or -1 if no match was found
 - `startsWith`: Returns true if operand1 starts with the string in operand2
 
@@ -171,7 +176,9 @@ Note that the first character in a string has index 0.
   
 <details>
   <summary> Modifying strings </summary>
-  
+   
+- `replace`: Searches operand1 for the first occurrence of the string in operand2 and replaces it with the string in operand3
+- `replaceAll`: Searches operand1 for all occurrences of the string in operand2 and replaces them with the string in operand3
 - `toLocaleLowerCase`: Converts operand1 to lower case with respect to current locale settings
 - `toLocaleUpperCase`: Converts operand1 to uper case with respect to current locale settings
 - `toLowerCase`: Converts operand1 to lower case
@@ -179,8 +186,8 @@ Note that the first character in a string has index 0.
 - `trim`: Removes whitespace from the beginning and end of operand1
 - `trimEnd`: Removes whitespace from the end of operand1
 - `trimStart`: Removes whitespace from the beginning of operand1
-- `replace`: Searches operand1 for the first occurrence of the string in operand2 and replaces it with the string in operand3
-- `replaceAll`: Searches operand1 for all occurrences of the string in operand2 and replaces them with the string in operand3
+
+Note that all array functions also work on strings.
 
   </details>
   
@@ -198,6 +205,7 @@ Note that the first character in a string has index 0.
 - `from`: Builds an array from the list of strings in operand1
 - `reverse`: Returns a new array after reversing the order of the elements of the array in operand1 (first becomes last, last becomes first)
 - `sort`: Returns a new array after sorting the elements of the array in operand1 lexically
+- `numericSort`: Returns a new array after sorting the elements of the array in operand1 numerically
 - `concatArray`: Takes the array (or string) in operand1, appends the array (or string) in operand2 and returns a new array. If both operands are simply strings, then the result is a concatenated string and not an array
 - `slice`: Returns a new array consisting of the elements of the array in operand1 from index position operand2 to index position operand3
   </details>
@@ -208,6 +216,7 @@ Note that the first character in a string has index 0.
 - `isArray`: Returns true if operand1 is an array; even if the array is empty, this will still return as true
 - `length`: Returns the number of elements in an array
 - `getIndex`: Returns the element in the array in operand1 at index position operand2
+- `in`: Returns true if the string in operand1 is included in the array in operand2
 - `includes`: Returns true if the array in operand1 contains the string in operand2
 - `indexOf`: Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
 - `join`: Returns a string by joining all elements of the array in operand1 with the connector (such as a comma) in operand2
@@ -216,9 +225,10 @@ Note that the first character in a string has index 0.
   
 <details>
   <summary> Modifying arrays</summary>
-  
+
 - `pop`: Removes the last element of the array in operand1 and returns that element
 - `shift`: Removes the first element of the array in operand1 and returns that element
+
   </details>
   
 
@@ -226,15 +236,21 @@ Note that the first character in a string has index 0.
 <details>
 <summary>Operands Plus Variable  </summary>    
 
-These operations work only with a pre-existing variable that contains an array. Unlike most other operations that use operand2 to influence operand1, for these operations, you use the operands to influence the "variable" parameter in COMPUTE. There will be an error if variable does not already contain an array. The functions `push` and `unshift` use only operand1 whereas `setIndex` uses both operand1 and operand2.
+These operations work only with a pre-existing variable that contains an array. Unlike most other operations that use operand2 to influence operand1, for these operations, you use the operands to influence the "variable" parameter in COMPUTE. There will be an error if variable does not already contain an array. The functions `push` and `unshift` use only operand1 whereas `insert`, `remove` and `setIndex` use both operand1 and operand2.
 
+- `insert`: Inserts operand1 at index operand2 of array in variable
 - `push`: Adds the string in operand1 as the last element in the array in variable
+- `remove`: Removes elements starting at index operand1 of array in variable, limited to operand2 elements
 - `unshift`: Adds the string in operand1 as the first element in the array in variable
 - `setIndex`: Adds the string in operand2 as the nth (operand1) element in the array in variable. If the number in operand1 is larger than the existing length, then null elements will be added between the end of the initial array and the new array created by inserting operand2.
   
 Here is an example of the use of these functions:
   
+  - `"var wordArray = insert ${str} 2"` inserts the value in `str` at index 2 of the array in `wordArray`
+
   - `"var wordArray = push ${str}"` appends the value in `str` as the last element of the array in `wordArray`
+
+  - `"var wordArray = remove 5 2"` removes 2 elements starting at index 5 of the array in `wordArray`
   
   - `"var wordArray = unshift ${str}"` prepends the value in `str` as the first element of the array in `wordArray`
   
@@ -244,7 +260,7 @@ Here is an example of the use of these functions:
 </details>
 
 <details>
-<summary>For additional information  </summary>
+<summary>For additional information</summary>
 
   <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
 </details>
