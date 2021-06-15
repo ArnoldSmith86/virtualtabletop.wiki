@@ -98,7 +98,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
 | colorMap | [ ] |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are available, but the array values may be also be custom modified as desired.  |
 | resolution | 100                 | Controls size of pixels displayed on the canvas. The larger the number, the finer the detail.   |
-| typeClasses | "widget button"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives a canvas its default appearance. You should not alter this property or the canvas widget might break. |
+| typeClasses | "widget canvas"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives a canvas its default appearance. You should not alter this property or the canvas widget might break. |
 | width, height | 800, 800         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 
 # Card
