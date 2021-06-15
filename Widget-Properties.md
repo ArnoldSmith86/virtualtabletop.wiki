@@ -78,13 +78,11 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 
 # Canvas
 
-Still in draft and being implemented in [test server](http://212.47.248.129:3444/) of [PR #444](https://github.com/ArnoldSmith86/virtualtabletop/pull/444)
-
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | activeColor | 1                 | The default color is VirtualTableTop blue (#1F5CA6).    |
 | colorMap | #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A, #F0F0F0 |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are available, but the index values may be also be custom modified as desired.  |
-| resolution | 100                 | Controls size of pixels displayed on the canvas.    |
+| resolution | 100                 | Controls size of pixels displayed on the canvas. The larger the number, the finer the detail   |
 | c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
 
 # Card
