@@ -71,6 +71,9 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
+| backgroundColor |    |    |
+| backgroundColorOH |    |    |
+| borderColor |    |    |
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]]. |
