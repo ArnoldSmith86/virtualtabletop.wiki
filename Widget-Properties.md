@@ -74,13 +74,19 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | backgroundColor |    |    |
 | backgroundColorOH |    |    |
 | borderColor |    |    |
+| borderColorOH |    |    |
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]]. |
+| color |    |    |
 | debug     | false               | If this is true the button will show an overlay with its variables and collections after each operation. |
+| image |    |    |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the button below cards/tokens. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
+| svgReplaces |    |    |
 | text      | ""                  | The text displayed on the button. |
+| textColor |    |    |
+| textColorOH |    |    |
 | typeClasses | "widget button"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives a button its default appearance. Removing the class "button" MIGHT also break its functionality so just don't touch this property. Consider using "transparent" in _classes_ or set custom appearance with the _css_ property. |
 | width, height | 80              | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 
