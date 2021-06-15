@@ -68,7 +68,6 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | svgReplaces     |          |           |
 | text      | ""                  | Text that will be displayed on the widget. Use _css_ to change size and other properties.<br />See the unicode images at the bottom of the "Game Pieces" column in the "Add widget" overlay as examples. |
 
-
 # Button
 
 | Property  | Default value       | Description           |
@@ -97,9 +96,9 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | --------  | ------------------- | --------------------- |
 | activeColor | 1                 | The default color is VirtualTableTop blue (#1F5CA6).    |
 | c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
-| colorMap | #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A, #F0F0F0 |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are available, but the index values may be also be custom modified as desired.  |
-| resolution | 100                 | Controls size of pixels displayed on the canvas. The larger the number, the finer the detail   |
-
+| colorMap | [ ] |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are available, but the array values may be also be custom modified as desired.  |
+| resolution | 100                 | Controls size of pixels displayed on the canvas. The larger the number, the finer the detail.   |
+| width, height | 800, 800         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 
 # Card
 
