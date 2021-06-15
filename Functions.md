@@ -177,6 +177,7 @@ When a collection is applied with the count parameter, each object in the collec
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
 * count: _number_ - specifies how many times the click is triggered (defaults to 1)
+* mode: _ignoreAll_ / _ignoreClickable_ / _ignoreClickRoutine_ / _respect_ - specifies how to handle clicks on the widget (defaults to "respect")
 
 ```JS
 {
