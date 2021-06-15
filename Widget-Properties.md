@@ -23,7 +23,6 @@ Please note that some widget types override the global default value. See tables
 And keep in mind that any of these properties (except _id_ and _type_) will be updated while playing the game. For example _x_, _y_ and _z_ when dragging widgets or _parent_ when moving a widget to a holder. But all of them can be changed using [[Functions|Functions]].
 
 | Property  | Default value       | Description           | Tutorial              |
-| activeFace     |    |    |
 | --------  | ------------------- | --------------------- | --------------------- |
 | classes   | ""                  | CSS classes separated by spaces that will be added to the widget. This is currently mainly used for _BasicWidget_s and for transparent _Holder_s. |
 | clickable | false               | When set to false, the widget will ignore clicking (manually as well as via CLICK operation) |
