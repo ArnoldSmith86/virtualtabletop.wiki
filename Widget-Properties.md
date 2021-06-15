@@ -29,7 +29,7 @@ And keep in mind that any of these properties (except _id_ and _type_) will be u
 | clickable | false               | When set to false, the widget will ignore clicking (manually as well as via CLICK operation) |
 | clickRoutine |    |    |
 | css       | ""                  | Custom CSS that will be added to the widget. For example "border-radius: 100%; background: red". |
-| debug |    |    |
+| debug     | false               | If this is true a clickable widget or one with automation routines will show an overlay with its variables and collections after each operation. |
 | dropOffsetX, dropOffsetY | 0    | IF this widget gets another widget as child, the child will get these _x_,_y_ coordinates relative to the widget. |[basic](https://virtualtabletop.io/#{%22load%22%3A%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Holders.vtt%23VTT%2Fiqy3.json%22}), [advanced](https://virtualtabletop.io/#{%22load%22%3A%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Holders.vtt%23VTT%2Ffnpu.json%22})|
 | enlarge   | false               | This can be false or a number. If it's a number, the widget will show an enlarged version of itself as an overlay. The number is the scale. So a 3 says that the enlarged version is 3x the size of the widget. A 0.5 would actually show a version that's half as big as the original. Negative values will flip the enlarged widget around its center. |
 | enterRoutine |    |    |
@@ -63,7 +63,9 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | color     | "black"             | The color can be any value supported by CSS. It is exposed as the CSS variable `--color` and is used by the game piece classes. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 | faces     | [ {} ]              | When clicking a widget, it cycles through its faces (the only way to prevent this would be putting an invisible widget on top of it). This property is an array of objects that each contain widget properties. This way you can override any property of the widget. Example: `[{ "classes": "checkersPiece" }, { "classes": "checkersPiece crowned" }]`<br />Make sure that when you use a property in one face definition, you set that same property in all the other face definitions as well. For example if you override the property _image_ in face 0, but not in face 1, it won't be removed when switching to face 1.<br />An example for this is the default checkers piece that adds the class "crowned" to its _classes_ on click. |
+| image     |       |     |
 | layer     | 1                   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the widget above cards (assuming this will be used mostly for tokens / game pieces).<br />If you add a board using the "Upload board" button on the "Add widget" overlay, the generated widget will have its layer set to -4. |
+| svgReplaces     |          |           |
 | text      | ""                  | Text that will be displayed on the widget. Use _css_ to change size and other properties.<br />See the unicode images at the bottom of the "Game Pieces" column in the "Add widget" overlay as examples. |
 
 
@@ -79,7 +81,6 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]]. |
 | color |    |    |
-| debug     | false               | If this is true the button will show an overlay with its variables and collections after each operation. |
 | image |    |    |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the button below cards/tokens. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
