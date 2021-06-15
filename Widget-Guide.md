@@ -2,7 +2,7 @@ VTT offers the following widgets (in alphabetical order):
 
 * BasicWidget
 * Button
-* Canvas - still in draft
+* Canvas
 * Card
 * Deck
 * Holder
