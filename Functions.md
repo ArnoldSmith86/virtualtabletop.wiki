@@ -720,7 +720,7 @@ If widgets with various rotations and types happen to be in a holder, they will 
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to sort
-* collection: _collection name_ - specifies the collection of widgets to sort (defaults to DEFAULT collection)
+* collection: _collection name_ - specifies the collection of widgets to sort if no holder is specified (defaults to DEFAULT collection)
 * key: _property name_ - specifies the widgets property by which the order should be determined
 * reverse: _true/false_ - specifies the sort direction (false: from lowest to highest, true: from highest to lowest; defaults to false)
 * locales: _special_ - see [locales argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_locales)
