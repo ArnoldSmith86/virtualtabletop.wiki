@@ -32,6 +32,11 @@ Each routine begins with a number of predefined variables:
 Each routine begins with a predefined collection:
 * `thisButton` - a collection with the clicked widget itself
 
+`playerName` and `playerColor` can also be changed with functions.  For examples:
+* `"var playerName = 'Steve'"` (To change `playerName` to Steve)
+* `"var playerName = ${custom}"` (To change `playerName` to the variable `custom`)
+* `"var playerColor = 'red'"` (To change `playerColor` to red)
+
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
 ## Introduction
