@@ -131,7 +131,28 @@ Variable declarations take one of these forms:
 
 ## Variable references
 
-Variables may be used in routines to dynamically determine the names of properties, values, and even functions. For example, consider the (somewhat bizarre) `clickRoutine` below:
+Variables may be used in routines to dynamically determine the names of properties, values, and even functions. For example, consider the following example that would change CSS properties:
+
+```
+"clickRoutine": [
+    "var color1 = 'white'",
+    "var color2 = 'red'",
+    "var color3 = 'black'",
+    "var borderWidth = 5",
+    {
+     "func": "SET",
+     "property": "css",
+     "value": "background: ${color1}; color: ${color2}; border-color: ${color3}; border-width: ${borderWidth}px"
+   }
+  ],
+```
+
+After all substitutions get made, the CSS value looks like this:
+```
+"value": "background: white; color: red; border-color: black; border-width: 5px"
+```
+
+As another example, consider the (somewhat bizarre) `clickRoutine` below:
 ```
 "clickRoutine": [
     "var fname = 'func'",
