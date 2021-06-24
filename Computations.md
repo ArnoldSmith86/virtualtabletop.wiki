@@ -254,7 +254,7 @@ Here is an example of the use of these functions:
   
   - `"var wordArray = unshift ${str}"` prepends the value in `str` as the first element of the array in `wordArray`
   
-  - `"var wordArray = setIndex ${pos1} ${str}"` inserts the value in `str` as the `pos1`th element of the array in `wordArray`, moving all subsequent elements down
+  - `"var wordArray = setIndex ${pos1} ${str}"` or `"var a.$pos1 = ${str}"` inserts the value in `str` as the `pos1`th element of the array in `wordArray`, moving all subsequent elements down
 
 
 </details>
