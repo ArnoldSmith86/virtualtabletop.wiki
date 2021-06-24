@@ -3,7 +3,9 @@
 Dynamic Expressions in routines can be used to set/change variables. These variables can then be used to dynamically determine the values of properties or values in the routine itself.
 
 ## Variable declarations
-A dynamic expression is used to declare a variable, or to modify an existing variable or an indexed part of an existing variable, by using the `var` keyword followed by the variable name, an optional index, the `=` sign, and an expression. *Note that spaces are required on either side of the `=` sign, and also around other operators that appear (see below).* Only alphanumeric characters, underscore, and dash should be used in variable names. All variable names are case-sensitive.
+A dynamic expression is used to declare a variable, or to modify an existing variable or an indexed part of an existing variable, by using the `var` keyword followed by the variable name, an optional index, the `=` sign, and an expression. Only alphanumeric characters, underscore, and dash should be used in variable names. All variable names are case-sensitive.
+
+*Note that spaces are required on either side of the `=` sign, and also around other operators that appear (see below). Also, there can be no whitespace between the opening `"` and `var`, and no trailing whitespace between the end of the expression and the closing `"`.* 
  
 ```
 "var a = 2 // sets variable a to 2",
