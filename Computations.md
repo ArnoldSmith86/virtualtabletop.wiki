@@ -118,6 +118,7 @@ These operations work with numbers and strings. In the case of strings, the orde
 - `<` (Less than): Returns true if operand1 is less than operand2
 - `<=` (Less than or equal): Returns true if operand1 is less than or equal to operand2
 - `==` (Equal): Returns true if operand1 and operand2 are equal
+- `===` (Identical): Returns true if operand1 and operand2 are identical in value and type
 - `!=` (Not equal): Returns true if operand1 and operand2 are not equal
 - `>=` (Greater than or equal): Returns true if operand1 is greater than or equal to operand2
 - `>` (Greater than): Returns true if operand1 is greater than operand2
