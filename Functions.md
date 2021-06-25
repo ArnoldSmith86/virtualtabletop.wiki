@@ -394,7 +394,7 @@ Any variables or collections of the main routine are also available in the then/
 
 Parameters:
 * condition: _number or string_ - a value that is evaluated as true or false
-* relation: _==_ / _!=_ / _<_ / _<=_ / _>=_ / _>_ - the comparison operator for operand 1 & 2 (defaults to ==)
+* relation: _< / <= / == / === / != / >= / > / in_  - the comparison operator for operand 1 & 2 (defaults to ==)
 * operand1: _number or string_ - the value being compared to operand2
 * operand2: _number or string_ - the value to compare against (omitted to compare against `null`)
 * thenRoutine: _routine_ - the routine to execute if the condition evaluated as true
@@ -614,7 +614,7 @@ Parameters:
 * source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_)
 * type: _widget type_ - limits the selection to widgets of the given type (defaults to _all_)
 * property: _property name_ - specifices the property to match against the criteria
-* relation: < / <= / == / != / >= / > / in - specifies the comparator
+* relation: _< / <= / == / === / != / >= / > / in_ - specifies the comparator (defaults to ===)
 * value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
 * max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
 * collection: _collection name_ - specifies the collection to be created/changed (defaults to DEFAULT collection)
