@@ -143,3 +143,8 @@ The default value of the `count` (or `max`) parameter in nearly all button opera
 Breaking Changes / Required Actions: none
 
 The collection `thisButton` is renamed to `thisWidget` as clickRoutines are no longer limited to buttons.
+
+## vX
+Breaking Changes / Required Actions: none
+
+The SELECT operation can now distinguish between '==' and '===' relation, so older VTT games that use '==' or no relation are migrated to use '===' instead. The '===' comparison was done despite the relation being named '==', so there is no breaking change.
