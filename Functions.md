@@ -39,7 +39,7 @@ Each routine begins with a predefined collection:
 `playerName` and `playerColor` can also be changed with functions.  For examples:
 * `"var playerName = 'Steve'"` (To change `playerName` to Steve)
 * `"var playerName = ${custom}"` (To change `playerName` to the variable `custom`)
-* `"var playerColor = 'red'"` (To change `playerColor` to red)
+* `"var playerColor = '#ffffff'"` (To change `playerColor` to white; must use hex value)
 
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
