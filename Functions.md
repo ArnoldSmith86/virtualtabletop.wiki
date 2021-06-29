@@ -184,8 +184,8 @@ This function simplifies the control of canvas widgets using routines. the mode 
 
 
 Parameters:
-* mode: _set/ inc/ dec/ change/ reset/ setPixel_ - specifies the to be applied to the canvas(the other parameters may be ignored depending of the mode)
-    * set: uses the "value" to choose the active color of the color map with which the player can draw. note that 0 is the first color in the color map used as the background color (it will loop in the color map if necessary) (color does not work in this mode)
+* mode: _set/ inc/ dec/ change/ reset/ setPixel_ - specifies the mode to be applied to the canvas (the other parameters may be ignored depending on the mode)
+    * set: uses the _value_ to choose the active color of the color map with which the player can draw. Note that 0 is the first color in the color map used as the background color (it will loop in the color map if necessary) (color does not work in this mode)
     * inc / dec: uses "value" to choose the active color of the color map with which the player can draw (it will loop in the color map if necessary)
     * change: uses "color" as the new value for the color of index "value" in the color map (it will loop in the color map if necessary)
     * reset: set all pixels to the the first color of the color map erasing the canvas
