@@ -225,6 +225,8 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 
 # Timer
 
+Timers can be used to count up to (or down to) a prespecified value. Each time _precision_ milliseconds passes, the _milliseconds_ property of the timer will be updated. This can be used in conjunction with a _changeRoutine_ to cause an action to happen on a regular basis.
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | alert | false               | If set to true and if the timer reaches a set "end" time, then the timer's CSS will change to red.|
