@@ -13,6 +13,8 @@ VTT uses various types of _widgets_ as a visual representation of objects you ne
 
 * Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a _spinner_ or a _card_. Use _cards_ if you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that _cards_ in VTT can have more than two sides/faces, so a typical die could be represented by a 6-sided _card_ which can be flipped to a random side using _buttons_.
 
+* Timers are represented by _timers_, which are programmable count-down or count-up widgets that can cause routines to execute at prespecified times.
+
 * Cards are typically represented by _cards_. However, you may want to look at the other widget types to see which type is most appropriate for your game. Note that _cards_ are related to two other widget types:
   * **Pile**. A _pile_ represents a momentary group of two or more stacked _cards_ and is visually represented by a circular handle displaying the number of _cards_ it contains. The handle can be used to move the cards as a group. Clicking on the handle also allows players to shuffle or flip the _cards_ within the _pile_.
   * **Deck**. In contrast to _piles_, a _deck_ doesn't "contain" _cards_, it "defines" them. Think of _cards_ as blank pieces of cardboard. The _deck_ defines what image is shown on the card sides and how many cards of the same type should exist in the game. A standard deck with 52 playing cards has 52 individual card definitions, but many game boxes come with multiple cards of identical look, and that's where _deck_ definitions become useful.
@@ -123,7 +125,7 @@ This widget is intended to reflect actions tha a player might take during a game
 
 # Canvas
 
-  A canvas is a surface upon which players may do free-form drawing.
+  A canvas is a surface upon which players may do free-form drawing. The resolution of the canvas is 100x100 pixels which gets scaled to the size of the widget. It supports 64 colors that can be defined in the property _colorMap_ (only the first 6 are currently defined by default). When drawing it uses the color at index _activeColor_.
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -237,4 +239,3 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | start | 0 | Time used by click routines to reset the timer. |
 | typeClasses | "widget timer"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "widget timer" the css for the timer will be the same as for a default widget. |
 | width    | 74                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
-f
