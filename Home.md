@@ -59,4 +59,6 @@ General information about the types of widgets available to game creators.
 ### [[Widget Properties]]  
 More specific information about the various default and customizable properties of widgets.
 
+### [[Widgets (draft)]]  
+Information about the various widgets available to game creators, and their properties.
 
