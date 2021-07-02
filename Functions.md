@@ -25,29 +25,24 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 
 *[CANVAS](#canvas) and [TIMER](#timer) are two functions directly related to one widget type. They were created according to the need of the composed widgets created for canvas and timers.
 
-In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function is used in many existing games, but the `IF` statement now provides better functionality and is easier to understand. You should strongly consider using `IF` rather than `skip`.
-
-Each routine begins with a number of predefined variables:
-* `playerName` - name of the player clicking the widget
-* `playerColor` - color of player clicking the widget
-* `activePlayers` - list of active players' names in room
-* `thisID` - ID of the clicked widget
-
-Each routine begins with a predefined collection:
-* `thisButton` - a collection with the clicked widget itself
-
-`playerName` and `playerColor` can also be changed with functions.  For examples:
-* `"var playerName = 'Steve'"` (To change `playerName` to Steve)
-* `"var playerName = ${custom}"` (To change `playerName` to the variable `custom`)
-* `"var playerColor = '#ffffff'"` (To change `playerColor` to white; must use hex value.  Currently, must also escape the hashtag so use \\\u0023ffffff)
+In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function is used in many existing games, but the [IF](#if) statement now provides better functionality and is easier to understand. You should strongly consider using [IF](#if) rather than [skip](#skip).
 
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
 ## Routines
 
-A routine is a sequence of operations that is executed when a specific action happens. For example, you can define a _clickRoutine_ to be executed whenever a particular widget is clicked. You can also define a _thenRoutine_ and _elseRoutine_ for use in an `IF` statement (see below), arbitrarily named routines ending in the string _Routine_ for use with the `CALL` statement (see below), and _enterRoutine_ and _leaveRoutine_, which are executed when a widget enters or leaves the holder containing the definitions.
+A routine is a sequence of operations that is executed when a specific action happens. There are several kinds of predefined routines, and you can also define arbitrary routines (all of which must end in the string _Routine_) for use with the [CALL](#call) function. The predefined routine names are discussed in more detail [below](#predefined-routines).
 
 An operation is either an invocation of one of the functions listed above, and detailed below, or it is a `"var"` statement. `"var"` statements and the dynamic expressions used below are employed to define and use variables inside a routine. They are described in detail in the section on [[Dynamic Expressions]].
+
+Each routine begins with a number of predefined variables:
+* `playerName` - name of the player clicking the widget
+* `playerColor` - color of player clicking the widget
+* `activePlayers` - list of active players' names in room
+* `thisID` - _id_ of the clicked widget
+
+Each routine begins with a predefined collection:
+* `thisButton` - a collection with the clicked widget itself
 
 
 Here's what flipping the top card of a holder to its back side ("face") would look like in a button:
@@ -88,7 +83,7 @@ Each operation needs to be told the specific context in which it operates, so if
 }
 ```
 
-Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, some functions allow you to specify a _collection_ or a _holder_ parameter. You create (or extend) a _collection_ using the SELECT function.
+Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, some functions allow you to specify a _collection_ or a _holder_ parameter. You create (or extend) a _collection_ using the [SELECT](#select) function.
 
 * Use the _holder_ parameter when you want to work with the _content_ of one or more holders
 * Use the _collection_ parameter when you want to work with the widgets themselves, rather than their content
@@ -117,13 +112,28 @@ To illustrate the difference:
 //Note that this is not working code, but just an illustration of principles
 ```
 
-When working with holders, it is important to understand the concept of `dropTarget`: By default, a holder only allows Cards to be dropped into the holder. You can set `dropTarget` to some other criterion, or to empty in order to have the holder accept any type of widget. When using button operations that operate on a holder as a source (e.g. FLIP, MOVE, etc.), only those widgets that match the `dropTarget` are affected, leaving the other widgets inside the holder (where they could still be affected by players). You can also set `dropTarget` to a value that does not occur, thus preventing any drops into the holder.
+When working with holders, it is important to understand the concept of `dropTarget`: By default, a holder only allows Cards to be dropped into the holder. You can set `dropTarget` to some other criterion, or to empty in order to have the holder accept any type of widget. When using button operations that operate on a holder as a source (e.g. [FLIP](#flip), [MOVE](#move), etc.), only those widgets that match the `dropTarget` are affected, leaving the other widgets inside the holder (where they could still be affected by players). You can also set `dropTarget` to a value that does not occur, thus preventing any drops into the holder.
 
 If you'd like to better understand a routine, you may want to set the _debug_ property of the widget to true in order to get an overlay after a click that lets you see how the variables & collections state changed after each operation. Note that at present the implementation of _debug_ has some restrictions:
 
-  * The only way to get debug information in a `CLICK`ed button is to set the debug flag in that button and in no others in its parent tree.
+  * The only way to get debug information in a [CLICK](#click)ed button is to set the debug flag in that button and in no others in its parent tree.
 
-  * When doing a `CALL`, if you want to get debug information from the called routine, you need to set _debug_ both in the widget containing that routine as well as in the top-level widget that results in the `CALL`.
+  * When doing a [CALL](#call), if you want to get debug information from the called routine, you need to set _debug_ both in the widget containing that routine as well as in the top-level widget that results in the [CALL](#call).
+
+The implementation of _debug_ is likely to change in the fairly near future.
+
+### Predefined-Routines
+
+As noted above, all routines start with a number of predefined variables and collections. In addition, some of the predefined routines below provide additional variables and/or collections.
+
+* _clickRoutine_: A _clickRoutine_ may be placed in any widget, and if that widget is clicked (and its _clickable_ property is _true_), the _clickRoutine_ will be executed. _clickRoutines_ have no additional predefined variables or collections.
+* _changeRoutine_: A _changeRoutine_ will be triggered whenever any property of the widget it is in changes. The routine will have preset variables _property_, _oldValue_ and _value_, representing the property name together with its old and new values. In addition, you can define change routines that fire only when a particular property changes; a routine named _fooChangeRoutine_ (note the capital _C_) will fire when the property _foo_ of the containing widget changes.
+* _enterRoutine_: An _enterRoutine_ will be called whenever a new child gets added to the widget it is in. The routine will have the preset variable _oldParentID_, referring to the previous parent of the child, and the preset collection _child_, containing the _id_ of the new child.
+* _leaveRoutine_: A _leaveRoutine_ will be called whenever a child gets removed from the widget it is in. The routine will have the preset collection _child_, containing the _id_ of the departing child.
+* _loopRoutine_: A _loopRoutine_ forms the body of a [FOREACH](#foreach) operation (see below). The details of the additional presets are described there.
+* _thenRoutine_ / _elseRoutine_: These routines form the _then_ and _else_ branches of an [IF](#if) operation. No additional presets are provided to these routines. See the description of the [IF](#if) operation for details.
+
+Custom routines which are names ending in _Routine_ with some other arbitrary prefix, are intended for use with the [CALL](#call) operation. The predefined variables and collections are described in the [CALL](#call) documentation.
 
 ---
 
