@@ -2,10 +2,10 @@
 
 ### 1. How To Guides
  - ### [[Creating Games]]  
+ - ### [[Widgets]]  
  - ### [[Functions]] 
  - ### [[Dynamic Expressions]]
  - ### [[Computations]]
- - ### [[Widgets]]  
  - ### [[Public Library Guidelines]] 
  - ### [[Chat]]  
  - ### [[Dice, Dice Cups and Bags]]
