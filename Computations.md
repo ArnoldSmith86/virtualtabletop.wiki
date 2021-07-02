@@ -32,6 +32,10 @@ These operations work with numbers only, except for addition. Otherwise, if the 
 These operations work with numbers only.
   
 - `abs`: Returns absolute value of operand1
+- `acos`: Returns arccosine (in degrees) of operand1
+- `atan`: Returns arctangent (in degrees) of operand1
+- `atan2`: Returns arctangent (in degrees) between the positive x-axis and the point y, x (operand1, operand2)
+- `asin`: Returns acrsine (in degrees) of operand1
 - `cbrt`: Returns cube root of operand1
 - `ceil`: Returns the smallest integer greater than or equal to operand1
 - `cos`: Returns the cosine (in degrees) of operand1
