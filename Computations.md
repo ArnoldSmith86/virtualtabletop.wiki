@@ -33,13 +33,12 @@ These operations work with numbers only.
   
 - `abs`: Returns absolute value of operand1
 - `acos`: Returns arccosine (in degrees) of operand1
+- `asin`: Returns arcsine (in degrees) of operand1
 - `atan`: Returns arctangent (in degrees) of operand1
-- `atan2`: Returns arctangent (in degrees) between the positive x-axis and the point y, x (operand1, operand2)
-- `asin`: Returns acrsine (in degrees) of operand1
+- `atan2`: Returns arctangent (in degrees) between the positive x-axis and the point (x,y) = (operand2, operand1)
 - `cbrt`: Returns cube root of operand1
 - `ceil`: Returns the smallest integer greater than or equal to operand1
 - `cos`: Returns the cosine (in degrees) of operand1
-- `acos`: Returns the arccosine (in degrees) of operand1
 - `exp`: Returns _E**operand1_, where E is Euler's constant (approximately 2.718, the base of the natural logarithm)
 - `floor`: Returns the largest integer less than or equal to operand1
 - `hypot`: Returns the square root of the sum of the squares of operand1 and operand2
@@ -52,11 +51,8 @@ These operations work with numbers only.
 - `round`: Returns the value  of operand1 rounded to the nearest integer
 - `sign`: Returns the sign  of operand1 (possible values are 1, 0, -1)
 - `sin`: Returns the sine (in degrees) of operand1
-- `asin`: Returns the arcsine (in degrees) of operand1
 - `sqrt`: Returns the positive square root of operand1
 - `tan`: Returns the tangent of operand1
-- `atan`: Returns the arctangent (in degrees) of operand1
-- `atan2`: Returns the arctangent (in degrees) of operand1 (y-point) and operand2 (x-point)
 - `trunc`: Returns the integer portion of operand1 after removing fractions
 </details>
 
