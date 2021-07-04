@@ -17,6 +17,9 @@ A quick reference guide to some of the resources available for creating games.
 ### [[Dice, Dice Cups and Bags]]  
 Some information about the role these features can and might some day play on the website.
 
+### [[Demo Library]]
+A link to and explanation of rooms demonstrating VirtualTabletop capabilities.
+
 ### [[Docker]]
 Explains how to run VirtualTabletop in a Docker container.
 
