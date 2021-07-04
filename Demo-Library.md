@@ -3,11 +3,16 @@ A room has been created on VirtualTabletop.io to demonstrate requested, recurrin
 The room has the following demo files in its library:
 
 ### Chat System
+A guide on how to add a chat feature to rooms.  For more information about the chat system, see [[Chat]].
 
 ### Massive Map
+Example of how to create boards or map images that extend beyond the visual boundaries of the room.
 
 ### Taking Tricks
+A sample automation routine for card trick taking games.
 
 ### Tile Generator
+A tool to help build cards/tiles involving repeating patterns.
 
 ### Tooltips
+A system to add mouse-over tooltip information to display help or information about widgets.
