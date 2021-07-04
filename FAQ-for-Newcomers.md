@@ -210,7 +210,7 @@ Post the room or .vtt file in the #sharing-games channel on Discord.
 <details>
 <summary>I was creating a game in a PR-test room that was closed. Can I recover it?</summary>
 
-If the PR was merged your room should be transferred to https://virtualtabletop.io/PR(NUMBER)-(OLD ROOM NAME).
+If the PR was merged your room should be transferred to https: //virtualtabletop.io/PR(NUMBER)-(OLD ROOM NAME).
 
 The (NUMBER) should not contain a #.
 
