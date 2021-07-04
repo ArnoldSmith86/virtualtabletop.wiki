@@ -8,7 +8,6 @@
  - ### [[Computations]]
  - ### [[Public Library Guidelines]] 
  - ### [[Demo Library]]
- - ### [[Chat]]  
  - ### [[Dice, Dice Cups and Bags]]
 
 ### 2. Read Me - Newcomers
