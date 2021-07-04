@@ -7,6 +7,7 @@
  - ### [[Dynamic Expressions]]
  - ### [[Computations]]
  - ### [[Public Library Guidelines]] 
+ - ### [[Demo Library]]
  - ### [[Chat]]  
  - ### [[Dice, Dice Cups and Bags]]
 
