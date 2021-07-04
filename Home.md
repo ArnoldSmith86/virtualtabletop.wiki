@@ -5,9 +5,6 @@ Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the
 ### Buttons  
 Looking for the information that used to be under Buttons? It has moved to [[Functions]]
 
-### [[Chat]]  
-A guide on how to add a chat feature to rooms.
-
 ### [[Computations]]
 Information regarding the available mathematical, string, and array functions.  Also see the page on [[Dynamic Expressions]].
 
