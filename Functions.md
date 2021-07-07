@@ -539,10 +539,14 @@ Field Definition Parameters:
   * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces)
   * number: _displays a number input field_ - stores integer value
   * string: _displays a text input field_ - stores a string
+  * select: _displays a dropdown_ - stores a string
 * label: _text_ - to be displayed next to the input field
-* value: _various_ the initial value for the input field(for checkbox: true = checked, false = not-checked; defaults to false)
+* value: _various_ the initial value for the input field (for checkbox: true = checked, false = not-checked; defaults to false)
 * min: _number_ - the lowest allowed value for a number input field
 * max: _number_ - the highest allowed value for a number input field
+* options: _array_ - the selectable options for a `select` dropdown:
+  * value: _string_ - the value that will be set to the variable when this option was selected by the player
+  * text: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
 * variable: _variable name_ - specifies the variable to store the value/result in
 
 ```JS
@@ -579,6 +583,21 @@ Field Definition Parameters:
       "label": "Credit card?",
       "variable": "myCard",
       "value": "555-2483 63"
+    },
+    {
+      "type": "select",
+      "label": "Best Crypto",
+      "variable": "crypto",
+      "options": [
+        {
+          "value": "DOGE"
+          "text": "Dogecoin"
+        },
+        {
+          "value": "BTC"
+          "text": "Bitcoin"
+        }
+      ]
     }
   ]
 }
