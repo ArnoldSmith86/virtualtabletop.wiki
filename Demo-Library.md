@@ -5,6 +5,9 @@ The room has the following demo files in its library:
 ### Chat System
 A guide on how to add a chat feature to rooms.  For more information about the chat system, see [[Chat]].
 
+### Copy Machine
+A holder that copies any widget dropped into it.
+
 ### Massive Map
 Example of how to create boards or map images that extend beyond the visual boundaries of the room.
 
