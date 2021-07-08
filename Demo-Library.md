@@ -11,6 +11,9 @@ A holder that copies any widget dropped into it.
 ### Massive Map
 Example of how to create boards or map images that extend beyond the visual boundaries of the room.
 
+### Reset Properties
+Example of how to use a reset button with custom properties on each widget to easily reset a room.
+
 ### Taking Tricks
 A sample automation routine for card trick taking games.
 
