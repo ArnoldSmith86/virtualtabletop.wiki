@@ -107,21 +107,21 @@ This widget is intended to reflect actions tha a player might take during a game
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
-| backgroundColor |  null  |  For this property, as well as `backgroundColorOH`, `borderColor`, `borderColorOH`, `color`, `image`, `textColor`, and `textColorOH`, any values provided will be appended as an appropriate property in the _CSS_ string for the widget.  |
-| backgroundColorOH |  null  |    |
-| borderColor |  null  |    |
-| borderColorOH |  null  |    |
+| backgroundColor |  null  |  Changes the background color of the button.  Has the same affect as changing the CSS property to something like `"css":"background: ..."` or `"css":"--wcMain: ..."'.  |
+| backgroundColorOH |  null  | Changes the background color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcMainOH: ..."'.  The onhover property is disabled if the CSS `background` property is used instead of `--wcMain`. |
+| borderColor |  null  | Changes the border color of the button.  Has the same affect as changing the CSS property to something like `"css":"border-color: ..."` or `"css":"--wcBorder: ..."'.   |
+| borderColorOH |  null  | Changes the border color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcBorderOH: ..."'.  The onhover property is disabled if the CSS `border-color` property is used instead of `--wcBorder`.   |
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]] and [[Dynamic Expressions]]. |
-| color |  null  |    |
-| image |  null  |    |
+| color |  null  | Has no effect on buttons.   |
+| image |  null  | Adds an image to the button, for example '"image": "/assets/-1499118311_13369"'.   |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the button below cards/tokens. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | svgReplaces |    |    |
 | text      | ""                  | The text displayed on the button. |
-| textColor |  null  |    |
-| textColorOH |  nul  |    |
+| textColor |  null  | Changes the text color of the button.  Has the same affect as changing the CSS property to something like `"css":"color: ..."` or `"css":"--wcFont: ..."'.   |
+| textColorOH |  null  | Changes the text color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcFontOH: ..."'.  The onhover property is disabled if the CSS `color` property is used instead of `--wcBorder`.    |
 | typeClasses | "widget button"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives a button its default appearance. Removing the class "button" MIGHT also break its functionality so just don't touch this property. Consider using "transparent" in _classes_ or set custom appearance with the _css_ property. |
 | width, height | 80              | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 
