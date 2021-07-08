@@ -96,9 +96,9 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | color     | "black"             | The color can be any value supported by CSS. It is exposed as the CSS variable `--color` and is used by the game piece classes. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 | faces     | [ {} ]              | When clicking a widget, it cycles through its faces (the only way to prevent this would be putting an invisible widget on top of it). This property is an array of objects that each contain widget properties. This way you can override any property of the widget. Example: `[{ "classes": "checkersPiece" }, { "classes": "checkersPiece crowned" }]`<br />Make sure that when you use a property in one face definition, you set that same property in all the other face definitions as well. For example if you override the property _image_ in face 0, but not in face 1, it won't be removed when switching to face 1.<br />An example for this is the default checkers piece that adds the class "crowned" to its _classes_ on click. |
-| image     |       |     |
+| image     |   ""    |  Adds an image to the widget, for example '"image": "/assets/-1499118311_13369"'.   |
 | layer     | 1                   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the widget above cards (assuming this will be used mostly for tokens / game pieces).<br />If you add a board using the "Upload board" button on the "Add widget" overlay, the generated widget will have its layer set to -4. |
-| svgReplaces     |          |           |
+| svgReplaces     | {}         | Use to change the color of SVG images. You must know the color(s) used in the SVG image.  For example, most VirtualTabletop assets use `currentColor` so the color can be changed by `"svgReplaces": {"currentColor": "myColor"}` and then by setting the property `myColor` to the desired color.  Can be used to change colors for multiple images.  For example, `"svgReplaces": {"topColor": "newTop", "leftColor": "newLeft"}` will replace the colors `topColor` and `leftColor` in the SVG image with the colors that are in the properties `newTop` and `newLeft`.   |
 | text      | ""                  | Text that will be displayed on the widget. Use _css_ to change size and other properties.<br />See the unicode images at the bottom of the "Game Pieces" column in the "Add widget" overlay as examples. |
 
 # Button
@@ -118,7 +118,7 @@ This widget is intended to reflect actions tha a player might take during a game
 | image |  null  | Adds an image to the button, for example '"image": "/assets/-1499118311_13369"'.   |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the button below cards/tokens. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
-| svgReplaces |    | Has no effect on buttons.   |
+| svgReplaces | {}   | Works the same as it does for basic widgets.   |
 | text      | ""                  | The text displayed on the button. |
 | textColor |  null  | Changes the text color of the button.  Has the same affect as changing the CSS property to something like `"css":"color: ..."` or `"css":"--wcFont: ..."`.   |
 | textColorOH |  null  | Changes the text color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcFontOH: ..."`.  The onhover property is disabled if the CSS `color` property is used instead of `--wcBorder`.    |
