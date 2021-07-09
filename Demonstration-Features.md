@@ -1,4 +1,4 @@
-A room has been created on VirtualTabletop.io to demonstrate requested, recurring, or interesting features.  You can access the room at https://virtualtabletop.io/DemoLibrary.
+A room has been created on VirtualTabletop.io to demonstrate requested, recurring, or interesting features.  These are not complete games, yet are more than a tutorial on a single concept. You can access the room at https://virtualtabletop.io/DemoLibrary.
 
 The room has the following demo files in its library:
 
