@@ -6,9 +6,14 @@
  - ### [[Functions]] 
  - ### [[Dynamic Expressions]]
  - ### [[Computations]]
- - ### [[Public Library Guidelines]] 
- - ### [[Demo Library]]
  - ### [[Dice, Dice Cups and Bags]]
+
+### 2. Available Resources
+ - ### [[Public Library Guidelines]] 
+ - ### [[Games]]
+ - ### [[Tutorials]]
+ - ### [[Assets]]
+ - ### [[Demonstration Features]]
 
 ### 2. Read Me - Newcomers
  - ### [[FAQ for Newcomers]]    
