@@ -235,7 +235,7 @@ Valid characters for variable and index names are alphanumerics,  `_` (underscor
 
 Valid characters for widget and property names expand the above list to include a space. Thus for example if have a property named `"my custom property"`, you can refer to `${PROPERTY my custom property}`. (It is recommended that you do not have custom properties containing the string `OF`!)
 
-Finally, valid characters for strings are alphanumerics, `,` (comma), `.` (period), `(` (left parenthesis), `)` (right parenthesis), space, `_` (underscore), and `-` (hyphen).
+String literals in dynamic expressions can contain any [printable ASCII character](https://en.wikipedia.org/wiki/ASCII#Printable_characters) (\u0020 to \u007e) except single quote `'` (\u0027), double quote `"` (\u0022), and backslash `\` (\u005c).
 
 In addition to these characters, additional characters can be added by using Unicode escapes. In contexts not involving dynamic expressions, a normal Unicode escape such as `\u0024` for `$` is allowed (or you can just paste in the appropriate character).  However, in contexts where a dynamic expression is being evaluated, an extra backslash is required. Thus the above Unicode escape if written inside a variable declaration, or inside a `${...}`, it must be written `\\u0024`. So for example
 ```
