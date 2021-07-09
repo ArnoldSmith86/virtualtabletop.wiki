@@ -2,6 +2,9 @@ Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the
 
 ## Table of Contents
 
+### [[Assets]]
+Information regarding the extensive set of icons, card backs, buttons, and other images available for your use.
+
 ### Buttons  
 Looking for the information that used to be under Buttons? It has moved to [[Functions]]
 
@@ -28,6 +31,9 @@ Read this to get answers to common questions about playing games, creating games
 
 ### [[Functions]]
 Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
+
+### [[Games]]
+Information about the library of publicly available games.
 
 ### [[Guidelines for Use and Privacy Policy]]  
 Self-explanatory.
