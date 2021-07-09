@@ -1,0 +1,1 @@
+The [Assets](https://virtualtabletop.io/Assets) page provides a large number of predefined images such as dice, game pieces, card backs, and the like, as well as a number of useful button images. You can freely include these assets in your room as needed.
