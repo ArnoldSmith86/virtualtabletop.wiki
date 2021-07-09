@@ -44,6 +44,9 @@ Shows a history of the additions, deletions, and major changes to public library
 ### [[TestCafé]]
 Explains how to use TestCafé to verify that pull requests in GitHub are working as planned.  This information is only intended for those who use GitHub to create and merge pull requests.
 
+### [[Tutorials]]
+Tutorials provide extended examples of the use of a particular programming feature or group of related features.
+
 ### [[Upcoming Changes]]  
 Shows what projects are in the works, generally for near-term improvements. Longer-range projects are discussed in various places in Discord, GitHub, and live meetings.
 
