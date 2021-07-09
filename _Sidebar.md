@@ -6,7 +6,6 @@
  - ### [[Functions]] 
  - ### [[Dynamic Expressions]]
  - ### [[Computations]]
- - ### [[Dice, Dice Cups and Bags]]
 
 ### 2. Available Resources
  - ### [[Public Library Guidelines]] 
@@ -22,6 +21,7 @@
 ### 4. Changes
  - ### [[Upcoming Changes]]    
  - ### [[Version Upgrades]]  
+ - ### [[Dice, Dice Cups and Bags]]
  - ### [[Public Library Change Log]]
 
 ### 5. Technical Information
