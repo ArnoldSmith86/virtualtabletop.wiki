@@ -15,16 +15,16 @@
  - ### [[Assets]]
  - ### [[Demonstration Features]]
 
-### 2. Read Me - Newcomers
+### 3. Read Me - Newcomers
  - ### [[FAQ for Newcomers]]    
  - ### [[Guidelines for Use and Privacy Policy]]  
 
-### 3. Changes
+### 4. Changes
  - ### [[Upcoming Changes]]    
  - ### [[Version Upgrades]]  
  - ### [[Public Library Change Log]]
 
-### 4. Technical Details
+### 5. Technical Information
  - ### [[Docker]]  
  - ### [[Internals]]  
  - ### [[TestCafé]]  
