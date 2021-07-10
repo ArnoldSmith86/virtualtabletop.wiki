@@ -25,7 +25,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 
 *[CANVAS](#canvas) and [TIMER](#timer) are two functions directly related to one widget type. They were created according to the need of the composed widgets created for canvas and timers.
 
-In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function is used in many existing games, but the [IF](#if) statement now provides better functionality and is easier to understand. You should strongly consider using [IF](#if) rather than [skip](#skip).
+In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function deprecated and should not be used in new games, as the [IF](#if) statement provides better functionality and is easier to understand.
 
 [Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
@@ -866,6 +866,8 @@ This function simplifies the control of timer widgets using routines. the mode p
 
 
 Parameters:
+* timer: _timerID_ - specifies the timer to modify. If _timerID_ is not the id of a timer, the operation will be ignored.
+* collection: _collection name_ - specifies the collection of timers to sort if no timer is specified. Widgets in the collection that are not timers will be ignored. Defaults to DEFAULT collection.
 * mode: _set/ inc/ dec/ pause/ start/ toggle/ reset_ - specifies the mode to be applied to the timer (the other parameters may be ignored depending on the mode) (defaults to **toggle**)
     * set: uses _value_ as the new value of timer's _milliseconds_
     * inc / dec: increases or decreases timer's _milliseconds_ by _value_
@@ -873,11 +875,8 @@ Parameters:
     * start: sets timer's _paused_ to false
     * toggle: toggle timer's _paused_ between true and false
     * reset: sets timer's _milliseconds_ to timer's _start_ value and sets timer's _paused_ to true
-* timer: _timer id_ - specifies the target timer (defaults to null)
-* collection: _timer id_ - specifies the target collection. Only timers will be used. (defaults to null)
-* value: _number_ - value to be applied by _set/ inc/ dec_  (defaults to 0)
-    * if value is a string it will take the value stored in a property that matches the string. example: start will return the timer's _start_ value
-* seconds: _number_ - similar to value but this parameter is converted to milliseconds before executing. this does not support the property directing mechanic.  (defaults to 0) 
+* value: _number/string_ - value in milliseconds to be applied by _set/ inc/ dec_. If a _string_ is given, the value used will be the numeric value stored in a property with that name (thus for example `"value": "start"` will use the timer's _start_ value). (defaults to 0)
+* seconds: _number_ - similar to value but this parameter is converted to milliseconds by multiplying by 1000 before executing. Note that this value must be a number; there is no conversion of a string to a property name as there is for _value_. (defaults to 0) 
 
 
 ### Code for the reset button in the composed widget:
@@ -904,6 +903,6 @@ Parameters:
 
 ## skip
 
-_Variables_ can be applied to a parameter _skip_ for every function (both low level and high level) and if they evaluate to something Javascript considers to be _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped.
+_skip_ is deprecated and should not be used in new games; [IF](#if) should be used in its place. Some existing games may still use _skip_.
 
-Skip was the first way to realize conditional operations, so many games use that.  However, since the IF function was introduced, this property is deprecated. Room designers should strongly consider using IF as it has more functionality and is more intuitive.
+If the value of the _skip_ parameter evaluates to _true_ (pretty much everything but empty strings, zeros, false or null), this operation will be skipped. _skip_ may be used as a parameter to any of the functions above.
