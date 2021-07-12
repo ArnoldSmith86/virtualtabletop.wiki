@@ -590,11 +590,11 @@ Field Definition Parameters:
       "variable": "crypto",
       "options": [
         {
-          "value": "DOGE"
+          "value": "DOGE",
           "text": "Dogecoin"
         },
         {
-          "value": "BTC"
+          "value": "BTC",
           "text": "Bitcoin"
         }
       ]
