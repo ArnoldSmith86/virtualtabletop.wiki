@@ -39,10 +39,10 @@ Each routine begins with a number of predefined variables:
 * `playerName` - name of the player clicking the widget
 * `playerColor` - color of player clicking the widget
 * `activePlayers` - list of active players' names in room
-* `thisID` - _id_ of the clicked widget
+* `thisID` - _id_ of the widget containing the routine
 
 Each routine begins with a predefined collection:
-* `thisButton` - a collection with the clicked widget itself
+* `thisButton` - a collection with the widget containing the routine
 
 
 Here's what flipping the top card of a holder to its back side ("face") would look like in a button:
