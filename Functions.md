@@ -149,8 +149,8 @@ To return a value from the sub-routine to the calling routine, it must be stored
 Parameters:
 * routine: _routine name_ - specifies the name of the routine to execute (routine names must end with "Routine")
 * widget: _widget id_ - specifies the widget that contains the routine (defaults to the current widget)
-* return: _true/false_ - if set to true, the called routine acts as a sub-routine which will return to the current routine (defaults to _true_)
 * variable: _variable name_ - this variable stores the value passed from the called sub-routine (defaults to "result") 
+* return: _true/false_ - if set to true (the default), the called routine will return the contents of the variable "result" into _variable name_. If set to false, no value will be returned.
 * arguments: _JSON object_ - any properties of this object are passed as variables to the called routine (optional)
 
 ```JS
