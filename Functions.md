@@ -731,7 +731,7 @@ Parameters:
 * value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
 * max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
 * collection: _collection name_ - specifies the collection to be created/changed (defaults to DEFAULT collection)
-* mode: _set_ / _add_  - "set" replaces any previously stored widgets in a collection, whereas "add" extends the collection
+* mode: _set_ / _add_  - "set" (the default) replaces any previously stored widgets in a collection, whereas "add" extends the collection
 * sortBy: allows to sort the collection with a _key_ and _reverse_ option (see [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions/_edit#sort)) - the collection is sorted AFTER adding elements to it
 
 ```JS
