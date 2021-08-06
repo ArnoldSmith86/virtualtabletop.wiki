@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|August 2021|Bulls<br/>The Team II|  | |
 |July 2021|Moving Walls 3D<br/>Iago|Timer (Appearance)<br/>Sort (Poker Hands)<br/>inheritFrom  | |
 |June 2021|Tic-Tac-Toe-Tye<br/>Fantasy Wars<br/>Hangman<br/>Dix Cards<br/>Dix Dice<br/>Tangrams|Array (major revisions, renamed)<br/>Strings<br/>Comparisons<br/>Math<br/>State Dependent Routines<br/>Functions - IF (Used Buttons)<br/>~~Functions: COMPUTE~~<br/>Functions - FOREACH<br/>faceTemplates<br/>Functions: CLICK (Modes)|Other Widgets (Misc Tools)|
 |May 2021|Fireworks<br/>Magician<br/>Pairs<br/>Adedanha<br/>Liar's Dice|Functions: GET (major revisions)<br/>Button Appearance (CSS Shapes)<br/>JSON User Guide<br/>changeRoutine<br/>Timer<br/>Button Appearance (Introduction)<br/>~~Functions: RANDOM~~<br/>|Other Widgets (Coordinate Helper)|
