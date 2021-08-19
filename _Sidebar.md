@@ -6,6 +6,7 @@
  - ### [[Functions]] 
  - ### [[Dynamic Expressions]]
  - ### [[Computations]]
+ - ### [[Cards and Decks]]
 
 ### 2. Available Resources
  - ### [[Public Library Guidelines]] 
