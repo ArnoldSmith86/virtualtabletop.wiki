@@ -138,6 +138,8 @@ This widget is intended to reflect actions tha a player might take during a game
 
 # Card
 
+See [[Cards and Decks]] for more information.
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | activeFace | 0                  | The index of the currently visible card face. This is what changes when you click the card (or flip the card using a button). The faces are defined in the _deck_. |
@@ -150,11 +152,13 @@ This widget is intended to reflect actions tha a player might take during a game
 
 # Deck
 
+See [[Cards and Decks]] for more detailed information regarding these properties.
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | cardDefaults | {}               | An object of any properties that will be "added" to all the cards belonging to this deck. See _cards_. Example: { "width": 70, "height": 70 } |
-| cardTypes | {}                  | The definition of all different card types. This will be its own wiki page, but for now here is an example: `{ "1J": {"image": "/i/cards-default/1J.svg"}, "2J": {"image": "/i/cards-default/2J.svg"}, ... }` |
-| faceTemplates | []              | The definition of how the different faces of the cards look like. This will be its own wiki page, but for now, here is an example from the Rotation tutorial: `[ {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "static", "value": "/i/cards-default/2B.svg"}] }, {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "dynamic", "value": "image"  }] } ]` |
+| cardTypes | {}                  | The definition of all different card types. Here is an example: `{ "1J": {"image": "/i/cards-default/1J.svg"}, "2J": {"image": "/i/cards-default/2J.svg"}, ... }`. |
+| faceTemplates | []              | The definition of how the different faces of the cards look like. Here is an example from the Rotation tutorial: `[ {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "static", "value": "/i/cards-default/2B.svg"}] }, {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "dynamic", "value": "image"  }] } ]`.|
 | typeClasses | "widget deck"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the deck its default appearance and hides it in play mode. |
 | width, height | 86              | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Please note that this has nothing to do with the cards and only affects the edit mode representation of the deck. |
 
