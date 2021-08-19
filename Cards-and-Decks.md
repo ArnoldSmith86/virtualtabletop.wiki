@@ -85,7 +85,7 @@ The second _faceTemplate_ in the default deck specifies that the face of each ca
 Each card in the default deck has two faces, so there are two _faceTemplates_ defined.
 In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if its array element specifies `"valueType": "static"`. A property may be customized for each card if its array element specifies `"valueType": "dynamic"`, in which case the name of the custom property is given by the `value` and ts type (`"image"` or `"text"`) is given by the `type`.
 
-Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.
+Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.  For example, it is possible to create a _changeRoutine_ or _clickRoutine_.
 
 Properties set in _faceTemplates_ will override properties set in _cardDefaults_, _cardTypes_, or on the card. However, text cannot be set in _faceTemplates_.
 
