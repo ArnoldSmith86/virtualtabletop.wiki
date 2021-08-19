@@ -2,9 +2,13 @@
 
 Cards are a type of widget with specific behavior and default settings designed to simulate different types of cards.  Most of the properties of card widgets are defined in their deck, and every card must belong to a deck.  Cards are not visible in edit mode, but they are selectable in the JSON editor.  In the JSON editor (or by using SET) a property can be set on the cards directly, and that property will override any properties set in cardDefaults or cardTypes.
 
+Although one normally thinks of cards as having two faces, a front and a back, cards in VTT can have an arbitrary number of faces.
+
 ## Decks
 
-_Decks_ define most of the properties of a card. Those properties can be defined in _cardDefaults_, _faceTemplates_, or _cardTypes_ (which are all properties of a _deck_).  _Decks_ appear in edit mode as a circle with two rectangles and a number inside it (the number reflects the number of cards in the deck). They can also be selected in the JSON editor by using the appropriate function key.
+A deck consists of a number of cards, each of which is an instance of a _cardType_. A deck may have multiple instances of a given _cardType_ (for example, a standard 54-card deck might have two identical jokers). The properties of each card are defined by the _cardDefaults_, _faceTemplates_, or _cardTypes_ properties of _decks_.  
+
+_Decks_ appear in edit mode as a circle with two rectangles and a number inside it (the number reflects the number of cards in the deck). They can also be selected in the JSON editor by using the appropriate function key.
 
 A portion of the JSON for the default deck is shown below. The various elements are described after that.
 ```
@@ -61,9 +65,14 @@ A portion of the JSON for the default deck is shown below. The various elements 
   ]
 ```
 
+## _cardTypes_
+
+_cardTypes_ contains properties that only apply to a specific type of card (e.g. an Ace of Clubs, shown).  The values of dynamic properties for each _cardType_ that are entered in the Deck Editor are stored in _cardTypes_.
+
 ## _cardDefaults_
 
-_cardDefaults_ contain default properties that apply to both sides of every card in a _deck_.  Usually the `width` and `height` of both sides of every card in a deck is the same, so they would normally be set in _cardDefaults_. (Note that the _cardDefaults_ given here do not actually appear in the JSON for the default deck, as these are the default values for the `width` and `height` parameters.)
+_cardDefaults_ contain default properties that apply to both sides of every card in a _deck_.  Usually the `width` and `height` of both sides of every card in a deck is the same, so they would normally be set in _cardDefaults_. (Note that the _cardDefaults_ given here do not actually appear in the JSON for the default deck, as these are the default values for the `width` and `height` parameters.)  Properties set in _cardDefaults_ will override properties set in _cardTypes_.
+
 
 ## _faceTemplates_
 
@@ -76,11 +85,9 @@ The second _faceTemplate_ in the default deck specifies that the face of each ca
 Each card in the default deck has two faces, so there are two _faceTemplates_ defined.
 In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if its array element specifies `"valueType": "static"`. A property may be customized for each card if its array element specifies `"valueType": "dynamic"`, in which case the name of the custom property is given by the `value` and ts type (`"image"` or `"text"`) is given by the `type`.
 
+Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.
+
 Properties set in _faceTemplates_ will override properties set in _cardDefaults_, _cardTypes_, or on the card. However, text cannot be set in _faceTemplates_.
-
-## cardTypes
-
-_cardTypes_ contains properties that only apply to a specific type of card (e.g. an Ace of Clubs, shown).  The values of dynamic properties for each _cardType_ that are entered in the Deck Editor are stored in cardTypes.  Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.  Properties set in _cardDefaults_ will override properties set in _cardTypes_.
 
 
 ## Editing decks and cards
