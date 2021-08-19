@@ -2,13 +2,13 @@
 
 Cards are a type of widget with specific behavior and default settings designed to simulate different types of cards.  Most of the properties of card widgets are defined in their deck, and every card must belong to a deck.  Cards are not visible in edit mode, but they are selectable in the JSON editor.  In the JSON editor (or by using SET) a property can be set on the cards directly, and that property will override any properties set in cardDefaults or cardTypes.
 
-Although one normally thinks of cards as having two faces, a front and a back, cards in VTT can have an arbitrary number of faces.
+Although one normally thinks of cards as having two faces, a front and a back, cards in VirtualTableTop can have an arbitrary number of faces.
 
 ## Decks
 
 A deck consists of a number of cards, each of which is an instance of a _cardType_. A deck may have multiple instances of a given _cardType_ (for example, a standard 54-card deck might have two identical jokers). The properties of each card are defined by the _cardDefaults_, _faceTemplates_, or _cardTypes_ properties of _decks_.  
 
-_Decks_ appear in edit mode as a circle with two rectangles and a number inside it (the number reflects the number of cards in the deck). They can also be selected in the JSON editor by using the appropriate function key.
+_Decks_ appear in edit mode as a circle with two rectangles and a number inside it. The number reflects the number of cards in the deck available for players to use; cards that are in the deck but are hidden do not show in this numerical display (for example, jokers in the default deck). _Decks_ can also be selected in the JSON editor by using the appropriate function key.
 
 A portion of the JSON for the default deck is shown below. The various elements are described after that.
 ```
