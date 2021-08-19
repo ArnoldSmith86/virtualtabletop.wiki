@@ -8,7 +8,7 @@ Information regarding the extensive set of icons, card backs, buttons, and other
 ### Buttons  
 Looking for the information that used to be under Buttons? It has moved to [[Functions]]
 
-### Cards and Decks  
+### [[Cards and Decks]]  
 An explanation of the special properties and features of cards and decks.
 
 ### [[Computations]]
