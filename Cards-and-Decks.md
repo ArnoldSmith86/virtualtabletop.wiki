@@ -4,7 +4,7 @@ Cards are a type of widget with specific behavior and default settings designed 
 
 ## Decks
 
-_Decks_ define most of the properties of a card. Those properties can be defined in _cardDefaults_, _faceTemplates_, or _cardTypes_ (which are all properties of a _deck_).  _Decks_ are only appear in edit mode as a cirle with two rectangles and a number inside it. They can also be selected in the JSON editor by using the appopriate function key.
+_Decks_ define most of the properties of a card. Those properties can be defined in _cardDefaults_, _faceTemplates_, or _cardTypes_ (which are all properties of a _deck_).  _Decks_ appear in edit mode as a circle with two rectangles and a number inside it (the number reflects the number of cards in the deck). They can also be selected in the JSON editor by using the appropriate function key.
 
 A portion of the JSON for the default deck is shown below. The various elements are described after that.
 ```
@@ -69,12 +69,12 @@ _cardDefaults_ contain default properties that apply to both sides of every card
 
 _faceTemplates_ is used to specify additional properties that apply to all cards in a deck. 
 
-Notice that there are two faces in the default card _faceTemplates_. 
 Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), a `valueType` of `static` (because it is the same for all cards in the deck), and a value that refers to the url of the image.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in css in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
 
 The second _faceTemplate_ in the default deck specifies that the face of each card will have a different image, by using `"valueType": "dynamic"`. For this _faceTemplate_, `"value": "image"` says that the property being propagated to each card is named `"image"`, and `"type": "image"` means that that property should be given an image as its value. 
 
-Thus in general, a _faceTemplate_ is an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if its array element specifies `"valueType": "static"`. A property may be customized for each card if its array element specifies `"valueType": "dynamic"`, in which case the name of the custom property is given by the `value` and ts type (`"image"` or `"text"`) is given by the `type`.
+Each card in the default deck has two faces, so there are two _faceTemplates_ defined.
+In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if its array element specifies `"valueType": "static"`. A property may be customized for each card if its array element specifies `"valueType": "dynamic"`, in which case the name of the custom property is given by the `value` and ts type (`"image"` or `"text"`) is given by the `type`.
 
 Properties set in _faceTemplates_ will override properties set in _cardDefaults_, _cardTypes_, or on the card. However, text cannot be set in _faceTemplates_.
 
