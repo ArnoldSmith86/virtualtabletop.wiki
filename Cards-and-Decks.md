@@ -10,8 +10,7 @@ A deck consists of a number of cards, each of which is an instance of a _cardTyp
 
 A deck may have multiple instances of a given _cardType_ (for example, a standard 54-card deck might have two identical jokers); it may also have no instances of a given _cardType_ (for example, the default deck contains _cardTypes_ defining jokers, but the deck itself contains no jokers, so contains no _cards_ of that _cardType_). 
 
-_Decks_ appear in edit mode as a circle with two rectangles and a number inside it. The number reflects the number of cards in the deck. Editing a deck by this method allows you to edit each card in the deck.
-_Decks_ can also be selected in the JSON editor by using the appropriate function key, but editing individual cards in the JSON editor requires actually selecting the card in question; cards cannot be accessed from the _deck_ from within the JSON editor.
+_Decks_ appear in edit mode as a circle with two rectangles and a number inside it. The number reflects the number of cards in the deck. For example, the default deck shows 52, because the jokers are not in the _deck_ but are available as _cardTypes_. Editing a deck by this method allows you to edit each card in the deck. _Decks_ can also be selected in the JSON editor by using the appropriate function key, but editing individual cards in the JSON editor requires actually selecting the card in question; cards cannot be accessed from the _deck_ from within the JSON editor.
 
 A portion of the JSON for the default deck is shown below. The various elements are described after that.
 ```
