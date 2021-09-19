@@ -14,6 +14,7 @@
  - ### [[Tutorials]]
  - ### [[Assets]]
  - ### [[Demonstration Features]]
+ - ### [[Useful Code Snippets]]
 
 ### 3. Read Me - Newcomers
  - ### [[FAQ for Newcomers]]    
