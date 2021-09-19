@@ -28,5 +28,5 @@ If _holderID_ is the `id` of a holder, this code will return a collection consis
       "property": "id",
       "relation": "!="
       "value": null,
-   }
+    }
 ```
