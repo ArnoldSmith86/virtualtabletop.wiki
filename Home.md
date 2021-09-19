@@ -62,6 +62,9 @@ Shows what projects are in the works, generally for near-term improvements. Long
 ### [[URL Properties]]  
 Information that helps explain how to create special links to rooms.
 
+### [[Useful code snippets]]
+Contains some short patterns that do useful things, suitable for incorporating in your game code.
+
 ### [[Version Upgrades]]  
 Sometimes, changes will be made to the underlying code that may break existing games. We will do our best to mitigate that and gracefully transition games from one version to the next. Look here for information about what steps may be required for game creators.
 
