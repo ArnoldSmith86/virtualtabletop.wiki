@@ -458,7 +458,7 @@ invokes the routine named `myRoutine` in the current widget, passing it in turn 
 
 ## GET
 
-This function reads a given _property_ (default _id_) of a single widget - or determines an aggregated property value of multiple widgets in a _collection_ and stores the result in a _variable_.
+This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
 
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to use (defaults to DEFAULT collection).
