@@ -26,7 +26,7 @@ If _holderID_ is the `id` of a holder, this code will return a collection consis
       "source": "DEFAULT",
       "max": 1,
       "property": "id",
-      "relation": "!="
-      "value": null,
+      "relation": "!=",
+      "value": null
     }
 ```
