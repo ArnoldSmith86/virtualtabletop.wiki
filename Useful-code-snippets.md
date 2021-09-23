@@ -55,3 +55,4 @@ Add a timer to the room, but you can hide it offscreen.  The timer must be runni
     }
   ]
 ```
+The way this works is that the `changeRoutine`, which executes every time the timer clicks, saves the active player list in the `playerlist` property. The `playerlistGlobalUpdateRoutine` fires when that list changes, allowing you to take whatever actions you want.
