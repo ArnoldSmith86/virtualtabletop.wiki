@@ -30,3 +30,28 @@ If _holderID_ is the `id` of a holder, this code will return a collection consis
       "value": null
     }
 ```
+
+## Take an action when a player enters or leaves the room
+
+Add a timer to the room, but you can hide it offscreen.  The timer must be running for this to work. To the timer, add the following code:
+
+```
+"changeRoutine": [
+    {
+      "func": "SELECT",
+      "property": "id",
+      "value": "${thisID}"
+    },
+    {
+      "func": "SET",
+      "property": "playerlist",
+      "value": "${activePlayers}"
+    }
+  ],
+"playerlistGlobalUpdateRoutine": [
+    {
+      "func": "CALL",
+      ... then use CALL to do what you want ...
+    }
+  ]
+```
