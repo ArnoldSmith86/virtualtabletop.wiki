@@ -831,7 +831,7 @@ Parameters:
 
 This function rearranges widgets, i.e. it changes their stacking order (_z position_) according to the given sort criteria.
 
-When sorted widgets have identical values, they retain their relative stacking order.
+Widgets with null values are sorted to the bottom of a pile of widgets, and widgets with identical key values retain their relative stacking order.
 
 If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
 
