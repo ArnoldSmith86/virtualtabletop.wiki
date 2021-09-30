@@ -149,7 +149,7 @@ Parameters:
 * routine: _routine name_ - specifies the name of the routine to execute (routine names must end with "Routine")
 * widget: _widget id_ - specifies the widget that contains the routine (defaults to the current widget)
 * variable: _variable name_ - this variable stores the value passed from the called sub-routine (defaults to "result") 
-* return: _true/false_ - if set to true (the default), the called routine will return the contents of the variable "result" into _variable name_. If set to false, no value will be returned.
+* return: _true/false_ - if set to _false_, execution of subsequent statements in the routine containing the `CALL` will be skipped. That is, it will be as if the `CALL` had been the last statement in its routine. The default is _true_, so that execution will proceed normally after the `CALL`
 * arguments: _JSON object_ - any properties of this object are passed as variables to the called routine (optional)
 
 ```JS
