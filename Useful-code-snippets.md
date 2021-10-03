@@ -56,3 +56,11 @@ Add a timer to the room, but you can hide it offscreen.  The timer must be runni
   ]
 ```
 The way this works is that the `changeRoutine`, which executes every time the timer clicks, saves the active player list in the `playerlist` property. The `playerlistGlobalUpdateRoutine` fires when that list changes, allowing you to take whatever actions you want.
+
+## Add background to holder
+
+Holders do not have an `image` property so it is not possible to use that parameter to add an image to a holder.  However, using CSS, it is possible to turn a holder into an image.  Add the following CSS to a holder to add a starfield image to the holder.  The background-size portion of the CSS fixes the issue that the background size changes when the border updates from dragging and dropping.
+
+```
+"css": "background: no-repeat center url(/assets/206954176_1013912); background-size:cover;border:calc(1px / var(--scale)) solid transparent"
+```
