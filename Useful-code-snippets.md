@@ -59,7 +59,7 @@ The way this works is that the `changeRoutine`, which executes every time the ti
 
 ## Add background to holder
 
-Holders do not have an `image` property so it is not possible to use that parameter to add an image to a holder.  However, using CSS, it is possible to turn a holder into an image.  Add the following CSS to a holder to add a starfield image to the holder.  The background-size portion of the CSS fixes the issue that the background size changes when the border updates from dragging and dropping.
+Holders do not have an `image` property so it is not possible to use that to add an image to a holder.  However, using CSS, it is possible to turn a holder into an image.  Add the following CSS to a holder to add a starfield image to the holder (or replace the URL portion with any image on VTT or the full URL to an image anywhere on the internet).  The background-size portion of the CSS ensures that the background size does properly adjusts when the border updates from dragging and dropping.
 
 ```
 "css": "background: no-repeat center url(/assets/206954176_1013912); background-size:cover;border:calc(1px / var(--scale)) solid transparent"
