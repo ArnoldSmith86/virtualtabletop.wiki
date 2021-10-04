@@ -1,5 +1,15 @@
 This page holds small code snippets that you might find useful when building a game. The intent is that they should require minimal modification to be used in line or as a callable [Routine](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).  If you want more complete tools that do more complicated activities (such as generate tooltips or game tiles), check out https://virtualtabletop.io/DemoLibrary. This wiki entry is for smaller bits of code.
 
+### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/_edit#retrieve-the-top-card-inside-a-given-holder)
+
+### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/_edit#take-an-action-when-a-player-enters-or-leaves-the-room)
+
+### [Add background image to a holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/_edit#add-background-image-to-a-holder)
+
+
+***
+
+
 ## Retrieve the top card inside a given holder
 
 If _holderID_ is the `id` of a holder, this code will return a collection consisting of the top card in the deck inside that holder. Note that in the unlikely case that there are two decks in the holder, results may be unexpected, as this code simply returns the card in the holder which has the highest `z`-value.
@@ -57,10 +67,11 @@ Add a timer to the room, but you can hide it offscreen.  The timer must be runni
 ```
 The way this works is that the `changeRoutine`, which executes every time the timer clicks, saves the active player list in the `playerlist` property. The `playerlistGlobalUpdateRoutine` fires when that list changes, allowing you to take whatever actions you want.
 
-## Add background to holder
+## Add background image to a holder
 
 Holders do not have an `image` property so it is not possible to use that to add an image to a holder.  However, using CSS, it is possible to turn a holder into an image.  Add the following CSS to a holder to add a starfield image to the holder (or replace the URL portion with any image on VTT or the full URL to an image anywhere on the internet).  The background-size portion of the CSS ensures that the background size does properly adjusts when the border updates from dragging and dropping.
 
 ```
 "css": "background: no-repeat center url(/assets/206954176_1013912); background-size:cover;border:calc(1px / var(--scale)) solid transparent"
 ```
+
