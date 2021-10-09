@@ -78,12 +78,12 @@ Holders do not have an `image` property so it is not possible to use that to add
 
 ## Add holders to every card in a deck
 
-If you are making a board game and need a lot of holders for the game pieces as they move around the board, you might consider this technique.  Create a deck of "cards" that contain whatever visual image you want for the spaces on the board.  Place the "cards" as tiles or in a circle or in whatever shape is needed for the board.  Then use the following code to put a make a button that will put a holder on each card.  When done, you can delete the button.
+If you are making a board game and need a lot of holders for the game pieces as they move around the board, you might consider this technique.  Create a deck of "cards" that contain whatever visual image you want for the spaces on the board.  Place the "cards" as tiles or in a circle or in whatever shape is needed for the board.  Then create a holder that is the size and shape you want it to be.  Finally, use the following code to put a make a button that will put a holder on each card.  When done, you can delete the button. At the bottom of the code, change `"targetDeck"` and `"targetHolder"` to the names of your deck and holder.
 
 ```
 {
   "type": "button",
-  "id": "1r1v",
+  "id": "holderButton",
   "clickRoutine": [
     {
       "func": "SELECT",
@@ -111,7 +111,7 @@ If you are making a board game and need a lot of holders for the game pieces as 
       ]
     }
   ],
-  "targetDeck": "f9ym",
-  "targetHolder": "ykdu"
+  "targetDeck": "nameofDeck",
+  "targetHolder": "nameofHolder"
 }
 ```
