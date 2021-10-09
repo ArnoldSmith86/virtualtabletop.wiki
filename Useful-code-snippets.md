@@ -1,11 +1,12 @@
 This page holds small code snippets that you might find useful when building a game. The intent is that they should require minimal modification to be used in line or as a callable [Routine](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).  If you want more complete tools that do more complicated activities (such as generate tooltips or game tiles), check out https://virtualtabletop.io/DemoLibrary. This wiki entry is for smaller bits of code.
 
-### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/_edit#retrieve-the-top-card-inside-a-given-holder)
+### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/retrieve-the-top-card-inside-a-given-holder)
 
-### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/_edit#take-an-action-when-a-player-enters-or-leaves-the-room)
+### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/take-an-action-when-a-player-enters-or-leaves-the-room)
 
-### [Add background image to a holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/_edit#add-background-image-to-a-holder)
+### [Add background image to a holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/add-background-image-to-a-holder)
 
+### [Add holders to every card in a deck](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/add-holders-to-every-card-in-a-deck)
 
 ***
 
@@ -75,3 +76,42 @@ Holders do not have an `image` property so it is not possible to use that to add
 "css": "background: no-repeat center url(/assets/206954176_1013912); background-size:cover;border:calc(1px / var(--scale)) solid transparent"
 ```
 
+## Add holders to every card in a deck
+
+If you are making a board game and need a lot of holders for the game pieces as they move around the board, you might consider this technique.  Create a deck of "cards" that contain whatever visual image you want for the spaces on the board.  Place the "cards" as tiles or in a circle or in whatever shape is needed for the board.  Then use the following code to put a make a button that will put a holder on each card.  When done, you can delete the button.
+
+```
+{
+  "type": "button",
+  "id": "1r1v",
+  "clickRoutine": [
+    {
+      "func": "SELECT",
+      "property": "deck",
+      "value": "${PROPERTY targetDeck}"
+    },
+    {
+      "func": "SELECT",
+      "property": "id",
+      "value": "${PROPERTY targetHolder}",
+      "collection": "holder"
+    },
+    {
+      "func": "FOREACH",
+      "loopRoutine": [
+        {
+          "func": "CLONE",
+          "source": "holder",
+          "properties": {
+            "x": 0,
+            "y": 0,
+            "parent": "${widgetID}"
+          }
+        }
+      ]
+    }
+  ],
+  "targetDeck": "f9ym",
+  "targetHolder": "ykdu"
+}
+```
