@@ -1,8 +1,8 @@
 This page holds small code snippets that you might find useful when building a game. The intent is that they should require minimal modification to be used in line or as a callable [Routine](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).  If you want more complete tools that do more complicated activities (such as generate tooltips or game tiles), check out https://virtualtabletop.io/DemoLibrary. This wiki entry is for smaller bits of code.
 
-### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/retrieve-the-top-card-inside-a-given-holder)
+### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/edit#retrieve-the-top-card-inside-a-given-holder)
 
-### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/take-an-action-when-a-player-enters-or-leaves-the-room)
+### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/edit#take-an-action-when-a-player-enters-or-leaves-the-room)
 
 ### [Add background image to a holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets/add-background-image-to-a-holder)
 
