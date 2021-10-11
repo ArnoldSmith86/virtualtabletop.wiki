@@ -715,7 +715,7 @@ Parameters:
 
 ## SELECT
 
-This function identifies widgets that match the given criteria and stores the resulting widget references as a _collection_ for use in subsequent operations.
+This function first identifies widgets that match the criteria given by the _source_, _type_, _property_, _relation_, _value_, and _max_ parameters. The _mode_ parameter then defines how that set of widgets gets used to determine the result of the `SELECT` function, which is returned in the collection given by the _collection_ parameter (or the `DEFAULT` collection if there is no _collection_ parameter). That collection is sorted as requested by the _sortBy_ parameter.
 
 Note that when selecting _piles_ (e.g. by selecting _all_ from the surface), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
 
@@ -726,8 +726,8 @@ Parameters:
 * relation: _< / <= / == / === / != / >= / > / in_ - specifies the comparator (defaults to ===)
 * value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
 * max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
-* collection: _collection name_ - specifies the collection to be created/changed (defaults to DEFAULT collection)
-* mode: _set_ / _add_  - "set" (the default) replaces any previously stored widgets in a collection, whereas "add" extends the collection
+* collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection)
+* mode: _set_ / _add_ / _remove_ / _intersect_ - _set_ (the default) replaces the contents of _collection_ by the selected widgets. _add_ extends _collection_ by the selected widgets. _remove_ removes from _collection_ any selected widgets that are also in _collection_. Finally, _intersect_ replaces _collection_ by the set of selected widgets that are also in _collection_ (that is, it removes from _collection_ any selected widgets that are *not* in _collection_).
 * sortBy: allows to sort the collection with a _key_ and _reverse_ option (see [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions/_edit#sort)) - the collection is sorted AFTER adding elements to it
 
 ```JS
