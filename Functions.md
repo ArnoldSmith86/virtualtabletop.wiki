@@ -356,7 +356,7 @@ This function flips cards and basic widgets to the given face number (for "norma
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to flip (optional)
 * collection: _collection name_ - specifies the collection of widgets to flip (defaults to DEFAULT collection)
-* count: _number_ - limits the amount of flipped widgets (defaults to 1 if omitted; use 0 to indicate no limit)
+* count: _number_ - limits the amount of flipped widgets (defaults to 0 if omitted; use 0 to indicate no limit)
 * face: _number_ - specifies the target face number. When omitted, flips to the next or a random face as configured in the widgets _faceCycle_ property
 * faceCycle: _forward_/_backward_/_random_ - allows to temporarily override the faceCycle property for this operation
 
