@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|October 2021|Zookeeper<br/>Animal Riace<br/>Shape Sorter<br/>Rackball<br/>Stacker<br/>Elemental|  | |
 |August 2021|Bulls<br/>The Team II|  | |
 |July 2021|Moving Walls 3D<br/>Reversi|Timer (Appearance)<br/>Sort (Poker Hands)<br/>inheritFrom  | |
 |June 2021|Tic-Tac-Toe-Tye<br/>Fantasy Wars<br/>Hangman<br/>Dix Cards<br/>Dix Dice<br/>Tangrams|Array (major revisions, renamed)<br/>Strings<br/>Comparisons<br/>Math<br/>State Dependent Routines<br/>Functions - IF (Used Buttons)<br/>~~Functions: COMPUTE~~<br/>Functions - FOREACH<br/>faceTemplates<br/>Functions: CLICK (Modes)|Other Widgets (Misc Tools)|
