@@ -62,6 +62,9 @@ Shows what projects are in the works, generally for near-term improvements. Long
 ### [[URL Properties]]  
 Information that helps explain how to create special links to rooms.
 
+### [[Use of GitHub]]
+A brief description of how we manage the code base on GitHub.
+
 ### [[Useful code snippets]]
 Contains some short patterns that do useful things, suitable for incorporating in your game code.
 
