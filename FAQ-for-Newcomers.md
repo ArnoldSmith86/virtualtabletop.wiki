@@ -231,6 +231,8 @@ Even if you don't know JavaScript, you can help by **joining GitHub and reviewin
 
 **Report any bugs** you find. It's best to do that by creating an issue in GitHub, but even if you haven't joined GitHub, you can report in any appropriate channel in Discord.
 
+Please take a look at [this section](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Use-of-GitHub) for some basic information on how we use GitHub, including a link to a video on how to create a Pull Request.
+
 We need people to help **write tutorials**.  If you had to figure something out on your own and you did, then turn that into a tutorial. Contact us on the #tutorials channel in Discord for advice and support.
 
 We also need people to **edit the wikis**. There are many things we would like to cross-reference, but just haven't had the time yet. Let us know on the #wiki channel if you want to help.
