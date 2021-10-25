@@ -8,7 +8,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Add holders to every card in a deck](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-holders-to-every-card-in-a-deck-1)
 
-### [Display count of cards in each player hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#display-count-of-cards-in-each-players-hand
+### [Display count of cards in each player hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#display-count-of-cards-in-each-players-hand-1)
 
 
 ***
