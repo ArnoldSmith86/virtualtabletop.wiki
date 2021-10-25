@@ -38,6 +38,9 @@ Information about the powerful automation functions available in buttons or any 
 ### [[Games]]
 Information about the library of publicly available games.
 
+### [[GitHub and Pull Requests]]
+A brief description of how we manage the code base on GitHub, and some basic information about generating and testing pull requests (PR). Includes a link to a useful video providing an end-to-end demonstration of a simple PR.
+
 ### [[Guidelines for Use and Privacy Policy]]  
 Self-explanatory.
 
@@ -61,9 +64,6 @@ Shows what projects are in the works, generally for near-term improvements. Long
 
 ### [[URL Properties]]  
 Information that helps explain how to create special links to rooms.
-
-### [[Use of GitHub]]
-A brief description of how we manage the code base on GitHub.
 
 ### [[Useful code snippets]]
 Contains some short patterns that do useful things, suitable for incorporating in your game code.
