@@ -8,7 +8,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Add holders to every card in a deck](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-holders-to-every-card-in-a-deck-1)
 
-### [Display count of cards in each player's hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Display-count-of-cards-in-each-player's-hand
+### [Display count of cards in each player hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Display-count-of-cards-in-each-players-hand
 
 ***
 
@@ -118,7 +118,7 @@ If you are making a board game and need a lot of holders for the game pieces as 
 }
 ```
 
-## Display count of cards in each player's hand
+## Display count of cards in each player hand
 
 This code creates a small box next to the hand that will display each player's name along with a count of the cards that is in each player's hand.  In order to make this fit and look best, you must also change the default properties of the hand position and width to:
 ```
