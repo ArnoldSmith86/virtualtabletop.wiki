@@ -8,6 +8,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Add holders to every card in a deck](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-holders-to-every-card-in-a-deck-1)
 
+### [Display count of cards in each player's hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Display-count-of-cards-in-each-player's-hand
+
 ***
 
 
@@ -113,5 +115,81 @@ If you are making a board game and need a lot of holders for the game pieces as 
   ],
   "targetDeck": "nameofDeck",
   "targetHolder": "nameofHolder"
+}
+```
+
+## Display count of cards in each player's hand
+
+This code creates a small box next to the hand that will display each player's name along with a count of the cards that is in each player's hand.  In order to make this fit and look best, you must also change the default properties of the hand position and width to:
+```
+  "x": 50,
+  "y": 820,
+  "width": 1500
+```
+```
+{
+  "id": "handCounter",
+
+  "parent": "hand",
+  "fixedParent": true,
+
+  "x": 1350,
+  "y": 0,
+  "width": 150,
+  "height": 180,
+
+  "layer": -1,
+  "z": 290,
+
+  "movable": false,
+  "movableInEdit": false,
+
+  "classes": "holder",
+  "css": "padding: 10px; border-radius: 5px 5px 0 0; border: 1px #333 solid",
+  "inheritFrom": {
+    "${PROPERTY parent}": [
+      "height"
+    ]
+  },
+  "text": "",
+  "updateRoutine": [
+    "var cards = {}",
+    {
+      "func": "SELECT",
+      "value": "${PROPERTY parent}"
+    },
+    {
+      "func": "FOREACH",
+      "loopRoutine": [
+        "var owner = ${PROPERTY owner OF $widgetID}",
+        "var cards.$owner = ${cards.$owner} + 1"
+      ]
+    },
+    "var text = ''",
+    {
+      "func": "FOREACH",
+      "in": "${cards}",
+      "loopRoutine": [
+        {
+          "func": "IF",
+          "operand1": "${key}",
+          "operand2": "null",
+          "elseRoutine": [
+            "var value = ${value} - 1",
+            "var text = ${text} + ${key}",
+            "var text = ${text} + ': '",
+            "var text = ${text} + ${value}",
+            "var text = ${text} + '\\u000a'"
+          ]
+        }
+      ]
+    },
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "text",
+      "value": "${text}"
+    }
+  ]
 }
 ```
