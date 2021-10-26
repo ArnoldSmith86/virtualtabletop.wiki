@@ -1,7 +1,7 @@
 
 ## Introduction to Widgets
 
-VTT uses various types of _widgets_ as a visual representation of objects you need for playing a particular game. Each of these types is described in detail below. To better illustrate their usage, it's helpful to consider typical pieces you find in a game box:
+VirtualTabletop uses various types of _widgets_ as a visual representation of objects you need for playing a particular game. Each of these types is described in detail below. To better illustrate their usage, it's helpful to consider typical pieces you find in a game box:
 
 * Boards. A board is typically represented as a _BasicWidget_ as it's mostly just a background image. Many boards have designated areas to place cards on. Represent these areas with _holders_, which are drop-zones that automatically align cards dragged onto them. They can be configured with a background image, but also be made transparent or invisible as needed.
 
@@ -11,13 +11,13 @@ VTT uses various types of _widgets_ as a visual representation of objects you ne
 
 * 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a _BasicWidget_, a _card_ or a _holder_. Use _cards_ when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a _holder_ when you need the object to have one or more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
 
-* Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a _spinner_ or a _card_. Use _cards_ if you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that _cards_ in VTT can have more than two sides/faces, so a typical die could be represented by a 6-sided _card_ which can be flipped to a random side using _buttons_.
+* Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a _spinner_ or a _card_. Use _cards_ if you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that _cards_ in VirtualTabletop can have more than two sides/faces, so a typical die could be represented by a 6-sided _card_ which can be flipped to a random side using _buttons_.
 
 * Timers are represented by _timers_, which are programmable count-down or count-up widgets that can cause routines to execute at prespecified times.
 
 * A _deck_ defines the properties of one or more cards. Think of _cards_ as blank pieces of cardboard. The _deck_ defines what image is shown on the card sides and how many cards of the same type should exist in the game. A standard deck with 52 playing cards has 52 individual card definitions, but many game boxes come with multiple cards of identical look, and that's where _deck_ definitions become useful. In addition, when two or more _cards_ are stacked on a game table, they may form a _pile_. _Piles_ are visually represented by a circular handle displaying the number of _cards_ it contains. The handle can be used to move the cards as a group. Clicking on the handle also allows players to shuffle or flip the _cards_ within the _pile_. The section on [[Cards and Decks]] provides more detailed information on the attributes of _decks_ and _cards_.
 
-In addition, VTT offers **Button** widgets which can be configured to execute one or more functions, such as moving _cards_, updating a _label_, performing math calculations or working with arrays. While these have no direct counterpart in the game box, they generally represent actions that someone playing the game might take. Note that while _buttons_ are the most natural place to put a sequence of actions (called a _routine_), _routines_ may in fact be added to any widget. _Routines_ are discussed in more detail at [Routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).
+In addition, VirtualTabletop offers **Button** widgets which can be configured to execute one or more functions, such as moving _cards_, updating a _label_, performing math calculations or working with arrays. While these have no direct counterpart in the game box, they generally represent actions that someone playing the game might take. Note that while _buttons_ are the most natural place to put a sequence of actions (called a _routine_), _routines_ may in fact be added to any widget. _Routines_ are discussed in more detail at [Routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).
 
 
 If you are familiar with the playingcards.io JSON format, you might be looking for _boards_, _counters_ and _hands_. As noted above, _boards_ are generally just _BasicWidgets_. _Hands_ are just a _holder_ with a few properties preset. _Counters_ are just a combination of _labels_ and _buttons_.
@@ -27,7 +27,7 @@ If you are familiar with the playingcards.io JSON format, you might be looking f
 
 # Widget Overview  
 
-VTT offers the following widgets (in alphabetical order):
+VirtualTabletop offers the following widgets (in alphabetical order):
 
 - [BasicWidget](#basicwidget)
 - [Button](#button)
@@ -42,7 +42,7 @@ VTT offers the following widgets (in alphabetical order):
 
 Each of these widgets has a number of properties that may be configured by the game creator to alter the function or appearance of the widget. In addition, there are a number of [global properties for every widget](#global-properties-for-every-widget) that provide defaults for any widget.
 
-Note that the VTT room is 1600x1000px. It is then scaled to completely cover the browser window (while keeping the aspect ratio). So all pixel values given below in the properties are in relation to those 1600x1000.
+Note that the VirtualTabletop room is 1600x1000px. It is then scaled to completely cover the browser window (while keeping the aspect ratio). So all pixel values given below in the properties are in relation to those 1600x1000.
 
 
 # Global properties for every widget
