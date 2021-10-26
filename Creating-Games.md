@@ -4,7 +4,7 @@ You should read the descriptions of [[Widgets]], [[Functions]], [[Dynamic Expres
 
 In addition, there are a number of [Tutorials](https://github.com/ArnoldSmith86/virtualtabletop-library/tree/master/Tutorials) that explain system programming concepts through extended examples. You may also want to look at the [[Demonstration Features]] to see some concepts that could be useful to you.
 
-Finally, there are a large number of publicly available games that can be loaded, examined, and played from the [VTT](https://virtualtabletop.io) home page.
+Finally, there are a large number of publicly available games that can be loaded, examined, and played from the [VirtualTabletop](https://virtualtabletop.io) home page.
 
 If you want to contribute to the games in the public library or to the tutorials, look at the [[Public Library Guidelines]].
 
