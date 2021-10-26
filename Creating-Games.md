@@ -1,4 +1,4 @@
-Creating games with VTT involves both creation of a user interface with provided widgets as well as programming those widgets by writing [JSON](https://www.json.org/json-en.html).
+Creating games with VirtualTabletop involves both creation of a user interface with provided widgets as well as programming those widgets by writing [JSON](https://www.json.org/json-en.html).
 
 You should read the descriptions of [[Widgets]], [[Functions]], [[Dynamic Expressions]], and [[Computations]] to understand the programming capabilities provided by the system.
 
