@@ -1,6 +1,6 @@
 ### [[Home]]
 
-### 1. How To Guides
+### 1. How To Guides and Basic Features
  - ### [[Creating Games]]  
  - ### [[Widgets]]  
  - ### [[Functions]] 
