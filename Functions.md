@@ -272,7 +272,7 @@ When a collection is applied with the count parameter, each object in the collec
 Parameters:
 * collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
 * count: _number_ - specifies how many times the click is triggered (defaults to 1)
-* mode: _ignoreAll_ / _ignoreClickable_ / _ignoreClickRoutine_ / _respect_ - specifies how to handle clicks on the widget (defaults to "respect")
+* mode: _respect_  / _ignoreClickable_ / _ignoreClickRoutine_ / _ignoreAll_ - specifies how to handle clicks on the widget (see below)
 
 ```JS
 {
@@ -281,6 +281,13 @@ Parameters:
   "count": 2
 }
 ```
+The _mode_ parameter requires some explanation. In general, widgets have a `clickable` property, which indicates whether anything happens when the widget is clicked. They may also have a default function when clicked (for example, a card will be flipped, and a spinner spun). Finally, they may have a `clickRoutine` which, if present, overrides the default function. The _mode_ parameter allows a finer level of control over the interactions among these features:
+* `"mode": "respect"`: This is the default. If `clickable` is false, no action will be taken. Otherwise, the `clickRoutine` will be executed if present. If no `clickRoutine` is present, the default widget action will be performed.
+* `"mode": "ignoreClickable"`: The setting of `clickable` is irrelevant. The `clickRoutine` will be executed if present. If no `clickRoutine` is present, the default widget action will be performed.
+* `"mode": "ignoreClickRoutine"`: If `clickable` is false, no action will be taken. Otherwise, the default widget action will be performed. (That is, this is the same as `"mode": "respect"`, but any `clickRoutine` will be ignored.)
+* `"mode": "ignoreAll"`: The setting of `clickable` is irrelevant. The default widget action will be performed. (That is, this is the same as `"mode": "ignoreClickable"`, but any `clickRoutine` will be ignored.)
+
+These modes may be used, for example, to have a widget that is not clickable by the users but that you can still click with buttons, or to have a click routine in a spinner that can be ignored programmatically to just perform the basic spinner function.
 
 ## CLONE
 
