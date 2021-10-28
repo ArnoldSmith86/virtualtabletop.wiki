@@ -68,9 +68,9 @@ Once you click on the blue play icon, your new game will load. All progress or c
 <details>
 <summary>How does the player list work? (User interface instructions Part 2)</summary>
 
-Click on the blue and white icon that looks like people from the far left (or bottom) of the screen. The player list shows all unique player IDs of everyone that has been in the room. Currently active, in the room, players are in bold, bright text. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+Click on the blue and white icon that looks like people from the far left (or bottom) of the screen. The player list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
-Some games display player names in the position they have chosen to "sit" in by clicking on an object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
+Some games display player names in the position they have chosen to "sit" in by clicking on a seat widget or other object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
 </details>
 
