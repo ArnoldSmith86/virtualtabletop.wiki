@@ -145,7 +145,7 @@ Make sure you know how to open, play, save, update, download, and remove games. 
 
 If you want to start with a pre-existing game, then just load that game up.
 
-If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the chess pieces Game list icon and you will be presented with an empty room. If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room. You can find one at https://virtualtabletop.io/EmptyRoom.
+If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the chess pieces Game list icon and you will be presented with an empty room. If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room or use the JSON Editor to copy the state from another empty room. You can find one at https://virtualtabletop.io/EmptyRoom.
 
 </details>
 
