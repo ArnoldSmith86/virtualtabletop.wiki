@@ -226,7 +226,7 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | hand      | 'hand'              | The widget _id_ of the players hand. (Note that the first hand added to a table will by default be given the id `hand`.) |
 | hideTurn  | false               | If _true_, seat will glow when _turn_ is true. |
 | hideWhenUnused   | false        | If _true_, this seat will be hidden to players already seated if it is empty. (PCIO compatibility) |
-| index     | 1                   | The position of this seat at the table.|
+| index     | 1                   | The position of this seat at the table. When adding a seat through the Add Widget interface, the index number is automatically set to the next higher number.|
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards, holders, labels, and piles; at the same level as buttons and timers. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | player    | ''                  | When a seat is empty, this property will be ''. When someone sits down, the default value of this property will be the _playerName_. The property may be altered in code to change the displayed player name. |
