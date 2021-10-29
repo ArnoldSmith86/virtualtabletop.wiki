@@ -911,8 +911,7 @@ In a game with several seat widgets, this function can be used to change whose t
 Parameters:
 * turn: This parameter, which should be an integer or one of the values `"first"` or `"last"`, is used as specified below under `turnCycle` to choose the next player to move.
 * turnCycle: This string parameter specifies the way in which the next player will be selected:
-    * forward: the index of the next player is the index of the current player plus _turn_ (this is done modulo the number of active players).
-    * backward: the index of the next player is the index of the current player minus _turn_ (this is done modulo the number of active players).
+    * forward or backward: the active players from among the seats being considered (see _source_, below) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of _backward_) the value in _turn_. Computations are done modulo the length of the list.
     * random: chooses a player at random from among active seats. _turn_ is ignored.
     * position: if _turn_ = "first", chooses the active player with the smallest index. If _turn_ = "last", chooses the active player with the largest index.
 * source: _all_ or _collection name_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all seats at the table are considered when deciding whose turn it is next.
