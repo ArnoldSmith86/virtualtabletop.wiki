@@ -634,7 +634,7 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 
 ## MOVE
 
-This function moves widgets into a target holder.
+This function moves widgets into a target holder. If the target of the move is an occupied _seat_, then the move will instead direct the widgets to the hand associated with the seat. In this case, if the hand is set to _childPerOwner_, the owner will be set to the player in the seat.
 
 Parameters:
 * from: _holderID_ (or an array) - specifies the holder(s) that contains the widgets to move
