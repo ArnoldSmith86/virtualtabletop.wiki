@@ -3,27 +3,26 @@
 
 VirtualTabletop uses various types of _widgets_ as a visual representation of objects you need for playing a particular game. Each of these types is described in detail below. To better illustrate their usage, it's helpful to consider typical pieces you find in a game box:
 
-* Boards. A board is typically represented as a _BasicWidget_ as it's mostly just a background image. Many boards have designated areas to place cards on. Represent these areas with _holders_, which are drop-zones that automatically align cards dragged onto them. They can be configured with a background image, but also be made transparent or invisible as needed.
+* Boards. A board is typically represented as a [_BasicWidget_](#basicwidget) as it's mostly just a background image. Many boards have designated areas to place cards on. Represent these areas with [_holders_](#holder), which are drop-zones that automatically align cards dragged onto them. They can be configured with a background image, but also be made transparent or invisible as needed.
 
-* Tokens (e.g. "flat" game pieces made out of cardboard or plastic). A token is typically represented as a _BasicWidget_ or a _card_. Use _BasicWidgets_ if all you need is to display an image and/or text. Use _cards_ when you need the tokens to be stackable in a pile, so players can see how many are stacked together and move them as a group.
+* Seats. A player seat may be represented as a [_seat_](#seat). Seats can be given indices to control the order of play, and widgets can be linked to seats so that they are visible only to that player.
 
-* Writeable objects (e.g. paper/cardboard with blank areas to write on). A writeable object is typically represented by a _label_ or a _canvas_ because these widget types allow players to write and update the label text, or to draw on the canvas.
+* Tokens (e.g. "flat" game pieces made out of cardboard or plastic). A token is typically represented as a [_BasicWidget_](#basicwidget) or a [_card_](#card). Use [_BasicWidgets_](#basicwidget) if all you need is to display an image and/or text. Use [_cards_](#card) when you need the tokens to be stackable in a pile, so players can see how many are stacked together and move them as a group.
 
-* 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a _BasicWidget_, a _card_ or a _holder_. Use _cards_ when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a _holder_ when you need the object to have one or more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
+* Writeable objects (e.g. paper/cardboard with blank areas to write on). A writeable object is typically represented by a [_label_](#label) or a [_canvas_](#canvas) because these widget types allow players to write and update the label text, or to draw on the canvas.
 
-* Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a _spinner_ or a _card_. Use _cards_ if you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that _cards_ in VirtualTabletop can have more than two sides/faces, so a typical die could be represented by a 6-sided _card_ which can be flipped to a random side using _buttons_.
+* 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a [_BasicWidget_](#basicwidget), a [_card_](#card) or a [_holder_](#holder). Use [_cards_](#card) when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a [_holder_](#holder) when you need the object to have one or more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
 
-* Timers are represented by _timers_, which are programmable count-down or count-up widgets that can cause routines to execute at prespecified times.
+* Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a [_spinner_](#spinner) or a [_card_](#card). Use [_cards_](#card) if you need the objects to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that [_cards_](#card) in VirtualTabletop can have more than two sides/faces, so a typical die could be represented by a 6-sided [_card_](#card) which can be flipped to a random side using [_buttons_](#button).
 
-* A _deck_ defines the properties of one or more cards. Think of _cards_ as blank pieces of cardboard. The _deck_ defines what image is shown on the card sides and how many cards of the same type should exist in the game. A standard deck with 52 playing cards has 52 individual card definitions, but many game boxes come with multiple cards of identical look, and that's where _deck_ definitions become useful. In addition, when two or more _cards_ are stacked on a game table, they may form a _pile_. _Piles_ are visually represented by a circular handle displaying the number of _cards_ it contains. The handle can be used to move the cards as a group. Clicking on the handle also allows players to shuffle or flip the _cards_ within the _pile_. The section on [[Cards and Decks]] provides more detailed information on the attributes of _decks_ and _cards_.
+* Timers are represented by [_timers_](#timer), which are programmable count-down or count-up widgets that can cause routines to execute at prespecified times.
 
-In addition, VirtualTabletop offers **Button** widgets which can be configured to execute one or more functions, such as moving _cards_, updating a _label_, performing math calculations or working with arrays. While these have no direct counterpart in the game box, they generally represent actions that someone playing the game might take. Note that while _buttons_ are the most natural place to put a sequence of actions (called a _routine_), _routines_ may in fact be added to any widget. _Routines_ are discussed in more detail at [Routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).
+* A [_deck_](#deck) defines the properties of one or more cards. Think of [_cards_](#card) as blank pieces of cardboard. The _deck_ defines what image is shown on the card sides and how many cards of the same type should exist in the game. A standard deck with 52 playing cards has 52 individual card definitions, but many game boxes come with multiple cards of identical look, and that's where _deck_ definitions become useful. In addition, when two or more [_cards_](#card) are stacked on a game table, they may form a [_pile_](#pile). [_Piles_](#pile) are visually represented by a circular handle displaying the number of [_cards_](#card) it contains. The handle can be used to move the cards as a group. Clicking on the handle also allows players to shuffle or flip the [_cards_](#card) within the [_pile_](#pile). The section on [[Cards and Decks]] provides more detailed information on the attributes of [_decks_](#deck) and [_cards_](#card).
+
+In addition, VirtualTabletop offers [_Button_](#button) widgets which can be configured to execute one or more functions, such as moving [_cards_](#card), updating a [_label_](#label), performing math calculations or working with arrays. While these have no direct counterpart in the game box, they generally represent actions that someone playing the game might take. Note that while [_buttons_](#button) are the most natural place to put a sequence of actions (called a _routine_), _routines_ may in fact be added to any widget. _Routines_ are discussed in more detail at [Routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).
 
 
 If you are familiar with the playingcards.io JSON format, you might be looking for _boards_, _counters_ and _hands_. As noted above, _boards_ are generally just _BasicWidgets_. _Hands_ are just a _holder_ with a few properties preset. _Counters_ are just a combination of _labels_ and _buttons_.
-
-
-
 
 # Widget Overview  
 
@@ -37,6 +36,7 @@ VirtualTabletop offers the following widgets (in alphabetical order):
 - [Holder](#holder)
 - [Label](#label)
 - [Pile](#pile)
+- [Seat](#seat)
 - [Spinner](#spinner)
 - [Timer](#timer)
 
@@ -212,6 +212,25 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | typeClasses | "widget pile"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "pile" the handle probably totally breaks. |
 | width, height | 1               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This is set to its first child when it is created on the fly. |
 | x, y      | 4                   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. It's 4 because the _dropOffsetX/Y_ on _holders_ is 4 by default. |
+
+# Seat
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
+| color     | "#999999"           | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of the seat widget. For an unoccupied seat, its value will be `#999999`. When someone sits in the seat, the default value of the property will be the _playerColor_. The property may be altered in code to change the displayed border color. |
+| display   | 'playerName'        | The text to display when a seat is occupied. This can be an arbitrary string. Before display, all instances of 'playerName' will be replaced by _player_, and all instances of 'seatIndex' will be replaced by _index_. |
+| displayEmpty   | 'click to sit' | The text to display in an empty seat. |
+| hand      | 'hand'              | The widget _id_ of the players hand. (Note that the first hand added to a table will by default be given the id `hand`.) |
+| hideTurn  | false               | If _true_, seat will glow when _turn_ is true. |
+| hideWhenUnused   | false        | If _true_, this seat will be hidden to players already seated if it is empty. (PCIO compatibility) |
+| index     | 1                   | The position of this seat at the table.|
+| layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards, holders, labels, and piles; at the same level as buttons and timers. |
+| movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
+| player    | ''                  | When a seat is empty, this property will be ''. When someone sits down, the default value of this property will be the _playerName_. The property may be altered in code to change the displayed player name. |
+| turn      | false               | Indicates whether it is this seat's turn (_true_) or not (_false_). |
+| typeClasses | "widget seat"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the seat its default appearance. No guarantees if you change this. |
+| width, height | 400, 150      | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
 # Spinner
 
