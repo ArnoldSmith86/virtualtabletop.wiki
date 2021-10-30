@@ -220,7 +220,8 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
-| color     | "#999999"           | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of the seat widget. For an unoccupied seat, its value will be `#999999`. When someone sits in the seat, the default value of the property will be the _playerColor_. The property may be altered in code to change the displayed border color. |
+| color     | _playerColor_       | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of an occupied seat widget. The property may be altered in code to change the displayed border color. |
+| colorEmpty| #999999            | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of an unoccupied seat widget. The property may be altered in code to change the displayed border color. |
 | display   | 'playerName'        | The text to display when a seat is occupied. This can be an arbitrary string. Before display, all instances of 'playerName' will be replaced by _player_, and all instances of 'seatIndex' will be replaced by _index_. |
 | displayEmpty   | 'click to sit' | The text to display in an empty seat. |
 | hand      | 'hand'              | The widget _id_ of the players hand. (Note that the first hand added to a table will by default be given the id `hand`.) |
