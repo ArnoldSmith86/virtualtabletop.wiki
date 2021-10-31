@@ -10,6 +10,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Display count of cards in each player hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#display-count-of-cards-in-each-player-hand-1)
 
+### [Set reset properties for individual widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Set-reset-properties-for-individual-widgets-1)
+
 
 ***
 
@@ -194,3 +196,45 @@ This code creates a small box next to the hand that will display each player's n
   ]
 }
 ```
+
+## Set reset properties for individual widgets
+
+Resetting specific widgets to starting positions can make a reset button very large and hard to understand.  One solution to that is to designate specific properties in each widget that needs to be reset.  For example:
+```
+{
+  "id": "myBasicWidget",
+  "resetProperties": {
+    "parent": "anotherWidget"
+    "x": 438,
+    "y": 466.5,
+    "activeFace": 0
+  }
+```
+Then, in the reset button use the following JSON in a routine to set each widget with the designated reset properties back to the designated state.
+
+```
+{
+      "func": "SELECT",
+      "property": "resetProperties",
+      "relation": "!=",
+      "value": null
+    },
+    {
+      "func": "FOREACH",
+      "loopRoutine": [
+        {
+          "func": "FOREACH",
+          "in": "${PROPERTY resetProperties OF $widgetID}",
+          "loopRoutine": [
+            {
+              "func": "SET",
+              "property": "${key}",
+              "value": "${value}"
+            }
+          ]
+        }
+      ]
+    }
+```
+
+Some properties may need to be listed before others. For example, `parent` needs to be listed before x and y coordinates in order to work properly. There may be others. If you experience problems, try reordering the properties. 
