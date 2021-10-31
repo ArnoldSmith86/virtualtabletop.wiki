@@ -10,7 +10,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Display count of cards in each player hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#display-count-of-cards-in-each-player-hand-1)
 
-### [Set reset properties for individual widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Set-reset-properties-for-individual-widgets-1)
+### [Set reset properties for individual widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#set-reset-properties-for-individual-widgets-1)
 
 
 ***
