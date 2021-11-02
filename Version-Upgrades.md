@@ -102,6 +102,20 @@ v3
 "var difference = ${PROPERTY y of widgetId} - ${PROPERTY y}"
 ```
 
+## v4 (implemented 2021-10-14)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#777](https://github.com/ArnoldSmith86/virtualtabletop/pull/777)
+
+dropTargets set to an empty array `` were altered to be an empty object to maintain the same behavior (allowing all widgets to be dropped).  The new behavior for empty arrays is that they do not allow any widget to be dropped.
+
+```JS
+v3
+"dropTarget": []
+
+v4
+"dropTarget": {}
+```
+
 # Planned Version Upgrades
 
 These upgrades have not happened yet and their contents and order might still change.
