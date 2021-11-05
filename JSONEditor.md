@@ -1,56 +1,26 @@
 The JSON editor provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine trace information that can help you diagnose problems.
 
-[[/images/editscreen.png|Edit mode]].
-[[/images/editscreen2.png|Edit mode]]..
+From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl-J will return you to normal game mode.) You will be presented with a screen similar to this:
+[[/images/editscreen.png|Main editor screen]].
+As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, at present, is a tree listing of each widget in the game, showing widget types, location, and parent relationships. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, showing the tree, and the like), while the area below that, currently containing only the word "Tree", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
+"No debug information yet."
 
-# Node.js, NPM and nodemon
+# Selecting widgets
 
-The [Node package manager (npm)](https://www.npmjs.com/) is used to manage dependencies and start scripts.
+There are several ways to select a widget for editing:
 
-It keeps its configuration in [package.json](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/package.json). When calling `npm install` it looks at `dependencies` in the file and installs everything needed into the directory `node_modules` (which is not in version control).
+* If no widgets are currently selected, a Ctrl-click in the room will select the topmost widget at that location.
 
-The configuration file also contains `scripts` which tells `npm` what to do when you type `npm start`, `npm test` or any of the other commands.
+* If one or more widgets is currently selected, a Ctrl-click will add the selected widget to the set of selected widgets. More on multi-select editing below.
 
-The main command for starting the server in a development environment is `npm run debug` which sets `NOCOMPRESS=1` and then starts the project with [nodemon](https://nodemon.io/). `NOCOMPRESS` disables minification of client-side Javascript code so that the debugger in browsers (`F12`) are actually useful. `nodemon` watches for changes in the project files and automatically restarts the server if any were detected.
+* If you hover over a point in the room, the widgets at that point will be displayed above the room area:
+[[/images/fkeys.png|Function keys]]
+In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left, in increasing z-order. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you enter F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also enter F1 to select the H7 holder for editing.
 
-# Server
+* If you are in the tree view, as in the first image above, you can select a widget for editing (and deselect any already-selected widgets) by clicking on the desired widget in the tree.
 
-The server is started by typing `npm run debug`. On windows, type `SET NOCOMPRESS=1` in a terminal prior to starting the server with `npm start`.
+# Editing widgets
 
-Internally, `npm` calls `nodejs server.mjs`. [server.mjs](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs) is the main entry point. Its main purpose is to start an HTTP server using [Express](http://expressjs.com/).
+# Interpreting trace information
 
-The main file contains a few `express.static` calls for static files like game assets. They create a direct mapping from the HTTP server to files on the filesystem.
-
-Several `app.get`, `app.post` and `app.put` calls register listeners to HTTP calls that in turn will serve game room states and similar helpers.
-
-The main listener is `app.get('/:id', ...)` that catches any HTTP `GET` that was not handled by any of the special URLs. It serves a combined, minified and gzipped version of the [room.html in the client directory](https://github.com/ArnoldSmith86/virtualtabletop/tree/main/client) that was created on application start by [minify.mjs](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server/minify.mjs).
-
-The HTTP server also acts as a WebSocket server. The [client code](#client) initializes a WebSocket connection that gets handled in [websocket.mjs](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server/websocket.mjs) and [connection.mjs](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server/connection.mjs). It loads an instance of [Player](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server/player.mjs) for the connected browser which in turn communicates its commands to the loaded [Room](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server/room.mjs).
-
-# Client
-
-The client currently consists only of [room.html](https://github.com/ArnoldSmith86/virtualtabletop/tree/main/client) (see [Server](#server) for its creation). It reads the room code from the URL, initializes a WebSocket connection in [connection.js](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/connection.js) and initially receives the entire state of the room.
-
-Creation and modification of widgets is codified into a `delta`, which is simply an object reflecting any new or changed properties of the widget.
-
-Every widget created in the room is turned into an object using the function [addWidget](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/serverstate.js). The [widget classes](https://github.com/ArnoldSmith86/virtualtabletop/tree/main/client/js/widgets) all inherit from [Widget](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js) which contains many of the basic movement code and other general features. It in turn inherits from [StateManaged](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/statemanaged.js) which has the basic functions that handle widget property changes.
-
-When a widget is first created, be it through initial room upload, editing, or gameplay, [addWidget](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/serverstate.js) creates an object of the appropriate type, including the `domElement` itself, and adds it to the widgets map. It then calls [applyInitialDelta](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/statemanaged.js), which gets the JSON and then calls [applyDelta](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/statemanaged.js). 
-`applyDelta` places the JSON into the `state` property of the object, following which it calls [applyDeltaToDOM](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js ).
-`applyDeltaToDOM` makes sure that the _z_ value from the JSON is properly set in the object, that the _movable_ attribute is set if the JSON specifies _draggable_, and that the widget's (new) parent is informed, so that what is actually visible in the room conforms to the JSON. Note that most specific widget types have their own version of this function that takes care of widget-specific properties after calling the version in `widget.js`. 
-
-The use of `applyInitialDelta` described above is only for the purpose of initial widget creation; other widget changes cause `applyDelta` to be called directly.
-Any interaction from the player is triggered through [mousehandling.js](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/mousehandling.js) and calls `moveStart`, `move`, `moveEnd` and `click` in the widget objects.
-
-These functions then evaluate game logic, and change properties using the function `set` which in turn triggers `sendPropertyUpdate`. All of these changes of one player interaction are collected in a `delta` that gets sent to the server in [sendDelta](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/serverstate.js). On the server it is applied to the current room state and also broadcast to all other players. The initiating player skips the server roundtrip and immediately calls `receiveDelta` with the delta it just sent. All other players call the same function when they receive the delta.
-
-The function `receiveDelta` then calls `applyDelta` on all affected widgets, and the resulting calls to  the `applyDeltaToDOM` functions in the widgets take care that changes from the deltas get applied to the actual DOM objects the player can see.
-
-# Conflict resolution
-
-Conflict resolution is currently being done like this:
-
-1. The server (and clients) contain a state (the JSON of the room) and a deltaID for every room.
-2. Whenever the client sends a new delta (any changes to the state), it adds that it's based on its last known deltaID.
-3. If the server receives a delta from a player that is not based on the latest deltaID, it checks if any intermediate deltas change the same widget. If none does, the delta is accepted.
-4. If two deltas do contain changes for the same widget, the one that gets to the server second triggers a complete state refresh for that client. This might be noticeable by a white flicker while the complete room is recreated.
+# Using the global commands
