@@ -5,7 +5,7 @@ From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl
 As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, at present, is a tree listing of each widget in the game, showing widget types, location, and parent relationships. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, showing the tree, and the like), while the area below that, currently containing only the word "Tree", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
 "No debug information yet."
 
-# Selecting widgets
+## Selecting widgets
 
 There are several ways to select a widget for editing:
 
@@ -19,8 +19,8 @@ In the image above, the cursor was above the pawn on the h7 square (the square c
 
 * If you are in the tree view, as in the first image above, you can select a widget for editing (and deselect any already-selected widgets) by clicking on the desired widget in the tree.
 
-# Editing widgets
+## Editing widgets
 
-# Interpreting trace information
+## Interpreting trace information
 
-# Using the global commands
+## Using the global commands
