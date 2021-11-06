@@ -15,7 +15,7 @@ There are several ways to select a widget for editing: [*TBD: It seems that the 
 
 * If you hover over a point in the room, the widgets at that point will be displayed above the room area:
 [[/images/fkeys.png|Function keys]]
-In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you press F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also enter F1 to select the H7 holder for editing.
+In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you press F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also press F1 to select the H7 holder for editing.
 
 * If you are in the tree view, as in the first image above, you can select a widget for editing by clicking on the desired widget in the tree.
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will show the referenced widget in the editing area instead of the current widget.
