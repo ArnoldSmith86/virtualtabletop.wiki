@@ -40,6 +40,7 @@ The coloring conventions used are as follows; you can compare these with the fir
 
 When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel. In the screenshot below, the "K" key was selected, either by Ctrl-clicking on it or by clicking "letterK" in the tree display. Then, the cursor was placed in the highlighted area. (Note: you do not need to highlight information to use the context-dependent menus. All you need do is to click where you want to edit. The screenshot highlighted this area to make it easier to describe where the cursor was.)
 [[/images/context.png|Context menus]]
+
 The actions you are likely to want to take are divided into several sections, with the most local (deeply nested) section first. The first section, then, presents several likely replacements for the value of the `property` key. The second section gives additional properties you might wish to add to the `SET` function, and the third gives additional functions that you might want to add to the `thenRoutine`. There are additional sections further down, reachable by scrolling, that contain information for outer contexts.
 
 Clicking on any of the blue buttons in this section will take the appropriate action. For the buttons in the first group, it will replace the existing property value `backgroundColor` with the chosen item; for buttons in the other two groups, a new key or function will be added.
@@ -54,5 +55,14 @@ If your edits produce syntactically invalid JSON, the changes will not take effe
 When this happens, entering Ctrl-space will move the cursor to the most likely location of the error. Generally this is a nesting error, or an extra or missing comma or quote mark.
 
 ## Interpreting trace information
+
+If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Games section. Start a game by pressing the "1 player button", then select the "J" button. Finally, press that button and hover over the "Show Routine Debug Output". You should see the following screen (the context-specific column is not shown):
+[[/images/debug1.png|Main debug screen]]
+
+The first line indicates that what follows is the `clickRoutine` for the `letter J` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. the information on each line tells you what was done, and what the results were. For example, the first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection.
+
+You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line produces
+[[/images/debug2.png|Main debug screen]]
+
 
 ## Using the global commands
