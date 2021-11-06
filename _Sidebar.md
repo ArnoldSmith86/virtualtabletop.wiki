@@ -7,13 +7,13 @@
  - ### [[Dynamic Expressions]]
  - ### [[Computations]]
  - ### [[Cards and Decks]]
+ - ### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
 
 ### 2. Available Resources
  - ### [[Public Library Guidelines]] 
  - ### [[Games]]
  - ### [[Tutorials]]
  - ### [[Assets]]
- - ### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
  - ### [[Demonstration Features]]
  - ### [[Useful Code Snippets]]
 
