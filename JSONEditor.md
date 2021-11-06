@@ -62,7 +62,27 @@ If you want to follow along with this portion of the documentation in a live roo
 The first line indicates that what follows is the `clickRoutine` for the `letter J` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. the information on each line tells you what was done, and what the results were. For example, the first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection.
 
 You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line produces
-[[/images/debug2.png|Main debug screen]]
+[[/images/debug2.png|Trace expansion]]
 
+Here you can see what happened when the `letter J` routine cause a click on each button in the `DEFAULT` collection (in this case, the `mainCheck` button). The purpose of this routine is to check if the guessed letter is in fact in the word, and to fill the appropriate blanks with the letter if it matches.
+
+Next, note that the `CLICK` function in the `letter J` `clickRoutine` has no explicit parameters. To see how this function was interpreted, click on the line labeled "Original and applied operation". This shows you the function as it appears in the JSON together with the fully expanded version:
+[[/images/debug3.png|Applied operation]]
+
+If the original function invocation had had a variable expansion, for example
+```
+    {
+      "func": "CLICK",
+      "count": "${number}"
+    }
+```
+then the applied operation would show you what value had been substituted for `${number}`.
+
+If you also click on the final line in the `CLICK` function invocation, labeled "Variables and collections afterwards", you will see all the variables and collections that are defined at the end of that function invocation.
+
+Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
+[[/images/debug4.png|Error tracing]]
+
+From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong.
 
 ## Using the global commands
