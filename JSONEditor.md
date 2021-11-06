@@ -86,3 +86,23 @@ Finally, suppose that your JSON contained some error. For example, if you change
 From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong.
 
 ## Using the global commands
+
+At the top of the right-hand column are a number of buttons that are always available for use. (There are some situations in which one or more of them  disabled because their use doesn't make sense in the current situation.)
+[[/images/globalbuttons.png|Global buttons]]
+
+These buttons perform the following functions. These descriptions are in the same order as the buttons themselves:
+
+* toggle zoom: Normally the room pane shows only the widgets whose xy coordinates place them in the visible room. Clicking this button will zoom the view out so that you can examine offscreen widgets as well. Any such widgets can be edited in the normal manner.
+* copy state from another room/server: [*TBD*]
+* macro: [*TBD*]
+* show this widget below: [*TBD*]
+* tree: Pressing this button will display the tree view in the edit panel.
+* add new widget: Pressing this button will bring up a screen that allows you to add a widget from a selection of predefined widgets including all the common widget types.
+* duplicate widget: Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). [*TBD: need discussion of options*]
+* remove widget: This button will remove the currently selected widget(s) from the game. **NOTE: this action will occur immediately, without a request for confirmation, and cannot be undone.**
+* edit mode: This button sets the room into edit mode, so that you are then running the basic editor inside the JSON editor.
+* open parent: This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
+* toggle wide: This button controls the relative width of the room area. At startup, the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
+
+
+
