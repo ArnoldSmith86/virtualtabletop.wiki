@@ -18,26 +18,26 @@ There are several ways to select a widget for editing:
 In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left, in increasing z-order. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you enter F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also enter F1 to select the H7 holder for editing.
 
 * If you are in the tree view, as in the first image above, you can select a widget for editing (and deselect any already-selected widgets) by clicking on the desired widget in the tree.
-
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will show the referenced widget in the editing area instead of the current widget.
 
 Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. In any event, the displayed JSON can be edited in place.
 
 ## Editing widgets
 
-Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret. The conventions used are as follows:
+Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret. The conventions used are as follows; you can compare these with the first screenshot on this page to see how the various elements look:
 
 * Gray: used to indicate a default property and value, or the `var` keyword.
 * Yellow: used for properties and other keys.
 * Orange: used for custom properties or keys added by the game room designer and unique to certain widget(s) in that room. This includes the names of custom variables.
-* Teal: used for variable references
-* Red: used for `cardType`s and `cardDefault`s. Also used in the context commands panel to indicate an error in the JSON.
+* Teal: used for variable references (items enclosed in `${}`).
+* Red: used for `cardType` and `cardDefault`. Also used in the context commands panel to indicate an error in the JSON.
 * Green: used for strings contained within quotation marks.
 * Purple: used for numbers (treated as numbers, rather than strings)
 * Blue: used for `true`, `false`, and `null`.
 * White: Once you type something in the editing area, it will automatically be colorized once it constitutes syntactically valid JSON. However, if you cut and paste text, it will not automatically be colorized, so it will be white. The simplest way to force colorization and reformatting is to reselect the widget.
 
-When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel.
+When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel. In the screenshot below, the "K" key was selected, either by Ctrl-clicking on it or by clicking "letterK" in the tree display. Then, the cursor was placed in the highlighted area. (Note: you do not need to highlight information to use the context-dependent menus. All you need do is to click where you want to edit. The screenshot highlighted this area to make it easier to describe where the cursor was.)
+[[/images/context.png|Context menus]]
 
 ## Interpreting trace information
 
