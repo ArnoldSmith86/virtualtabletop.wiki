@@ -15,7 +15,7 @@ There are several ways to select a widget for editing: [*TBD: It seems that the 
 
 * If you hover over a point in the room, the widgets at that point will be displayed above the room area:
 [[/images/fkeys.png|Function keys]]
-In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left, in increasing z-order. [*TBD: Is this correct, or is it just in JSON order?*] You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you press F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also enter F1 to select the H7 holder for editing.
+In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you press F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also enter F1 to select the H7 holder for editing.
 
 * If you are in the tree view, as in the first image above, you can select a widget for editing by clicking on the desired widget in the tree.
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will show the referenced widget in the editing area instead of the current widget.
@@ -87,18 +87,18 @@ From this, you can find, from the red text, the offending statement, together wi
 
 ## Using the global commands
 
-At the top of the right-hand column are a number of buttons that are always available for use. (There are some situations in which one or more of them  disabled because their use doesn't make sense in the current situation.)
+At the top of the right-hand column are a number of buttons that are always available for use. (There are some situations in which one or more of them will be disabled because their use doesn't make sense in the current situation.)
 [[/images/globalbuttons.png|Global buttons]]
 
 These buttons perform the following functions. These descriptions are in the same order as the buttons themselves:
 
 * [[/images/zoom.png|zoom]] Toggle zoom: Normally the room pane shows only the widgets whose xy coordinates place them in the visible room. Clicking this button will zoom the view out so that you can examine offscreen widgets as well. Any such widgets can be edited in the normal manner.
-* [[/images/copy.png|copy]] Copy state from another room/server: [*TBD*]
+* [[/images/copy.png|copy]] Copy state from another room/server: This button requests a URL, then replaces the current contents of the room by the room at that URL. If the URL does not specify a valid VTT room, the command silently has no effect.
 * [[/images/macro1.png|macro]] (macro): This button brings up a JavaScript code snippet in the editing area:
 [[/images/macro.png|Macros]]
 
 	As noted in the comment in the screen, any macro defined here will be executed for each widget in the room. This allows you to code an arbitrarily complex set of actions to take on various widgets. Pressing the macro button again (which now appears as [[/images/macro2.png|macro]]) will execute the macro. **NOTE: Macro execution will proceed without a request for confirmation, and cannot be undone. It is very easy to completely mess up your room. We strongly suggest that you back up your VTT file before executing a macro. It should be obvious that some knowledge of JavaScript and the code base would be useful if you want to use this feature.**]
-* [[/images/show.png|show]] Show this widget below: [*TBD*]
+* [[/images/show.png|show]] Show this widget below: This button shows an uncolorized copy of the current widget's JSON at the bottom of the context-specific panel. This can be useful if you want to navigate to another widget but want to be able to simultaneously view the current widget.
 * [[/images/tree.png|tree]] Tree: Pressing this button will display the tree view in the edit panel.
 * [[/images/add.png|add]] Add new widget: Pressing this button will bring up a screen that allows you to add a widget from a selection of predefined widgets including all the common widget types.
 * [[/images/dup.png|duplicate]] Duplicate widget: Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). [*TBD: need discussion of options*]
