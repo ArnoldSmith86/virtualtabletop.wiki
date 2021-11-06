@@ -92,17 +92,20 @@ At the top of the right-hand column are a number of buttons that are always avai
 
 These buttons perform the following functions. These descriptions are in the same order as the buttons themselves:
 
-* toggle zoom: Normally the room pane shows only the widgets whose xy coordinates place them in the visible room. Clicking this button will zoom the view out so that you can examine offscreen widgets as well. Any such widgets can be edited in the normal manner.
-* copy state from another room/server: [*TBD*]
-* macro: [*TBD*]
-* show this widget below: [*TBD*]
-* tree: Pressing this button will display the tree view in the edit panel.
-* add new widget: Pressing this button will bring up a screen that allows you to add a widget from a selection of predefined widgets including all the common widget types.
-* duplicate widget: Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). [*TBD: need discussion of options*]
-* remove widget: This button will remove the currently selected widget(s) from the game. **NOTE: this action will occur immediately, without a request for confirmation, and cannot be undone.**
-* edit mode: This button sets the room into edit mode, so that you are then running the basic editor inside the JSON editor.
-* open parent: This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
-* toggle wide: This button controls the relative width of the room area. At startup, the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
+* toggle zoom [[/images/zoom.png|zoom]]: Normally the room pane shows only the widgets whose xy coordinates place them in the visible room. Clicking this button will zoom the view out so that you can examine offscreen widgets as well. Any such widgets can be edited in the normal manner.
+* copy state from another room/server [[/images/copy.png|copy]]: [*TBD*]
+* macro[[/images/macro1.png|macro]]: This button brings up a JavaScript code snippet in the editing area:
+[[/images/macro.png|Macros]]
+
+	As noted in the comment in the screen, any macro defined here will be executed for each widget in the room. This allows you to code an arbitrarily complex set of actions to take on various widgets. Pressing the macro button again (which now appears as [[/images/macro2.png|macro]]) will execute the macro. **NOTE: Macro execution will proceed without a request for confirmation, and cannot be undone. It is very easy to completely mess up your room. We strongly suggest that you back up your VTT file before executing a macro. It should be obvious that some knowledge of JavaScript and the code base would be useful if you want to use this feature.**]
+* show this widget below[[/images/show.png|show]]: [*TBD*]
+* tree[[/images/tree.png|tree]]: Pressing this button will display the tree view in the edit panel.
+* add new widget[[/images/add.png|add]]: Pressing this button will bring up a screen that allows you to add a widget from a selection of predefined widgets including all the common widget types.
+* duplicate widget[[/images/dup.png|duplicate]]: Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). [*TBD: need discussion of options*]
+* remove widget[[/images/remove.png|remove]]: This button will remove the currently selected widget(s) from the game. **NOTE: this action will occur immediately, without a request for confirmation, and cannot be undone.**
+* edit mode[[/images/edit.png|edit]]: This button sets the room into edit mode, so that you are then running the basic editor inside the JSON editor.
+* open parent[[/images/parent.png|show parent]]: This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
+* toggle wide[[/images/wide.png|wide]]: This button controls the relative width of the room area. At startup, the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
 
 
 
