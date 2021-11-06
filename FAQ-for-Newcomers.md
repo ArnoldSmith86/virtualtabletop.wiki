@@ -164,26 +164,8 @@ If you see an image in another game you want, you don't have to upload it again.
 
 <details>
 <summary>How do I edit the JSON?</summary>
-
-###  
-There are three ways.  
-
-The most powerful and popular edit mode, the JSON editor, can be accessed by pressing Ctrl-J. There is a detailed description of this editor [here](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor), and there is also an editor tutorial at 
-[https://virtualtabletop.io/JSONUserGuide](https://virtualtabletop.io/JSONUserGuide) or in the public library. Initially, the editor will show the IDs of every widget in the room. If you click on one of those widget names, it will then open the JSON for that widget. To access this menu again, click on the square blue icon at the top right of the screen. You can also access the JSON in the graphical depiction of the room by Ctrl-clicking the widget. If there are multiple widgets stacked on top of one another, then use the specified function key to access the JSON for the widget you want. From there, you can edit the JSON text directly, use Ctrl letter/number combinations to automatically add properties, or click on the name of the property as those are actually buttons. You'll get the hang of it.
-
-Alternatively, you can click on the blue and white icon on the main toolbar that looks like a pencil on paper labeled "Edit mode" [[/images/editmode.png|Edit mode]]. This will change the view of the room to the edit mode view. From there, click on any object in the room and an Edit widget JSON menu will pop up. From there you can edit the JSON directly by typing in any changes. To leave the edit screen without making any changes, press the Escape key. To keep changes, click on the "Update widget" button at the bottom of the screen. At the bottom, you can also duplicate the widget or remove it by pressing the appropriate button. If you want to reposition items on the board, you can click and drag on some (by default) on the main playing screen.  Some will move (by default) only in this edit mode. And others will not move (by default) in either mode. See [[Widget Properties]] for more information about that. This mode of editing is good for quickly adding widgets and prototyping, and has some advantages when defining decks of cards as well.
-
-Lastly, from the same Edit widget JSON screen, in the text above the JSON, click on the hyperlinked text "the legacy editor." This will take you to an editor that was initially developed for ease of editing in PCIO, another on-line game development platform. The legacy editor is not fully supported by VTT (or by PCIO). It can be useful for precise aligning of widgets, mass duplication or deletion of widgets, and using  macros to make large scale changes to widgets. Casual game creators probably do not need to use the legacy editor.
-
-There is arguably a fourth way as well, but one with limited utility. You can edit the JSON in an offline text editor, or some programming developer tool that color codes various features. This would be useful, for example, in cutting and pasting significant amounts of code between JSON files or for mass searching and replacing of properties or names. You can get access to the JSON in two ways. First, you can unzip the .vtt file using a zip extractor; the JSON file will be extracted into your current directory. Alternatively, if the game is already loaded into a room, you can dynamically extract the JSON from the room using `curl`:
-```
-    curl https://virtualtabletop.io/state/fpxb > ~/json.txt
-```
-where `fpxb` is the room ID. After editing, you can return it to the room using
-```
-    curl -X PUT -H "Content-Type: application/json" --data-binary "$(<json.txt)" https://virtualtabletop.io/state/fpxb
-```
-(Note that if you use `curl`, you have to save the room in order to have your changes to the JSON persisted.)
+ 
+This is discussed in some detail on the [Editing JSON](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Editing-JSON) page.
 
 </details>
 
