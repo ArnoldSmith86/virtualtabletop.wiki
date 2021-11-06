@@ -38,6 +38,17 @@ Widget JSON displayed in the editing area is color-coded to make it easier for t
 
 When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel. In the screenshot below, the "K" key was selected, either by Ctrl-clicking on it or by clicking "letterK" in the tree display. Then, the cursor was placed in the highlighted area. (Note: you do not need to highlight information to use the context-dependent menus. All you need do is to click where you want to edit. The screenshot highlighted this area to make it easier to describe where the cursor was.)
 [[/images/context.png|Context menus]]
+The actions you are likely to want to take are divided into several sections, with the most local (deeply nested) section first. The first section, then, presents several likely replacements for the value of the `property` key. The second section gives additional properties you might wish to add to the `SET` function, and the third gives additional functions that you might want to add to the `thenRoutine`. There are additional sections further down, reachable by scrolling, that contain information for outer contexts.
+
+Clicking on any of the blue buttons in this section will take the appropriate action. For the buttons in the first group, it will replace the existing property value `backgroundColor` with the chosen item; for buttons in the other two groups, a new key or function will be added.
+
+In general, the code tries to figure out where the most likely desired location is for a new function. But it is always worth checking to make sure that the software correctly interpreted your intentions.
+
+Note that changes you make take effect immediately, and that at present **there is no undo capability in the editor** except for whatever might be provided by your browser or operating system.
+
+If your edits produce syntactically invalid JSON, the changes will not take effect, and the context area will be replaced by information similar to the screenshot below:
+[[/images/error.png|Error screen]]
+
 
 ## Interpreting trace information
 
