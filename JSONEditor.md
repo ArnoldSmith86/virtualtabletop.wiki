@@ -2,10 +2,10 @@ The JSON editor provides the ability to directly edit the JSON defining all the 
 
 From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl-J will return you to normal game mode.) You will be presented with a screen similar to this:
 [[/images/editscreen.png|Main editor screen]].
-As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, at present, is a tree listing of each widget in the game, showing widget types, location, and parent relationships. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, showing the tree, and the like), while the area below that, currently containing only the word "Tree", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
+As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is (at present) a tree listing of each widget in the game, showing widget types, location, and parent relationships. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, showing the tree, and the like), while the area below that, currently containing only the word "Tree", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
 "No debug information yet."
 
-# Selecting widgets
+## Selecting widgets
 
 There are several ways to select a widget for editing:
 
@@ -18,9 +18,25 @@ There are several ways to select a widget for editing:
 In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left, in increasing z-order. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you enter F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also enter F1 to select the H7 holder for editing.
 
 * If you are in the tree view, as in the first image above, you can select a widget for editing (and deselect any already-selected widgets) by clicking on the desired widget in the tree.
+* If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will show the referenced widget in the editing area instead of the current widget.
 
-# Editing widgets
+Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. In any event, the displayed JSON can be edited in place.
 
-# Interpreting trace information
+## Editing widgets
 
-# Using the global commands
+Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret. The conventions used are as follows:
+
+* Gray: used to indicate a default property and value, or the `var` keyword.
+* Yellow: used for properties and other keys.
+* Orange: used for custom properties or keys added by the game room designer and unique to certain widget(s) in that room. This includes the names of custom variables.
+* Teal: used for variable references
+* Red: used for `cardType`s and `cardDefault`s. Also used in the context commands panel to indicate an error in the JSON.
+* Green: used for strings contained within quotation marks.
+* Purple: used for numbers (treated as numbers, rather than strings)
+* Blue: used for `true`, `false`, and `null`.
+* White: Once you type something in the editing area, it will automatically be colorized once it constitutes syntactically valid JSON. However, if you cut and paste text, it will not automatically be colorized, so it will be white. The simplest way to force colorization and reformatting is to reselect the widget.
+
+When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel.
+## Interpreting trace information
+
+## Using the global commands
