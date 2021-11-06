@@ -24,7 +24,9 @@ Once a widget is selected, the JSON for that widget will be displayed in the edi
 
 ## Editing widgets
 
-Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret. The conventions used are as follows; you can compare these with the first screenshot on this page to see how the various elements look:
+Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret.  Further, commands are made available in the context-specific area that correspond to the place in the JSON where the cursor is. Note that syntax highlighting and command context detection work best when the JSON is formatted like the editor does when loading a widget. If you are having issues in this regard, try reselecting the widget.
+
+The coloring conventions used are as follows; you can compare these with the first screenshot on this page to see how the various elements appear:
 
 * Gray: used to indicate a default property and value, or the `var` keyword.
 * Yellow: used for properties and other keys.
