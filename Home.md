@@ -68,6 +68,9 @@ Information that helps explain how to create special links to rooms.
 ### [[Useful code snippets]]
 Contains some short patterns that do useful things, suitable for incorporating in your game code.
 
+### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
+Detailed documentation of the JSON editor for game creation, editing, and debugging.
+
 ### [[Version Upgrades]]  
 Sometimes, changes will be made to the underlying code that may break existing games. We will do our best to mitigate that and gracefully transition games from one version to the next. Look here for information about what steps may be required for game creators.
 
