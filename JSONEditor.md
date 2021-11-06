@@ -48,7 +48,7 @@ Note that changes you make take effect immediately, and that at present **there 
 
 If your edits produce syntactically invalid JSON, the changes will not take effect, and the context area will be replaced by information similar to the screenshot below:
 [[/images/error.png|Error screen]]
-
+When this happens, entering Ctrl-space will move the cursor to the most likely location of the error. Generally this is a nesting error, or an extra or missing comma or quote mark.
 
 ## Interpreting trace information
 
