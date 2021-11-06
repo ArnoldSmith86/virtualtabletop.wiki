@@ -108,4 +108,4 @@ These buttons perform the following functions. These descriptions are in the sam
 * [[/images/wide.png|wide]] Toggle wide: This button controls the relative width of the room area. At startup, the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
 
 
-
+If you want to practice more with the JSON Editor, the JSON Editor User Guide in the tutorials section of the public library (also available at https://virtualtabletop.io/Tutorials) has some hands on demonstrations.
