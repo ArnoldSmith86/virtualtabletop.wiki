@@ -29,6 +29,9 @@ Explains how to run VirtualTabletop in a Docker container.
 ### [[Dynamic Expressions]]
 Explains how to implement dynamic expressions, which are used in routines to set or change variables.  Also see the page on [[Computations]].
 
+### [[Editing JSON]]
+An overview of the different methods of editing JSON in VTT.
+
 ### [[FAQ for Newcomers]]  
 Read this to get answers to common questions about playing games, creating games, and helping with the VirtualTabletop.io project.
 
