@@ -22,15 +22,15 @@
  - ### [[Useful Code Snippets]]
 
 ### 4. Usage Guidelines and Copyrights
- - ### [[Public Library Guidelines]] 
  - ### [[Guidelines for Use and Privacy Policy]]  
+ - ### [[Public Library Guidelines]] 
 
 ### 5. Other Technical Information
- - ### [[Docker]]  
+ - ### [[GitHub and Pull Requests]]
  - ### [[Internals]]  
  - ### [[TestCafé]]  
  - ### [[URL Properties]]  
- - ### [[GitHub and Pull Requests]]
+ - ### [[Docker]]  
 
 ### 6. Changes
  - ### [[Upcoming Changes]]    
