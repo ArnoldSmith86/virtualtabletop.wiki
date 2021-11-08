@@ -1,7 +1,11 @@
 ### [[Home]]
 
-### 1. How To Guides and Basic Features
+### 1. Playing, Creating, and Helping
+ - ### [[Playing Games]]
  - ### [[Creating Games]]  
+ - ### [[Helping out]]
+ 
+### 2. Developer Documentation
  - ### [[Widgets]]  
  - ### [[Functions]] 
  - ### [[Dynamic Expressions]]
@@ -10,27 +14,26 @@
  - ### [[Editing JSON]]
    - ### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
 
-### 2. Available Resources
- - ### [[Public Library Guidelines]] 
+### 3. Available Resources
  - ### [[Games]]
  - ### [[Tutorials]]
  - ### [[Assets]]
  - ### [[Demonstration Features]]
  - ### [[Useful Code Snippets]]
 
-### 3. Read Me - Newcomers
- - ### [[FAQ for Newcomers]]    
+### 4. Usage Guidelines and Copyrights
+ - ### [[Public Library Guidelines]] 
  - ### [[Guidelines for Use and Privacy Policy]]  
 
-### 4. Changes
- - ### [[Upcoming Changes]]    
- - ### [[Version Upgrades]]  
- - ### [[Dice, Dice Cups and Bags]]
- - ### [[Public Library Change Log]]
-
-### 5. Technical Information
+### 5. Other Technical Information
  - ### [[Docker]]  
  - ### [[Internals]]  
  - ### [[TestCafé]]  
  - ### [[URL Properties]]  
  - ### [[GitHub and Pull Requests]]
+
+### 6. Changes
+ - ### [[Upcoming Changes]]    
+ - ### [[Version Upgrades]]  
+ - ### [[Dice, Dice Cups and Bags]]
+ - ### [[Public Library Change Log]]
