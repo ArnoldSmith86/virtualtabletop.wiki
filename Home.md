@@ -15,7 +15,7 @@ An explanation of the special properties and features of cards and decks.
 Information regarding the available mathematical, string, and array functions.  Also see the page on [[Dynamic Expressions]].
 
 ### [[Creating Games]]  
-A quick reference guide to some of the resources available for creating games.
+An overview of the game creations capabilities provided by the VirtualTabletop platform.
 
 ### [[Dice, Dice Cups and Bags]]  
 Some information about the role these features can and might some day play on the website.
@@ -32,9 +32,6 @@ Explains how to implement dynamic expressions, which are used in routines to set
 ### [[Editing JSON]]
 An overview of the different methods of editing JSON in VTT.
 
-### [[FAQ for Newcomers]]  
-Read this to get answers to common questions about playing games, creating games, and helping with the VirtualTabletop.io project.
-
 ### [[Functions]]
 Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
 
@@ -47,8 +44,14 @@ A brief description of how we manage the code base on GitHub, and some basic inf
 ### [[Guidelines for Use and Privacy Policy]]  
 Self-explanatory.
 
+### [[Helping out]]  
+A discussion of how you can help if you are interested.
+
 ### [[Internals]]  
 Information about how the server and client code work and interact.
+
+### [[Playing Games]]  
+The basics of using the VTT user interface, including dealing with rooms and loading, modifying, and saving games.
 
 ### [[Public Library Guidelines]]  
 Instructions for how to prepare games, tutorials, and assets for the public library as well as recommendations for how to make games as accessible as possible in all languages.
