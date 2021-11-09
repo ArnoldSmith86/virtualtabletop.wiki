@@ -19,7 +19,7 @@ Once a room is loaded, you will see several icons in a blue stripe on the far le
 
 ### Selecting a game
 
-The first icon, [[/images/chess.png|Game List]], contains two chess pieces. Clicking on this icon brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
+Clicking the first icon, [[/images/chess.png|Game List]], brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
 
 From this screen, you can also select another game to play. Mouse over the game you want, then choose one of the variants and click on the grey box with the blue play icon. Variants are different variations of the same game (usually based on the number of players or on expansion packs for the game).
 
@@ -27,25 +27,25 @@ Once you click on the blue play icon, your new game will load. All progress or c
 
 ### The Player list
 
-The second icon, which looks like two heads, displays the player list. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+The second icon, [[/images/players.png|Player list]], displays the player list. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
 Some games display player names in the position they have chosen to "sit" in by clicking on a seat widget or other object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
 ### Entering edit mode
 
-The third button, which looks like a pencil and a piece of paper, opens Edit mode. This is described further in [[Editing-JSON]].
+The third button, [[/images/editmode.png|Edit mode]], opens Edit mode. This is described further in [[Editing-JSON]].
 
 ### Adding widgets
 
-The plus sign, on the fourth button, allows you to add widgets to your room. This is discussed further in [[Creating-Games]].
+The fourth button, [[/images/addwidget.png|Add widget]],allows you to add widgets to your room. This is discussed further in [[Creating-Games]].
 
 ### Full-screen
 
-The fifth button puts the game into fullscreen mode. The ESC key will exit fullscreen mode.
+The fifth button, [[/images/fullscreen.png|Fullscreen]], puts the game into fullscreen mode. The ESC key will exit fullscreen mode.
 
 ### About
 
-The final information button provides some basic about information for virtualtabletop.io.
+The final [[/images/info.png|Information]] button provides some basic about information for virtualtabletop.io.
 
 ## Managing games
 
