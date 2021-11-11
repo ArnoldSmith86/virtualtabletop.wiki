@@ -288,7 +288,18 @@ The _mode_ parameter requires some explanation. In general, widgets have a `clic
 * `"mode": "ignoreClickRoutine"`: If `clickable` is false, no action will be taken. Otherwise, the default widget action will be performed. (That is, this is the same as `"mode": "respect"`, but any `clickRoutine` will be ignored.)
 * `"mode": "ignoreAll"`: The setting of `clickable` is irrelevant. The default widget action will be performed. (That is, this is the same as `"mode": "ignoreClickable"`, but any `clickRoutine` will be ignored.)
 
-These modes may be used, for example, to have a widget that is not clickable by the users but that you can still click with buttons, or to have a click routine in a spinner that can be ignored programmatically to just perform the basic spinner function.
+These modes may be used, for example, to have a widget that is not clickable by the users but that you can still click with buttons, or to have a click routine in a spinner that can be ignored programmatically to just perform the basic spinner function.  One common use is to allow a widget that already has a primary function on click (such as sitting in a seat or flipping a checker) to do that plus utilize additional functions. For example, to have a seat widget do this, put all the additional functions at the beginning and add an `ignoreClickRoutine` mode at the end.  This causes the seat to `CLICK` itself a second time but the second time ignores all the additional JSON functions
+
+```JS
+"clickRoutine": [
+    { -- any functions you want --    
+    },
+    {
+      "func": "CLICK",
+      "collection": "thisButton",
+      "mode": "ignoreClickRoutine"
+    }
+```
 
 ## CLONE
 
