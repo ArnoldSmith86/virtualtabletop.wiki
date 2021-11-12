@@ -5,44 +5,26 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
-
-## v2 (implemented 2021-04-16)
+## v4 (implemented 2021-10-14)
 Breaking Changes / Required Actions: **none**<br>
-Pull Request: [#83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
+Pull Request: [#777](https://github.com/ArnoldSmith86/virtualtabletop/pull/777)
 
-The default `mode` for `SELECT` button operations is changed to `"set"` (it used to be `"add"`). If your v1 based JSON isn't already configured to use a specific mode, it will be changed to specifically use the `"add"` `mode` in order to ensure the game logic does not break.
+dropTargets set to an empty array (`[]`) have been altered to be an empty object (`{}`). After this change, a `dropTarget` of `[]` allows no widgets to be dropped, while a `dropTarget` of `{}` allows any widget to be dropped.
 
-_*Please note: if you change the `SELECT` `mode` through `applyVariables` or even edit `clickRoutines` using buttons, you will have to update them manually._
-
-Example change when _no_ mode had been specified:
 ```JS
-v1
-{
-  "func": "SELECT",
-  "source": "all",
-  "property": "width",
-  "relation": ">=",
-  "value": 50,
-  "collection": "myCollectionName"
-}
+v3
+"dropTarget": []
 
-v2
-{
-  "func": "SELECT",
-  "source": "all",
-  "property": "width",
-  "relation": ">=",
-  "value": 50,
-  "collection": "myCollectionName",
-  "mode": "add"
-}
+v4
+"dropTarget": {}
 ```
+
 
 ## v3 (implemented 2021-05-19)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#307](https://github.com/ArnoldSmith86/virtualtabletop/pull/307)
 
-The COMPUTE operation as well as the `applyVariables` parameter are removed and replaced by a new format that is very compact as well as easier to read and write. The RANDOM operation is replaced by the `randInt`function which behaves identically.
+The COMPUTE operation as well as the `applyVariables` parameter are removed and replaced by a new format that is very compact as well as easier to read and write. The RANDOM operation is replaced by the `randInt`function which behaves identically. All occurrences of the `COMPUTE` operation are translated automatically into the new format the first time an old room is loaded.
 
 ```JS
 v2
@@ -102,21 +84,39 @@ v3
 "var difference = ${PROPERTY y of widgetId} - ${PROPERTY y}"
 ```
 
-## v4 (implemented 2021-10-14)
+## v2 (implemented 2021-04-16)
 Breaking Changes / Required Actions: **none**<br>
-Pull Request: [#777](https://github.com/ArnoldSmith86/virtualtabletop/pull/777)
+Pull Request: [#83](https://github.com/ArnoldSmith86/virtualtabletop/pull/83)
 
-dropTargets set to an empty array `` were altered to be an empty object to maintain the same behavior (allowing all widgets to be dropped).  The new behavior for empty arrays is that they do not allow any widget to be dropped.
+The default `mode` for `SELECT` button operations is changed to `"set"` (it used to be `"add"`). If your v1 based JSON isn't already configured to use a specific mode, it will be changed to explicitly use the `"add"` `mode` in order to ensure the game logic does not break. Also, `SELECT` functions that explicitly specified `"mode": "set"` will have that explicit specification removed.
 
+_*Please note: if the `SELECT` mode is specified using the `${variableName}` syntax, you will need to check to make sure you are getting the results you expect.
+
+Example change when _no_ mode had been specified:
 ```JS
-v3
-"dropTarget": []
+v1
+{
+  "func": "SELECT",
+  "source": "all",
+  "property": "width",
+  "relation": ">=",
+  "value": 50,
+  "collection": "myCollectionName"
+}
 
-v4
-"dropTarget": {}
+v2
+{
+  "func": "SELECT",
+  "source": "all",
+  "property": "width",
+  "relation": ">=",
+  "value": 50,
+  "collection": "myCollectionName",
+  "mode": "add"
+}
 ```
 
-# Planned Version Upgrades
+# Potential Version Upgrades
 
 These upgrades have not happened yet and their contents and order might still change.
 
