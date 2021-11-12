@@ -7,17 +7,3 @@ This allows the use of the `collection` parameter as an alternative to the `hold
 [Pull Request #348](https://github.com/ArnoldSmith86/virtualtabletop/pull/348)
 
 This allows to make use of properties in faceTemplates of cards, so you can for instance get a specific property for the currently active face of a Card. Also, this allows to set the `enlarge` property to true for the front and false for the back side of a card, so only the card front side gets enlarged on hover.
-
-# Piles are no longer widgets
-[Pull Request #174](https://github.com/ArnoldSmith86/virtualtabletop/pull/174)
-
-This removes piles from the widget hierarchy and instead puts a property pile with the same value to each widget within a pile. It also introduces new widget properties:
-```
-      allowPiles: true, // set to false on a holder would prevent piles inside the holder
-      pile: null,       // the reference to the pile
-      pilesWith: null,  // cards have this set to { type: 'card' } and it can be used to make other things pileable
-      pileOptions: {    // also "css" to customize the handle
-        xOffset: 10,
-        yOffset: 10
-      }
-```
