@@ -9,7 +9,7 @@ You can also work in a room with a custom name that you choose yourself. To do t
 
 If you have an existing room, you can invite others to join the room simply by giving them the complete URL (e.g. https://virtualtabletop.io/Icons).
 
-Finally, if you have been given a link such as [https://virtualtabletop.io/library/Flora.vtt#VTT](https://virtualtabletop.io/library/Flora.vtt#VTT), you can input that by using the blue "Enter link" button.
+Finally, if you have been given a link such as https://virtualtabletop.io/library/Flora.vtt#VTT, you can input that by using the blue "Enter link" button.
 
 
 ## Room controls
