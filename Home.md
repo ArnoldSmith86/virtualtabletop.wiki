@@ -32,6 +32,9 @@ Explains how to implement dynamic expressions, which are used in routines to set
 ### [[Editing JSON]]
 An overview of the different methods of editing JSON in VTT.
 
+### [[FAQ for Newcomers]]
+Provides an overview of how to use this Wiki to help you do what you want to do with VTT.
+
 ### [[Functions]]
 Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
 
