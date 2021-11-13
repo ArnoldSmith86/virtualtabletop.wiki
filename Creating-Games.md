@@ -13,7 +13,7 @@ If you want to contribute to the games in the public library or to the tutorials
 
 Start by:
 * Reviewing games in the public library and looking at their JSON.
-* Reading the other wiki pages devoted to explaining how the code and how the JSON works. The [[Creating Games]] page will get you started.
+* Reading the other wiki pages devoted to explaining how the code and how the JSON works.
 * Look at the tutorials (and the JSON in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room. Also, please do not modify these tutorials or add or delete any tutorials from that room.
 
 </details>
