@@ -35,7 +35,7 @@ Post your questions in the #help channel on our Discord server. If you have not 
 <details>
 <summary>I'm ready to get started.  What should I do?</summary>
 
-Make sure you know how to open, play, save, update, download, and remove games. See the questions and answers in the [Playing](#Playing) section above.
+Make sure you know how to open, play, save, update, download, and remove games. See the questions and answers in the [[Playing Games]] topic.
 
 If you want to start with a pre-existing game, then just load that game up.
 
