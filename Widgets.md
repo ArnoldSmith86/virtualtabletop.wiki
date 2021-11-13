@@ -5,7 +5,7 @@ VirtualTabletop uses various types of _widgets_ as a visual representation of ob
 
 * Boards. A board is typically represented as a [_BasicWidget_](#basicwidget) as it's mostly just a background image. Many boards have designated areas to place cards on. Represent these areas with [_holders_](#holder), which are drop-zones that automatically align cards dragged onto them. They can be configured with a background image, but also be made transparent or invisible as needed.
 
-* Seats. A player seat may be represented as a [_seat_](#seat). Seats can be given indices to control the order of play, and widgets can be linked to seats so that they are visible only to that player.
+* Seats. A player seat may be represented as a [_seat_](#seat). Seats can be given indices to control the order of play, and widgets can be linked to seats so that they are visible only to that player (for this bit of functionality, see the `onlyVisibleForSeat` and `linkedToSeat` properties in the [global properties](#global-properties-for-every-widget) section below).
 
 * Tokens (e.g. "flat" game pieces made out of cardboard or plastic). A token is typically represented as a [_BasicWidget_](#basicwidget) or a [_card_](#card). Use [_BasicWidgets_](#basicwidget) if all you need is to display an image and/or text. Use [_cards_](#card) when you need the tokens to be stackable in a pile, so players can see how many are stacked together and move them as a group.
 
