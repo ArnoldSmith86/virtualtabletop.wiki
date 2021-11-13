@@ -1,4 +1,4 @@
-Welcome to virtualtabletop.io (VTT)!
+Welcome to [virtualtabletop.io](https://virtualtabletop.io) (VTT)!
 
 You should start by reading [[Playing Games]]. This will give you an overview of how VTT works as a game-playing platform, including information about loading and storing games. If playing games is the only way in which you want to utilize VTT, this should be all you need to read. But in any case we recommend joining our [Discord server](https://discord.gg/CEZz7wny9T). There you will be able to ask questions about how VTT works.
 
