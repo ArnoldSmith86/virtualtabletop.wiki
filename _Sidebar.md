@@ -15,6 +15,7 @@
    - ### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
 
 ### 3. Available Resources
+ - ### [[FAQ for Newcomers]]
  - ### [[Games]]
  - ### [[Tutorials]]
  - ### [[Assets]]
