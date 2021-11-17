@@ -36,6 +36,8 @@ A routine is a sequence of operations that is executed when a specific action ha
 
 An operation is either an invocation of one of the functions listed above, and detailed below, or it is a `"var"` statement. `"var"` statements and the dynamic expressions used below are employed to define and use variables inside a routine. They are described in detail in the section on [[Dynamic Expressions]].
 
+Many routines operate on a collection of widgets (which may, of course, contain just a single widget). [Collections](#collections) are discussed further below.
+
 Each routine begins with a number of predefined variables:
 * `playerName` - name of the player clicking the widget
 * `playerColor` - color of player clicking the widget
@@ -84,7 +86,7 @@ Each operation needs to be told the specific context in which it operates, so if
 }
 ```
 
-Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, some functions allow you to specify a _collection_ or a _holder_ parameter. You create (or extend) a _collection_ using the [SELECT](#select) function.
+Oftentimes, you want to work with several items at once, like moving the entire card pile or dealing cards to multiple hands/holders. To this effect, some functions allow you to specify a _collection_ or a _holder_ parameter.
 
 * Use the _holder_ parameter when you want to work with the _content_ of one or more holders
 * Use the _collection_ parameter when you want to work with the widgets themselves, rather than their content
@@ -132,6 +134,24 @@ As noted above, all routines start with a number of predefined variables and col
 * _thenRoutine_ / _elseRoutine_: These routines form the _then_ and _else_ branches of an [IF](#if) operation. No additional presets are provided to these routines. See the description of the [IF](#if) operation for details.
 
 Custom routines which are names ending in _Routine_ with some other arbitrary prefix, are intended for use with the [CALL](#call) operation. The predefined variables and collections are described in the [CALL](#call) documentation.
+
+## Collections
+
+A _collection_ is, as its name implies, a collection of widgets. Collections can be created in two different ways.
+* A [`SELECT`](#Select) statement will create a collection and name it according to the `collection` parameter. If no `collection` parameter is provided, it will be named `DEFAULT`.
+* Alternatively, in some situations it may be preferable to create a collection "on the fly". Such a collection is an anonymous unnamed collection, and is available only within the statement in which it is defined. For example
+```
+  {
+    "func": "SET",
+    "collection": [ "widget1",
+                    "widget2",
+                    "widget3"
+                   ],
+    "property": "x",
+    "value": 150
+  }
+```
+will set the `x` property of each of the three named widgets to 150. If any of the strings in the array following the `collection` key does not name a widget, that string is silently ignored.
 
 ---
 
@@ -271,14 +291,14 @@ This function clicks widgets as if they were clicked by a player.
 When a collection is applied with the count parameter, each object in the collection is clicked once before repeating the procedure.
 
 Parameters:
-* collection: _collection name_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to click (defaults to DEFAULT collection)
 * count: _number_ - specifies how many times the click is triggered (defaults to 1)
 * mode: _respect_  / _ignoreClickable_ / _ignoreClickRoutine_ / _ignoreAll_ - specifies how to handle clicks on the widget (see below)
 
 ```JS
 {
   "func": "CLICK",
-  "collection": "myCollectionName",
+  "collection": "myCollection",
   "count": 2
 }
 ```
@@ -310,13 +330,12 @@ In addition, each clone is given a property `clonedFrom: <id of original>`.
 Note that if widgets in the source collection have children, those children will _not_ be cloned.
 
 Parameters:
-* source: _collection name_ - specifies the input source for the cloning process (defaults to _DEFAULT_)
+* source: _collection_ - specifies the input source for the cloning process (defaults to _DEFAULT_)
 * count: _number_ - the number of copies of each original to create (default: 1)
 * xOffset: _number_ - the x offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
 * yOffset: _number_ - the y offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
 * properties: _array of properties_ - properties to be set in each cloned widget.
-* collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_)
-
+* collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_). Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
 ```JS
 {
@@ -339,14 +358,14 @@ Parameters:
 This function determines the size of a _collection_ and stores the result in a _variable_.
 
 Parameters:
-* collection: _collection name_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
 * holder: _holder id_ - specifies the holder that contains the widgets to count (optional)
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 ```JS
 {
   "func": "COUNT",
-  "collection": "myCollectionName",
+  "collection": "myCollection",
   "variable": "myVariableName"
 }
 ```
@@ -358,7 +377,7 @@ This function removes all widgets in a given collection. It is primarily intende
 Note that this function does _not_ delete any children of the widgets being deleted; any such children will be changed to be on the tabletop rather than in their now-deleted parent.
 
 Parameters:
-* collection: _collection name_ - specifies the collection containing the widgets to be deleted (defaults to _DEFAULT_)
+* collection: _collection_ - specifies the collection containing the widgets to be deleted (defaults to _DEFAULT_)
 
 
 ```JS
@@ -374,7 +393,7 @@ This function flips cards and basic widgets to the given face number (for "norma
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to flip (optional)
-* collection: _collection name_ - specifies the collection of widgets to flip (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to flip (defaults to DEFAULT collection)
 * count: _number_ - limits the amount of flipped widgets (defaults to 0 if omitted; use 0 to indicate no limit)
 * face: _number_ - specifies the target face number. When omitted, flips to the next or a random face as configured in the widgets _faceCycle_ property
 * faceCycle: _forward_/_backward_/_random_ - allows to temporarily override the faceCycle property for this operation
@@ -477,7 +496,7 @@ invokes the routine named `myRoutine` in the current widget, passing it in turn 
 This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
 
 Parameters:
-* collection: _collection name_ - specifies the collection of widgets to use (defaults to DEFAULT collection).
+* collection: _collection_ - specifies the collection of widgets to use (defaults to DEFAULT collection).
 * property: _property name_
 * variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
 * aggregation: _first / last / sum / average / median / min / max / array_ - specifies how the value is determined for multiple widgets (defaults to "first")
@@ -486,7 +505,7 @@ Parameters:
 ```JS
 {
   "func": "GET",
-  "collection": "myCollectionName",
+  "collection": "myCollection",
   "property": "width",
   "aggregation": "sum",
   "variable": "myVariableName"
@@ -625,7 +644,7 @@ This function changes the text (property) of widgets (only widgets of type _Labe
 
 Parameters:
 * label: _labelID_ (or an array) - specifies the widget(s) to be affected
-* collection: _collection name_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
 * mode: _set_ / _inc / _dec_ / _append_ - specifies how the value should be treated (defaults to set)
 * value: _string_ or _number_ - specifies the value to be applied (defaults to 0 for _set_/_append_ or 1 for _inc_/_dec_)
 
@@ -649,7 +668,7 @@ This function moves widgets into a target holder. If the target of the move is a
 
 Parameters:
 * from: _holderID_ (or an array) - specifies the holder(s) that contains the widgets to move
-* ~~collection: _collection name_~~ - _not yet supported_
+* ~~collection: _collection_~~ - _not yet supported_
 * to: _holderID_ (or an array) - specifies the holder(s) that widgets should be moved into
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 
@@ -670,7 +689,7 @@ This function moves widgets to a specific position on the surface (i.e. outside 
 
 Parameters:
 * from: _holderID_ (or an array) - specifies the holder that contains the widgets to move
-* ~~collection: _collection name_~~ - _not yet supported_
+* ~~collection: _collection_~~ - _not yet supported_
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * x: _number_ - the x position on the surface (defaults to 0)
 * y: _number_ - the y position on the surface (defaults to 0)
@@ -717,7 +736,7 @@ This function changes the rotation of widgets.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to rotate
-* collection: _collection name_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
 * angle: _number_ - specifies by how many degrees the widgets will be rotated (positive numbers indicate clockwise rotation; defaults to 90)
 * count: _number_ - limits the amount of rotated widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * mode: _set_ or _add_ - specifies whether the rotation is changed by or set to the given angle (defaults to add)
@@ -739,13 +758,13 @@ This function first identifies widgets that match the criteria given by the _sou
 Note that when selecting _piles_ (e.g. by selecting _all_ from the surface), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
 
 Parameters:
-* source: _all_ or _collection name_ - specifies the input source for the selection process (defaults to _all_)
+* source: _all_ or _collection_ - specifies the input source for the selection process (defaults to _all_)
 * type: _widget type_ - limits the selection to widgets of the given type (defaults to _all_)
 * property: _property name_ - specifices the property to match against the criteria
 * relation: _< / <= / == / === / != / >= / > / in_ - specifies the comparator (defaults to ===)
 * value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
 * max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
-* collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection)
+* collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 * mode: _set_ / _add_ / _remove_ / _intersect_ - _set_ (the default) replaces the contents of _collection_ by the selected widgets. _add_ extends _collection_ by the selected widgets. _remove_ removes from _collection_ any selected widgets that are also in _collection_. Finally, _intersect_ replaces _collection_ by the set of selected widgets that are also in _collection_ (that is, it removes from _collection_ any selected widgets that are *not* in _collection_).
 * sortBy: allows to sort the collection with a _key_ and _reverse_ option (see [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions/_edit#sort)) - the collection is sorted AFTER adding elements to it
 
@@ -790,7 +809,7 @@ Parameters:
 This function changes the given widgets' property.
 
 Parameters:
-* collection: _collection name_ - specifies the collection of widgets to be affected (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to be affected (defaults to DEFAULT collection)
 * property: _property name_ - specifies the property to be affected (defaults to "parent")
 * relation: _'=' or any operation_ - specifies whether the values will be set or computed using the given operation
 * value: _any type_ - specifies the value to apply (defaults to null, used as operand2 in COMPUTE operations)
@@ -798,7 +817,7 @@ Parameters:
 ```JS
 {
   "func": "SET",
-  "collection": "myCollectionName",
+  "collection": "myCollection",
   "property": "width",
   "relation": "=",
   "value": 100
@@ -808,7 +827,7 @@ Parameters:
 ```JS
 {
   "func": "SET",
-  "collection": "myCollectionName",
+  "collection": "myCollection",
   "property": "height",
   "relation": "+",
   "value": 20
@@ -834,7 +853,7 @@ If widgets with various rotations and types happen to be in a holder, they will 
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to shuffle
-* collection: _collection name_ - specifies the collection of widgets to shuffle (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to shuffle (defaults to DEFAULT collection)
 
 ```JS
 {
@@ -853,7 +872,7 @@ If widgets with various rotations and types happen to be in a holder, they will 
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to sort
-* collection: _collection name_ - specifies the collection of widgets to sort if no holder is specified (defaults to DEFAULT collection)
+* collection: _collection_ - specifies the collection of widgets to sort if no holder is specified (defaults to DEFAULT collection)
 * key: _property name_ - specifies the widgets property by which the order should be determined
 * reverse: _true/false_ - specifies the sort direction (false: from lowest to highest, true: from highest to lowest; defaults to false)
 * locales: _special_ - see [locales argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_locales)
@@ -883,7 +902,7 @@ This function simplifies the control of timer widgets using routines. the mode p
 
 Parameters:
 * timer: _timerID_ - specifies the timer to modify. If _timerID_ is not the id of a timer, the operation will be ignored.
-* collection: _collection name_ - specifies the collection of timers to sort if no timer is specified. Widgets in the collection that are not timers will be ignored. Defaults to DEFAULT collection.
+* collection: _collection_ - specifies the collection of timers to sort if no timer is specified. Widgets in the collection that are not timers will be ignored. Defaults to DEFAULT collection.
 * mode: _set/ inc/ dec/ pause/ start/ toggle/ reset_ - specifies the mode to be applied to the timer (the other parameters may be ignored depending on the mode) (defaults to **toggle**)
     * set: uses _value_ as the new value of timer's _milliseconds_
     * inc / dec: increases or decreases timer's _milliseconds_ by _value_
@@ -925,8 +944,8 @@ Parameters:
     * forward or backward: the active players from among the seats being considered (see _source_, below) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of _backward_) the value in _turn_. Computations are done modulo the length of the list.
     * random: chooses a player at random from among active seats. _turn_ is ignored.
     * position: if _turn_ = "first", chooses the active player with the smallest index. If _turn_ = "last", chooses the active player with the largest index.
-* source: _all_ or _collection name_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all seats at the table are considered when deciding whose turn it is next.
-* collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN)
+* source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all seats at the table are considered when deciding whose turn it is next.
+* collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
 ## skip
 
