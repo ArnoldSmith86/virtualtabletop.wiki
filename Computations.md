@@ -145,7 +145,7 @@ These operations work with numbers and strings:
 
 Note that the first character in a string has index 0.
   <details>
-    <summary> Creating strings</summary>
+    <summary>Creating strings</summary>
     
 - `concat`: Combines the text of operand1 and operand2 and returns a new string
 - `padEnd`: Returns a string consisting of operand1 padded with operand2 spaces at the end
@@ -157,7 +157,7 @@ Note that the first character in a string has index 0.
   </details>
     
 <details>
-    <summary> Querying strings and selecting parts of strings</summary>
+    <summary>Querying strings and selecting parts of strings</summary>
   
 - `charAt`: Returns the character in operand1 at index position operand2
 - `charCodeAt`: Returns a number (UTF-16 code unit value) in operand1 at index position operand2
@@ -176,7 +176,7 @@ Note that the first character in a string has index 0.
   </details>
   
 <details>
-  <summary> Modifying strings </summary>
+  <summary>Modifying strings </summary>
    
 - `replace`: Searches operand1 for the first occurrence of the string in operand2 and replaces it with the string in operand3
 - `replaceAll`: Searches operand1 for all occurrences of the string in operand2 and replaces them with the string in operand3
@@ -201,7 +201,7 @@ Note that all array functions also work on strings.
 
 ## Array Operations
   <details>
-    <summary> Creating arrays</summary>
+    <summary>Creating arrays</summary>
     
 - `from`: Builds an array from the list of strings in operand1
 - `reverse`: Returns a new array after reversing the order of the elements of the array in operand1 (first becomes last, last becomes first)
@@ -212,7 +212,7 @@ Note that all array functions also work on strings.
   </details>
     
 <details>
-<summary> Querying arrays and selecting parts of arrays</summary>
+<summary>Querying arrays and selecting parts of arrays</summary>
   
 - `isArray`: Returns true if operand1 is an array; even if the array is empty, this will still return as true
 - `length`: Returns the number of elements in an array
@@ -225,15 +225,13 @@ Note that all array functions also work on strings.
   </details>
   
 <details>
-  <summary> Modifying arrays</summary>
+  <summary>Modifying arrays</summary>
 
 - `pop`: Removes the last element of the array in operand1 and returns that element
 - `shift`: Removes the first element of the array in operand1 and returns that element
 
   </details>
   
-
-
 <details>
 <summary>Operands Plus Variable  </summary>    
 
@@ -259,6 +257,38 @@ Here is an example of the use of these functions:
 
 
 </details>
+
+<details>
+  <summary>Deep versus shallow copies</summary>
+
+VTT uses a deep copy when retrieving and setting properties, but only a shallow copy when sharing between variables. This can have unexpected consequences.  For example:
+
+```
+" clickRoutine": [
+    "var originalArray = ${PROPERTY someOtherArray}",
+    "var newArray = ${originalArray}",
+    "var newArray = remove 0 1",
+    "var newArray = push 'Q'"
+  ],
+```
+In the code section above, the `var` dynamic expression above appear to only act on "newArray."  However, because of the shallow copy, "originalArray" is also being modified even though no operations are performed directly on "originalArray."  Any array operation that changes the array, including slice, pop, shift, etc., will have this impact.  There is a work around using `FOREACH` to rebuild "newArray" as follows:
+
+```
+"clickRoutine": [
+    "var originalArray = ${PROPERTY someOtherArray}",
+    "var newArray = []",
+    {
+      "func": "FOREACH",
+      "in": "${originalArray}",
+      "loopRoutine": [
+        "var newArray = push ${value}"
+      ]
+    },
+    "var newArray = remove 0 1",
+    "var newArray = push 'Q'"
+  ],
+```
+  </details>
 
 <details>
 <summary>For additional information</summary>
