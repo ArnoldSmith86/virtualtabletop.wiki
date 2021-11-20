@@ -19,33 +19,33 @@ Once a room is loaded, you will see several icons in a blue stripe on the far le
 
 ### Selecting a game
 
-Clicking the first icon, [[/images/chess.png|Game List]], brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
+Clicking the first icon, [[/images/game_library.png|Game List]], brings up a graphical table of the games in the room. They are sorted alphabetically. To add a new game click on the large plus sign that will be at the end of the table. From there, click "Public library," "Enter link," or "Upload files."
 
 From this screen, you can also select another game to play. Mouse over the game you want, then choose one of the variants and click on the grey box with the blue play icon. Variants are different variations of the same game (usually based on the number of players, expansion packs for the game, or language).
 
-Once you click on the blue play icon, your new game will load. All progress or changes from the previous game will be lost and the next time you go to that game, it will start from its default saved state. If you made a mistake and want to keep playing the same game, press the Escape key or click on the chess pieces icon again.
+Once you click on the blue play icon, your new game will load. All progress or changes from the previous game will be lost and the next time you go to that game, it will start from its default saved state. If you made a mistake and want to keep playing the same game, press the Escape key or click [[/images/game_library.png|Game List]] icon again.
 
 ### The Player list
 
-The second icon, [[/images/players.png|Player list]], displays the player list. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+The second icon, [[/images/players_and_settings.png|Player list]], displays the player list. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
 
 Some games display player names in the position they have chosen to "sit" in by clicking on a seat widget or other object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
 ### Entering edit mode
 
-The third button, [[/images/editmode.png|Edit mode]], opens Edit mode. This is described further in [[Editing-JSON]].
+The third button, [[/images/edit_mode.png|Edit mode]], opens Edit mode. This is described further in [[Editing-JSON]].
 
 ### Adding widgets
 
-The fourth button, [[/images/addwidget.png|Add widget]],allows you to add widgets to your room. This is discussed further in [[Creating-Games]].
+The fourth button, [[/images/add_widget.png|Add widget]],allows you to add widgets to your room. This is discussed further in [[Creating-Games]].
 
 ### Full-screen
 
-The fifth button, [[/images/fullscreen.png|Fullscreen]], puts the game into fullscreen mode. The ESC key will exit fullscreen mode.
+The fifth button, [[/images/enter_fullscreen.png|Enter Fullscreen]], puts the game into fullscreen mode. When in fullscreen mode, pressing the [[/images/exit_fullscreen.png|Exit Fullscreen]] button or hitting ESC will exit fullscreen mode. Also when you are in fullscreen mode, pressing [[/images/hide_sidebar.png|Hide sidebar]] will hide the bar containing these buttons. Note that if you hide the sidebar, the only way to exit fullscreen mode is using the ESC key.
 
 ### About
 
-The final [[/images/info.png|Information]] button provides some basic about information for virtualtabletop.io.
+The final [[/images/vtt_logo.png|Information]] button, at the bottom (or right edge) of the stripe, provides some basic information about virtualtabletop.io.
 
 ## Managing games
 
