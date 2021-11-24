@@ -161,7 +161,7 @@ This function allows the execution of a custom routine defined in the same or an
 
 All collections and variables that exist at the time when the call is made are inherited by the sub-routine. Additional variables can be set ad-hoc using the _arguments_ parameter.
 
-Each `CALL` returns both a variable and a collection. The variable to be returned from the called routine is the variable named _result_ within that routine. It is returned as the variable _result_ in the caller unless the _variable_ parameter (see below) is provided in the call. The collection returned from the called routine is always the _DEFAULT_ collection. Note that since collections from the caller are passed to the callee, if the callee does not change _DEFAULT_, it will be unchanged after the call completes. Conversely, if the callee does change _DEFAULT_, the previous definition in the caller will have been overwritten upon return.
+Each `CALL` returns both a variable and a collection. The variable to be returned from the called routine is the variable named _result_ within that routine. It is returned as the variable _result_ in the caller unless the _variable_ parameter (see below) is provided in the call. The collection returned from the called routine is always the collection _result_. Note that if the caller routine already has a collection named _result_, if the callee does not change _result_ collection, it will be unchanged after the call completes. Conversely, if the callee does change _result_ collection, the previous definition in the caller will have been overwritten upon return.
 
 Parameters:
 * routine: _routine name_ - specifies the name of the routine to execute (routine names must end with "Routine")
