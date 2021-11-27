@@ -2,7 +2,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#retrieve-the-top-card-inside-a-given-holder-1)
 
-### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#take-an-action-when-a-player-enters-or-leaves-the-room-1)
+### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#take-an-action-when-a-player-enters-or-leaves-the-room)
 
 ### [Add background image to a holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-background-image-to-a-holder-1)
 
