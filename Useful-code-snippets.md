@@ -245,6 +245,9 @@ Some properties may need to be listed before others. For example, `parent` needs
 
 ## Disallow multiple people with same name
 
+The code below should be attached as the `clickRoutine` for a seat widget. It will require the player to enter a nonempty name that does not match the name of any other player in the room (member of `activePlayers`). You may be tempted to optimize this routine by placing the `thenRoutine` for the second `IF` statement inside the last `thenRoutine` inside the first one. *Don't do that*. The actual value of `playerName` is not set until after a routine (in this case the upper `thenRoutine` terminates, so you will get odd results from the `CLICK` with `ignoreClickRoutine` set.
+
+```
  "clickRoutine": [
     "var OK = false",
     {
@@ -304,3 +307,4 @@ Some properties may need to be listed before others. For example, `parent` needs
       ]
     }
   ]
+```
