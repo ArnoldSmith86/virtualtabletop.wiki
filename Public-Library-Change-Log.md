@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|November 2021|Expeditions<br/>Foreign Affairs<br/>Imagination<br/>Shattered Dominion| | |
+|November 2021|Expeditions<br/>Foreign Affairs<br/>Imagination<br/>Shattered Dominion<br/>Best Guess| | |
 |October 2021|Zookeeper<br/>Animal Race<br/>Shape Sorter<br/>Rackball<br/>Stacker<br/>Elemental<br/>Cities<br/>Roar<br/>Telepathy|Functions: GET (Virtual Properties)<br/>JSON User Guide (major revisions)|Dice (Dice Animation) |
 |August 2021|Bulls<br/>The Team II| | |
 |July 2021|Moving Walls 3D<br/>Reversi|Timer (Appearance)<br/>Sort (Poker Hands)<br/>inheritFrom  | |
