@@ -12,6 +12,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Set reset properties for individual widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#set-reset-properties-for-individual-widgets-1)
 
+### [Disallow multiple people with same name](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#disallow-multiple-people-with-same-name-1)
 
 ***
 
@@ -241,3 +242,65 @@ Then, in the reset button use the following JSON in a routine to set each widget
 ```
 
 Some properties may need to be listed before others. For example, `parent` needs to be listed before x and y coordinates in order to work properly. There may be others. If you experience problems, try reordering the properties. 
+
+## Disallow multiple people with same name
+
+ "clickRoutine": [
+    "var OK = false",
+    {
+      "func": "IF",
+      "operand1": "${PROPERTY player}",
+      "relation": "==",
+      "operand2": "",
+      "thenRoutine": [
+        {
+          "func": "INPUT",
+          "header": "Enter your name.",
+          "fields": [
+            {
+              "type": "string",
+              "label": "Name",
+              "variable": "player",
+              "value": ""
+            }
+          ]
+        },
+        "var duplicate = ${activePlayers} includes ${player}",
+        "var notSelf = ${player} != ${playerName}",
+        "var duplicate = ${duplicate} && ${notSelf}",
+        "var OK = ! ${duplicate}",
+        "var notEmpty = ${player} != ''",
+        "var OK = ${OK} && ${notEmpty}",
+        {
+          "func": "IF",
+          "condition": "${OK}",
+          "thenRoutine": [
+            "var playerName = ${player}"
+          ]
+        }
+      ]
+    },
+    {
+      "func": "IF",
+      "condition": "${OK}",
+      "thenRoutine": [
+        {
+          "func": "CLICK",
+          "collection": "thisButton",
+          "mode": "ignoreClickRoutine"
+        },
+        {
+          "func": "IF",
+          "operand1": "${player}",
+          "relation": "!=",
+          "operand2": "",
+          "thenRoutine": [
+            {
+              "func": "CALL",
+              "routine": "setupPlayerRoutine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
