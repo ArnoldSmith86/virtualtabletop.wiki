@@ -123,7 +123,7 @@ Previously, debugging was done using the _debug_ property of each widget. The _d
 
 ### Predefined-Routines
 
-[tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D)
+[Tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D)
 
 As noted above, all routines start with a number of predefined variables and collections. In addition, some of the predefined routines below provide additional variables and/or collections.
 
