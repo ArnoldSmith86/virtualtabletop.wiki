@@ -123,6 +123,8 @@ Previously, debugging was done using the _debug_ property of each widget. The _d
 
 ### Predefined-Routines
 
+[tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D)
+
 As noted above, all routines start with a number of predefined variables and collections. In addition, some of the predefined routines below provide additional variables and/or collections.
 
 * _clickRoutine_: A _clickRoutine_ may be placed in any widget, and if that widget is clicked (and its _clickable_ property is _true_), the _clickRoutine_ will be executed. _clickRoutines_ have no additional predefined variables or collections.
@@ -288,6 +290,8 @@ Parameters:
 
 ## CLICK
 
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CLICK.vtt%22%0A%7D)
+
 This function clicks widgets as if they were clicked by a player. 
 
 When a collection is applied with the count parameter, each object in the collection is clicked once before repeating the procedure.
@@ -418,6 +422,8 @@ Parameters:
 ```
 ## FOREACH
 
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520FOREACH.vtt%22%0A%7D)
+
 This function allows for iteration over a collection, object, array, or string. The _loopRoutine_ parameter specifies the actions to be taken.
 
 If a parameter _in_ is present as `"in": "<element>"`, then `<element>` is assumed to be an object, an array, or a string. In each case, the _loopRoutine_ is provided with a _key_ and a _value_ on each call. For an object, each _key_ and _value_ is taken from the keys and values in the object. For an array  or a string, the _key_ is the 0-origin position of the element, and the _value_ is the element itself.
@@ -495,6 +501,8 @@ invokes the routine named `myRoutine` in the current widget, passing it in turn 
 
 ## GET
 
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520GET.vtt%22%0A%7D)
+
 This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
 
 Parameters:
@@ -515,6 +523,8 @@ Parameters:
 ```
 
 ## IF
+
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520IF.vtt%22%0A%7D)
 
 This function checks a condition (e.g. is x >= 10 ?) that is evaluated as true or false, and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
 
@@ -734,6 +744,8 @@ Parameters:
 
 ## ROTATE
 
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520ROTATE.vtt%22%0A%7D)
+
 This function changes the rotation of widgets. 
 
 Parameters:
@@ -754,6 +766,8 @@ Parameters:
 ```
 
 ## SELECT
+
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SELECT.vtt%22%0A%7D)
 
 This function first identifies widgets that match the criteria given by the _source_, _type_, _property_, _relation_, _value_, and _max_ parameters. The _mode_ parameter then defines how that set of widgets gets used to determine the result of the `SELECT` function, which is returned in the collection given by the _collection_ parameter (or the `DEFAULT` collection if there is no _collection_ parameter). That collection is sorted as requested by the _sortBy_ parameter.
 
@@ -876,6 +890,8 @@ Parameters:
 
 ## SORT
 
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SORT.vtt%22%0A%7D)
+
 This function rearranges widgets, i.e. it changes their stacking order (_z position_) according to the given sort criteria.
 
 Widgets with null values are sorted to the bottom of a pile of widgets, and widgets with identical key values retain their relative stacking order.
@@ -907,6 +923,8 @@ Important: The property referenced in _key_ applies a standard string comparison
 ```
 
 ## TIMER
+
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Timer.vtt%22%0A%7D)
 
 This function simplifies the control of timer widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The TIMER function allows you to change the time in timers and pause or unpause them.
 
@@ -948,6 +966,9 @@ Parameters:
 ```
 
 ## TURN
+
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Seats.vtt%22%0A%7D)
+
 In a game with several seat widgets, this function can be used to change whose turn it is.
 
 Parameters:
@@ -960,6 +981,8 @@ Parameters:
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
 ## skip
+
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Skip.vtt%22%0A%7D)
 
 _skip_ is deprecated and should not be used in new games; [IF](#if) should be used in its place. Some existing games may still use _skip_.
 
