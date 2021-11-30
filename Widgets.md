@@ -280,5 +280,12 @@ A note about colors.  Each widget has a variety of preset colors, most of which 
 | Widget Type  | Component       | Color value           |
 | --------  | ------------------- | --------------------- |
 | Basic widget | Text  | #000000 |
-| Game pieces | Purple  | #bc5bee |
-|  | Blue  | #4c5fea |
+| Game pieces |Purple<br/>Blue<br/>Green<br/>Yellow<br/>Orange<br/>Red<br/>Black<br/>Grey<br/>White<br/> |#bc5bee<br/>#4c5fea<br/>#23ca5b<br/>#e0cb0b<br/>#e2a633<br/>#e84242<br/>#000000<br/>#4a4a4a<br/>#ffffff<br/>Notes: The pin piece has additional properties that give it a 3D effect. The color for the crown and inner ring of the checker is the same hexadecimal value with 51 added at the end for opacity. For example, purple would be #bc5bee51.|
+|Button  | Blue  | #4c5fea |
+|Canvas  | Blue  | #4c5fea |
+|Holder  | Blue  | #4c5fea |
+|Label  | Blue  | #4c5fea |
+|Pile handle  | Blue  | #4c5fea |
+|Seat  | Blue  | #4c5fea |
+|Spinner  | Blue  | #4c5fea |
+|Timer  | Blue  | #4c5fea |
