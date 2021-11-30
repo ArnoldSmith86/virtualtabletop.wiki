@@ -271,6 +271,8 @@ Timers can be used to count up to (or down to) a prespecified value. Each time _
 | typeClasses | "widget timer"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "widget timer" the css for the timer will be the same as for a default widget. |
 | width    | 74                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
+***
+
 ## Widget Colors
 
 A note about colors.  Each widget has a variety of preset colors, most of which can be changed through widget-specific properties or through CSS.  The following table is a listing of those colors in case you want to match or coordinate other widgets in your room with those default colors.  A few of them have names listed in parenthesis after the color value.  You can substitute directly for that color by using the format “var(--VTTblue)” in lieu of a dexadecimal value, where –VTTblue is one of the listed names.  The room background color is not in the table as it is not a widget, but the color is #f0f0f0 (--room Color).
