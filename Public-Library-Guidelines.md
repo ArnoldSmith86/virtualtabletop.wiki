@@ -4,7 +4,7 @@
 
 1. You have **permission for everything** the game uses.
    1. You either created the layout or assets yourself or have explicit permission to use them and share that permission with the library managers.
-   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain.
+   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see below.
    3. Make sure every asset, the library preview image and the layout itself (the JSON) is covered in the field **attribution**.
    4. If your game has multiple variants, please make sure that the field **attribution for every variant** contains everything used by that variant. Always assume that someone saves only one variant they're interested in.
 2. Make sure that the **metadata** is as complete as possible.
@@ -60,3 +60,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 
 ## Universal Game Symbols Characters
 The default blue button in virtualtabletop.io can be easily replaced with custom images.  In the case of the ones listed below, they can also be color-coded (through the svgReplaces function) to blend with other game room elements.  Examples are provided in the [Icons library](https://virtualtabletop.io/Icons) and are also available as a room from the public library.
+
+# Resources
+
+### To be included in the library, your game MUST comply with these guidelines:
