@@ -59,7 +59,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 * Small details in game pieces or boards that are not essential to the game being played (but avoid if possible as the players may not know that the text is trivial)
 
 ## Universal Game Symbols Characters
-The default blue button in virtualtabletop.io can be easily replaced with custom images.  In the case of the ones listed below, they can also be color-coded (through the svgReplaces function) to blend with other game room elements.  Examples are provided in the [Icons library](https://virtualtabletop.io/Icons) and are also available as a room from the public library.
+The default blue button in virtualtabletop.io can be easily replaced with custom images.  In the case of many, they can also be color-coded (through the svgReplaces function) to blend with other game room elements.  Examples are provided in the [Icons library](https://virtualtabletop.io/Icons) and are also available as a room from the public library.
 
 # Resources
 
