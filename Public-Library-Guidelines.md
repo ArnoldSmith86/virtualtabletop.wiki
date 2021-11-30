@@ -4,7 +4,7 @@
 
 1. You have **permission for everything** the game uses.
    1. You either created the layout or assets yourself or have explicit permission to use them and share that permission with the library managers.
-   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see below.
+   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see - [Resources](#resources) below.
    3. Make sure every asset, the library preview image and the layout itself (the JSON) is covered in the field **attribution**.
    4. If your game has multiple variants, please make sure that the field **attribution for every variant** contains everything used by that variant. Always assume that someone saves only one variant they're interested in.
 2. Make sure that the **metadata** is as complete as possible.
