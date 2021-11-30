@@ -81,6 +81,12 @@ The following list of resources is provided to get you started with websites tha
 * https://thenounproject.org
 * https://www.fontspace.com
 * https://www.vecteezy.com
+* https://clker.com
+* https://flicker.com
+* https://www.hiclipart.com
+* https://www.clipartkey.com
+* http://www.kenney.nl
+
 
 **Word Lists**
 * https://www.randomlists.com/nouns
