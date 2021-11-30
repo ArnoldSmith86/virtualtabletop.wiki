@@ -63,34 +63,40 @@ The default blue button in virtualtabletop.io can be easily replaced with custom
 
 # Resources
 
-The following list of resources is provided to get you started with websites that **_may_** provide a license that is compatible with use on virtualtabletop.io. This list is collected from existing public library games which have previously used graphics, icons, images, or word lists from these various websites. However, before submitting a game to the public library, you must verify that the license for each item in your game permits its use on virtualtabletop.io.
+The following list of resources is provided to get you started with websites that **_may_** provide a license that is compatible with use on virtualtabletop.io. This list is collected from recommendations from Githubs users in the #links channel and from existing public library games which have previously used graphics, icons, images, or word lists from these various websites. However, before submitting a game to the public library, you must verify that the license for each item in your game permits its use on virtualtabletop.io.
 
 **Graphics**
-* https://pixabay.com (Pixabay License)
-* https://www.pexels.com (Pexels license)
-* https://unsplash.com (Unsplash license)
-* https://game-icons.net
+* https://ambientcg.com
+* https://clker.com
+* https://commons.wikimedia.org/
+* https://craftpix.net/freebies/
 * https://flaticon.com (Flaticon license)
+* https://flicker.com
+* https://freeimages.com (FreeImages.com License)
+* https://freesvg.org
+* https://freesvgclipart.com
+* https://game-icons.net
+* https://opengameart.org/
+* https://pattern.monster/
+* https://pixabay.com (Pixabay License)
+* https://pixy.org
 * https://publicdomainpictures.net
 * https://publicdomainvectors.org
-* https://rawpixel.com
-* https://freesvgclipart.com
-* https://pxhere.com
-* https://pixy.org
-* https://commons.wikimedia.org/
-* https://thenounproject.org
-* https://www.fontspace.com
-* https://www.vecteezy.com
-* https://clker.com
-* https://flicker.com
-* https://www.hiclipart.com
-* https://www.clipartkey.com
-* http://www.kenney.nl
-* https://freesvg.org
-* https://ambientcg.com
 * https://purepng.com
+* https://pxhere.com
+* https://rawpixel.com
+* https://speakthesky.itch.io/typeface-dicier
+* https://thenounproject.org
+* https://totalnonsense.com/2019/06/25/open-source-vector-playing-cards/
+* https://unsplash.com (Unsplash license)
+
+* https://www.fontspace.com
+* https://www.hiclipart.com
+* https://www.kenney.nl
+* https://www.pexels.com (Pexels license)
 * https://www.piqsels.com
-* https://freeimages.com (FreeImages.com License)
+* https://www.vecteezy.com
+
 
 
 **Word Lists**
