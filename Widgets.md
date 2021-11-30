@@ -40,9 +40,11 @@ VirtualTabletop offers the following widgets (in alphabetical order):
 - [Spinner](#spinner)
 - [Timer](#timer)
 
-Each of these widgets has a number of properties that may be configured by the game creator to alter the function or appearance of the widget. In addition, there are a number of [global properties for every widget](#global-properties-for-every-widget) that provide defaults for any widget.
+Each of these widgets has a number of properties that may be configured by the game creator to alter the function or appearance of the widget. In particular, each widget has a default color; these colors are summarized in the section on [widget colors](#widget-colors), along with information about how to change them. 
 
-Note that the VirtualTabletop room is 1600x1000px. It is then scaled to completely cover the browser window (while keeping the aspect ratio). So all pixel values given below in the properties are in relation to those 1600x1000.
+Note that there are a number of [global properties for every widget](#global-properties-for-every-widget) that provide defaults for any widget. 
+
+The VirtualTabletop room is 1600x1000px. It is then scaled to completely cover the browser window (while keeping the aspect ratio). All pixel values given below in the properties are relative to a 1600x1000 room.
 
 
 # Global properties for every widget
