@@ -275,7 +275,7 @@ Timers can be used to count up to (or down to) a prespecified value. Each time _
 
 ## Widget Colors
 
-A note about colors.  Each widget has a variety of preset colors, most of which can be changed through widget-specific properties or through CSS.  The following table is a listing of those colors in case you want to match or coordinate other widgets in your room with those default colors.  A few of them have names listed in parenthesis after the color value.  You can substitute directly for that color by using the format “var(--VTTblue)” in lieu of a dexadecimal value, where –VTTblue is one of the listed names.  The room background color is not in the table as it is not a widget, but the color is #f0f0f0 (--room Color).
+Each widget has a variety of preset colors, most of which can be changed through widget-specific properties or through CSS.  The following table is a listing of those colors in case you want to match or coordinate other widgets in your room with those default colors.  A few of them have names listed in parenthesis after the color value.  You can substitute directly for that color by using the format “var(--VTTblue)” in lieu of a hexadecimal value, where –VTTblue is one of the listed names.  The room background color is not in the table as it is not a widget, but the color is #f0f0f0 (--room Color).
 
 | Widget Type  | Component       | Color Value            |
 | --------  | ------------------- | --------------------- |
@@ -287,7 +287,7 @@ A note about colors.  Each widget has a variety of preset colors, most of which 
 |Label|Text |#6d6d6d|
 |Pile handle|Background<br/>Text|#e4e4e4<br/>#6d6d6d<br/>|
 |Seat|Background<br/>Text<br/>Border when vacant|#ffffff<br/>#222222<br/>#999999<br/>|
-|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text<br/><br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff<br/>#d2d2d2<br/>#222222<br/>white<br/>|
+|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text<br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff<br/>#d2d2d2<br/>#222222<br/>white<br/>|
 |Timer|Buttons<br/>Numbers text when active<br/>Numbers text when paused<br/>Numbers text when alert|Same as regular buttons<br/>#525252<br/>#6d6d6d<br/>red<br/>|
 
 *Notes: The pin piece has additional properties that give it a 3D effect. The color for the crown and inner ring of the checker is the same hexadecimal value with 51 added at the end for opacity. For example, purple would be #bc5bee51.
