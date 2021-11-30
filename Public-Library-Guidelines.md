@@ -68,8 +68,21 @@ The following list of resources is provided to get you started with websites tha
 **Graphics**
 * https://pixabay.com (Pixabay License)
 * https://www.pexels.com (Pexels license)
+* https://unsplash.com (Unsplash license)
+* https://game-icons.net
+* https://flaticon.com (Flaticon license)
+* https://publicdomainpictures.net
+* https://publicdomainvectors.org
+* https://rawpixel.com
+* https://freesvgclipart.com
+* https://pxhere.com
+* https://pixy.org
+* https://commons.wikimedia.org/
+* https://thenounproject.org
+* https://www.fontspace.com
+* https://www.vecteezy.com
 
 **Word Lists**
 * https://www.randomlists.com/nouns
 * https://randomwordgenerator.com/noun.php
-* https://jimpix.co.uk/words/word-generator.asp.
+* https://jimpix.co.uk/words/word-generator.asp
