@@ -67,17 +67,23 @@ The following list of resources is provided to get you started with websites tha
 
 **Graphics**
 * https://ambientcg.com
+* https://www.clipartkey.com
 * https://clker.com
 * https://commons.wikimedia.org/
 * https://craftpix.net/freebies/
 * https://flaticon.com (Flaticon license)
 * https://flicker.com
+* https://www.fontspace.com
 * https://freeimages.com (FreeImages.com License)
 * https://freesvg.org
 * https://freesvgclipart.com
 * https://game-icons.net
+* https://www.hiclipart.com
+* https://www.kenney.nl
 * https://opengameart.org/
 * https://pattern.monster/
+* https://www.pexels.com (Pexels license)
+* https://www.piqsels.com
 * https://pixabay.com (Pixabay License)
 * https://pixy.org
 * https://publicdomainpictures.net
@@ -89,18 +95,10 @@ The following list of resources is provided to get you started with websites tha
 * https://thenounproject.org
 * https://totalnonsense.com/2019/06/25/open-source-vector-playing-cards/
 * https://unsplash.com (Unsplash license)
-
-* https://www.fontspace.com
-* https://www.hiclipart.com
-* https://www.kenney.nl
-* https://www.pexels.com (Pexels license)
-* https://www.piqsels.com
 * https://www.vecteezy.com
 
-
-
 **Word Lists**
+* http://frequencylists.blogspot.com
+* https://jimpix.co.uk/words/word-generator.asp
 * https://www.randomlists.com/nouns
 * https://randomwordgenerator.com/noun.php
-* https://jimpix.co.uk/words/word-generator.asp
-* http://frequencylists.blogspot.com
