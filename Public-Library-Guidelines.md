@@ -86,9 +86,15 @@ The following list of resources is provided to get you started with websites tha
 * https://www.hiclipart.com
 * https://www.clipartkey.com
 * http://www.kenney.nl
+* https://freesvg.org
+* https://ambientcg.com
+* https://purepng.com
+* https://www.piqsels.com
+* https://freeimages.com (FreeImages.com License)
 
 
 **Word Lists**
 * https://www.randomlists.com/nouns
 * https://randomwordgenerator.com/noun.php
 * https://jimpix.co.uk/words/word-generator.asp
+* http://frequencylists.blogspot.com
