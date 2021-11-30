@@ -63,7 +63,7 @@ The default blue button in virtualtabletop.io can be easily replaced with custom
 
 # Resources
 
-The following list of resources is provided to get you started with websites that **_may_** provide a license that is compatible with use on virtualtabletop.io. This list is collected from recommendations from Githubs users in the #links channel and from existing public library games which have previously used graphics, icons, images, or word lists from these various websites. However, before submitting a game to the public library, you must verify that the license for each item in your game permits its use on virtualtabletop.io.
+The following list of resources is provided to get you started with websites that **_may_** provide a license that is compatible with use on virtualtabletop.io. This list is collected from recommendations from Discord users in the #links channel and from existing public library games which have previously used graphics, icons, images, or word lists from these various websites. However, before submitting a game to the public library, you must verify that the license for each item in your game permits its use on virtualtabletop.io.
 
 **Graphics**
 * https://ambientcg.com
