@@ -287,7 +287,7 @@ Each widget has a variety of preset colors, most of which can be changed through
 |Label|Text |#6d6d6d|
 |Pile handle|Background<br/>Text|#e4e4e4<br/>#6d6d6d<br/>|
 |Seat|Background<br/>Text<br/>Border when vacant|#ffffff<br/>#222222<br/>#999999<br/>|
-|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text<br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff<br/>#d2d2d2<br/>#222222<br/>white<br/>|
-|Timer|Buttons<br/>Numbers text when active<br/>Numbers text when paused<br/>Numbers text when alert|Same as regular buttons<br/>#525252<br/>#6d6d6d<br/>red<br/>|
+|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text<br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff<br/>black<br/>#d2d2d2<br/>#222222<br/>white<br/>|
+|Timer|Buttons<br/>Numbers text when active<br/>Numbers text when paused<br/>Numbers text when alert|Same as button widget<br/>#525252<br/>#6d6d6d<br/>red<br/>|
 
 *Notes: The pin piece has additional properties that give it a 3D effect. The color for the crown and inner ring of the checker is the same hexadecimal value with 51 added at the end for opacity. For example, purple would be #bc5bee51.
