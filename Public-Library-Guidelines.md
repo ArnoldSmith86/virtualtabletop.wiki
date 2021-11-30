@@ -4,7 +4,7 @@
 
 1. You have **permission for everything** the game uses.
    1. You either created the layout or assets yourself or have explicit permission to use them and share that permission with the library managers.
-   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see - [Resources](#resources) below.
+   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see [Resources](#resources) below.
    3. Make sure every asset, the library preview image and the layout itself (the JSON) is covered in the field **attribution**.
    4. If your game has multiple variants, please make sure that the field **attribution for every variant** contains everything used by that variant. Always assume that someone saves only one variant they're interested in.
 2. Make sure that the **metadata** is as complete as possible.
@@ -63,4 +63,13 @@ The default blue button in virtualtabletop.io can be easily replaced with custom
 
 # Resources
 
-### To be included in the library, your game MUST comply with these guidelines:
+The following list of resources is provided to get you started with websites that **_may_** provide a license that is compatible with use on virtualtabletop.io. This list is collected from existing public library games which have previously used graphics, icons, images, or word lists from these various websites. However, before submitting a game to the public library, you must verify that the license for each item in your game permits its use on virtualtabletop.io.
+
+**Graphics**
+* https://pixabay.com (Pixabay License)
+* https://www.pexels.com (Pexels license)
+
+**Word Lists**
+* https://www.randomlists.com/nouns
+* https://randomwordgenerator.com/noun.php
+* https://jimpix.co.uk/words/word-generator.asp.
