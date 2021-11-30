@@ -277,15 +277,17 @@ Timers can be used to count up to (or down to) a prespecified value. Each time _
 
 A note about colors.  Each widget has a variety of preset colors, most of which can be changed through widget-specific properties or through CSS.  The following table is a listing of those colors in case you want to match or coordinate other widgets in your room with those default colors.  A few of them have names listed in parenthesis after the color value.  You can substitute directly for that color by using the format “var(--VTTblue)” in lieu of a dexadecimal value, where –VTTblue is one of the listed names.  The room background color is not in the table as it is not a widget, but the color is #f0f0f0 (--room Color).
 
-| Widget Type  | Component       | Color value           |
+| Widget Type  | Component       | Color Value            |
 | --------  | ------------------- | --------------------- |
 | Basic widget | Text  | #000000 |
-| Game pieces |Purple<br/>Blue<br/>Green<br/>Yellow<br/>Orange<br/>Red<br/>Black<br/>Grey<br/>White<br/> |#bc5bee<br/>#4c5fea<br/>#23ca5b<br/>#e0cb0b<br/>#e2a633<br/>#e84242<br/>#000000<br/>#4a4a4a<br/>#ffffff<br/>Notes: The pin piece has additional properties that give it a 3D effect. The color for the crown and inner ring of the checker is the same hexadecimal value with 51 added at the end for opacity. For example, purple would be #bc5bee51.|
-|Button  |Background<br/>Background onhover<br/>Border<br/>Border onhover<br/>Text| #4c5fea |
-|Canvas  |Border<br/>Background<br/>Reset button background<br/>Reset button background onhover<br/>Color button background<br/>Reset and Color buttons border<br/>Reset and Color buttons onhover border | #4c5fea |
-|Holder  |Background<br/>Border color (top and left)<br/>Border color (bottom and right)<br/>Border color onhover| #4c5fea |
-|Label  |Text | #4c5fea |
-|Pile handle  |Background<br/>Text| #4c5fea |
-|Seat  |Background<br/>Text<br/>Border when vacant| #4c5fea |
-|Spinner  |Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text<br/><br/>Border<br/>Arrow<br/>Background| #4c5fea |
-|Timer  |Buttons<br/>Numbers text when active<br/>Numbers text when paused<br/>Numbers text when alert| #4c5fea |
+| Game pieces* |Purple<br/>Blue<br/>Green<br/>Yellow<br/>Orange<br/>Red<br/>Black<br/>Grey<br/>White|#bc5bee<br/>#4c5fea<br/>#23ca5b<br/>#e0cb0b<br/>#e2a633<br/>#e84242<br/>#000000<br/>#4a4a4a<br/>#ffffff<br/>|
+|Button|Background<br/>Background onhover<br/>Border<br/>Border onhover<br/>Text|#1f5ca6 (--VTTblue)<br/>#0d2f5e (--VTTblueDark)<br/>#0d2f5e (--VTTblueDark)<br/>#1f5ca6 (--VTTblue)<br/>#ffffff (--wcFont)<br/>|
+|Canvas|Border<br/>Background<br/>Reset button background<br/>Reset button background onhover<br/>Color button background<br/>Reset and Color buttons border<br/>Reset and Color buttons onhover border|#1f5ca6 (--VTTblue)<br/>#f0f0f0 (--room Color)<br/>#1f5ca6 (--VTTblue)<br/>#0d2f5e (--VTTblueDark)<br/>Varies but starts as #1f5ca6 (--VTTblue)<br/>#555<br/>black<br/>|
+|Holder|Background<br/>Border color (top and left)<br/>Border color (bottom and right)<br/>Border color onhover|white<br/>#d8d8d8<br/>#ccc<br/>#333<br/>|
+|Label|Text |#6d6d6d|
+|Pile handle|Background<br/>Text|#e4e4e4<br/>#6d6d6d<br/>|
+|Seat|Background<br/>Text<br/>Border when vacant|#ffffff<br/>#222222<br/>#999999<br/>|
+|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text<br/><br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff<br/>#d2d2d2<br/>#222222<br/>white<br/>|
+|Timer|Buttons<br/>Numbers text when active<br/>Numbers text when paused<br/>Numbers text when alert|Same as regular buttons<br/>#525252<br/>#6d6d6d<br/>red<br/>|
+
+*Notes: The pin piece has additional properties that give it a 3D effect. The color for the crown and inner ring of the checker is the same hexadecimal value with 51 added at the end for opacity. For example, purple would be #bc5bee51.
