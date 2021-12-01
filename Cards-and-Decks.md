@@ -79,12 +79,54 @@ _cardTypes_ contains properties that only apply to a specific type of card (e.g.
 
 _faceTemplates_ is used to define the layout for each face of the cards. 
 
-Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), a `valueType` of `static` (because it is the same for all cards in the deck), and a value that refers to the url of the image.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in css in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
+Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), and a value that refers to the url of the image if desired.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in css in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
 
 The second _faceTemplate_ in the default deck specifies that the face of each card will have a different image, by using _dynamicProperties_. For this _faceTemplate_, `"dynamicProperties":{"value":"image"}` says use the value of the card's "image" property (stored in _cardTypes_) for the object's "value" property.
 
 Each card in the default deck has two faces, so there are two _faceTemplates_ defined.
-In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if the value is set directly in the object". _dynamicProperties_ is used to map card properties to object properties. Each key of _dynamicProperites_ specifies an object property to provide by retrieving the value of the card's property named in the related value.
+In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if the value is set directly in the object element. _dynamicProperties_ is used to map card properties to object properties. Each key of `dynamicProperties` specifies the name of an object property to provide. The value of that key is the name of the property of the card to use. Consider the following `faceTemplates` specification:
+
+```
+  "faceTemplates": [
+    {
+      "objects": [
+        {
+          "type": "image",
+          "color": "blue",
+          "width": 140,
+          "height": 127
+        }
+      ],
+      "border": 4
+    },
+    {
+      "objects": [
+       {
+          "type": "image",
+          "width": 10,
+          "height": 10,
+          "css": "background:red;border-radius:100%;border:2px solid darkred",
+          "dynamicProperties": {
+            "x": "x2",
+            "y": "y2"
+          }
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "fontSize": 20,
+          "textAlign": "center",
+          "width": 140,
+          "dynamicProperties": {
+            "value": "city1"
+          }
+        }
+      ]
+    }
+  ]
+```
+This provides face templates for a deck in which each card contains two faces. The first face is blue for all cards, with the given width and height, and a 4 pixel border. The contents of the second face depend on the card. The second face has two elements on it. The first is a 10x10 pixel image, specified by the `css` to be a red circular dot. It is placed on each card at position `(x2, y2)`, where `x2` and `y2` are properties of the card itself. The second element on the face is text, positioned at the upper left corner of the card (at `(0,0)`) and centered. The text on each card is given by the `city1` property of the card.
 
 Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.  For example, it is possible to create a _changeRoutine_ or _clickRoutine_.
 
