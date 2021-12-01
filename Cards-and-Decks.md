@@ -79,14 +79,14 @@ _cardTypes_ contains properties that only apply to a specific type of card (e.g.
 
 _faceTemplates_ is used to define the layout for each face of the cards. 
 
-Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), and a value that refers to the url of the image if desired.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in css in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
+Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), and a value that refers to the url of the image if desired.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in `css` in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
 
 The second _faceTemplate_ in the default deck specifies that the face of each card will have a different image, by using _dynamicProperties_. For this _faceTemplate_, `"dynamicProperties":{"value":"image"}` says use the value of the card's "image" property (stored in _cardTypes_) for the object's "value" property.
 
 Each card in the default deck has two faces, so there are two _faceTemplates_ defined.
 In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if the value is set directly in the object element. _dynamicProperties_ is used to map card properties to object properties. Each key of `dynamicProperties` specifies the name of an object property to provide. The value of that key is the name of the property of the card to use. Consider the following `faceTemplates` specification:
 
-```
+```json
   "faceTemplates": [
     {
       "objects": [
@@ -137,4 +137,4 @@ Once defined, decks and cards can be edited in two different ways. The Deck Edit
 
 The Deck Editor deals with values similar to the way the JSON editor does.  Literals (true, false, and numbers) remain as literals.  Empty strings appear as "" (as in the JSON editor).  Blank spaces in the Deck Editor will result in the property being deleted in the cardType. Carriage returns can be indicated with \n.  Anything with letters or with quotation marks around is treated as a string. The Deck Editor will allow you to change, for each cardType, any property that appears in a _dynamicProperties_ object of the deck's _faceTemplates_. Note that cards may define other properties (such as `"suit": "S"` in the example above) that are properties of the cards but which are not editable in the deck editor. 
 
-The second way of editing decks and cards is by using the JSON editor. This method allows you to edit the JSON directly, which has the advantage that you can zero in immediately on what to change, and gives you the ability to edit properties that may not show up in the Deck Editor. However, you may find the Deck Editor more intuitive; in particular, it is difficult to add additional instances of a particular card using the JSON editor, while it is quite easy using the Deck Editor.
+The second way of editing decks and cards is by using the JSON editor. This method allows you to edit the JSON directly, which has the advantage that you can zero in immediately on what to change, and gives you the ability to edit properties that may not show up in the Deck Editor. However, you may find the Deck Editor more intuitive, particularly when adding additional instances of a particular card.
