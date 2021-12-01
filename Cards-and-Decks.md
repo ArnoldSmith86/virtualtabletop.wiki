@@ -42,7 +42,6 @@ A portion of the JSON for the default deck is shown below. The various elements 
           "y": 0,
           "width": 103,
           "height": 160,
-          "valueType": "static",
           "value": "/i/cards-default/2B.svg",
           "color": "transparent"
         }
