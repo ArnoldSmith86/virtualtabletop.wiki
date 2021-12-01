@@ -72,7 +72,7 @@ The following list of resources is provided to get you started with websites tha
 * https://commons.wikimedia.org/
 * https://craftpix.net/freebies/
 * https://flaticon.com (Flaticon license)
-* https://flicker.com
+* https://flickr.com
 * https://www.fontspace.com
 * https://freeimages.com (FreeImages.com License)
 * https://freesvg.org
