@@ -154,6 +154,7 @@ See [[Cards and Decks]] for more information.
 | deck      | null                | This is the _id_ of a _deck_.<br />Leaving this null will probably break or at least make the card REALLY useless.<br />If you want to create a card without a deck, consider using a _BasicWidget_. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 | height    | 160                 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Typically, this is set using deck's _cardDefaults_. |
+| onPileCreation| {}                  | Should usually be placed in the `cardDefaults` section of a deck. When cards from that deck form a new pile, the set of properties in `onPileCreation` will be applied to the pile in order to customize the pile handle.  Only cards with the same value for `onPileCreation` will be able to form piles. This is a simple example: "onPileCreation": { "handleCSS": "background:green;color:white; border-radius:5px"}. This is a more complicated example:   "onPileCreation": { "handleCSS": "background:green;color:white; border-radius:5px", "text": "pile", "handleOffset": 50, "handlePosition": "bottom left", "handleSize": 60, "rotation":90}.  `--FontSize` controls the size of the font of the pile handle. |
 | typeClasses | "widget card"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the card its default appearance. Without the class "card" the objects defined in the _deck_ will not display properly. Use _classes_ or _css_ to customize its appearance. |
 | width     | 103                 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Typically, this is set using deck's _cardDefaults_. |
 
@@ -211,9 +212,14 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | alignChildren | true            | This is a _holder_ property but if this is false, the pile would not properly stack its children/cards. |
+| handleCSS | " "                 | Custom css for the pile's handle.  See `onPileCreation` in Card for more information. |
+| handleOffset | 15                 | Shifts handle this many pixels away from the pile. |
+| handlePosition | "top right"        | The position of the handle on the pile.  Options include "top"/"middle"/"bottom" vertically and "left"/"center"/"right" horizontally. Can also be set to "static" to prevent handle from changing positions at room border. When set to "static" the handle is fixed in the upper left corner.|
+| handleSize | auto                 | Pixel size of the handle (both width and height). When left as the default of "auto", it will use 40 but switch to 20 when the pile is less than 50px in any dimension. |
 | inheritChildZ | true            | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. For the player the pile is just a "virtual" object so it should inherit the Z value of its children. |
 | layer     | -2                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards and holders but below everything else. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
+| text | null                 | When left as default, the pile handle displays a count of the cards in the pile.  This property can be set to override the count with other text. |
 | typeClasses | "widget pile"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "pile" the handle probably totally breaks. |
 | width, height | 1               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This is set to its first child when it is created on the fly. |
 | x, y      | 4                   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. It's 4 because the _dropOffsetX/Y_ on _holders_ is 4 by default. |
