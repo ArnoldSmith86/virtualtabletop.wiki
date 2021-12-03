@@ -227,6 +227,28 @@ Parameters:
 * value: _number_ - only used as a reference to the index of a color in the color map (defaults to 1) 
 * color: _string_ - ONLY used in mode "change" as the input of the new color (defaults to vtt blue)
 
+Mode `change` example:
+```JS
+ {   
+      "func": "CANVAS",
+      "canvas": "k8ek",
+      "mode": "change",
+      "color": "silver",
+      "value": 3
+ }
+```
+
+Mode `setPixel` example:
+
+```JS
+ {
+      "canvas": "k8ek",
+      "mode": "setPixel",
+      "x": 50,
+      "y": 50,
+      "value": 3
+  }
+```
 
 ### Code for the reset button in the composed widget:
 ```JS
