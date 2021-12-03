@@ -123,7 +123,7 @@ Previously, debugging was done using the _debug_ property of each widget. The _d
 
 ### Predefined-Routines
 
-[Tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D)
+[Tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D).  Press F5/refresh browser after opening room.
 
 As noted above, all routines start with a number of predefined variables and collections. In addition, some of the predefined routines below provide additional variables and/or collections.
 
@@ -159,7 +159,7 @@ will set the `x` property of each of the three named widgets to 150. If any of t
 
 ## CALL
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CALL.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CALL.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function allows the execution of a custom routine defined in the same or another widget. It is most useful for "bundling" a sequence of operations that you want to use several times in order to avoid redundancy and improve readability. 
 
@@ -290,7 +290,7 @@ Parameters:
 
 ## CLICK
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CLICK.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CLICK.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function clicks widgets as if they were clicked by a player. 
 
@@ -422,7 +422,7 @@ Parameters:
 ```
 ## FOREACH
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520FOREACH.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520FOREACH.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function allows for iteration over a collection, object, array, or string. The _loopRoutine_ parameter specifies the actions to be taken.
 
@@ -501,7 +501,7 @@ invokes the routine named `myRoutine` in the current widget, passing it in turn 
 
 ## GET
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520GET.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520GET.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
 
@@ -524,7 +524,7 @@ Parameters:
 
 ## IF
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520IF.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520IF.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function checks a condition (e.g. is x >= 10 ?) that is evaluated as true or false, and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
 
@@ -744,7 +744,7 @@ Parameters:
 
 ## ROTATE
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520ROTATE.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520ROTATE.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function changes the rotation of widgets. 
 
@@ -767,7 +767,7 @@ Parameters:
 
 ## SELECT
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SELECT.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SELECT.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function first identifies widgets that match the criteria given by the _source_, _type_, _property_, _relation_, _value_, and _max_ parameters. The _mode_ parameter then defines how that set of widgets gets used to determine the result of the `SELECT` function, which is returned in the collection given by the _collection_ parameter (or the `DEFAULT` collection if there is no _collection_ parameter). That collection is sorted as requested by the _sortBy_ parameter.
 
@@ -890,7 +890,7 @@ Parameters:
 
 ## SORT
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SORT.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SORT.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function rearranges widgets, i.e. it changes their stacking order (_z position_) according to the given sort criteria.
 
@@ -924,7 +924,7 @@ Important: The property referenced in _key_ applies a standard string comparison
 
 ## TIMER
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Timer.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Timer.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 This function simplifies the control of timer widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The TIMER function allows you to change the time in timers and pause or unpause them.
 
@@ -967,7 +967,7 @@ Parameters:
 
 ## TURN
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Seats.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Seats.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 In a game with several seat widgets, this function can be used to change whose turn it is.
 
@@ -982,7 +982,7 @@ Parameters:
 
 ## skip
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Skip.vtt%22%0A%7D)
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Skip.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 _skip_ is deprecated and should not be used in new games; [IF](#if) should be used in its place. Some existing games may still use _skip_.
 
