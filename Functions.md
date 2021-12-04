@@ -221,9 +221,9 @@ Parameters:
     * inc / dec: uses "value" to choose the active color of the color map with which the player can draw (it will loop in the color map if necessary)
     * change: uses "color" as the new value for the color of index "value" in the color map (it will loop in the color map if necessary). If the canvas already contains pixels of the old color they will all be replaced by the new color
     * reset: set all pixels to the the first color of the color map erasing the canvas
-    * setPixel: Add one pixel in position "x", "y" with the color of index "value" (color does not work in this mode). "x" and "y" do not reflect coordinates, but relative position (percentages) on a scale of 0 to 99. 
+    * setPixel: Add one pixel in position "x", "y" with the color of index "value" (color does not work in this mode). "x" and "y" do not reflect coordinates, but relative position (percentages) on a scale of 0 to 99.99. 
 * canvas: _canvas id_ - specifies the target canvas (defaults to null)
-* x and y: _number_ - only used in mode setPixel to locate the place to draw pixel (defaults to 0). Must be positive number between 0 and 99.999.
+* x and y: _number_ - only used in mode setPixel to locate the place to draw pixel (defaults to 0). Must be positive number between 0 and 99.99.
 * value: _number_ - only used as a reference to the index of a color in the color map (defaults to 1) 
 * color: _string_ - ONLY used in mode "change" as the input of the new color (defaults to vtt blue)
 
