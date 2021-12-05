@@ -124,14 +124,7 @@ If you are making a board game and need a lot of holders for the game pieces as 
 
 ## Display count of cards in each player hand
 
-This code creates a small box next to the hand that will display each player's name along with a count of the cards that is in each player's hand.  In order to make this fit and look best, you must also change the default properties of the hand position and width to:
-```
-  "x": 50,
-  "y": 820,
-  "width": 1300
-```
-
-You also need to put an `enterRoutine` and `leaveRoutine` in the hand that will `CALL` the updateRoutine in the box.
+The code below creates a small box next to the hand that will display each player's name along with a count of the cards that is in each player's hand.  
 
 ```
 {
@@ -199,6 +192,22 @@ You also need to put an `enterRoutine` and `leaveRoutine` in the hand that will 
     }
   ]
 }
+```
+
+In order to make this fit and look best, you must also change the default properties of the hand position and width to:
+```
+  "x": 50,
+  "y": 820,
+  "width": 1300
+```
+
+You also need to put an `enterRoutine` and `leaveRoutine` that each contain the following `CALL`:
+```
+ {
+      "func": "CALL",
+      "widget": "handCounter",
+      "routine": "updateRoutine"
+ }
 ```
 
 ## Set reset properties for individual widgets
