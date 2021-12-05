@@ -210,6 +210,72 @@ You also need to put an `enterRoutine` and `leaveRoutine` that each contain the 
  }
 ```
 
+> ### Another way to accomplish the same task:
+
+Instead of having a box with a list of players, you can add small widgets for each seat.  Assuming the widgets are named 'countSeat1', 'countSeat2', etc, then place the following in the hand:
+
+```JS
+ "countRoutine": [
+    {
+      "func": "FOREACH",
+      "in": [
+        "seat1",
+        "seat2",
+        "seat3"
+      ],
+      "loopRoutine": [
+        {
+          "func": "GET",
+          "collection": [
+            "${value}"
+          ],
+          "property": "player",
+          "variable": "pID"
+        },
+        {
+          "func": "SELECT",
+          "property": "parent",
+          "value": "${PROPERTY id}"
+        },
+        {
+          "func": "SELECT",
+          "source": "DEFAULT",
+          "property": "owner",
+          "value": "${pID}",
+          "collection": "cardsInHand"
+        },
+        {
+          "func": "COUNT",
+          "collection": "cardsInHand"
+        },
+        "var holderNum = ${key} + 1",
+        "var holderName = 'countSeat' + ${holderNum}",
+        {
+          "func": "LABEL",
+          "collection": [
+            "${holderName}"
+          ],
+          "mode": "set",
+          "value": "${COUNT}"
+        }
+      ]
+    }
+  ],
+
+  "enterRoutine": [
+    {
+      "func": "CALL",
+      "routine": "countRoutine"
+    }
+  ],
+  "leaveRoutine": [
+    {
+      "func": "CALL",
+      "routine": "countRoutine"
+    }
+  ]
+```
+
 ## Set reset properties for individual widgets
 
 Resetting specific widgets to starting positions can make a reset button very large and hard to understand.  One solution to that is to designate specific properties in each widget that needs to be reset.  For example:
