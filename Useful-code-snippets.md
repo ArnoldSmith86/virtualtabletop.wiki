@@ -212,7 +212,7 @@ You also need to put an `enterRoutine` and `leaveRoutine` that each contain the 
 
 > ### Another way to accomplish the same task:
 
-Instead of having a box with a list of players, you can add small widgets for each seat.  Assuming the widgets are named 'countSeat1', 'countSeat2', etc, then place the following in the hand:
+Instead of having a box with a list of players, you can add small widgets for each seat.  Assuming the widgets are named "countSeat1", "countSeat2", etc, then place the following in the hand:
 
 ```JS
  "countRoutine": [
