@@ -128,7 +128,7 @@ This code creates a small box next to the hand that will display each player's n
 ```
   "x": 50,
   "y": 820,
-  "width": 1500
+  "width": 1300
 ```
 
 You also need to put an `enterRoutine` and `leaveRoutine` in the hand that will `CALL` the updateRoutine in the box.
