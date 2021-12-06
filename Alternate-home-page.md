@@ -14,9 +14,6 @@ An explanation of the special properties and features of cards and decks.
 ### [[Computations]]
 Information regarding the available mathematical, string, and array functions.  Also see the page on [[Dynamic Expressions]].
 
-### [[Creating Games]]  
-An overview of the game creations capabilities provided by the VirtualTabletop platform.
-
 ### [[Dice, Dice Cups and Bags]]  
 Some information about the role these features can and might some day play on the website.
 
@@ -53,9 +50,6 @@ A discussion of how you can help if you are interested.
 ### [[Internals]]  
 Information about how the server and client code work and interact.
 
-### [[Playing Games]]  
-The basics of using the VTT user interface, including dealing with rooms and loading, modifying, and saving games.
-
 ### [[Public Library Guidelines]]  
 Instructions for how to prepare games, tutorials, and assets for the public library as well as recommendations for how to make games as accessible as possible in all languages.
 
@@ -85,4 +79,46 @@ Sometimes, changes will be made to the underlying code that may break existing g
 
 ### [[Widgets]]  
 Information about the various widgets available to game creators, and their properties.
+
+### [[Home]]
+
+### 1. Playing, Creating, and Helping
+ - ### [[Playing Games]]
+ - ### [[Creating Games]]  
+ - ### [[Helping out]]
+ 
+### 2. Developer Documentation
+ - ### [[Widgets]]  
+ - ### [Functions (and buttons)](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions)
+
+ - ### [[Dynamic Expressions]]
+ - ### [[Computations]]
+ - ### [[Cards and Decks]]
+ - ### [[Editing JSON]]
+   - ### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
+
+### 3. Available Resources
+ - ### [[FAQ for Newcomers]]
+ - ### [[Games]]
+ - ### [[Tutorials]]
+ - ### [[Assets]]
+ - ### [[Demonstration Features]]
+ - ### [[Useful Code Snippets]]
+
+### 4. Usage Guidelines and Copyrights
+ - ### [[Guidelines for Use and Privacy Policy]]  
+ - ### [[Public Library Guidelines]] 
+
+### 5. Other Technical Information
+ - ### [[GitHub and Pull Requests]]
+ - ### [[Internals]]  
+ - ### [[TestCafé]]  
+ - ### [[URL Properties]]  
+ - ### [[Docker]]  
+
+### 6. Changes
+ - ### [[Upcoming Changes]]    
+ - ### [[Version Upgrades]]  
+ - ### [[Dice, Dice Cups and Bags]]
+ - ### [[Public Library Change Log]]
 
