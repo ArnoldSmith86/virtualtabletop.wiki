@@ -12,7 +12,7 @@ Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the
 ### 2. Developer Documentation
  - ### [[Widgets]]  
  - ### [Functions, automation, and routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions)
- - ### [Dynamic Expressions and using variables]https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions)
+ - ### [Dynamic Expressions and using variables](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions)
  - ### [Mathematical, string, and array functions](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Computations)
  - ### [[Cards and Decks]]
  - ### [[Editing JSON]]
@@ -35,7 +35,7 @@ Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the
  - ### [Internals Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals)
  - ### [Testing with TestCafé](https://github.com/ArnoldSmith86/virtualtabletop/wiki/TestCafé)
  - ### [URL-addressing rooms](https://github.com/ArnoldSmith86/virtualtabletop/wiki/URL-Properties)
- - ### [Using Docker containers](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Docker
+ - ### [Using Docker containers](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Docker)
 
 ### 6. Changes
  - ### [Potential Upcoming Changes](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Upcoming-Changes)
