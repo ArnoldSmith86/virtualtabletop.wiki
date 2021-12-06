@@ -158,15 +158,14 @@ will set the `x` property of each of the three named widgets to 150. If any of t
 
 ---
 
-
 ## AUDIO
 
 This function causes a sound to play.  A url for the audio file is required.  Do not put this function inside of an audioChangeRoutine or it will cause an infinite loop.  It will not trigger any other changeRoutine.
 
 Parameters:
 
-- source: url - the url of the audio file.  It can play an audio clip from another website, or audio assets can be uploaded through the JSON editor.
-- type:  audio/midi, audio/mpeg, audio/ogg, audio/wav, audio/x-wav - the type of the audio file.  While not required, it helps the program find the audio file.  MP3 files are of type audio/mpeg.
+- source: _url_ - the url of the audio file.  It can play an audio clip from another website, or audio assets can be uploaded through the JSON editor.
+- type:  _audio/midi_, _audio/mpeg_, _audio/ogg_, _audio/wav_, _audio/x-wav_ - the type of the audio file.  While not required, it helps the program find the audio file.  MP3 files are of type audio/mpeg.
 - maxVolume: number - the maximum volume is set by the game maker on a range from 0 to 1 where 1 is equal to 100%.  The actual volume played will be the product of the game maker's maxVolume setting and the volume setting chosen by the player with the volume slider.  The game maker can thus equalize the volume of all the sounds in their game, while the player still has some control over the overall volume.
 - length: Length the audio clip should play in milliseconds.  Default/null will play full duration.
 - player: playerID - can indicate which player will hear the sound.  Defaults to null which means every player hears the sound.
