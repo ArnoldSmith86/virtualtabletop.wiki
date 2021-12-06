@@ -1,3 +1,5 @@
+This section gives an overview of some major projects that are in the works, generally for near-term improvements. Longer-range projects are discussed in various places in Discord, GitHub, and live meetings.
+
 # Collections for MOVE and MOVEXY
 [Pull Request #373](https://github.com/ArnoldSmith86/virtualtabletop/pull/373)
 
