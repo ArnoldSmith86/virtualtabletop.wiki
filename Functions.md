@@ -674,7 +674,7 @@ Field Definition Parameters:
 
 ## LABEL
 
-This function changes the text (property) of widgets (only widgets of type _Label_ for now).
+This function changes the text (property) of widgets.
 
 Parameters:
 * label: _labelID_ (or an array) - specifies the widget(s) to be affected
