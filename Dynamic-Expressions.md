@@ -1,5 +1,3 @@
-# Dynamic Expressions
-
 Dynamic Expressions in routines can be used to set/change variables. These variables can then be used to dynamically determine the values of properties or values in the routine itself.
 
 ## Variable declarations
