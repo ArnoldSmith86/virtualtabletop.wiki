@@ -179,6 +179,28 @@ Parameters:
     }
 ```
 
+## AUDIO
+
+This function causes a sound to play.  A url for the audio file is required.  Do not put this function inside of an audioChangeRoutine or it will cause an infinite loop.  It will not trigger any other changeRoutine.
+
+Parameters:
+
+- source: url - the url of the audio file.  It can play an audio clip from another website, or audio assets can be uploaded through the JSON editor.
+- type:  audio/midi, audio/mpeg, audio/ogg, audio/wav, audio/x-wav - the type of the audio file.  While not required, it helps the program find the audio file.  MP3 files are of type audio/mpeg.
+- maxVolume: number - the maximum volume is set by the game maker on a range from 0 to 1 where 1 is equal to 100%.  The actual volume played will be the product of the game maker's maxVolume setting and the volume setting chosen by the player with the volume slider.  The game maker can thus equalize the volume of all the sounds in their game, while the player still has some control over the overall volume.
+- length: Length the audio clip should play in milliseconds.  Default/null will play full duration.
+- player: playerID - can indicate which player will hear the sound.  Defaults to null which means every player hears the sound.
+
+```json
+    {
+      "func": "AUDIO",
+      "source": "https://website.org/sounds/soundfile.mp3",
+      "type": "audio/mpeg",
+      "volume": 1.0
+      "player": "${playerName}"
+    }
+```
+
 ## CALL
 
 [Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CALL.vtt%22%0A%7D). Press F5/refresh browser after opening room.
