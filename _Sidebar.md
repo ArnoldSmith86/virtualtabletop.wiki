@@ -6,7 +6,6 @@
  -  **[[Playing Games]]**
  -  **[[Creating Games]]**
  -  **[[Helping out]]**
- - **[[FAQ for Newcomers]]**
  
 ### 2. Developer Documentation
  - **[[Widgets]]**
