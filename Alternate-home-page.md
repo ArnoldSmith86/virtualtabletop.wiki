@@ -1,8 +1,6 @@
-Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the right. Below is an explanation of the kind of information you will find in each topic.
+Welcome to the VirtualTabletop.io wiki!
 
-## Table of Contents
-
-### [[Home]]
+# Table of Contents
 
 ### 1. Playing, Creating, and Helping
  -  **[[Playing Games]]**
