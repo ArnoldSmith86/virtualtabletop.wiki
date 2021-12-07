@@ -873,7 +873,7 @@ Parameters:
 * collection: _collection_ - specifies the collection of widgets to be affected (defaults to DEFAULT collection)
 * property: _property name_ - specifies the property to be affected (defaults to "parent")
 * relation: _'=' or any operation_ - specifies whether the values will be set or computed using the given operation
-* value: _any type_ - specifies the value to apply (defaults to null, used as operand2 in COMPUTE operations)
+* value: _any type_ - specifies the value to apply (defaults to null)
 
 ```JS
 {
