@@ -6,6 +6,7 @@
  -  **[[Playing Games]]**
  -  **[[Creating Games]]**
  -  **[[Helping out]]**
+ - **[[FAQ for Newcomers]]**
  
 ### 2. Developer Documentation
  - **[[Widgets]]**
@@ -17,7 +18,6 @@
    - **[Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)**
 
 ### 3. Available Resources
- - **[[FAQ for Newcomers]]**
  - **[Publicly available games](https://github.com/ArnoldSmith86/virtualtabletop/wiki/games)**
  - **[VTT Feature tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Tutorials)**
  - **[Available icons, card backs, button styles, and other images](https://github.com/ArnoldSmith86/virtualtabletop/wiki/assets)**
