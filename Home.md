@@ -1,88 +1,17 @@
-Welcome to the VirtualTabletop.io wiki! Quick links to various topics are on the right. Below is an explanation of the kind of information you will find in each topic.
 
-## Table of Contents
 
-### [[Assets]]
-Information regarding the extensive set of icons, card backs, buttons, and other images available for your use.
+Welcome to [virtualtabletop.io](https://virtualtabletop.io) (VTT)! 
 
-### Buttons  
-Looking for the information that used to be under Buttons? It has moved to [[Functions]]
+VTT is an open-source, free to use platform for creating and playing games. 
 
-### [[Cards and Decks]]  
-An explanation of the special properties and features of cards and decks.
+We have 75 games in our public library that are ready to play right now.  That includes classic games like chinese checkers, backgammon, mancala, Nine Men’s Morris, Reversi, tangrams, and hangman.  It includes modern games that are similar to many popular card and board games available around the world today.  Most of the games are in English, but quite a few are “universal” and require no ability to read or understand English.  And a handful are offered in German and Portuguese. See [[Games]] for more detail.
 
-### [[Computations]]
-Information regarding the available mathematical, string, and array functions.  Also see the page on [[Dynamic Expressions]].
+New games may be created in VTT using a combination of drag-and-drop and writing JSON text. Capabilities added in JSON include iterating, conditional evaluations, calculations, and other things you might expect to find in a programming system. (See [[Functions]] for more detail.) The game designer can include player seats, action buttons, sound, and drawing canvases, in addition to many other tools. (See [[Widgets]] for more detail.)
 
-### [[Creating Games]]  
-An overview of the game creations capabilities provided by the VirtualTabletop platform.
+To understand how to use VTT for playing or creating games, you should start by reading [[Playing Games]]. This will give you an overview of how VTT works as a game-playing platform, including information about loading and storing games. If playing games is the only way in which you want to utilize VTT, this should be all you need to read. But in any case we recommend joining our [Discord server](https://discord.gg/CEZz7wny9T). There you will be able to ask questions about how VTT works.
 
-### [[Dice, Dice Cups and Bags]]  
-Some information about the role these features can and might some day play on the website.
+If you want to modify an existing game, or do game development, you should start by reading [[Creating Games]]. This section will give you an overview of how to create a game, and will point you to the other sections in this Wiki that provide more detailed information. In particular, you will want to use the pages in section 2, Developer Documentation, as a reference, and we encourage you to at least read the introductory section to each of those pages.
 
-### [[Demonstration Features]]
-A link to and explanation of rooms demonstrating VirtualTabletop capabilities.
+Finally, if you want to contribute to VTT development, please read [[Helping Out]].
 
-### [[Docker]]
-Explains how to run VirtualTabletop in a Docker container.
-
-### [[Dynamic Expressions]]
-Explains how to implement dynamic expressions, which are used in routines to set or change variables.  Also see the page on [[Computations]].
-
-### [[Editing JSON]]
-An overview of the different methods of editing JSON in VTT.
-
-### [[FAQ for Newcomers]]
-Provides an overview of how to use this Wiki to help you do what you want to do with VTT.
-
-### [[Functions]]
-Information about the powerful automation functions available in buttons or any other widget with a clickRoutine.
-
-### [[Games]]
-Information about the library of publicly available games.
-
-### [[GitHub and Pull Requests]]
-A brief description of how we manage the code base on GitHub, and some basic information about generating and testing pull requests (PR). Includes a link to a useful video providing an end-to-end demonstration of a simple PR.
-
-### [[Guidelines for Use and Privacy Policy]]  
-Self-explanatory.
-
-### [[Helping out]]  
-A discussion of how you can help if you are interested.
-
-### [[Internals]]  
-Information about how the server and client code work and interact.
-
-### [[Playing Games]]  
-The basics of using the VTT user interface, including dealing with rooms and loading, modifying, and saving games.
-
-### [[Public Library Guidelines]]  
-Instructions for how to prepare games, tutorials, and assets for the public library as well as recommendations for how to make games as accessible as possible in all languages.
-
-### [[Public Library Change Log]]
-Shows a history of the additions, deletions, and major changes to public library rooms, tutorials, and assets.
-
-### [[TestCafé]]
-Explains how to use TestCafé to verify that pull requests in GitHub are working as planned.  This information is only intended for those who use GitHub to create and merge pull requests.
-
-### [[Tutorials]]
-Tutorials provide extended examples of the use of a particular programming feature or group of related features.
-
-### [[Upcoming Changes]]  
-Shows what projects are in the works, generally for near-term improvements. Longer-range projects are discussed in various places in Discord, GitHub, and live meetings.
-
-### [[URL Properties]]  
-Information that helps explain how to create special links to rooms.
-
-### [[Useful code snippets]]
-Contains some short patterns that do useful things, suitable for incorporating in your game code.
-
-### [Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)
-Detailed documentation of the JSON editor for game creation, editing, and debugging.
-
-### [[Version Upgrades]]  
-Sometimes, changes will be made to the underlying code that may break existing games. We will do our best to mitigate that and gracefully transition games from one version to the next. Look here for information about what steps may be required for game creators.
-
-### [[Widgets]]  
-Information about the various widgets available to game creators, and their properties.
-
+Enjoy! And don't be shy about asking questions in Discord; you will find a helpful and responsive audience.
