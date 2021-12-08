@@ -1,6 +1,6 @@
 ## Default Font
 
-The default font in VTT is Google's Roboto. A limited number of other font choices are available as described in the Custom Font section below. Within Roboto, the following options are available. The default is Regular.
+The default font in VTT is Google's Roboto. A limited number of other font choices are available as described in the Custom Font section below. Within Roboto, the following options are available. The default is Regular. For more information about this font, see https://fonts.google.com/specimen/Roboto.
 
 |Name|Font-Weight|Font-Style|
 | -------- | ------------ | ----------- |
@@ -22,3 +22,11 @@ To use a font other than regular, specify the font-weight or font-style in CSS. 
 ``
 "css":"font-weight:900; font-style:italic"
 ``
+
+## Custom Fonts
+
+### Handwriting
+VTT offers two less formal styles called handwriting and handwriting_casual. Images of what each looks like follow:
+
+
+
