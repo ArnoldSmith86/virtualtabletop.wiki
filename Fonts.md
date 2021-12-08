@@ -243,7 +243,7 @@ Once the font has been activated, the text property of the widget should be chan
 * rotate_card_up_cw
 * rotate_left (rotate_cw)
 * rotate_clockwise (rotate_right)
-* rotate_ccw rotate_acw rotate_counterclockwise rotate_anticlockwise
+* rotate_ccw (rotate_acw) (rotate_counterclockwise) (rotate_anticlockwise)
 * routine_add (+routine)
 * routine_remove (-routine)
 * routine
