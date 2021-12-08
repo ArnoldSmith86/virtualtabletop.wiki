@@ -1,6 +1,13 @@
-## Default Font
+There are 4 different fonts available in VTT. Each widget may only use one font.
 
-The default font in VTT is Google's Roboto. A limited number of other font choices are available as described in the [Custom Fonts](#custom-fonts) section below. Within Roboto, the following options are available. The default is Regular. For more information about this font, see https://fonts.google.com/specimen/Roboto.
+* [Roboto](#roboto)
+* [Handwriting](#handwriting)
+* [VTT-Symbols](#vtt-symbols)
+* [Material Icon](#material-icon)
+
+## Roboto
+
+The default font in VTT is Google's Roboto. Within Roboto, the following options are available. The default is Regular. For more information about this font, see https://fonts.google.com/specimen/Roboto.
 
 |Name|Font-Weight|Font-Style|
 | -------- | ------------ | ----------- |
@@ -23,9 +30,7 @@ To use a Roboto font style other than regular, specify the font-weight or font-s
 "css":"font-weight:900; font-style:italic"
 ``
 
-## Custom Fonts
-
-### Handwriting
+## Handwriting
 VTT offers two less formal styles called handwriting and handwriting_casual. Both fonts have been created by a user of VTT and made available for use on VTT. Images of what each looks like follow:
 
 (handwriting placeholder)
@@ -48,7 +53,7 @@ Because css properties of parents are passed on to the child, all child widgets 
 "classes":"standard_font"
 ``
 
-### VTT-Symbols
+## VTT-Symbols
 
 About 200 glyphs have been incorporated into a special font with icons specifically tailored for use on VTT as either icon fonts or SVGs. To use these fonts, add a `classes` property or a `font-family` parameter as follows:
 
@@ -286,3 +291,13 @@ Once the font has been activated, the text property of the widget should be chan
 * width
 * zoom_in
 * zoom_out
+
+## Material Icon
+
+Hundreds more glyphs are available through Google's Material Icon font.  To use these fonts, add a `classes` property as follows:
+
+``
+"classes":"material-icons"
+``
+
+Once the font has been activated, the text property of the widget should be changed to the name of the icon as it appears on https://fonts.google.com/icons. There are too many to list here, but you should use all lowercase letters and if the name of the icon is more than one word, use an underscore, just like is used in the VTT-Symbols font.
