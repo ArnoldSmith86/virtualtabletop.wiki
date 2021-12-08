@@ -1,4 +1,4 @@
-There are 4 different fonts available in VTT. Each widget may only use one font.
+There are 4 different fonts available in VTT. Each widget may only use one font. In other words, it is not possible to combine regular text with a VTT-Symbol or Material Icon.
 
 * [Roboto](#roboto)
 * [Handwriting](#handwriting)
@@ -271,7 +271,7 @@ Once the font has been activated, the text property of the widget should be chan
 * unlocked (unlock)
 * up_one_level
 * upload
-* (users_settings)
+* users_settings
 * village_3d
 * village
 * visibility_off (visibility\)
@@ -285,6 +285,9 @@ Once the font has been activated, the text property of the widget should be chan
 * width
 * zoom_in
 * zoom_out
+
+Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols is also represented as an SVG that works with `svgReplaces` (using "currentColor") as the color to be replaced. 
+
 
 ## Material Icon
 
