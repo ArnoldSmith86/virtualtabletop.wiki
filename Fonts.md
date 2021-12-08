@@ -31,13 +31,7 @@ To use a Roboto font style other than regular, specify the font-weight or font-s
 ``
 
 ## Handwriting
-VTT offers two less formal styles called handwriting and handwriting_casual. Both fonts have been created by a user of VTT and made available for use on VTT. Images of what each looks like follow:
-
-(handwriting placeholder)
-
-(handwriting_casual placeholder)
-
-To use a handwriting custom font, specify the font name in the `classes` property.  For example:
+VTT offers two less formal styles called handwriting and handwriting_casual. Both fonts have been created by a user of VTT and made available for use on VTT. To use a handwriting custom font, specify the font name in the `classes` property.  For example:
 
 ``
 "classes":"handwriting_font"
