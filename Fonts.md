@@ -152,4 +152,64 @@ Once the font has been activated, the text property of the widget should be chan
 * coin_3d
 * collection
 * color (palette)
-copy_clipboard cube_3d cylinder_3d deal_face_down deal_face_up deck_add +deck deck_remove -deck deck delete die_add +die die_face_1 die_face_2 die_face_3 die_face_4 die_face_5 die_face_6 die_face_7 die_face_8 die_face_9 die_remove -die die discard download edit_mode edit pencil enter_fullscreen fullscreen +fullscreen exit_fullscreen -fullscreen face player_face flip_face_down flip_face_up functions function grid group team height help_circle_hollow help_circle help help_square hex_grid_horizontal hex_grid_vertical hexagon_horizontal hexagon hexagon_vertical hide_side_bar holder_add +holder holder_hand holder_remove -holder holder house_3d house import_room library link location_pin location_target location locked map meeple_3d meeple nolock lock\ pawn people couple person_circle person_square person pile_cards pile_widgets pile play_arrow poker_chip property_add +property property_off property\ property_remove -property property recall_dice recall recall_cards redo reload remove_circle_hollow remove_circle remove_square remove restart rotate_card_down_ccw rotate_card_down_acw rotate_card_down_cw rotate_card_left_ccw rotate_card_left_acw rotate_card_left_cw rotate_card_right_ccw rotate_card_right_acw rotate_card_right_cw rotate_card_up_ccw rotate_card_up_acw rotate_card_up_cw rotate_left rotate_cw rotate_clockwise rotate_right rotate_ccw rotate_acw rotate_counterclockwise rotate_anticlockwise routine_add +routine routine_remove -routine routine sand_timer save screen_change screen seat shuffle skip_next next_turn skip_previous previous_turn sort_ascending sort_descending style subproperty_add +subproperty subproperty_remove -subproperty subproperty tag time timer to_bottom to_top trash tutorial undo unlocked unlock up_one_level upload users_settings village_3d village visibility_off visibility\ visibility volume_down volume- volume_off volume\ volume_up volume+ widget_add +widget widget_remove -widget widget width zoom_in zoom_out
+copy_clipboard
+cube_3d
+cylinder_3d
+deal_face_down
+deal_face_up
+deck_add (+deck)
+deck_remove (-deck)
+deck
+delete
+die_add (+die)
+die_face_1
+die_face_2
+die_face_3
+die_face_4
+die_face_5
+die_face_6
+die_face_7
+die_face_8
+die_face_9
+die_remove (-die)
+die
+discard
+download
+edit_mode
+edit (pencil)
+enter_fullscreen (fullscreen) (+fullscreen)
+exit_fullscreen (-fullscreen)
+face (player_face)
+flip_face_down
+flip_face_up
+functions (function)
+grid
+group (team)
+height
+help_circle_hollow
+help_circle (help)
+help_square
+hex_grid_horizontal
+hex_grid_vertical
+hexagon_horizontal (hexagon)
+hexagon_vertical
+hide_side_bar
+holder_add (+holder)
+holder_hand
+holder_remove (-holder)
+holder
+house_3d
+house
+import_room
+library
+link
+location_pin
+location_target (location)
+locked
+map
+meeple_3d
+meeple
+nolock (lock\)
+pawn
+people (couple)
+person_circle person_square person pile_cards pile_widgets pile play_arrow poker_chip property_add +property property_off property\ property_remove -property property recall_dice recall recall_cards redo reload remove_circle_hollow remove_circle remove_square remove restart rotate_card_down_ccw rotate_card_down_acw rotate_card_down_cw rotate_card_left_ccw rotate_card_left_acw rotate_card_left_cw rotate_card_right_ccw rotate_card_right_acw rotate_card_right_cw rotate_card_up_ccw rotate_card_up_acw rotate_card_up_cw rotate_left rotate_cw rotate_clockwise rotate_right rotate_ccw rotate_acw rotate_counterclockwise rotate_anticlockwise routine_add +routine routine_remove -routine routine sand_timer save screen_change screen seat shuffle skip_next next_turn skip_previous previous_turn sort_ascending sort_descending style subproperty_add +subproperty subproperty_remove -subproperty subproperty tag time timer to_bottom to_top trash tutorial undo unlocked unlock up_one_level upload users_settings village_3d village visibility_off visibility\ visibility volume_down volume- volume_off volume\ volume_up volume+ widget_add +widget widget_remove -widget widget width zoom_in zoom_out
