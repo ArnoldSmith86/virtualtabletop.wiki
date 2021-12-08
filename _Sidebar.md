@@ -15,6 +15,7 @@
  - **[[Cards and Decks]]**
  - **[[Editing JSON]]**
    - **[Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)**
+ - **[[Fonts]]**
 
 ### 3. Available Resources
  - **[Publicly available games](https://github.com/ArnoldSmith86/virtualtabletop/wiki/games)**
