@@ -26,37 +26,22 @@ The default font in VTT is Google's Roboto. Within Roboto, the following options
 
 To use a Roboto font style other than regular, specify the font-weight or font-style in CSS.  For example, to use BlackItalic:
 
-``
-"css":"font-weight:900; font-style:italic"
-``
+`"css":"font-weight:900; font-style:italic"`
 
 ## Handwriting
 VTT offers two less formal styles called handwriting and handwriting_casual. Both fonts have been created by a user of VTT and made available for use on VTT. To use a handwriting custom font, specify the font name in the `classes` property.  For example:
 
-``
-"classes":"handwriting_font"
-``
-or
-``
-"classes":"handwriting_casual_font"
-``
+`"classes":"handwriting_font"` or ` "classes":"handwriting_casual_font"`
 
 Because css properties of parents are passed on to the child, all child widgets of a widget will use the same font. To restore a child widget to the Roboto font, use the following:
 
-``
-"classes":"standard_font"
-``
+`"classes":"standard_font"`
 
 ## VTT-Symbols
 
 About 200 glyphs have been incorporated into a special font with icons specifically tailored for use on VTT as either icon fonts or SVGs. To use these fonts, add a `classes` property or a `font-family` parameter as follows:
 
-``
-"classes":"symbols"
-``
-or
-``"css":"font-family:VTT-Symbols"
-``
+`"classes":"symbols"` or `"css":"font-family:VTT-Symbols" `
 
 Once the font has been activated, the text property of the widget should be changed to the liga shorthand for the symbol according to the following list. Items listed in parenthesis are alternate liga for the same icon:
 
@@ -286,7 +271,7 @@ Once the font has been activated, the text property of the widget should be chan
 * zoom_in
 * zoom_out
 
-Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols is also represented as an SVG that works with `svgReplaces` (using "currentColor" as the color to be replaced). For example, you can create a button with the number 2 and the 3d meeple using the following:
+Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols is also represented as an SVG that works with `svgReplaces` (using "currentColor" as the color to be replaced).  You can access the SVG as follos: `"image": "i/icons/zoom_out.svg"`. For example, you can create a button with the number 2 and the 3d meeple using the following:
 
 ```JS
 {
@@ -309,8 +294,6 @@ Although it is not possible to combine regular text with one of these symbols in
 
 Hundreds more glyphs are available through Google's Material Icon font.  To use these fonts, add a `classes` property as follows:
 
-``
-"classes":"material-icons"
-``
+`"classes":"material-icons"`
 
 Once the font has been activated, the text property of the widget should be changed to the name of the icon as it appears on https://fonts.google.com/icons. There are too many to list here, but you should use all lowercase letters and if the name of the icon is more than one word, use an underscore, just like is used in the VTT-Symbols font.
