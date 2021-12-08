@@ -288,7 +288,7 @@ Once the font has been activated, the text property of the widget should be chan
 
 Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols is also represented as an SVG that works with `svgReplaces` (using "currentColor" as the color to be replaced). For example, you can create a button with the number 2 and the 3d meeple using the following:
 
-``JS
+```JS
 {
   "type": "button",
   "id": "button",
@@ -302,7 +302,7 @@ Although it is not possible to combine regular text with one of these symbols in
   },
   "text": "       2"
 }
-``
+```
 
 
 ## Material Icon
