@@ -977,7 +977,7 @@ This function simplifies the control of timer widgets using routines. the mode p
 
 Parameters:
 * timer: _timerID_ - specifies the timer to modify. If _timerID_ is not the id of a timer, the operation will be ignored.
-* collection: _collection_ - specifies the collection of timers to sort if no timer is specified. Widgets in the collection that are not timers will be ignored. Defaults to DEFAULT collection.
+* collection: _collection_ - specifies the collection of timers to use if no timer is specified. Widgets in the collection that are not timers will be ignored. Defaults to DEFAULT collection.
 * mode: _set/ inc/ dec/ pause/ start/ toggle/ reset_ - specifies the mode to be applied to the timer (the other parameters may be ignored depending on the mode) (defaults to **toggle**)
     * set: uses _value_ as the new value of timer's _milliseconds_
     * inc / dec: increases or decreases timer's _milliseconds_ by _value_
