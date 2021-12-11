@@ -618,34 +618,48 @@ This example checks if the variable aNumber is equal or greater than 4. If yes, 
 
 ## INPUT
 
-This function shows an overlay with input controls so you can ask the user for input.
+This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed.
 
 Parameters:
-* header: _text_ - specifies the header text displayed at the top of the overlay.
-* fields: _array of field definitions_ - specifies what type of input field to display and where to store the returned input
+
+* cancelButtonIcon: _name of VTT-Symbol_ - specifies an icon to be displayed on cancel button (defaults to null).  Must match name of a [VTT-Symbol](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Fonts#vtt-symbols). If used simultaneously with text, appears before text.
+* cancelButtonText:  _text_ - text shown in cancel button (defaults to "Cancel").
+* confirmButtonIcon: _name of VTT-Symbol_ - specifies an icon to be displayed on confirm button (defaults to null).  Must match name of a [VTT-Symbol](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Fonts#vtt-symbols). If used simultaneously with text, appears before text.
+* confirmButtonText: _text_ - text shown in cancel button (defaults to "Go"). Can be used simultaneously with icon.
+* fields: _array of field definitions_ - specifies what `type` of input field to display and where to store the returned input, or displays `title` or `subtitle`
 
 Field Definition Parameters:
 * type: 
-  * text: _displays text_ - stores nothing
   * checkbox: _displays a checkbox_ - stores true or false
-  * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces)
+  * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors)
   * number: _displays a number input field_ - stores integer value
+    * min: _number_ - the lowest allowed value for a number input field using the built-in scrolling tool; users can type a lower value that will be stored in the variable
+    * max: _number_ - the highest allowed value for a number input field using the built-in scrolling tool; users can type a higher value that will be stored in the variable
+   * select: _displays a dropdown_ - stores a string
+     * options: _array_ - the selectable options for a `select` dropdown:
+       * value: _string_ - the value that will be set to the variable when this option was selected by the player
+       * text: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
   * string: _displays a text input field_ - stores a string
-  * select: _displays a dropdown_ - stores a string
-* label: _text_ - to be displayed next to the input field
-* value: _various_ the initial value for the input field (for checkbox: true = checked, false = not-checked; defaults to false)
-* min: _number_ - the lowest allowed value for a number input field
-* max: _number_ - the highest allowed value for a number input field
-* options: _array_ - the selectable options for a `select` dropdown:
-  * value: _string_ - the value that will be set to the variable when this option was selected by the player
-  * text: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
-* variable: _variable name_ - specifies the variable to store the value/result in
+  * subtitle: _displays text_ - specifies text displayed in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
+    * text: _displays text_ - stores nothing
+  * switch: _displays a slider switch_ - stores "on" or "off"
+  * title: _displays text_ - specifies text displayed in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
+    * text: _displays text_ - stores nothing
+
+For those field types that accept input (`checkbox`, `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.  Do not use these with `subtitle` or `title`:
+  * label: _text_ - to be displayed next to the input field
+  * value: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `slider`: left = off, right = "on"; defaults to "off")
+  * variable: _variable name_ - specifies the variable to store the value/result in
 
 ```JS
 {
   "func": "INPUT",
-  "header": "A header text for the overlay.",
   "fields": [
+   {
+      "type": "title",
+      "text": "A header text for the overlay.",
+      "css": "background-color:var(--VTTblue);color:white;"
+    },
     {
       "type": "text",
       "text": "Stay a while and listen!"
@@ -690,8 +704,23 @@ Field Definition Parameters:
           "text": "Bitcoin"
         }
       ]
+    },
+   {
+     "type": "subtitle",
+     "text": "Include Expansions:",
+     "css": "background-color: purple;color:white;"
+    },
+    {
+     "type": "switch",
+     "label": "Rise of Khan",
+     "variable": "includedeck",
+     "value": "on"
     }
-  ]
+  ],
+  "cancelButtonIcon": "cancel",
+  "cancelButtonText": "Cancel",
+  "confirmButtonIcon": "restart_alt",
+  "confirmButtonText": "Restart Game"
 }
 ```
 
