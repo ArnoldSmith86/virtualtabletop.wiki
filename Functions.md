@@ -626,7 +626,7 @@ Parameters:
 * cancelButtonText:  _text_ - text shown in cancel button (defaults to "Cancel").
 * confirmButtonIcon: _name of VTT-Symbol_ - specifies an icon to be displayed on confirm button (defaults to null).  Must match name of a [VTT-Symbol](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Fonts#vtt-symbols). If used simultaneously with text, appears before text.
 * confirmButtonText: _text_ - text shown in cancel button (defaults to "Go"). Can be used simultaneously with icon.
-* header: _text_ - specifies the header text displayed at the top of the overlay, above the title. Cannot be customized with css. Mainly retained for backwards compatability.
+* header: _text_ - specifies the header text displayed at the top of the overlay. Appears above a title, if used. Cannot be customized with css. Mainly retained for backwards compatability.
 * fields: _array of field definitions_ - specifies what `type` of input field to display and where to store the returned input, or displays `title` or `subtitle`
 
 Field Definition Parameters:
