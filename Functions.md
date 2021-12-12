@@ -175,7 +175,7 @@ Parameters:
       "func": "AUDIO",
       "source": "https://website.org/sounds/soundfile.mp3",
       "type": "audio/mpeg",
-      "volume": 1
+      "volume": 1,
       "player": "${playerName}"
     }
 ```
