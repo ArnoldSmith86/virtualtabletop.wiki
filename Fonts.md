@@ -43,7 +43,7 @@ About 200 glyphs have been incorporated into a special font with icons specifica
 
 `"classes":"symbols"` or `"css":"font-family:VTT-Symbols" `
 
-Once the font has been activated, the text property of the widget should be changed to the liga shorthand for the symbol according to the following list. Items listed in parenthesis are alternate liga for the same icon:
+To see examples of what each symbol looks like, go to [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). Once the font has been activated, the text property of the widget should be changed to the liga shorthand for the symbol according to the following list. Items listed in parenthesis are alternate liga for the same icon:
 
 * vtt_logo
 * circle_hollow
