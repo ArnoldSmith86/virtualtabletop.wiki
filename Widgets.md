@@ -61,6 +61,7 @@ And keep in mind that any of these properties (except _id_, _type_, and read-onl
 | _absoluteY| null <br/> (read-only)| `_absoluteY` returns the room y coordinate of the widget's insertion point (`x`,`y` in the parent widget's coordinate system). Read-only properties do not trigger change routines - this value can be affected by `x`, `y`, `scale`, and `rotation` of any of the widget's parents in addition to the widget's own `x` and `y` value.|
 | _ancestor | null (read-only) |  `_ancestor` is the same as `parent` unless the `type` of the parent widget is `pile`. If the parent widget is a pile then the closest ancestor that is not a pile (usually the pile's `parent`, `null` if the pile's `parent` is `null`) is returned. Read-only properties do not trigger change routines - if you want to run a routine when `_ancestor` changes, check for changes to `_ancestor` using a `parentGlobalUpdateRoutine` . |
 | audio | null | Temporary property to trigger audio to play.  The `audio` property will not trigger a changeRoutine (to prevent infinite loops), but will trigger an audioChangeRoutine.  Do not try to use your own `audio` property on a widget, because the property will get deleted automatically. ||
+| borderRadius | null | Applies the css `border-radius` property to the widget. Using `border-radius` in the `css` widget property is depreciated in favor of setting the `borderRadius` widget property instead. A positive numerical value will set the radius for all corners in pixels. String values such as `"50%"` can also be used. String values must only use literal numerical values (no use of css `calc()` or `var()` functions) and all units must be `px` or `%` (other css length units are not supported), but otherwise follow the [css specification](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius) allowing the x and y radius for each corner to be set separately.||
 |_centerAbsoluteX| null<br/>(read-only)|`_centerAbsoluteX` returns the room x coordinate of the center of the widget. Read-only properties do not trigger change routines - this value can be affected by `x`, `y`, `scale`, and `rotation` of any of the widget's parents in addition to the widget's own `x` and `y` value.|
 |_centerAbsoluteY| null<br/>(read-only)|`_centerAbsoluteY` returns the room y coordinate of the center of the widget. Read-only properties do not trigger change routines - this value can be affected by `x`, `y`, `scale`, and `rotation` of any of the widget's parents in addition to the widget's own `x` and `y` value.|
 | changeRoutine |  []  | When any property of the widget changes, this [routine](../Functions#Routines) is called. If you want to restrict execution to changes in a particular property, use `<propertyName>ChangeRoutine` (for example, `millisecondsChangeRoutine` will fire only when the milliseconds value of its timer changes).   | [basic](https://virtualtabletop.io/#%7B%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Timer.vtt%23VTT%2Fcwk2.json%22%20%7D), [Card Deal Animation](https://virtualtabletop.io/#%7B%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Timer.vtt%23VTT%2Fjt86.json%22%20%7D)
@@ -123,6 +124,7 @@ This widget is intended to reflect actions tha a player might take during a game
 | backgroundColorOH |  null  | Changes the background color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcMainOH: ..."`.  The onhover property is disabled if the CSS `background` property is used instead of `--wcMain`. |
 | borderColor |  null  | Changes the border color of the button.  Has the same affect as changing the CSS property to something like `"css":"border-color: ..."` or `"css":"--wcBorder: ..."`.   |
 | borderColorOH |  null  | Changes the border color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcBorderOH: ..."`.  The onhover property is disabled if the CSS `border-color` property is used instead of `--wcBorder`.   |
+| borderRadius | 800 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]] and [[Dynamic Expressions]]. |
@@ -186,6 +188,7 @@ Holders are marked areas on a board you can put cards (or other widgets if you o
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | alignChildren | true            | If set to false, a new child will not be aligned to the holder. So you can have a hand area where the player can put widgets wherever he wants. |
+| borderRadius | 8 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
 | childrenPerOwner | false        | If set to true, a new child will have its owner set to the player that drags the child into the holder. It will also remove the owner when the card is dragged out of the holder. This is set to true when you add a new hand. |
 | dropLimit | -1 (no limit) | The holder will not act as a valid drop target if adding the widgets would exceed the limit |
 | dropOffsetX, dropOffsetY | 4    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
@@ -237,6 +240,7 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
+| borderRadius | 5 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | color     | _playerColor_       | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of an occupied seat widget. The property may be altered in code to change the displayed border color. |
 | colorEmpty| #999999            | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of an unoccupied seat widget. The property may be altered in code to change the displayed border color. |
@@ -259,6 +263,7 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | --------  | ------------------- | --------------------- |
 | angle     | 0                   | The angle of the arrow in degrees. It determines the _value_ but if you edit the widget directly, they can differ until someone spins the spinner again. Right is 0, Bottom is 90. |
 | backgroundCSS | ""              | Custom CSS that will be added to the generated background SVG (the _options_). |
+| borderRadius | "50%" | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Does not impact spinner appearance because the spinner face is a child element of the widget. ||
 | clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | lineColor | "'#d2d2d2'"                  | Changes the color of the lines that divides the options.  |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
