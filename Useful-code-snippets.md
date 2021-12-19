@@ -14,7 +14,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Disallow multiple people with same name](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#disallow-multiple-people-with-same-name-1)
 
-### [Remove duplicates from an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#remove-duplicates-from-an-array)
+### [Remove duplicates from an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#remove-duplicates-from-an-array-1)
 ***
 
 
