@@ -14,6 +14,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Disallow multiple people with same name](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#disallow-multiple-people-with-same-name-1)
 
+### [Remove duplicates from an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#remove-duplicates-from-an-array)
 ***
 
 
@@ -382,4 +383,26 @@ The code below should be attached as the `clickRoutine` for a seat widget. It wi
       ]
     }
   ]
+```
+
+## Remove duplicates from an array
+Given an array in `myArray`, this code returns a de-duplicated array in `unique` (that is, `unique` contains `x` if `myArray` does, and `unique` contains no element more than once).
+```JSON
+  "var unique = []",
+  {
+    "func":"FOREACH",
+    "in":"myArray",
+    "loopRoutine":[
+      "var firstIndex = ${myArray} getIndex ${value}",
+      {
+        "func":"IF",
+        "operand1":"${key}",
+        "relation": "==",
+        "operand2":"${firstIndex}",
+        "thenRoutine":[
+          "var unique = ${unique} push ${value}"
+        ]
+      }
+    ]
+  } 
 ```
