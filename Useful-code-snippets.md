@@ -400,7 +400,7 @@ Given an array in `myArray`, this code returns a de-duplicated array in `unique`
         "relation": "==",
         "operand2":"${firstIndex}",
         "thenRoutine":[
-          "var unique = ${unique} push ${value}"
+          "var unique = push ${value}"
         ]
       }
     ]
