@@ -386,23 +386,25 @@ The code below should be attached as the `clickRoutine` for a seat widget. It wi
 ```
 
 ## Remove duplicates from an array
-Given an array in `myArray`, this code returns a de-duplicated array in `unique` (that is, `unique` contains `x` if `myArray` does, and `unique` contains no element more than once).
+Given an array in `array`, this code returns a de-duplicated array in `result` (that is, `result` contains `x` if `array` does, and `result` contains no element more than once).
 ```JSON
-  "var unique = []",
-  {
-    "func":"FOREACH",
-    "in":"myArray",
-    "loopRoutine":[
-      "var firstIndex = ${myArray} getIndex ${value}",
-      {
-        "func":"IF",
-        "operand1":"${key}",
-        "relation": "==",
-        "operand2":"${firstIndex}",
-        "thenRoutine":[
-          "var unique = push ${value}"
-        ]
-      }
-    ]
-  } 
+  "deDupRoutine": [
+    "var result = []",
+    {
+      "func": "FOREACH",
+      "in": "${array}",
+      "loopRoutine": [
+        "var firstIndex = ${array} indexOf ${value}",
+        {
+          "func": "IF",
+          "operand1": "${key}",
+          "relation": "==",
+          "operand2": "${firstIndex}",
+          "thenRoutine": [
+            "var result = push ${value}"
+          ]
+        }
+      ]
+    }
+  ],
 ```
