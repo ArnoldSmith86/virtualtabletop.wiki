@@ -83,7 +83,7 @@ If you also click on the final line in the `CLICK` function invocation, labeled 
 Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
 [[/images/debug4.png|Error tracing]]
 
-From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong.
+From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
 
 ## Using the global commands
 
