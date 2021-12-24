@@ -896,13 +896,14 @@ Parameters:
 ```
 
 The following example shows how to SELECT all the piles in a room:
-
+```JSON
 {
   "func": "SELECT",
   "type": "pile",
   "property": "type",
   "value": "pile"
 }
+```
 
 ## SET
 
