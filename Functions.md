@@ -854,7 +854,7 @@ Parameters:
 * property: _property name_ - specifices the property to match against the criteria
 * relation: _< / <= / == / === / != / >= / > / in_ - specifies the comparator (defaults to ===)
 * value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
-* max: _number_ - limits the amount of selected widgets from source (defaults to 0 if omitted, indicating no limit)
+* max: _number_ - limits the amount of selected widgets from source (defaults to 999999 if omitted, so it is essentially unlimited)
 * collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 * mode: _set_ / _add_ / _remove_ / _intersect_ - _set_ (the default) replaces the contents of _collection_ by the selected widgets. _add_ extends _collection_ by the selected widgets. _remove_ removes from _collection_ any selected widgets that are also in _collection_. Finally, _intersect_ replaces _collection_ by the set of selected widgets that are also in _collection_ (that is, it removes from _collection_ any selected widgets that are *not* in _collection_).
 * sortBy: allows to sort the collection with a _key_ and _reverse_ option (see [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions/_edit#sort)) - the collection is sorted AFTER adding elements to it
