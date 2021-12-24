@@ -846,7 +846,7 @@ Parameters:
 
 This function first identifies widgets that match the criteria given by the _source_, _type_, _property_, _relation_, _value_, and _max_ parameters. The _mode_ parameter then defines how that set of widgets gets used to determine the result of the `SELECT` function, which is returned in the collection given by the _collection_ parameter (or the `DEFAULT` collection if there is no _collection_ parameter). That collection is sorted as requested by the _sortBy_ parameter.
 
-Note that when selecting _piles_ (e.g. by selecting _all_ from the surface), their content is added to the _collection_ instead of the _pile_ widgets themselves. This means that you cannot use _piles_ in a collection for subsequent operations, but greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not.
+Note that when selecting _piles_ (e.g. by selecting _all_ from the surface), their content is added to the _collection_ instead of the _pile_ widgets themselves. This greatly facilitates dealing with widgets without knowing whether they are currently stacked in a pile or not. If you want to actually SELECT a pile, look at the last example below.
 
 Parameters:
 * source: _all_ or _collection_ - specifies the input source for the selection process (defaults to _all_)
@@ -894,6 +894,15 @@ Parameters:
   }
 }
 ```
+
+The following example shows how to SELECT all the piles in a room:
+
+{
+  "func": "SELECT",
+  "type": "pile",
+  "property": "type",
+  "value": "pile"
+}
 
 ## SET
 
