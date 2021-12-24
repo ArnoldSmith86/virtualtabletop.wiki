@@ -852,7 +852,7 @@ Parameters:
 * source: _all_ or _collection_ - specifies the input source for the selection process (defaults to _all_)
 * type: _widget type_ - limits the selection to widgets of the given type (defaults to _all_)
 * property: _property name_ - specifices the property to match against the criteria
-* relation: _< / <= / == / === / != / >= / > / in_ - specifies the comparator (defaults to ===)
+* relation: _< / <= / == / === / != / >= / > / in_ - specifies the comparator (defaults to ==)
 * value: _any type_ (array for relation _in_)- specifies the value(s) to compare against (defaults to null)
 * max: _number_ - limits the amount of selected widgets from source (defaults to 999999 if omitted, so it is essentially unlimited)
 * collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
