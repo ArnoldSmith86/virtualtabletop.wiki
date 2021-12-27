@@ -15,6 +15,8 @@ This page holds small code snippets that you might find useful when building a g
 ### [Disallow multiple people with same name](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#disallow-multiple-people-with-same-name-1)
 
 ### [Remove duplicates from an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#remove-duplicates-from-an-array-1)
+
+### [Autosize holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#autosize-holder-1)
 ***
 
 
@@ -407,4 +409,108 @@ Given an array in `array`, this code returns a de-duplicated array in `result` (
       ]
     }
   ],
+```
+
+## Autosize holder
+
+To make a holder exactly fit the size of the stacked and aligned widgets it contains (assuming they are all the same width), insert the following code into the holder. Set `hAnchorPos` to be "left", "right", or "center", depending on which way you want the holder to expand. Set `minWidth` to the size that contains one widget, which in the case of a standard deck of cards is 111. `stackOffsetX` can be whatever number best suits the layout. 
+
+```JSON
+"enterRoutine": [
+    {
+      "func": "CALL",
+      "routine": "widthRoutine"
+    }
+  ],
+  "hAnchorPos": "center",
+  "leaveRoutine": [
+    {
+      "func": "CALL",
+      "routine": "widthRoutine"
+    }
+  ],
+  "minWidth": 111,
+  "onEnter": {
+    "activeFace": 1
+  },
+  "stackOffsetX": 30,
+  "widthRoutine": [
+    "var rightX = ${PROPERTY x} + ${PROPERTY width}",
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "rightX",
+      "value": "${rightX}"
+    },
+    {
+      "func": "SELECT",
+      "property": "parent",
+      "value": "${PROPERTY id}"
+    },
+    {
+      "func": "COUNT"
+    },
+    {
+      "func": "IF",
+      "operand1": "${COUNT}",
+      "operand2": 0,
+      "thenRoutine": [
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "width",
+          "value": "${PROPERTY minWidth}"
+        },
+        "var newWidth = ${PROPERTY minWidth}"
+      ],
+      "elseRoutine": [
+        "var revCount = ${COUNT} - 1",
+        "var revCount = ${revCount} * ${PROPERTY stackOffsetX}",
+        "var newWidth = ${revCount} + ${PROPERTY minWidth}"
+      ]
+    },
+    {
+      "func": "IF",
+      "operand1": "${PROPERTY hAnchorPos}",
+      "operand2": "left",
+      "thenRoutine": [
+        "var newX = ${PROPERTY x}"
+      ],
+      "elseRoutine": [
+        {
+          "func": "IF",
+          "operand1": "${PROPERTY hAnchorPos}",
+          "operand2": "right",
+          "thenRoutine": [
+            "var newX = ${PROPERTY rightX} - ${newWidth}"
+          ],
+          "elseRoutine": [
+            {
+              "func": "IF",
+              "operand1": "${PROPERTY hAnchorPos}",
+              "operand2": "center",
+              "thenRoutine": [
+                "var halfWidth = ${newWidth} / 2",
+                "var centerX = ${PROPERTY width} / 2",
+                "var centerX = ${PROPERTY x} + ${centerX}",
+                "var newX = ${centerX} - ${halfWidth}"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "x",
+      "value": "${newX}"
+    },
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "width",
+      "value": "${newWidth}"
+    }
+  ]
 ```
