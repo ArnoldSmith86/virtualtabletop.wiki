@@ -125,6 +125,35 @@ If you are making a board game and need a lot of holders for the game pieces as 
 }
 ```
 
+Here's another use for this routine. If you are building a rummy-like or solitaire-like game that requires players to drag stacks of cards when every card below a selected card is moved, then you can add small invisible holders to the bottom of the cards. This will allow players to either make piles or make vertical stacks as needed in the game. To use this technique, create the button as described above except change the FOREACH "properties" of "x" to 5 and "y" to 135. To the deck, add:
+
+```JSON
+"cardDefaults": {
+    "css": "overflow:visible"
+  },
+```
+
+Finally, the "targetHolder" (with id of "stackHolder") should be:
+
+```JSON
+{
+  "type": "holder",
+  "id": "stackHolder",
+  "x": 0,
+  "y": 0,
+  "width": 93,
+  "height": 20,
+  "movable": false,
+  "movableInEdit": false,
+  "css": "border: 0px solid black !important; background: transparent",
+  "dropLimit": 1,
+  "dropOffsetX": -4,
+  "dropOffsetY": -85
+}
+```
+
+Once you use the button, you can delete it and "stackHolder".
+
 ## Display count of cards in each player hand
 
 The code below creates a small box next to the hand that will display each player's name along with a count of the cards that is in each player's hand.  
