@@ -235,11 +235,14 @@ Note that all array functions also work on strings.
 <details>
 <summary>Operands Plus Variable  </summary>    
 
-These operations work only with a pre-existing variable that contains an array. Unlike most other operations that use operand2 to influence operand1, for these operations, you use the operands to influence the "variable" parameter in COMPUTE. There will be an error if variable does not already contain an array. The functions `push` and `unshift` use only operand1 whereas `insert`, `remove` and `setIndex` use both operand1 and operand2.
+These operations work only with a pre-existing variable that contains an array. Unlike most other operations that use operand2 to influence operand1, for these operations, you use the operands to influence the "variable" parameter in COMPUTE. There will be an error if variable does not already contain an array. The functions `push`, `sort`, `numericSort`, `reverse`, and `unshift` use only operand1 whereas `insert`, `remove` and `setIndex` use both operand1 and operand2.
 
 - `insert`: Inserts operand1 at index operand2 of array in variable
 - `push`: Adds the string in operand1 as the last element in the array in variable
 - `remove`: Removes elements starting at index operand1 of array in variable, limited to operand2 elements
+- `sort`: Sorts the array alphabetically (numbers are treated as strings)
+- `numericSort`: Sorts the array numerically
+- `reverse`: Reverses the order of the elements in the array. To reverse numbers, first perform a `numericSort` and then a `reverse`
 - `unshift`: Adds the string in operand1 as the first element in the array in variable
 - `setIndex`: Adds the string in operand2 as the nth (operand1) element in the array in variable. If the number in operand1 is larger than the existing length, then null elements will be added between the end of the initial array and the new array created by inserting operand2.
   
