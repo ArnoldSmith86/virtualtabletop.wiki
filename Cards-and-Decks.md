@@ -130,6 +130,38 @@ This provides face templates for a deck in which each card contains two faces. T
 
 In addition to defining face objects, _faceTemplates_ can set properties linked to the active face through a `"properties"` object. Properties defined in the `"properties"` object of a face become the default for that property when that face is active (overriding properties sent in _cardDefaults_ but not properties set in _cardTypes_ or directly on the card).
 
+In the following often requested example from the default deck, a `properties` parameter has been added that enlarges only the face up side since there is no point in enlarging the back of the card.
+
+```JSON
+"faceTemplates": [
+    {
+      "objects": [
+        {
+          "type": "image",
+          "width": 103,
+          "height": 160,
+          "value": "/i/cards-default/2B.svg"
+        }
+      ]
+    },
+    {
+      "objects": [
+        {
+          "type": "image",
+          "width": 103,
+          "height": 160,
+          "dynamicProperties": {
+            "value": "image"
+          }
+        }
+      ],
+      "properties": {
+        "enlarge": 2     
+      }
+    }
+  ]
+```
+
 Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.  For example, it is possible to create a _changeRoutine_ or _clickRoutine_.
 
 
