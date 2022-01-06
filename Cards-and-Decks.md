@@ -1,12 +1,12 @@
 ## Cards
 
-Cards are a type of widget with specific behavior and default settings designed to simulate different types of cards.  Most of the properties of card widgets are defined in their deck, and every card must belong to a deck.  Cards are not visible in edit mode, but they are selectable in the JSON editor.  In the JSON editor (or by using SET) a property can be set on the cards directly, and that property will override any properties set in cardDefaults or cardTypes.
+Cards are a type of widget with specific behavior and default settings designed to simulate different types of cards.  Most of the properties of card widgets are defined in their deck, and every card must belong to a deck.  Cards are not visible in edit mode, but they are selectable in the JSON editor.  In the JSON editor (or by using SET) a property can be set on the cards directly, and that property will override any properties set in _cardDefaults_ or _cardTypes_.
 
 Although one normally thinks of cards as having two faces, a front and a back, cards in VirtualTableTop can have an arbitrary number of faces.
 
 ## Decks
 
-A deck consists of a number of cards, each of which is an instance of a _cardType_. The properties of each card are defined by the _cardDefaults_, _faceTemplates_, or _cardTypes_ properties of _decks_.  
+A deck consists of a number of cards, each of which is an instance of a _cardType_. The properties of each card are defined by the _cardDefaults_, _cardTypes_, and _faceTemplates_ properties of _decks_.   These objects are all described further below. Note that the same property might be defined in more than one of these objects. In this case, properties defined in the card itself take precedence over those defined elsewhere, properties defined in _faceTemplates_ take precedence over those defined in _cardDefaults_ or _cardTypes_, and properties defined in _cardTypes_ take precedence over those defined in _cardDefaults_.
 
 A deck may have multiple instances of a given _cardType_ (for example, a standard 54-card deck might have two identical jokers); it may also have no instances of a given _cardType_ (for example, the default deck contains _cardTypes_ defining jokers, but the deck itself contains no jokers, so contains no _cards_ of that _cardType_). 
 
