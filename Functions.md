@@ -626,10 +626,10 @@ Parameters:
 * cancelButtonText:  _text_ - text shown in cancel button (defaults to "Cancel").
 * confirmButtonIcon: _name of VTT-Symbol_ - specifies an icon to be displayed on confirm button (defaults to null).  Must match name of a [VTT-Symbol](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Fonts#vtt-symbols). If used simultaneously with text, appears before text.
 * confirmButtonText: _text_ - text shown in cancel button (defaults to "Go"). Can be used simultaneously with icon.
-* header: _text_ - specifies the header text displayed at the top of the overlay. Appears above a title, if used. Cannot be customized with css. Mainly retained for backwards compatability.
-* fields: _array of field definitions_ - specifies what `type` of input field to display and where to store the returned input, or displays `title` or `subtitle`
+* header: _text_ - specifies the header text displayed at the top of the overlay. Appears above a title, if used. Cannot be customized with css. Mainly retained for backwards compatibility.
+* fields: _array of field definitions_ - specifies what `type` of input field to display and where to store the returned input if any.
 
-Field Definition Parameters:
+The field types are listed below, along with field-specific parameters. In addition, there are parameters that are common to a group of fields; these are described below.
 * type: 
   * checkbox: _displays a checkbox_ - stores true or false
   * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors)
@@ -641,17 +641,18 @@ Field Definition Parameters:
        * value: _string_ - the value that will be set to the variable when this option was selected by the player
        * text: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
   * string: _displays a text input field_ - stores a string
-  * subtitle: _displays text_ - specifies text displayed in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
-    * text: _displays text_ - stores nothing
+  * subtitle: _displays text_ - displays text in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
   * switch: _displays a slider switch_ - stores "on" or "off"
-  * title: _displays text_ - specifies text displayed in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
-    * text: _displays text_ - stores nothing
+  * text: _displays text_ - displays text in the overlay to provide instructions or context. May not be customized with css.
+  * title: _displays text_ - displays text in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
 
-For those field types that accept input (`checkbox`, `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.  Do not use these with `subtitle` or `title`:
-  * label: _text_ - to be displayed next to the input field
-  * value: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `slider`: left = off, right = "on"; defaults to "off")
-  * variable: _variable name_ - specifies the variable to store the value/result in
+For those field types that accept input and return a value (`checkbox`, `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.
+  * label: _string_ - to be displayed next to the input field
+  * value: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `switch`: left = off, right = "on"; defaults to "off")
+  * variable: _variable name_ - specifies the variable in which to store the value/result.
 
+For the remaining field types (`subtitle`, `title`, and `text`), the only parameter is
+  * text: _string_ - the text that will be shown to the player.
 ```JS
 {
   "func": "INPUT",
