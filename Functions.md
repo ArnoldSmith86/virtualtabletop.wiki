@@ -632,7 +632,7 @@ Parameters:
 The field types are listed below, along with field-specific parameters. In addition, there are parameters that are common to a group of fields; these are described below.
 * type: 
   * checkbox: _displays a checkbox_ - stores true or false
-  * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors)
+  * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors). Note that the appearance of the color picker may vary among browsers and/or operating systems.
   * number: _displays a number input field_ - stores numeric value
     * min: _number_ - the lowest allowed value for a number input field using the built-in scrolling tool; users can type a lower value that will be stored in the variable
     * max: _number_ - the highest allowed value for a number input field using the built-in scrolling tool; users can type a higher value that will be stored in the variable
