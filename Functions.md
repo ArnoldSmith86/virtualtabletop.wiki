@@ -633,7 +633,7 @@ The field types are listed below, along with field-specific parameters. In addit
 * type: 
   * checkbox: _displays a checkbox_ - stores true or false
   * color: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors)
-  * number: _displays a number input field_ - stores integer value
+  * number: _displays a number input field_ - stores numeric value
     * min: _number_ - the lowest allowed value for a number input field using the built-in scrolling tool; users can type a lower value that will be stored in the variable
     * max: _number_ - the highest allowed value for a number input field using the built-in scrolling tool; users can type a higher value that will be stored in the variable
    * select: _displays a dropdown_ - stores a string
