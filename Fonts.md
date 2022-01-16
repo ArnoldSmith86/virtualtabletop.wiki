@@ -47,18 +47,29 @@ Because css properties of parents are passed on to the child, all child widgets 
 
 `"classes":"standard_font"`
 
-##Condensed
+## Condensed
 
+This is based on the Google Roboto font, but the kerning between characters is more condensed.  Use it by including the following line in the appropriate widget: `"classes":"condensed_font"`. Similar to Roboto, VTT offers this font in bold, bolditalic, italic, lightitalic, light, and regular styles.
 
-##Serif
+## Serif
 
-##Fantasy
+This is based on the Google Neuton font.  Use it by including the following line in the appropriate widget: `"classes":"serif_font"`. Similar to Roboto, VTT offers this font in bold, italic, and regular styles.
 
-##Gothic
+## Fantasy
 
-##Horror
+This is based on the Google Bokor font.  Use it by including the following line in the appropriate widget: `"classes":"fantasy_font"`.
 
-##Tech
+## Gothic
+
+This is based on the Google Matamorphous font.  Use it by including the following line in the appropriate widget: `"classes":"gothic_font"`.
+
+## Horror
+
+This is based on the Google Creepster font.  Use it by including the following line in the appropriate widget: `"classes":"horror_font"`.
+
+## Tech
+
+This is based on the Google Gugi font.  Use it by including the following line in the appropriate widget: `"classes":"tech_font"`.
 
 ## VTT-Symbols
 
