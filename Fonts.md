@@ -4,6 +4,10 @@ There are several different fonts available in VTT. The default font is Roboto. 
 * [Handwriting](#handwriting)
 * [Condensed](#condensed)
 * [Serif](#serif)
+* [Fantasy](#fantasy)
+* [Gothic](#gothic)
+* [Horror](#horror)
+* [Tech](#tech)
 
 In other words, it is not possible to combine regular text with a VTT-Symbol or Material Icon.
 * [VTT-Symbols](#vtt-symbols)
@@ -42,6 +46,19 @@ VTT offers two less formal styles called handwriting and handwriting_casual. Bot
 Because css properties of parents are passed on to the child, all child widgets of a widget will use the same font. To restore a child widget to the Roboto font, use the following:
 
 `"classes":"standard_font"`
+
+##Condensed
+
+
+##Serif
+
+##Fantasy
+
+##Gothic
+
+##Horror
+
+##Tech
 
 ## VTT-Symbols
 
