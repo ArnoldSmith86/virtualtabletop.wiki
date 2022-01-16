@@ -1,4 +1,4 @@
-There are several different fonts available in VTT. The default font is Roboto. Each widget may only use one font. The first group of fonts listed below are for regular alphabetic characters.  The second group are special VTT symbols and part of the Google Material Icon font set.  It is not possible to combine regular text with a VTT-Symbol or Material Icon. Handwriting and VTT-Symbols are not part of the Google family of fonts.  The remaining fonts are.
+There are several different fonts available in VTT. The default font is Roboto. Each widget may only use one font. Several fonts are included for display of regular alphabetic characters.  All of the following are from the Google family of fonts, except for Handwriting.
 
 * [Roboto](#roboto)
 * [Handwriting](#handwriting)
@@ -9,7 +9,8 @@ There are several different fonts available in VTT. The default font is Roboto. 
 * [Horror](#horror)
 * [Tech](#tech)
 
-In other words, it is not possible to combine regular text with a VTT-Symbol or Material Icon.
+This second group of fonts are symbols designed specifically for use in VTT as well as the Google Material Icon font set.  It is not possible to combine regular text with a VTT-Symbol or Material Icon.
+
 * [VTT-Symbols](#vtt-symbols)
 * [Material Icon](#material-icon)
 
