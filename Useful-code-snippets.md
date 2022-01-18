@@ -17,6 +17,8 @@ This page holds small code snippets that you might find useful when building a g
 ### [Remove duplicates from an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#remove-duplicates-from-an-array-1)
 
 ### [Autosize holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#autosize-holder-1)
+
+### [Counteract leaveRoutine activating twice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#counteract-leaveRoutine-activating-twice-1)
 ***
 
 
@@ -540,6 +542,52 @@ To make a holder exactly fit the size of the stacked and aligned widgets it cont
       "collection": "thisButton",
       "property": "width",
       "value": "${newWidth}"
+    }
+  ]
+```
+
+## Counteract leaveRoutine activating twice
+
+Currently, there is a bug/feature that causes a `leaveRoutine` to activate twice when a widget is leaving a holder with a `leaveRoutine` function. It fires once as soon as the widget is clicked and starts to move. It fires again once the widget has completely left the holder. While there is a PR to change this, it probably will not be merged soon. If you are working on a room and this is a problem, consider the following solution. Add the `enterRoutine` and `leaveRoutine` below to the affected holder.  Where the ellipsis appear, you can add your own functions.
+
+```JSON
+"enterRoutine": [
+    {
+      "func": "SET",
+      "property": "doubleLeaveRoutineCompensation",
+      "value": true,
+      "collection": "thisButton"
+    },
+    {
+    ...
+    }
+  ],
+  "leaveRoutine": [
+    {
+      "func": "IF",
+      "operand1": "${PROPERTY doubleLeaveRoutineCompensation}",
+      "operand2": true,
+      "thenRoutine": [
+        {
+          "note": "this branch of the IF is called directly after you start dragging the card",
+          "func": "SET",
+          "property": "doubleLeaveRoutineCompensation",
+          "collection": "thisButton",
+          "value": false
+        },
+        {
+        ...
+         }
+      ],
+      "elseRoutine": [
+        {
+          "note": "this branch of the IF is called when the card exits the holder entirely",
+          "func": "SET",
+          "property": "doubleLeaveRoutineCompensation",
+          "value": true,
+          "collection": "thisButton"
+        }
+      ]
     }
   ]
 ```
