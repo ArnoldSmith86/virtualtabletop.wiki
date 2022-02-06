@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|February 2022|Lost Temples<br/>Solitaire<br/>Tutti Frutti<br/>~~FreeCell~~|Functions: INPUT<br/>Functions: MOVEXY<br/>Functions: SELECT (major revisions)|Symbols<br/>~~Universal Game Symbols~~|
+|February 2022|Lost Temples<br/>Solitaire<br/>Tutti Frutti<br/>~~Freecell~~| | |
 |January 2022|Capture the Flag<br/>Interrogation |Functions: INPUT<br/>Functions: MOVEXY<br/>Functions: SELECT (major revisions)|Symbols<br/>~~Universal Game Symbols~~|
 |December 2021|  |Canvas<br/>Functions: AUDIO<br/>Functions: CLONE and DELETE<br/>Functions: COUNT<br/>Functions: FLIP<br/>Functions: LABEL<br/>Functions: MOVE<br/>Functions: RECALL and SHUFFLE<br/>Routines<br/>Piles<br/>~~changeRoutine~~ | |
 |November 2021|Expeditions<br/>Foreign Affairs<br/>Imagination<br/>Shattered Dominion<br/>Best Guess|Seats<br/>changeRoutine (globalUpdateRoutine)<br/>Hands (Seats) | |
