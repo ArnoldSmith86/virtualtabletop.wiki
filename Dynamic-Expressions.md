@@ -235,7 +235,7 @@ Valid characters for widget and property names expand the above list to include 
 
 String literals in dynamic expressions can contain any [printable ASCII character](https://en.wikipedia.org/wiki/ASCII#Printable_characters) (\u0020 to \u007e) except single quote `'` (\u0027), double quote `"` (\u0022), and backslash `\` (\u005c).
 
-In addition to these characters, additional characters can be added by using Unicode escapes. In contexts not involving dynamic expressions, a normal Unicode escape such as `\u0024` for `$` is allowed (or you can just paste in the appropriate character).  However, in contexts where a dynamic expression is being evaluated, an extra backslash is required. Thus the above Unicode escape if written inside a variable declaration, or inside a `${...}`, it must be written `\\u0024`. So for example
+In addition to these characters, additional characters can be added by using [Unicode escapes](https://www.rapidtables.com/code/text/unicode-characters.html). In contexts not involving dynamic expressions, a normal Unicode escape such as `\u0024` for `$` is allowed (or you can just paste in the appropriate character).  However, in contexts where a dynamic expression is being evaluated, an extra backslash is required. Thus the above Unicode escape if written inside a variable declaration, or inside a `${...}`, it must be written `\\u0024`. So for example
 ```
 "\u0024": 1
 ```
