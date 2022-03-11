@@ -81,7 +81,7 @@ The following list of resources is provided to get you started with websites tha
 * https://www.hiclipart.com
 * https://www.kenney.nl
 * https://kenney.nl/assets/board-game-icons
-* http://maps.stamen.com/watercolor/
+* http://maps.stamen.com/
 * https://www.nicepng.com/
 * https://opengameart.org/
 * https://pattern.monster/
