@@ -35,7 +35,7 @@
  - **[Testing with TestCafé](https://github.com/ArnoldSmith86/virtualtabletop/wiki/TestCafé)**
  - **[URL-addressing rooms](https://github.com/ArnoldSmith86/virtualtabletop/wiki/URL-Properties)**
  - **[Using Docker containers](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Docker)**
- - **[Config.json file](https://github.com/ArnoldSmith86/virtualtabletop/wiki/config.json)
+ - **[Config.json file](https://github.com/ArnoldSmith86/virtualtabletop/wiki/config.json)**
 
 ### 6. Changes
  - **[Potential Upcoming Changes](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Upcoming-Changes)**
