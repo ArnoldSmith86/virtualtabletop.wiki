@@ -247,7 +247,7 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | display   | 'playerName'        | The text to display when a seat is occupied. This can be an arbitrary string. Before display, all instances of 'playerName' will be replaced by _player_, and all instances of 'seatIndex' will be replaced by _index_. |
 | displayEmpty   | 'click to sit' | The text to display in an empty seat. |
 | hand      | 'hand'              | The widget _id_ of the players hand. (Note that the first hand added to a table will by default be given the id `hand`.) |
-| hideTurn  | false               | If _true_, seat will glow when _turn_ is true. |
+| hideTurn  | false               | If _false_, seat will glow when _turn_ is true. |
 | hideWhenUnused   | false        | If _true_, this seat will be hidden to players already seated if it is empty. (PCIO compatibility) |
 | index     | 1                   | The position of this seat at the table. When adding a seat through the Add Widget interface, the index number is automatically set to the next higher number. If you copy and paste the seat, you will need to manually change the index.|
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards, holders, labels, and piles; at the same level as buttons and timers. |
