@@ -16,7 +16,7 @@ This second group of fonts are symbols designed specifically for use in VTT as w
 
 The third group of fonts are web-based fonts implemented through a css style-sheet using `@font-face`.
 
-* [@font-face](#@font-face)
+* [@font-face](#font-face)
 
 If a user declares an unlisted font, for example Arial, in the css of a widget, that font will display for a user if it is available for use in that user's browser. The only way to be sure to provide a consistent experience across a multitude of devices is to use one of the fonts listed above. Even then, room designers should keep in mind that smaller displays such as tablets and phones may have a different appearance depending on how the css on a widget is structured.
 
