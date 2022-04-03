@@ -1,4 +1,4 @@
-There are several different fonts available in VTT. The default font is Roboto. Each widget may only use one font. Several fonts are included for display of regular alphabetic characters.  All of the following are from the Google family of fonts, except for Handwriting.
+There are several different fonts supported directly in VTT. The default font is Roboto. Each widget may only use one font of this type. Several fonts are included for display of regular alphabetic characters.  All of the following are from the Google family of fonts, except for Handwriting.
 
 * [Roboto](#roboto)
 * [Handwriting](#handwriting)
@@ -13,6 +13,10 @@ This second group of fonts are symbols designed specifically for use in VTT as w
 
 * [VTT-Symbols](#vtt-symbols)
 * [Material Icon](#material-icon)
+
+The third group of fonts are web-based fonts implemented through a css style-sheet using `@font-face`.
+
+* [@font-face](#@font-face)
 
 If a user declares an unlisted font, for example Arial, in the css of a widget, that font will display for a user if it is available for use in that user's browser. The only way to be sure to provide a consistent experience across a multitude of devices is to use one of the fonts listed above. Even then, room designers should keep in mind that smaller displays such as tablets and phones may have a different appearance depending on how the css on a widget is structured.
 
@@ -324,7 +328,6 @@ Although it is not possible to combine regular text with one of these symbols in
 }
 ```
 
-
 ## Material Icon
 
 Hundreds more glyphs are available through Google's Material Icon font.  To use these fonts, add a `classes` property as follows:
@@ -332,3 +335,24 @@ Hundreds more glyphs are available through Google's Material Icon font.  To use 
 `"classes":"material-icons"`
 
 Once the font has been activated, the text property of the widget should be changed to the name of the icon as it appears on https://fonts.google.com/icons. There are too many to list here, but you should use all lowercase letters and if the name of the icon is more than one word, use an underscore, just like is used in the VTT-Symbols font.
+
+## @font-face
+
+Google has over 1,000 fonts available under a free-to-use license.  Other fonts are also widely available.  To use those, you only need to use the following css techniques as well either have access to the font file or know the URL address where the font is available.  For public library games, all fonts must be incorporated as assets on the server and external URL links are not allowed.
+
+To put a font in your room, use the following css syntax:
+
+```JS
+"css": {
+    "default": {
+      "font-family": "hurricane"   
+    },
+    "@font-face": {
+      "font-family": "hurricane",
+      "src": "url(https://fonts.gstatic.com/s/hurricane/v3/pe0sMIuULZxTolZ5YldCBfe_.woff2) format('woff2')"
+    }
+  },
+```
+Alternatively, you can use `"src": "url(/assets/-2087183141_373892)"`. To get the "asset" URL, upload the font file using the "Upload Token" link from the Add Widget menu or upload it as an `image` to any widget type that supports images.  That will upload the file and give you the link.
+
+To find and use a Google font, go to https://fonts.google.com.  Browse for the font you want and click on it.  When looking at the various styles offered, you can download the entire font family by clicking the "Download family" button at the top right of the page.  That is a compressed version of the file you would upload as described in the previous paragraph.  Or to just use the web-based version of the font, press the "+ Select this style button".  Then click on the button in the far right upper portion of your screen that is 3 squares and a plus sign. Once that side window opens, copy the link the appears after <link href=.  Copy the complete URL that appears between the quotation marks (it will likely start with "http://fonts" and end with "swap").  For example, if you were looking for the hurricane font, you would find and copy "https://fonts.googleapis.com/css2?family=Hurricane&display=swap".  Paste that link into a new browser window.  Then look around to find the appropriate "src" link to use in VTT.  Note, you will probably need to use the "latin" variation and not "latin-ext".
