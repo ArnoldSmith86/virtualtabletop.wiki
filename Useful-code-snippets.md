@@ -317,7 +317,7 @@ Resetting specific widgets to starting positions can make a reset button very la
 {
   "id": "myBasicWidget",
   "resetProperties": {
-    "parent": "anotherWidget"
+    "parent": "anotherWidget",
     "x": 438,
     "y": 466.5,
     "activeFace": 0
