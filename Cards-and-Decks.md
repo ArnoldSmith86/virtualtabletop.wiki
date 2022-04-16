@@ -119,14 +119,15 @@ In general, however, a _faceTemplate_ can be an array of objects, one for each f
           "textAlign": "center",
           "width": 140,
           "dynamicProperties": {
-            "value": "city1"
+            "value": "city",
+            "css": "fontColor"
           }
         }
       ]
     }
   ]
 ```
-This provides face templates for a deck in which each card contains two faces. The first face is blue for all cards, with the given width and height, and a 4 pixel border. The contents of the second face depend on the card. The second face has two elements on it. The first is a 10x10 pixel image, specified by the `css` to be a red circular dot. It is placed on each card at position `(x2, y2)`, where `x2` and `y2` are properties of the card itself. The second element on the face is text, positioned at the upper left corner of the card (at `(0,0)`) and centered. The text on each card is given by the `city1` property of the card.
+This provides face templates for a deck in which each card contains two faces. The first face is blue for all cards, with the given width and height, and a 4 pixel border. The contents of the second face depend on the card. The second face has two elements on it. The first is a 10x10 pixel image, specified by the `css` to be a red circular dot. It is placed on each card at position `(x2, y2)`, where `x2` and `y2` are properties of the card itself. The second element on the face is text with fontSize 20, positioned at the upper left corner of the card (at `(0,0)`) and centered. The text on each card is given by the `city` property of the card and the color of the text is the `fontColor` property of the card. If using css in a `faceTemplate` object, you must use the simple form of css. For example, in this case, in a specific card in `cardTypes` you could specify `"fontColor":"color:red"` and red would be applied to the text on that card. But you cannot use this css format in this scenario: `"fontColor":{"default":{"color":"red"}}`.
 
 In addition to defining face objects, _faceTemplates_ can set properties linked to the active face through a `"properties"` object. Properties defined in the `"properties"` object of a face become the default for that property when that face is active (overriding properties sent in _cardDefaults_ but not properties set in _cardTypes_ or directly on the card).
 
