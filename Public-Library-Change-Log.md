@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|April 2022|Crossed<br/>Flatten the Curve<br/>Going Nuts<br/>Hearts<br/>Impostor<br/>Ultra<>br/| | |
 |March 2022|Find the Word<br/>Oasis<br/>Spades<br/>|CSS | |
 |February 2022|Lost Temples<br/>Solitaire<br/>Tutti Frutti<br/>~~Freecell~~| | |
 |January 2022|Capture the Flag<br/>Interrogation |Functions: INPUT<br/>Functions: MOVEXY<br/>Functions: SELECT (major revisions)|Symbols<br/>~~Universal Game Symbols~~|
