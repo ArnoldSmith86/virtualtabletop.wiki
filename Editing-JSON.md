@@ -12,6 +12,6 @@ There is arguably a fourth way as well, but one with limited utility. You can ed
 
 where fpxb is the room ID. After editing, you can return it to the room using
 
-    curl -X PUT -H "Content-Type: application/json" --data-binary "$(<json.txt)" https://virtualtabletop.io/state/fpxb
+    curl -X PUT -H "Content-Type: application/json" --data-binary @json.txt https://virtualtabletop.io/state/fpxb
 
 (Note that if you use curl, you have to save the room in order to have your changes to the JSON persisted.)
