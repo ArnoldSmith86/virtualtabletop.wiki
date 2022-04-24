@@ -105,3 +105,7 @@ The following list of resources is provided to get you started with websites tha
 * https://jimpix.co.uk/words/word-generator.asp
 * https://www.randomlists.com/nouns
 * https://randomwordgenerator.com/noun.php
+
+**Fonts**
+* https://fonts.google.com/
+* https://www.fontsc.com/
