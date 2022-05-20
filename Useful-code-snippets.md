@@ -19,6 +19,8 @@ This page holds small code snippets that you might find useful when building a g
 ### [Autosize holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#autosize-holder-1)
 
 ### [Counteract leaveRoutine activating twice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#counteract-leaveRoutine-activating-twice-1)
+
+### [Check if variable is a number](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#check-if-variable-is-a-number-1)
 ***
 
 
@@ -590,4 +592,22 @@ Currently, there is a bug/feature that causes a `leaveRoutine` to activate twice
       ]
     }
   ]
+```
+
+## Check if variable is a number
+
+This code uses a simple `IF` condition to determin whether a variable is a number or not.  In this example, _checkThis_ will be the variable that is being checked.
+```
+    "var isNum = ${checkThis} / 1",
+    {
+      "func": "IF",
+      "operand1": "${isNum}",
+      "operand2": "${checkThis}",
+      "thenRoutine": [
+        --here do whatever you want to do if the variable is a number``
+      ],
+      "elseRoutine": [
+        --here do whatever you want to do if the variable is not a number
+      ]
+    }
 ```
