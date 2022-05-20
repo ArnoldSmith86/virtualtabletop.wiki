@@ -596,7 +596,7 @@ Currently, there is a bug/feature that causes a `leaveRoutine` to activate twice
 
 ## Check if variable is a number
 
-This code uses a simple `IF` condition to determin whether a variable is a number or not.  In this example, _checkThis_ will be the variable that is being checked.
+This code uses a simple `IF` condition to determine whether a variable is a number or not.  In this example, _checkThis_ will be the variable that is being checked.
 ```
     "var isNum = ${checkThis} / 1",
     {
@@ -604,10 +604,10 @@ This code uses a simple `IF` condition to determin whether a variable is a numbe
       "operand1": "${isNum}",
       "operand2": "${checkThis}",
       "thenRoutine": [
-        --here do whatever you want to do if the variable is a number``
+        ---here do whatever you want to do if the variable is a number---
       ],
       "elseRoutine": [
-        --here do whatever you want to do if the variable is not a number
+        ---here do whatever you want to do if the variable is not a number---
       ]
     }
 ```
