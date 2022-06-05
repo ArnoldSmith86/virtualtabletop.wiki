@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|June 2022|Mahjong<br/>Road Race<br/>Starship Pyramids<br/>Yoink!<br/>You Can't Draw<br/>|Decks<br/>Enlarge | |
 |May 2022|Alpaca<br/>Courting<br/>Crow<br/>Feline<br/>Five of a Kind<br/>Ich mag keine Karten<br/>Meta<br/>Mexican Train<br/>Pennsylvania Rush| | |
 |April 2022|Crossed<br/>Flatten the Curve<br/>Going Nuts<br/>Hearts<br/>Impostor<br/>Ultra| | |
 |March 2022|Find the Word<br/>Oasis<br/>Spades<br/>|CSS | |
