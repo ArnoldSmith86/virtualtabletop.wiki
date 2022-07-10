@@ -284,6 +284,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * subproperty_add (+subproperty)
 * subproperty_remove (-subproperty)
 * subproperty
+* swap_vert
 * tag
 * time
 * timer
@@ -310,7 +311,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * zoom_in
 * zoom_out
 
-Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols is also represented as an SVG that works with `svgReplaces` (using "currentColor" as the color to be replaced).  You can access the SVG as follos: `"image": "i/icons/zoom_out.svg"`. For example, you can create a button with the number 2 and the 3d meeple using the following:
+Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols is also represented as an SVG that works with `svgReplaces` (using "currentColor" as the color to be replaced).  You can access the SVG as follows: `"image": "i/icons/zoom_out.svg"`. For example, you can create a button with the number 2 and the 3d meeple using the following:
 
 ```JS
 {
