@@ -131,3 +131,5 @@ Conflict resolution is currently being done like this:
 2. Whenever the client sends a new delta (any changes to the state), it adds that it's based on its last known deltaID.
 3. If the server receives a delta from a player that is not based on the latest deltaID, it checks if any intermediate deltas change the same widget. If none does, the delta is accepted.
 4. If two deltas do contain changes for the same widget, the one that gets to the server second triggers a complete state refresh for that client. This might be noticeable by a white flicker while the complete room is recreated.
+
+Consider this example. There is a button that adds one card to the player's hand. Two players press the button at almost the same time. Both players will see the card added to their hand, but since that delta must be resolved, only one of the players gets to keep the card following the conflict resolution process above.  For the other player, the card will quickly disappear.
