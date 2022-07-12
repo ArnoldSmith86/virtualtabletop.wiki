@@ -284,7 +284,6 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * subproperty_add (+subproperty)
 * subproperty_remove (-subproperty)
 * subproperty
-* swap_vert
 * tag
 * time
 * timer
