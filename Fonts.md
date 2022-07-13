@@ -336,6 +336,8 @@ Hundreds more glyphs are available through Google's Material Icon font.  To use 
 
 Once the font has been activated, the text property of the widget should be changed to the name of the icon as it appears on https://fonts.google.com/icons. There are too many to list here, but you should use all lowercase letters and if the name of the icon is more than one word, use an underscore, just like is used in the VTT-Symbols font.
 
+On the Google page, you will also options to view Material Symbols. These are a newer version of Material Icons and there is not perfect overlap between the two groups.  VTT does not support Material Symbols.
+
 ## @font-face
 
 Google has over 1,000 fonts available under a free-to-use license.  Other fonts are also widely available.  To use those, you only need to use the following css techniques as well either have access to the font file or know the URL address where the font is available.  For public library games, all fonts must be incorporated as assets on the server and external URL links are not allowed.
