@@ -1,5 +1,6 @@
-There are several different fonts supported directly in VTT. The default font is Roboto. Each widget may only use one font of this type. Several fonts are included for display of regular alphabetic characters.  All of the following are from the Google family of fonts, except for Handwriting.
+There are several different fonts supported directly in VTT. A given text property cannot mix elements from more than one of these fonts.  The default font is Roboto. 
 
+There are several fonts available for display of regular alphabetic characters.  All of the following are from the Google family of fonts, except for Handwriting.
 * [Roboto](#roboto)
 * [Handwriting](#handwriting)
 * [Condensed](#condensed)
@@ -9,13 +10,11 @@ There are several different fonts supported directly in VTT. The default font is
 * [Horror](#horror)
 * [Tech](#tech)
 
-This second group of fonts are symbols designed specifically for use in VTT as well as the Google Material Icon font set.  It is not possible to combine regular text with a VTT-Symbol or Material Icon.
-
+The second group of fonts provide symbols designed specifically for use in VTT as well as the Google Material Icon font set. Note that (as stated in the general comment above) it is not possible to combine regular text with a VTT-Symbol or Material Icon.
 * [VTT-Symbols](#vtt-symbols)
 * [Material Icon](#material-icon)
 
 The third group of fonts are web-based fonts implemented through a css style-sheet using `@font-face`.
-
 * [@font-face](#font-face)
 
 If a user declares an unlisted font, for example Arial, in the css of a widget, that font will display for a user if it is available for use in that user's browser. The only way to be sure to provide a consistent experience across a multitude of devices is to use one of the fonts listed above. Even then, room designers should keep in mind that smaller displays such as tablets and phones may have a different appearance depending on how the css on a widget is structured.
