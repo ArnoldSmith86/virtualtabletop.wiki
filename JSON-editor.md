@@ -2,7 +2,7 @@ The JSON editor provides the ability to directly edit the JSON defining all the 
 
 From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl-J will return you to normal game mode.) You will be presented with a screen similar to this:
 [[/images/editscreen.png|Main editor screen]]
-As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is a tree listing of each widget in the game, showing widget types, location, and parent relationships. This will be replaced by the JSON describing a widget during widget editing. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, showing the tree, and the like), while the area below that, currently containing only the word "Tree", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
+As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is a tree listing of each widget in the game, showing widget types, location, and parent relationships; below it is an area (currently empty) that will  contain the JSON describing a widget during widget editing. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, zooming in, and the like), while the area below that, currently containing only the words "No widget selected.", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
 "No debug information yet."
 
 ## Selecting widgets
@@ -17,16 +17,16 @@ There are several ways to select a widget for editing: [*TBD: It seems that the 
 [[/images/fkeys.png|Function keys]]
 In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you press F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also press F1 to select the H7 holder for editing.
 
-* If you are in the tree view, as in the first image above, you can select a widget for editing by clicking on the desired widget in the tree.
+* If you click on a widget in the tree, that widget will be selected.
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will show the referenced widget in the editing area instead of the current widget.
 
-Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. In any event, the displayed JSON can be edited in place.
+Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, and will be centered in the tree display. The size of the tree display will be reduced to allow more space for the widget's code. Finally, in most cases the selected widget will also be outlined in yellow in the room, so that you can tell which widget in the room you have actually selected. (There are cases, mostly involving widgets with CSS masks, in which the yellow outline will not be displayed.) If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. In any event, the displayed JSON can be edited in place. Note that while you can multi-select widgets by Ctrl-clicking in the room, you cannot multi-select by using the widget tree.
 
 ## Editing widgets
 
 Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret.  Further, commands are made available in the context-specific area that correspond to the place in the JSON where the cursor is. Note that syntax highlighting and command context detection work best when the JSON is formatted like the editor does when loading a widget. If you are having issues in this regard, try reselecting the widget.
 
-The coloring conventions used are as follows; you can compare these with the first screenshot on this page to see how the various elements appear:
+The coloring conventions used are as follows; you can compare these with the screenshot below to see how the various elements appear:
 
 * Gray: used to indicate a default property and value, or the `var` keyword.
 * Yellow: used for properties and other keys.
@@ -64,7 +64,7 @@ The first line indicates that what follows is the `clickRoutine` for the `letter
 You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line produces
 [[/images/debug2.png|Trace expansion]]
 
-Here you can see what happened when the `letter J` routine cause a click on each button in the `DEFAULT` collection (in this case, the `mainCheck` button). The purpose of this routine is to check if the guessed letter is in fact in the word, and to fill the appropriate blanks with the letter if it matches.
+Here you can see what happened when the `letter J` routine caused a click on each button in the `DEFAULT` collection (in this case, the `mainCheck` button). The purpose of this routine is to check if the guessed letter is in fact in the word, and to fill the appropriate blanks with the letter if it matches.
 
 Next, note that the `CLICK` function in the `letter J` `clickRoutine` has no explicit parameters. To see how this function was interpreted, click on the line labeled "Original and applied operation". This shows you the function as it appears in the JSON together with the fully expanded version:
 [[/images/debug3.png|Applied operation]]
