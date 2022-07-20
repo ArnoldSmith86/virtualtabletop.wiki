@@ -4,7 +4,7 @@ The JSON editor provides the ability to directly edit the JSON defining all the 
 * [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Overview)
 * [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
-* [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
+* [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information-1)
 * [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Using-the-global-commands)
 * [Duplicating and Aligning Widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
 
