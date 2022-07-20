@@ -7,20 +7,20 @@ As you can see, the room containing the game takes up the left-hand portion of t
 
 ## Selecting widgets
 
-There are several ways to select a widget for editing: [*TBD: It seems that the behavior below is correct for Macs, but not for other systems. Some work has to be done here to change either the documentation or the software.*]
+There are several ways to select a widget for editing:
 
 * If no widgets are currently selected, a Ctrl-click in the room will select the topmost widget at that location.
 
-* If one or more widgets is currently selected, a Ctrl-click will add the selected widget to the set of selected widgets. More on multi-select editing below.
+* If one or more widgets is currently selected, a Ctrl-Shift-click (for PC) or Ctrl-click (for Mac) will add the selected widget to the set of selected widgets. See more on multi-select editing below.
 
 * If you hover over a point in the room, the widgets at that point will be displayed above the room area:
 [[/images/fkeys.png|Function keys]]
 In the image above, the cursor was above the pawn on the h7 square (the square containing the rightmost black pawn). The widgets at that point are displayed at top left. You can see from this that the h7 square itself is a holder and that the pawn is a basic widget. If, without moving the mouse, you press F2, the black pawn will be selected for editing (and any other already-selected widgets will be deselected). You can also press F1 to select the H7 holder for editing.
 
 * If you click on a widget in the tree, that widget will be selected.
-* If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will show the referenced widget in the editing area instead of the current widget.
+* If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will select the referenced widget and display it in the editing area instead of the current widget.
 
-Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, and will be centered in the tree display. The size of the tree display will be reduced to allow more space for the widget's code. Finally, in most cases the selected widget will also be outlined in yellow in the room, so that you can tell which widget in the room you have actually selected. (There are cases, mostly involving widgets with CSS masks, in which the yellow outline will not be displayed.) If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. In any event, the displayed JSON can be edited in place. Note that while you can multi-select widgets by Ctrl-clicking in the room, you cannot multi-select by using the widget tree.
+Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, and will be centered in the tree display. The size of the tree display will be reduced to allow more space for the widget's code. You can manually resize the tree display by clicking and dragging the gray bar between the tree and the widget's code. Finally, in most cases the selected widget will also be outlined in yellow in the room, so that you can tell which widget in the room you have actually selected. (There are cases, mostly involving widgets with CSS masks, in which the yellow outline will not be displayed.) If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. Then enter the name of the property in the white typing area and press the Go button.  Then scroll to the bottom of the widget and enter the new property value after the property name.  It will be applied to all selected widgets. In any event, the displayed JSON can be edited in place. Note that while you can multi-select widgets by Ctrl-clicking in the room, you cannot multi-select by using the widget tree on a Mac, but you can Ctrl-Shift-clcik and multi-select in the tree on a PC.
 
 ## Editing widgets
 
