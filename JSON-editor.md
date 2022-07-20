@@ -1,18 +1,14 @@
 The JSON editor provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine trace information that can help you diagnose problems.
 
 
-### [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Overview)
+* [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Overview)
+* [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets)
+* [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
+* [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
+* [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Using-the-global-commands)
+* [Duplicating and Aligning Widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
 
-### [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets)
-
-### [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
-
-### [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
-
-### [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Using-the-global-commands)
-
-### [Duplicating and Aligning Widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
-
+## Overview
 From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl-J will return you to normal game mode.) You will be presented with a screen similar to this:
 [[/images/editscreen.png|Main editor screen]]
 As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is a tree listing of each widget in the game, showing widget types, location, and parent relationships; below it is an area (currently empty) that will  contain the JSON describing a widget during widget editing. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, zooming in, and the like), while the area below that, currently containing only the words "No widget selected.", will contain buttons that allow you to insert context-specific properties into the widget being edited. Finally, the text at lower left, "Show Routine Debug Output", will contain trace information for the last action taken in a game (normally a button press). If you hover over that text at the moment, you will see the message
