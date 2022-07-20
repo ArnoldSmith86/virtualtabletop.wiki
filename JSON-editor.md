@@ -6,7 +6,7 @@ The JSON editor provides the ability to directly edit the JSON defining all the 
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
 * [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
 * [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Using-the-global-commands)
-* [Duplicating and Aligning Widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
+* [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
 
 ## Overview
 From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl-J will return you to normal game mode.) You will be presented with a screen similar to this:
@@ -118,7 +118,7 @@ These buttons perform the following functions. The descriptions below are in the
 * Open parent: This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
 * Toggle wide: This button controls the relative width of the room area. At startup, the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
 
-## Duplicating and aligning aidgets
+## Duplicating and aligning widgets
 
 When duplicating a widget (using the yellow stars button), you will see the following options:
 
@@ -127,7 +127,7 @@ When duplicating a widget (using the yellow stars button), you will see the foll
 * Recursive is automatically selected. Leaving it selected means that all child widgets of the widget(s) being duplicated will also be duplicated and their parent properties will automatically be updated.
 * Increment IDs is automatically selected. Leaving it selected means that any widget without a number in its id will have a "1" added to the end.  If making multiple copies at the same time, subsequent widgets will get a "2", etc. If a widget has a number anywhere in its id, then that number will be incremented by 1 for each copy.
 * Use inheritFrom is not automatically selected.  Selecting it means that all copies widgets will have the `inheritFrom` property applied rather than duplicating the entire widget's code. You can learn more about that at [Global properties for every widget](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#global-properties-for-every-widget).
-* x and y offsets defaults to 0. Change this (to a positive or negative number) to make the copied widgets appear in a different location on the screen. For example, if the x value is set to 25 and you are making 3 copies of a widget at x coordinate 100, the first copy will be at 125, the second at 150, and the thrid at 175.
+* x and y offsets defaults to 0. Change this (to a positive or negative number) to make the copied widgets appear in a different location on the screen. For example, if the x value is set to 25 and you are making 3 copies of a widget at x coordinate 100, the first copy will be at 125, the second at 150, and the third at 175.
 * "# Copies x and y." X defaults to 1 and y defaults to 0.  Use this to set the number of copies across (x) or up/down (y).  If you set a value in both x and y, a grid of copies will be made.
 
 To align widgets, multi-select the widgets you want.  Then in the widget code area, but the cursor on either the x or y value that you want to modify. You will then see blue buttons with options to align, center in parent or distribute. Once you select the desired option, additional menu options will be presented to determine which coordinates to apply (center, top left, or bottom right), and which widget value to use as the baseline. Press the Go button to implement the change. As with many things in the JSON Editor, the effect is immediate and not reversible. So make a back-up copy of your room before changing the location of a lot of widgets.
