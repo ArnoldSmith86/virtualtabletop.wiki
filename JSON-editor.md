@@ -113,5 +113,12 @@ These buttons perform the following functions. The descriptions below are in the
 
 When duplicating a widget (using the yellow stars button), you will see the following options:
 
+![Duplication](https://user-images.githubusercontent.com/76912527/180028729-1d39cc48-ad2c-45a7-856d-16aa47dd5260.jpg)
+
+* Recursive is automatically selected. Leaving it selected means that all child widgets of the widget(s) being duplicated will also be duplicated and their parent properties will automatically be updated.
+* Increment IDs is automatically selected. Leaving it selected means that any widget without a number in its id will have a "1" added to the end.  If making multiple copies at the same time, subsequent widgets will get a "2", etc. If a widget has a number anywhere in its id, then that number will be incremented by 1 for each copy.
+* Use inheritFrom is not automatically selected.  Selecting it means that all copies widgets will have the `inheritFrom` property applied rather than duplicating the entire widget's code. You can learn more about that at [Global properties for every widget](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#global-properties-for-every-widget).
+* x and y offsets defaults to 0. Change this (to a positive or negative number) to make the copied widgets appear in a different location on the screen. For example, if the x value is set to 25 and you are making 3 copies of a widget at x coordinate 100, the first copy will be at 125, the second at 150, and the thrid at 175.
+* # Copies x and y. X defaults to 1 and y defaults to 0.  Use this to set the number of copies across (x) or up/down (y).  If you set a value in both x and y, a grid of copies will be made.
 
 If you want to practice more with the JSON Editor, the JSON Editor User Guide in the tutorials section of the public library (also available at https://virtualtabletop.io/Tutorials) has some hands on demonstrations. The tutorial will lag slightly behind the wiki when new features are added. For example, the tutorial currently does not discuss the widget tree as currently implemented.
