@@ -976,7 +976,7 @@ SET can also be used to set the value of more complex objects and not just simpl
   }
 }
 ```
-However, if the more complex object contains a predefined variable, such as `thisID` then when the new `clickRoutine` is passed, that variable will be converted to the id of the passing widget. To avoid that, create a custom property, such as "addThisRoutine", which contains all of the code to be put in the 'clickRoutine`.  Then use the following to `SET` it in the other widget while maintaining the variable as is:
+However, if the more complex object contains a predefined variable, such as `thisID` then when the new `clickRoutine` is passed, that variable will be converted to the id of the passing widget. To avoid that, create a custom property, such as "addThisRoutine", which contains all of the code to be put in the `clickRoutine`.  Then use the following to `SET` it in the other widget while maintaining the variable as is:
 
 ```JS
 {
