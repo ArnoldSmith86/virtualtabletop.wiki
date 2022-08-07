@@ -239,6 +239,8 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 
 # Seat
 
+Seats are a indicators of a player's position (seat) in the room. Seats take on the playerColor of the player in the seat and can be used to indicate whose turn it is by a glow effect.
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | borderRadius | 5 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
@@ -259,6 +261,8 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | width, height | 400, 150      | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
 
 # Spinner
+
+Spinners are round objects with an arrow that spins when clicked to indicate a random selection.
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
