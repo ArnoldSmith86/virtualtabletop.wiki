@@ -101,7 +101,7 @@ And keep in mind that any of these properties (except _id_, _type_, and read-onl
 
 # BasicWidget
 
-This is a somewhat generic widget. It can be used to add an image but it also has some additional features making it useful for other purposes.
+This is a somewhat generic widget. It can be used to add an image but it also has some additional features making it useful for other purposes. For example, basic widgets are a good way to place text (that does not need to be edited during the game) on the board.
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -117,7 +117,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 
 # Button
 
-This widget is intended to reflect actions tha a player might take during a game. For example, a button labeled _Deal_ might deal a card to one or more players. While actions can be associated with any widget, they are more naturally associated with _buttons_, so _buttons_ have the `clickable` attribute set to `true` by default.
+This widget is intended to reflect actions that a player might take during a game. For example, a button labeled _Deal_ might deal a card to one or more players. While actions can be associated with any widget, they are more naturally associated with _buttons_.
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -142,7 +142,7 @@ This widget is intended to reflect actions tha a player might take during a game
 
 # Canvas
 
-  A canvas is a surface upon which players may do free-form drawing. The resolution of the canvas is 100x100 pixels which gets scaled to the size of the widget. It supports 64 colors that can be defined in the property _colorMap_ (only the first 6 are currently defined by default). When drawing it uses the color at index _activeColor_.
+A canvas is a surface upon which players may do free-form drawing. The resolution of the canvas is 100x100 pixels which gets scaled to the size of the widget. It supports 64 colors that can be defined in the property _colorMap_ (only the first 6 are currently defined by default). When drawing it uses the color at index _activeColor_.
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -184,7 +184,7 @@ See [[Cards and Decks]] for more detailed information regarding these properties
 
 # Holder
 
-Holders are marked areas on a board you can put cards (or other widgets if you override _dropTarget_) into. If multiple cards are inside a holder (or piled anywhere on the board), they form a _pile_ with the number of cards attached to it.
+Holders are marked areas on a board you can put cards (or other widgets if you override _dropTarget_) into. If multiple cards are inside a holder (or piled anywhere on the board), by default they form a _pile_ with the number of cards attached to it as a drag handle.
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -206,7 +206,7 @@ Holders are marked areas on a board you can put cards (or other widgets if you o
 
 # Label
 
-  A label provides the ability to place arbitrary text on the game board. The text is not editable by default, but can be made editable to allow game players to alter the text.
+A label provides the ability to place arbitrary text on the game board. The text is not editable by default, but can be made editable to allow game players to alter the text.
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -282,7 +282,7 @@ Spinners are round objects with an arrow that spins when clicked to indicate a r
 
 # Timer
 
-Timers can be used to count up to (or down to) a prespecified value. Each time _precision_ milliseconds passes, the _milliseconds_ property of the timer will be updated. This can be used in conjunction with a _changeRoutine_ to cause an action to happen on a regular basis.
+Timers can be used to count up to (or down to) a prespecified value. Each time _precision_ milliseconds passes, the _milliseconds_ property of the timer is updated. This can be used in conjunction with a _changeRoutine_ to cause an action to happen on a regular basis.
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
