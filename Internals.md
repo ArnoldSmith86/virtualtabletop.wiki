@@ -2,9 +2,10 @@
 * [Downloading and setup](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#downloading-this-repository-and-dealing-with-dependencies)
 * [Debugging](#debugging)
 * [Testing](#testing)
-* [Overview of Server Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#overview-of-server-processing)
-* [Overview of Client Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#overview-of-client-processing)
-* [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#json-editor)
+* [Overview of Server Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#overview-of-server-processing)
+* [Overview of Client Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#overview-of-client-processing)
+* [Conflict Resolution](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#conflict-resolution)
+* [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#json-editor)
 
 # Node.js, NPM and nodemon
 
