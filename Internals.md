@@ -1,6 +1,14 @@
-This project uses [Node.js](https://nodejs.org/en/). Node.js acts as an HTTP server serving the client code to players. State changes are synchronized with each player through WebSocket connections.
+* [HTTP environment](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals#nodejs-npm-and-nodemon)
+* [Downloading and setup](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#downloading-this-repository-and-dealing-with-dependencies)
+* [Debugging](#debugging)
+* [Testing](#testing)
+* [Overview of Server Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#overview-of-server-processing)
+* [Overview of Client Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#overview-of-client-processing)
+* [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#json-editor)
 
 # Node.js, NPM and nodemon
+
+This project uses [Node.js](https://nodejs.org/en/). Node.js acts as an HTTP server serving the client code to players. State changes are synchronized with each player through WebSocket connections.
 
 The [Node package manager (npm)](https://www.npmjs.com/) is used to manage dependencies and start scripts.
 
@@ -48,7 +56,7 @@ If you use "GitHub Desktop" you should follow these steps:
 4. Go to Repository -> Open in Command Prompt.
 5. Do `npm install` so Node.js downloads all the dependencies of the project.
 
-# Starting the server
+## Starting the server
 
 Now you can start the server by typing:
 
