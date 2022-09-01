@@ -1,5 +1,5 @@
 * [HTTP environment](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals#nodejs-npm-and-nodemon)
-* [Downloading and setup](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/_edit#downloading-this-repository-and-dealing-with-dependencies)
+* [Downloading and setup](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#downloading-this-repository-and-dealing-with-dependencies)
 * [Debugging](#debugging)
 * [Testing](#testing)
 * [Overview of Server Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#overview-of-server-processing)
