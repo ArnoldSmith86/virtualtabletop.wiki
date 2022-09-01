@@ -133,3 +133,15 @@ Conflict resolution is currently being done like this:
 4. If two deltas do contain changes for the same widget, the one that gets to the server second triggers a complete state refresh for that client. This might be noticeable by a white flicker while the complete room is recreated.
 
 Consider this example. There is a button that adds one card to the player's hand. Two players press the button at almost the same time. Both players will see the card added to their hand, but since that delta must be resolved, only one of the players gets to keep the card following the conflict resolution process above.  For the other player, the card will quickly disappear.
+
+# JSON editor
+
+There are essentially three parts to the JSON editor. The first part, more or less at the top of the file, is the setup. This is called once the first time the editor is opened in a given room. The second part, in the middle (although it should probably be separated from the rest of the editor) is the logging code; this is delimited by comments. The third part is the code that runs when edits get made. And finally, at the end, there are a number of event handlers to dispatch events. There are of course overlaps between the first and third parts.
+
+Dispatching for button presses in the command area is done in setup. For each possible button, there is an object containing a bunch of stuff. In particular, `show` defines a function that returns a boolean saying whether to show this button or not in the current context. For example, if you are inside a `SELECT`, and there is already a `collection` in that select, `collection` will not be shown in the command list. Also `call` defines the action routine to execute when the button is pressed.
+
+The code keeps track of where edits are by using a context. If you think of a widget's JSON as a tree, the context corresponding to a given cursor position is the concatenation of the nodes in the tree leading to the cursor. This is probably the most important concept in the editor. The context is computed in `jeGetContext`. You may notice that many command definitions contain a context key; this defines the context in which that command can appear. When the cursor position changes, `jeShowCommands` is called, which compares the current context with each command definition. If the contexts don't match, that command will not appear. But even if the contexts do match, the command may not appear if `show` returns `false`.
+
+Note that the pane containing the text of a widget actually contains two copies of that text. The one on top, with id `#jeText`, is invisible, monocolor, and editable - this is what you are actually editing when you change a widget. The one on the bottom, with id `#jeTextHighlight`, is colored. Keeping these two synchronized adds some complexity to the code.
+
+Additionally, changes to the room from other clients are reflected when you are in the JSON editor. This is handled in `jeApplyChanges`.
