@@ -66,7 +66,7 @@ And keep in mind that any of these properties (except _id_, _type_, and read-onl
 |_centerAbsoluteY| null<br/>(read-only)|`_centerAbsoluteY` returns the room y coordinate of the center of the widget. Read-only properties do not trigger change routines - this value can be affected by `x`, `y`, `scale`, and `rotation` of any of the widget's parents in addition to the widget's own `x` and `y` value.|
 | changeRoutine |  []  | When any property of the widget changes, this [routine](../Functions#Routines) is called. If you want to restrict execution to changes in a particular property, use `<propertyName>ChangeRoutine` (for example, `millisecondsChangeRoutine` will fire only when the milliseconds value of its timer changes).   | [basic](https://virtualtabletop.io/#%7B%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Timer.vtt%23VTT%2Fcwk2.json%22%20%7D), [Card Deal Animation](https://virtualtabletop.io/#%7B%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%20-%20Timer.vtt%23VTT%2Fjt86.json%22%20%7D)
 | classes   | ""                  | CSS classes separated by spaces that will be added to the widget. This is currently mainly used for _BasicWidget_s and for transparent _Holder_s. |
-| clickable | false               | When set to false, the widget will ignore clicking (manually as well as via CLICK operation) |
+| clickable | true                | When set to false, the widget will ignore clicking (manually as well as via CLICK operation) |
 | clickRoutine | []   |  This [routine](../Functions#Routines) is called when the widget is clicked, assuming its _clickable_ property is true.  |
 | clickSound | null | Indicates the url of a sound to automatically play when the widget is clicked on.  Placing an AUDIO function in a clickRoutine will override this. ||
 | css       | ""                  | Custom CSS that will be added to the widget. For example "border-radius: 100%; background: red". [More details](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Using-CSS)|
@@ -128,7 +128,6 @@ This widget is intended to reflect actions that a player might take during a gam
 | borderColorOH |  null  | Changes the border color of the button when the mouse hovers over it.  Has the same affect as changing the CSS property to `"css":"--wcBorderOH: ..."`.  The onhover property is disabled if the CSS `border-color` property is used instead of `--wcBorder`.   |
 | borderRadius | 800 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
-| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]] and [[Dynamic Expressions]]. |
 | color |  null  | Has no effect on buttons.   |
 | image |  null  | Adds an image to the button, for example '"image": "/assets/-1499118311_13369"'.   |
@@ -151,7 +150,7 @@ A canvas is a surface upon which players may do free-form drawing. The resolutio
 | artist | null                 | Indicates the `playerName` of the player or players that can use the canvas.  It can accept a single `playerName` (`e.g. "artist": "guest1234"`) or an array of `playerName` (`e.g. "artist": ["guest1234", "guest2222"]`).  The default value `null` allows anyone to use the canvas. |
 | c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
 | colorMap | [ ] |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. Different built-in palettes are available, but the array values may be also be custom modified as desired.  |
-| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.  Setting it to `false` prevents changes to the canvas drawing, but does not prevent using the Reset or color change buttons.|
+| clickable | true                | This is the default.  Setting it to `false` prevents changes to the canvas drawing, but does not prevent using the Reset or color change buttons.|
 | resolution | 100                 | Controls size of pixels displayed on the canvas. The larger the number, the finer the detail.   |
 | typeClasses | "widget canvas"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives a canvas its default appearance. You should not alter this property or the canvas widget might break. |
 | width, height | 400, 400         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Although the default values are 400x400, the composed widget that is added through the Add Widget button is 800x800.|
@@ -163,7 +162,6 @@ See [[Cards and Decks]] for more information.
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | activeFace | 0                  | The index of the currently visible card face. This is what changes when you click the card (or flip the card using a button). The faces are defined in the _deck_. |
-| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | deck      | null                | This is the _id_ of a _deck_.<br />Leaving this null will probably break or at least make the card REALLY useless.<br />If you want to create a card without a deck, consider using a _BasicWidget_. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
 | height    | 160                 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Typically, this is set using deck's _cardDefaults_. |
@@ -179,6 +177,7 @@ See [[Cards and Decks]] for more detailed information regarding these properties
 | --------  | ------------------- | --------------------- |
 | cardDefaults | {}               | An object of any properties that will be "added" to all the cards belonging to this deck. See _cards_. Example: { "width": 70, "height": 70 } |
 | cardTypes | {}                  | The definition of all different card types. Here is an example: `{ "1J": {"image": "/i/cards-default/1J.svg"}, "2J": {"image": "/i/cards-default/2J.svg"}, ... }`. |
+| clickable | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | faceTemplates | []              | The definition of how the different faces of the cards look like. Here is an example from the Rotation tutorial: `[ {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "static", "value": "/i/cards-default/2B.svg"}] }, {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "dynamic", "value": "image"  }] } ]`.|
 | typeClasses | "widget deck"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the deck its default appearance and hides it in play mode. |
 | width, height | 86              | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Please note that this has nothing to do with the cards and only affects the edit mode representation of the deck. |
@@ -245,7 +244,6 @@ Seats are a indicators of a player's position (seat) in the room. Seats take on 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | borderRadius | 5 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
-| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | color     | _playerColor_       | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of an occupied seat widget. The property may be altered in code to change the displayed border color. |
 | colorEmpty| #999999            | The color can be any value supported by CSS. It is exposed as the CSS variable `--color`, and controls the color of the border of an unoccupied seat widget. The property may be altered in code to change the displayed border color. |
 | display   | 'playerName'        | The text to display when a seat is occupied. This can be an arbitrary string. Before display, all instances of 'playerName' will be replaced by _player_, and all instances of 'seatIndex' will be replaced by _index_. |
@@ -270,7 +268,6 @@ Spinners are round objects with an arrow that spins when clicked to indicate a r
 | angle     | 0                   | The angle of the arrow in degrees. It determines the _value_ but if you edit the widget directly, they can differ until someone spins the spinner again. Right is 0, Bottom is 90. |
 | backgroundCSS | ""              | Custom CSS that will be added to the generated background SVG (the _options_). |
 | borderRadius | "50%" | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Does not impact spinner appearance because the spinner face is a child element of the widget. ||
-| clickable | true                | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | lineColor | "'#d2d2d2'"                  | Changes the color of the lines that divides the options.  |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | options   | [1,2,3,4,5,6]       | The different values the spinner can output. The default is equivalent to a normal die. |
