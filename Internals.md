@@ -6,6 +6,7 @@
 * [Overview of Client Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#overview-of-client-processing)
 * [Conflict Resolution](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#conflict-resolution)
 * [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#json-editor)
+* [Editing VTT Symbols Font](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-vtt-symbols-font)
 
 # Node.js, NPM and nodemon
 
@@ -154,3 +155,7 @@ The code keeps track of where edits are by using a context. If you think of a wi
 Note that the pane containing the text of a widget actually contains two copies of that text. The one on top, with id `#jeText`, is invisible, monocolor, and editable - this is what you are actually editing when you change a widget. The one on the bottom, with id `#jeTextHighlight`, is colored. Keeping these two synchronized adds some complexity to the code.
 
 Additionally, changes to the room from other clients are reflected when you are in the JSON editor. This is handled in `jeApplyChanges`.
+
+# Editing VTT Symbols Font
+
+The VTT Symbols font file (.woff and .woff2 file types in the assets/fonts directory) contains a number of specialized fonts created specifically for VTT. The custom fonts start in position number 59648. You can view and edit them using a font editor such as FontForge (which is open source and free to use). To add new fonts, create the font using a graphics editor and/or a font editor. Add the font to the next open position in the font file. Then add the ligature that is the shorthand VTT uses to display the font. See **[[Fonts]]** for examples of the the types of ligatures currently in use. Finally, export the file as both a .woff and .woff2 and add those files to a pull request.
