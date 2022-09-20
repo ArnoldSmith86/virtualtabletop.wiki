@@ -1019,8 +1019,8 @@ Parameters:
 * collection: _collection_ - specifies the collection of widgets to sort if no holder is specified (defaults to DEFAULT collection)
 * key: _property name, key object, or array of property names and/or key objects_ - see below
 * reverse: _true/false_ - reverse the order after sorting by key (defaults to false)
-* locales: _special_ - see [locales argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_locales)
-* options: _special_ - see [options argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_options)
+* locales: _special_ - see [locales argument in JavaScript documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_locales)
+* options: _special_ - see [options argument in JavaScript documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_options)
 * rearrange: _true/false_ when set to false the widgets are not rearranged in the room, only the order in the collection changes (only applies when sorting a collection, defaults to true)
 
 ### SORT key
