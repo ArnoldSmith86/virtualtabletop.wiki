@@ -888,7 +888,7 @@ Parameters:
 * max: _number_ - limits the amount of selected widgets from source (defaults to 999999 if omitted, so it is essentially unlimited)
 * collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 * mode: _set_ / _add_ / _remove_ / _intersect_ - _set_ (the default) replaces the contents of _collection_ by the selected widgets. _add_ extends _collection_ by the selected widgets. _remove_ removes from _collection_ any selected widgets that are also in _collection_. Finally, _intersect_ replaces _collection_ by the set of selected widgets that are also in _collection_ (that is, it removes from _collection_ any selected widgets that are *not* in _collection_).
-* sortBy: allows to sort the collection with _key_, _reverse_, _locales_, and _options_ options (see [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#sort)) - the collection is sorted AFTER adding elements to it
+* sortBy: allows to sort the collection, can be a property name, key object, or array keys (see _key_ in [SORT](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#sort)) - the collection is sorted AFTER adding elements to it
 
 ```JS
 {
@@ -1012,21 +1012,66 @@ This function rearranges widgets, i.e. it changes their stacking order (_z posit
 
 Widgets with null values are sorted to the bottom of a pile of widgets, and widgets with identical key values retain their relative stacking order.
 
-If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
+If the sorted widgets are not in a pile or holder that arranges its child widgets, the sorted widgets may not appear to change at all - only the stacking order changes. It is recommended to use this operation on holders that auto-align their content.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to sort
 * collection: _collection_ - specifies the collection of widgets to sort if no holder is specified (defaults to DEFAULT collection)
-* key: _property name_ - specifies the widgets property by which the order should be determined
-* reverse: _true/false_ - specifies the sort direction (false: from lowest to highest, true: from highest to lowest; defaults to false)
+* key: _property name, key object, or array of property names and/or key objects_ - see below
+* reverse: _true/false_ - reverse the order after sorting by key (defaults to false)
 * locales: _special_ - see [locales argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_locales)
 * options: _special_ - see [options argument](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare#using_options)
+* rearrange: _true/false_ when set to false the widgets are not rearranged in the room, only the order in the collection changes (only applies when sorting a collection, defaults to true)
 
-Note that the _key_ parameter can point to a custom property specifically created for sorting purposes (e.g. "rank"). For cards, the easiest way to define a different key per card is in the _cardTypes_ property of the deck. But you can also define a default in the _cardDefaults_ property of the deck or inside the actual widget (which you can't edit using the in-game editor).
+### SORT key
 
-Important: The property referenced in _key_ applies a standard string comparison. So if you want to compare numeric strings, either ensure they are padded with zeros ("02" or "002" rather than "2", because a string value of "11" is considered to be less than "2", as the first character of the string is of lower value) or use the "numeric" option as in the following example:
+In its simplest usage, key simply takes the name of a property as a string. The widgets will be sorted by the value of that property from lowest to highest.
 
-```JS
+```json
+{
+  "func": "SORT",
+  "holder": "<holderID>",
+  "key": "<propertyName>"
+}
+```
+
+If an array is provided, then each element is treated as a key. Keys are applied from the first array element to the last. Widgets will be sorted based on the first key in the array that returns sort values that are not considered equal (based on locales and options).
+
+```json
+{
+  "func": "SORT",
+  "holder": "<holderID>",
+  "key": [
+    "<propertyName1>",
+    "<propertyName2>"
+  ]
+}
+```
+
+Separate options for each key can be provided by providing an object as a key instead of just a property name. The property name is provided as _key_ within the object. _options_ and _locales_ override any values set in the main function block. Unlike _reverse_ in the main function block, _reverse_ in the key object does not reverse the order of widgets with matching sort values. An array specifying the order that values should be sorted in can be provided in the key object as _order_. Any values found in the _order_ array come before all other values. Key object and property names can be mixed in the same key array.
+
+```json
+{
+  "func": "SORT",
+  "holder": "hand",
+  "key": [
+    {
+      "key": "suit",
+      "order": [
+        "C",
+        "D",
+        "S",
+        "H",
+      ]
+    },
+   "rankA"
+  ]
+}
+```
+
+Important: The property referenced in _key_ applies a standard string comparison unless the values are actually numbers. So if you want to compare numeric strings, either ensure they are padded with zeros ("02" or "002" rather than "2", because a string value of "11" is considered to be less than "2", as the first character of the string is of lower value) or use the "numeric" option as in the following example (numeric option does not sort negatives before positives):
+
+```json
 {
   "func": "SORT",
   "holder": "<holderID>",
