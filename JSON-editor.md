@@ -122,6 +122,7 @@ These buttons perform the following functions. The descriptions below are in the
 
 When duplicating a widget (using the yellow stars button), you will see the following options:
 
+[[/images/duplicate.png|Duplicating]]
 ![Duplicating](https://user-images.githubusercontent.com/76912527/189490093-432d591b-a684-4642-ad0f-af1945269807.jpg)
 
 * _Increment IDs_ controls how the widget `id` for created widgets is determined. The default is _Numbers_. With this setting, the last set of numbers in the source widget will be incremented for successive duplicates. For example, `v1x8` will have successive duplicates named `v1x9`, `v1x10`, and `v1x11`. If the source widget has no numbers in it, the first duplicate will have a `1` appended. Thus `vaxb` duplicates to `vaxb1`, `vaxb2`, and so forth. If you select _Letters_, the last set of capital letters in the source widget will be lexically incremented. Thus for example `PlayerA` is duplicated to `PlayerB`, `PlayerC`, and so forth. If the last set of capital letters consists of all `Z`s, the next value will be determined in "Excel style". Thus for example the widgets after `PlayerZZ` are `PlayerAAA`, `PlayerAAB`, and `PlayerAAC`. If the widget has no capital letters, the first duplicate will have an `A` appended, similarly to the _Numbers_ case. If you select _None_, widget copies will be given random `id`s.
