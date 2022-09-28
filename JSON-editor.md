@@ -117,6 +117,7 @@ These buttons perform the following functions. The descriptions below are in the
 * Edit mode: This button sets the room into edit mode, so that you are then running the basic editor inside the JSON editor.
 * Open parent: This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
 * Toggle wide: This button controls the relative width of the room area. At startup, the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
+* Toggle highlighting: This button, initially on, controls whether selected widgets are highlighted in the room. If it is turned off, the selected widgets will still be highlighted in the widget tree display, but there will be no yellow highlight around the widgets in the room.
 
 ## Duplicating and aligning widgets
 
