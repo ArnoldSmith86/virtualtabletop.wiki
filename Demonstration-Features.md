@@ -2,17 +2,32 @@ A room has been created on VirtualTabletop.io to demonstrate requested, recurrin
 
 The room has the following demo files in its library:
 
+#### Autosize Hands and Holders
+Example of how to automatically increase and decrease the size of holders and hands based on the number of widgets in them.
+
 #### Chat System
 A guide on how to add a chat feature to rooms.  For more information about the chat system, see [[Chat]].
 
 #### Copy Machine
 A holder that copies any widget dropped into it.
 
+#### Curved Spread
+Some JSON code that will create an effect like actually holding cards by spreading them out with a gentle curve.
+
+#### Custom Pile Menu
+An example of a pile menu system that pops up near the pile instead of opening an overlay.
+
+#### Deck Display
+Use this to deal all the cards in a deck into tight rows and columns. Useful for seeing changes across an entire deck when editing it.
+
 #### Massive Map
 Example of how to create boards or map images that extend beyond the visual boundaries of the room.
 
 #### Reset Properties
 Example of how to use a reset button with custom properties on each widget to easily reset a room.
+
+#### SVG Colored Cards
+Demonstrates how to turn a set of cubes (acting as a deck) into the seat color of a player.
 
 #### Taking Tricks
 A sample automation routine for card trick taking games.
@@ -21,4 +36,7 @@ A sample automation routine for card trick taking games.
 A tool to help build cards/tiles involving repeating patterns.
 
 #### Tooltips
-A system to add mouse-over tooltip information to display help or information about widgets.
+A system to add mouse-over tooltip information to display help or information about widgets.  NOTE: you can also look at the CSS: Advanced tutorial for a much simpler way of doing about the same thing. This demo was created before the CSS customizations allowing the easier method.
+
+#### World Map
+A draggable and zoomable (down to street level) map of the world.
