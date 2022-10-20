@@ -56,6 +56,10 @@ There are six different commands that run the tests in different browsers as def
 
 For each browser there is a `headless` version that runs the tests in the background and a normal version that actually shows you a browser window with automatically running tests (looks really cool).
 
+There are also scripts for running the tests in GitPod. By default GitPod does not have a browser or a server side graphical display. To run the tests headless on GitPod, use `npm run testcafe-gitpod`. This ensures that Firefox is installed then runs `testcafe-firefox-headless`.
+
+If you wish to watch tests run in GitPod, you can install novnc (and firefox) using `./tests/testcafe/gitpod-vnc/install.sh` then open a browser to port 6080 to see the novnc desktop. Open a new terminal in GitPod (details about how novnc works means that it only works for terminals that were opened after it is installed) and run `npm run testcafe-firefox` to start the tests.
+
 # When tests fail
 
 If your PR runs into a failed test, you'll have to check why it fails. If the PR changes the public library game being tested, it's inevitable that its test fails. Apart from that basically only PRs needing a file version bump should expect tests to fail.
