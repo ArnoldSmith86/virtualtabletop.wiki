@@ -58,11 +58,11 @@ For each browser there is a `headless` version that runs the tests in the backgr
 
 ## Running tests in Gitpod
 
-Note: these directions must be followed in each Gitpod container each time it is started up, they are not saved when the container is stopped.
-
-There are also scripts for running the tests in Gitpod. By default Gitpod does not have a browser or a server side graphical display. To run the tests headless on Gitpod, use `npm run testcafe-gitpod`. This ensures that Firefox is installed then runs `npm run testcafe-firefox-headless`.
+By default Gitpod does not have a browser or a server side graphical display. To run the tests headless in Gitpod, use `npm run testcafe-gitpod`. This ensures that Firefox is installed then runs `npm run testcafe-firefox-headless`.
 
 If you wish to watch tests run in Gitpod, you can install noVNC (and Firefox) using `./tests/testcafe/gitpod-vnc/install.sh` then open a browser to port 6080 to see the noVNC desktop. Open a new terminal in Gitpod (details about how this noVNC setup works requires use of a terminal that was opened after the install script runs) and run `npm run testcafe-firefox` to start the tests.
+
+Note: these directions must be followed in each Gitpod container each time it is started up, they are not saved when the container is stopped.
 
 # When tests fail
 
