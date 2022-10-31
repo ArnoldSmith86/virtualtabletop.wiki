@@ -21,6 +21,8 @@ This page holds small code snippets that you might find useful when building a g
 ### [Counteract leaveRoutine activating twice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#counteract-leaveRoutine-activating-twice-1)
 
 ### [Check if variable is a number](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#check-if-variable-is-a-number-1)
+
+### [Move card to bottom of holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Move-card-to-bottom-of-holder-1)
 ***
 
 
@@ -608,6 +610,49 @@ This code uses a simple `IF` condition to determine whether a variable is a numb
       ],
       "elseRoutine": [
         ---here do whatever you want to do if the variable is not a number---
+      ]
+    }
+```
+
+## Move card to bottom of holder
+
+This can be placed as an `enterRoutine` on a holder to automatically move a card that is being dragged into a holder ("myHolder" in this snippet) to the bottom of the pile.  This uses a holder that can be placed off screen as a temporary holder ("tempHolder" in this snippet). You can also use this code as part of a button. In that case, you only need the 3 `MOVE` functions and not the rest of the code. Limits: this will not work for hands (holders with `"childrenPerOwner":true`) and will likely cause strange visual effects if there are CSS transition effects on the cards.
+
+```
+{
+      "func": "IF",
+      "condition": "${PROPERTY active}",
+      "elseRoutine": [
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "active",
+          "value": true
+        },
+        {
+          "func": "MOVE",
+          "from": "myHolder",
+          "to": "tempHolder",
+          "count": 1
+        },
+        {
+          "func": "MOVE",
+          "from": "myHolder",
+          "to": "tempHolder",
+          "count": 0
+        },
+        {
+          "func": "MOVE",
+          "from": "tempHolder",
+          "to": "myHolder",
+          "count": 0
+        },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "active",
+          "value": false
+        }
       ]
     }
 ```
