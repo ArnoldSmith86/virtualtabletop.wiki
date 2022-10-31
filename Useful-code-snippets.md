@@ -22,7 +22,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Check if variable is a number](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#check-if-variable-is-a-number-1)
 
-### [Move card to bottom of holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Move-card-to-bottom-of-holder-1)
+### [Move card to bottom of holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Move-card-to-bottom-of-holder-1)
 ***
 
 
