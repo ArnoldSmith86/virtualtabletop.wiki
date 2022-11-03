@@ -51,7 +51,7 @@ The VirtualTabletop room is 1600x1000px. It is then scaled to completely cover t
 
 Please note that some widget types override the global default value. See tables below.
 
-And keep in mind that any of these properties (except _id_, _type_, and read-only properties) may be updated while playing the game. For example _x_, _y_ and _z_ will change when dragging widgets, and _parent_ will change when moving a widget to a holder. But all of them can be changed using [[Functions|Functions]].
+And keep in mind that any of these properties (except _type_, and read-only properties) may be updated while playing the game. For example _x_, _y_ and _z_ will change when dragging widgets, and _parent_ will change when moving a widget to a holder. But all of them can be changed using [[Functions|Functions]].
 
 | Property  | Default value       | Description           | Tutorial              |
 | --------  | ------------------- | --------------------- | --------------------- |
