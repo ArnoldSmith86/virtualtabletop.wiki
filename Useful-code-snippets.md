@@ -23,6 +23,9 @@ This page holds small code snippets that you might find useful when building a g
 ### [Check if variable is a number](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#check-if-variable-is-a-number-1)
 
 ### [Move card to bottom of holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Move-card-to-bottom-of-holder-1)
+
+### [Append value to an array property](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Append-value-to-an-array-property-1)
+
 ***
 
 
@@ -655,4 +658,18 @@ This can be placed as an `enterRoutine` on a holder to automatically move a card
         }
       ]
     }
+```
+
+## Append value to an array property
+```JSON
+  "clickRoutine": [
+    "// append value 7 to array property",
+    {
+      "func": "SET",
+      "collection": "name",
+      "property": "foo",
+      "relation": "concatArray",
+      "value": 7
+    }
+  ]
 ```
