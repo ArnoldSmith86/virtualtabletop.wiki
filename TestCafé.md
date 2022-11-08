@@ -4,7 +4,7 @@ It basically starts a virtualtabletop server, then starts a browser and automati
 
 This is done automatically for every commit to pull requests and the PRs can only be merged if these tests succeed.
 
-They are defined in [tests/testcafe/tests.js](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/tests/testcafe/tests.js) and a simple test looks like this:
+They are defined by JavaScript files in [tests/testcafe/](https://github.com/ArnoldSmith86/virtualtabletop/tree/main/tests/testcafe/) and a simple public library test looks like this:
 
 ```Javascript
 publicLibraryButtons('Dice', 0, '46a339c348790b6df576c3d045602894', [ 'k18u', 'hy65', 'gghr', 'dsfa', 'f34a', 'fusq' ]);
@@ -19,50 +19,76 @@ You can look at the output of the tests for nearly all commits to the repository
 You can run them on your local copy like this (note local server should be running in debug mode, use `npm run debug` in another terminal):
 
 ```
-user@host:virtualtabletop$ npm run testcafe-firefox-headless
+user@host:virtualtabletop$ npm run testcafe-firefox-headless-all
 
-> virtualtabletop@0.1.0 testcafe-firefox-headless
-> testcafe firefox:headless tests/testcafe/tests.js
+> virtualtabletop@0.5.0 testcafe-firefox-headless-all
+> testcafe firefox:headless tests/testcafe
 
  Running tests in:
- - Firefox 84.0 / Linux 0.0
+ - Firefox 106.0 / Ubuntu 20.04
+
+ virtualtabletop.io
+ ✓ Create game using edit mode
+
+ virtualtabletop.io
+ ✓ Compute
+ ✓ Dynamic expressions
 
  virtualtabletop.io
  ✓ Public library: Blue (variant 0)
- ✓ Public library: FreeCell (variant 0)
+ ✓ Public library: Bhukhar (variant 0)
+ ✓ Public library: Dice (variant 0)
+ ✓ Public library: Dots (variant 0)
+ ✓ Public library: Solitaire (variant 0)
+ ✓ Public library: Mancala (variant 0)
+ ✓ Public library: Reversi (variant 0)
+ ✓ Public library: Reward (variant 0)
  ✓ Public library: Rummy Tiles (variant 0)
  ✓ Public library: Undercover (variant 1)
- ✓ Public library: Dice (variant 0)
- ✓ Public library: Functions - RANDOM (variant 0)
+ ✓ Public library: Functions - CALL (variant 0)
+ ✓ Public library: Functions - CLICK (variant 0)
+ ✓ Public library: Functions - ROTATE (variant 0)
+ ✓ Public library: Functions - SELECT (variant 2)
  ✓ Public library: Functions - SORT (variant 1)
  ✓ Public library: Master Button (variant 0)
 
 
- 8 passed (1m 02s)
+ 19 passed (4m 13s)
 ```
 
-There are six different commands that run the tests in different browsers as defined in [package.json](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/package.json):
+There are 14 different commands that run the tests in different browsers as defined in [package.json](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/package.json):
 
 ```
 ...
-    "testcafe": "testcafe chrome tests/testcafe/tests.js",
-    "testcafe-headless": "testcafe chrome:headless tests/testcafe/tests.js",
-    "testcafe-chromium": "testcafe chromium tests/testcafe/tests.js",
-    "testcafe-chromium-headless": "testcafe chromium:headless tests/testcafe/tests.js",
-    "testcafe-firefox": "testcafe firefox tests/testcafe/tests.js",
-    "testcafe-firefox-headless": "testcafe firefox:headless tests/testcafe/tests.js"
+    "testcafe": "testcafe chrome",
+    "testcafe-all": "testcafe chrome tests/testcafe",
+    "testcafe-headless": "testcafe chrome:headless",
+    "testcafe-headless-all": "testcafe chrome:headless tests/testcafe",
+    "testcafe-chromium": "testcafe chromium",
+    "testcafe-chromium-all": "testcafe chromium tests/testcafe",
+    "testcafe-chromium-headless": "testcafe chromium:headless",
+    "testcafe-chromium-headless-all": "testcafe chromium:headless tests/testcafe",
+    "testcafe-firefox": "testcafe firefox",
+    "testcafe-firefox-all": "testcafe firefox tests/testcafe",
+    "testcafe-firefox-headless": "testcafe firefox:headless",
+    "testcafe-firefox-headless-all": "testcafe firefox:headless tests/testcafe",
+    "testcafe-gitpod": "bash tests/testcafe/gitpod.sh",
+    "testcafe-gitpod-all": "bash tests/testcafe/gitpod.sh tests/testcafe"
 ...
 ```
+The commands ending with `-all` run all the tests in `test/testcafe`; the other commands require the path to the tests that you want to run as the first command line argument. Currently the test sections are `test/testcafe/editor.js`, `test/testcafe/functions.js` and `test/testcafe/publiclibrary.js`. To run just the public library tests in firefox, use `npm run testcafe-firefox test/testcafe/publiclibrary.js`.
 
-For each browser there is a `headless` version that runs the tests in the background and a normal version that actually shows you a browser window with automatically running tests (looks really cool).
+Tests can also be selected using pattern matching against the test name by using testcafe's `--test-grep pattern` option. To have the option passed to the testcafe process instead of being read as an option for the npm script, use `--` before `--test-grep`. If specifying a test file, the `--` can appear before or after the test file path. If running `-all` sections that have no matching tests will be skipped without a message. For instance, `npm run testcafe-firefox-all -- --test-grep '.*Dice.*'`, `npm run testcafe-firefox test/testcafe/publiclibrary.js -- --test-grep '.*Dice.*'`, and `npm run testcafe-firefox -- test/testcafe/publiclibrary.js --test-grep '.*Dice.*'` all end up with the same test running (there are no tests in editer.js or functions.js that match the patter `.*Dice.*`).
+
+For each browser there are `headless` versions that runs the tests in the background and normal versions that actually shows you a browser window with automatically running tests (looks really cool).
 
 ## Running tests in Gitpod
 
-By default Gitpod does not have a browser or a server side graphical display. To run the tests headless in Gitpod, use `npm run testcafe-gitpod`. This ensures that Firefox is installed then runs `npm run testcafe-firefox-headless`.
+By default Gitpod does not have a browser or a server side graphical display installed. To run the tests headless in Gitpod, use `npm run testcafe-gitpod`. This first ensures that Firefox is installed then runs `npm run testcafe-firefox-headless`.
 
 If you wish to watch tests run in Gitpod, you can install noVNC (and Firefox) using `./tests/testcafe/gitpod-vnc/install.sh` then open a browser to port 6080 to see the noVNC desktop. Open a new terminal in Gitpod (details about how this noVNC setup works requires use of a terminal that was opened after the install script runs) and run `npm run testcafe-firefox` to start the tests.
 
-Note: these directions must be followed in each Gitpod workspace each time it is started up, they are not saved when the workspace is stopped.
+Note: Gitpod directions must be followed in each Gitpod workspace each time it is started up, they are not saved when the workspace is stopped.
 
 # When tests fail
 
