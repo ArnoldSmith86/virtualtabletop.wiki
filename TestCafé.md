@@ -80,7 +80,7 @@ The commands ending with `-all` run all the tests in `test/testcafe`; the other 
 
 Tests can also be selected using pattern matching against the test name by using testcafe's `--test-grep pattern` option. To have the option passed to the testcafe process instead of being read as an option for the npm script, use `--` before `--test-grep`. If specifying a test file, the `--` can appear before or after the test file path. If running `-all` sections that have no matching tests will be skipped without a message. For instance, `npm run testcafe-firefox-all -- --test-grep '.*Dice.*'`, `npm run testcafe-firefox test/testcafe/publiclibrary.js -- --test-grep '.*Dice.*'`, and `npm run testcafe-firefox -- test/testcafe/publiclibrary.js --test-grep '.*Dice.*'` all end up with the same test running (there are no tests in editer.js or functions.js that match the pattern `.*Dice.*`).
 
-For each browser there are `headless` versions that runs the tests in the background and normal versions that actually shows you a browser window with automatically running tests (looks really cool).
+For each browser there are `headless` versions that run the tests in the background and normal versions that actually show you a browser window with automatically running tests (looks really cool).
 
 ## Running tests in Gitpod
 
