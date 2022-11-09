@@ -5,6 +5,21 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v8 (implemented 2022-11-08)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1357](https://github.com/ArnoldSmith86/virtualtabletop/pull/1357)
+
+Adds `hoverInheritVisibleForSeat` and `hoverTarget` properties.  These work in connection with the `dragging` and `onlyVisibleForSeat` properties to hide widgets from other players that are being dragged over a properly configured holder. This creates an effect similar to `childrenPerOwner` that is used in hands but makes it available to every holder.
+
+```JS
+v7
+"hoverInheritVisibleForSeat": (did not exist as a property).
+Note: If `onlyVisibleForSeat` was set on widgets prior to v8, the file updater set "hoverInheritVisibleForSeat": false to preserve existing behavior
+
+v8
+"hoverInheritVisibleForSeat": true
+```
+
 ## v4 (implemented 2021-10-14)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#777](https://github.com/ArnoldSmith86/virtualtabletop/pull/777)
