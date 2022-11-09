@@ -20,6 +20,24 @@ v8
 "hoverInheritVisibleForSeat": true
 ```
 
+## v7 (implemented 2022-09-05)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1267](https://github.com/ArnoldSmith86/virtualtabletop/pull/1267)
+
+This PR modified the default "clickable" property for various widget types. The default is "true" for all types except decks and labels (as it was before the change except for holders). Holders were the main change and they now have "clickable":"true". Pre-existing games with the "clickable" property already set were not changed.
+
+## v6 (implemented 2021-12-22)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1036](https://github.com/ArnoldSmith86/virtualtabletop/pull/1036)
+
+This updated the css and appearance for the default pin and pawn pieces in VTT.  The old pin is available as "legacyPinPiece" and the own pawn is available as "legacyClassicPiece."
+
+## v5 (implemented 2021-11-30)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#174](https://github.com/ArnoldSmith86/virtualtabletop/pull/174)
+
+This added the ability to use "dynamicProperties" on a face object of a card widget.
+
 ## v4 (implemented 2021-10-14)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#777](https://github.com/ArnoldSmith86/virtualtabletop/pull/777)
