@@ -129,6 +129,40 @@ Variable declarations take one of these forms:
 ||||
 |`<variable>`|`${<varName>}\|${PROPERTY <identifier>[ OF <identifier>]}`|`${a}`, `${a.$b}`, `${PROPERTY parent}`|
 
+## Complex Objects
+
+A dynamic expression can be used to set individual properties in complex objects such as "CSS", "cardDefaults", "cardTypes", and "faceTemplates."  For example, a complex object form of CSS might look like the following:
+
+```JSON
+"css": {
+    "default": {
+      "background": "white",
+      "font-size": "25px"
+    }
+  },
+```
+If you want to add a new "color" property and change the "font-size" to 20px in the widget "myWidget", you could use something such as:
+
+```
+ "var newCSS = {}",
+    "var newProps = {}",
+    "var newProps = ${PROPERTY css OF myWidget}",
+    "var newProps = ${newProps.default}",
+    "var newProps.color = 'blue'",
+    "var newProps.font-size = '20px'",
+    "var newCSS.default = ${newProps}",
+    {
+      "func": "SET",
+      "collection": [
+        "myWidget"
+      ],
+      "property": "css",
+      "value": "${newCSS}"
+    }
+   ]
+```
+In the above example, you could just as easily replace "blue" and "20px" with variables such as "${newColor}" and "${newFont}" that contain the desired values.
+
 ## Variable references
 
 Variables may be used in routines to dynamically determine the names of properties, values, and even functions. For example, consider the following example that would change CSS properties:
