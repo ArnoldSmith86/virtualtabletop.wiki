@@ -144,22 +144,21 @@ A dynamic expression can be used to set individual properties in complex objects
 If you want to add a new "color" property and change the "font-size" to 20px in the widget "myWidget", you could use something such as:
 
 ```
-    "var newCSS = {}",
-    "var newProps = {}",
-    "var newProps = ${PROPERTY css OF myWidget}",
-    "var newProps = ${newProps.default}",
-    "var newProps.color = 'blue'",
-    "var newProps.font-size = '20px'",
-    "var newCSS.default = ${newProps}",
-    {
-      "func": "SET",
-      "collection": [
-        "myWidget"
-      ],
-      "property": "css",
-      "value": "${newCSS}"
-    }
-   ]
+  "var newCSS = {}",
+  "var newProps = {}",
+  "var newProps = ${PROPERTY css OF myWidget}",
+  "var newProps = ${newProps.default}",
+  "var newProps.color = 'blue'",
+  "var newProps.font-size = '20px'",
+  "var newCSS.default = ${newProps}",
+  {
+    "func": "SET",
+    "collection": [
+      "myWidget"
+    ],
+    "property": "css",
+    "value": "${newCSS}"
+  }
 ```
 In the above example, you could just as easily replace "blue" and "20px" with variables such as "${newColor}" and "${newFont}" that contain the desired values.
 
