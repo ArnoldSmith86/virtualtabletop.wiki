@@ -144,7 +144,7 @@ A dynamic expression can be used to set individual properties in complex objects
 If you want to add a new "color" property and change the "font-size" to 20px in the widget "myWidget", you could use something such as:
 
 ```
- "var newCSS = {}",
+    "var newCSS = {}",
     "var newProps = {}",
     "var newProps = ${PROPERTY css OF myWidget}",
     "var newProps = ${newProps.default}",
