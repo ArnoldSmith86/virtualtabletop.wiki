@@ -26,6 +26,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Append value to an array property](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Append-value-to-an-array-property-1)
 
+### [Auto adjust stackOffsetX](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Auto-adjust-stackOffsetX-1)
+
 ***
 
 
@@ -670,6 +672,78 @@ This can be placed as an `enterRoutine` on a holder to automatically move a card
       "property": "foo",
       "relation": "concatArray",
       "value": 7
+    }
+  ]
+```
+
+## Auto adjust stackOffsetX
+
+This will prevent cards added to a holder from extending beyond the right edge of the holder by adjusting the stackOffsetX as needed.  To use, set the "cardWidth" variable to the width of the cards in the older and the "normalOffset" variable to the offset value that will be used until space runs out.
+
+```JSON
+  "enterRoutine": [
+    {
+      "func": "CALL",
+      "routine": "offSetRoutine"
+    }
+  ],
+  "leaveRoutine": [
+    {
+      "func": "CALL",
+      "routine": "offSetRoutine"
+    }
+  ],
+  "offSetRoutine": [
+    "var cardWidth = 103",
+    "var normalOffset = 40",
+    {
+      "func": "SELECT",
+      "property": "parent",
+      "value": "${PROPERTY id}"
+    },
+    {
+      "func": "COUNT"
+    },
+    {
+      "func": "IF",
+      "operand1": "${COUNT}",
+      "relation": ">",
+      "operand2": 1,
+      "thenRoutine": [
+        "var modCount = ${COUNT} - 1",
+        "var adjustDrop = ${PROPERTY dropOffsetX}"
+      ],
+      "elseRoutine": [
+        "var modCount = ${COUNT}",
+        "var adjustDrop = 0"
+      ]
+    },
+    "var actualWidth = ${modCount} * ${PROPERTY stackOffsetX}",
+    "var actualWidth = ${actualWidth} + ${cardWidth}",
+    "var actualWidth = ${actualWidth} + ${PROPERTY dropOffsetX}",
+    "var available = ${PROPERTY width} min ${actualWidth}",
+    "var available = ${available} - ${cardWidth}",
+    "var available = ${available} - ${adjustDrop}",
+    "var perCard = ${available} / ${modCount}",
+    "var offset = ${perCard} min ${normalOffset}",
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "stackOffsetX",
+      "value": "${offset}"
+    },
+    {
+      "func": "IF",
+      "operand1": "${COUNT}",
+      "operand2": 0,
+      "thenRoutine": [
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "stackOffsetX",
+          "value": "${normalOffset}"
+        }
+      ]
     }
   ]
 ```
