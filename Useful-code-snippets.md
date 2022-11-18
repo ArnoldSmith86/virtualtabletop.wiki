@@ -707,35 +707,8 @@ This will prevent cards added to a holder from extending beyond the right edge o
     {
       "func": "IF",
       "operand1": "${COUNT}",
-      "relation": ">",
+      "relation": "<=",
       "operand2": 1,
-      "thenRoutine": [
-        "var modCount = ${COUNT} - 1",
-        "var adjustDrop = ${PROPERTY dropOffsetX}"
-      ],
-      "elseRoutine": [
-        "var modCount = ${COUNT}",
-        "var adjustDrop = 0"
-      ]
-    },
-    "var actualWidth = ${modCount} * ${PROPERTY stackOffsetX}",
-    "var actualWidth = ${actualWidth} + ${cardWidth}",
-    "var actualWidth = ${actualWidth} + ${PROPERTY dropOffsetX}",
-    "var available = ${PROPERTY width} min ${actualWidth}",
-    "var available = ${available} - ${cardWidth}",
-    "var available = ${available} - ${adjustDrop}",
-    "var perCard = ${available} / ${modCount}",
-    "var offset = ${perCard} min ${normalOffset}",
-    {
-      "func": "SET",
-      "collection": "thisButton",
-      "property": "stackOffsetX",
-      "value": "${offset}"
-    },
-    {
-      "func": "IF",
-      "operand1": "${COUNT}",
-      "operand2": 0,
       "thenRoutine": [
         {
           "func": "SET",
@@ -743,7 +716,20 @@ This will prevent cards added to a holder from extending beyond the right edge o
           "property": "stackOffsetX",
           "value": "${normalOffset}"
         }
+      ],
+      "elseRoutine": [
+        "var modCount = ${COUNT} - 1",
+        "var available = ${PROPERTY width} - ${cardWidth}",
+        "var dropOffset = ${PROPERTY dropOffsetX} * 2",
+        "var available = ${available} - ${dropOffset}",
+        "var perCard = ${available} / ${modCount}",
+        "var offset = ${perCard} min ${normalOffset}",
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "stackOffsetX",
+          "value": "${offset}"
+        }
       ]
     }
-  ]
 ```
