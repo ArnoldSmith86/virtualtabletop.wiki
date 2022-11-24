@@ -95,6 +95,7 @@ The following list of resources is provided to get you started with websites tha
 * https://pxhere.com
 * https://rawpixel.com
 * https://speakthesky.itch.io/typeface-dicier
+* https://www.svgrepo.com/
 * https://thenounproject.org
 * https://totalnonsense.com/2019/06/25/open-source-vector-playing-cards/
 * https://unsplash.com (Unsplash license)
