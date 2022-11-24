@@ -28,6 +28,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Auto adjust stackOffsetX](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Auto-adjust-stackOffsetX-1)
 
+### [Use enterRoutine with new pile](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Use-enterRoutine-with-new-pile-1)
+
 ***
 
 
@@ -732,4 +734,39 @@ This will prevent cards added to a holder from extending beyond the right edge o
         }
       ]
     }
+```
+
+## Use enterRoutine with new pile
+Pile formation and `enterRoutines` do not work together in an intuitive way. For example, if you have an `enterRoutine` that you want to do something to the pile (for example, make it not movable), the `enterRoutine` will not work as the pile is formed (when you put a second card in the holder). Of course, it will also not work after that (when you add a third card) because the pile already exists in the holder.  However, if you drag an existing pile into the holder, the `enterRoutine` will work.  So instead of an `enterRoutine`, put the code in the `cardDefaults` portion of the deck like in the example below. This code below works on only 1 "myHolder" (so it doesn't prevent piles from moving in other locations).
+
+```
+"cardDefaults": {
+    "onPileCreation": {
+      "parentGlobalUpdateRoutine": [
+       {
+          "func": "IF",
+          "operand1": "${PROPERTY parent}",
+          "operand2": "myHolder",
+          "thenRoutine": [
+            {
+              "func": "SET",
+              "collection": [
+                "${thisID}"
+              ],
+              "property": "movable",
+              "value": false
+            }
+          ]
+        },
+        {
+          "func": "SET",
+          "collection": [
+            "${thisID}"
+          ],
+          "property": "parentGlobalUpdateRoutine",
+          "value": null
+        }
+      ]
+    }
+  },
 ```
