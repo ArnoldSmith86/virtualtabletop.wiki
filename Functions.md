@@ -9,7 +9,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 * [COUNT](#count) to determine the size of a _collection_
 * [DELETE](#delete) to delete a widget
 * [FLIP](#flip) to flip widgets to their next face
-* [FOREACH](#foreach) to iterate over an object, array, string, or collection
+* [FOREACH](#foreach) to iterate over an object, array, string, range of values, or collection
 * [GET](#get) to get the property value of widgets
 * [IF](#if) to execute operations based on a condition
 * [INPUT](#input) to get a response from the user
@@ -467,43 +467,43 @@ Parameters:
   "face": 0
 }
 ```
+
 ## FOREACH
 
 [Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520FOREACH.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
-This function allows for iteration over a collection, object, array, or string. The _loopRoutine_ parameter specifies the actions to be taken.
+This function allows for iteration over a collection, object, array, string, or range of values. The _loopRoutine_ parameter specifies the actions to be taken.
 
 If a parameter _in_ is present as `"in": "<element>"`, then `<element>` is assumed to be an object, an array, or a string. In each case, the _loopRoutine_ is provided with a _key_ and a _value_ on each call. For an object, each _key_ and _value_ is taken from the keys and values in the object. For an array  or a string, the _key_ is the 0-origin position of the element, and the _value_ is the element itself.
 
+If a parameter _range_ is present, it takes the format `[start, end, step]`.  The _loopRoutine_ is called once for each element of the resulting range, passing the range element as _value_.  Each of `start`, `end`, and `step` can be numbers or variables.  `range` also accepts a short form such as `"range": 5` or `"range": [5]`, where 5 is `end` and both `start` and `step` are automatically set to 1.  If `start` and `end` are included but `step` is omitted, `step` is assumed to be 1 if `start` < `end` and -1 if `start` > `end`.
+
 If a parameter _collection_ is present, the _loopRoutine_ will be called once for each widget in the collection. The routine will receive a variable, _widgetID_, and a _DEFAULT_ collection that contains the one widget of the current iteration.
 
-If both _in_ and _collection_ parameters are provided, the _collection_ parameter is ignored. If neither parameter is supplied, the function will operate on the _DEFAULT_ collection.
+If _in_, _collection_, and _range_ parameters are provided, _in_ takes precedence over _range_, which takes precedence over _collection_. If none of these is supplied, the function will operate on the _DEFAULT_ collection.
 
 Note that the supplied values (_key_, _value_, _widgetID_, and the _DEFAULT_ collection) in the _loopRoutine_ are treated as local to that routine, and changes to them will not affect identically-named objects in the parent. However, any changes to other variables that are defined in the parent will survive the call and remain permanent.
 
 Here is a simple example:
 ```
   "clickRoutine": [
-    {
-      "func": "SELECT",
-      "property": "type",
-      "value": "button"
-    },
-    "var increment = 1",
+    "var start = 0",
+    "var end = 6",
+    "var step = 2",
     {
       "func": "FOREACH",
+      "range": [
+        "${start}",
+        "${end}",
+        "${step}"
+      ],
       "loopRoutine": [
-        {
-          "func": "SET",
-          "property": "text",
-          "value": "${increment}"
-        },
-        "var increment = ${increment} + 1"
+        "var myResult = 'hello' + ${value}"
       ]
     }
   ]
   ```
-  Note that in this example, the variable `increment`, which is defined outside the `FOREACH`, is incremented in each iteration. The `text` property of each button is set to "1", and after the `FOREACH` terminates, the value of `increment` is 2.
+The `myResult` variable will be set to "hello0", "hello2", "hello4", and "hello6" as the `loopRoutine' steps through each iteration.
   
 As another example, suppose `<array>` is an array of strings.
   ```
@@ -545,29 +545,6 @@ As another example, suppose `<array>` is an array of strings.
   ]
   ```
 invokes the routine named `myRoutine` in the current widget, passing it in turn each widget in the collection `myCollection`.
-
-## GET
-
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520GET.vtt%22%0A%7D). Press F5/refresh browser after opening room.
-
-This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
-
-Parameters:
-* collection: _collection_ - specifies the collection of widgets to use (defaults to DEFAULT collection).
-* property: _property name_
-* variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
-* aggregation: _first / last / sum / average / median / min / max / array_ - specifies how the value is determined for multiple widgets (defaults to "first")
-* skipMissing: _true / false_ - allows to skip properties that have no value (not even "" or 0)
-
-```JS
-{
-  "func": "GET",
-  "collection": "myCollection",
-  "property": "width",
-  "aggregation": "sum",
-  "variable": "myVariableName"
-}
-```
 
 ## IF
 
