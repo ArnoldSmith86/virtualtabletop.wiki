@@ -546,6 +546,29 @@ As another example, suppose `<array>` is an array of strings.
   ```
 invokes the routine named `myRoutine` in the current widget, passing it in turn each widget in the collection `myCollection`.
 
+## GET
+
+[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520GET.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+
+This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
+
+Parameters:
+* collection: _collection_ - specifies the collection of widgets to use (defaults to DEFAULT collection).
+* property: _property name_
+* variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
+* aggregation: _first / last / sum / average / median / min / max / array_ - specifies how the value is determined for multiple widgets (defaults to "first")
+* skipMissing: _true / false_ - allows to skip properties that have no value (not even "" or 0)
+
+```JS
+{
+  "func": "GET",
+  "collection": "myCollection",
+  "property": "width",
+  "aggregation": "sum",
+  "variable": "myVariableName"
+}
+```
+
 ## IF
 
 [Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520IF.vtt%22%0A%7D). Press F5/refresh browser after opening room.
