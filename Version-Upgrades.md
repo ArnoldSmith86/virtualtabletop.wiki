@@ -155,6 +155,12 @@ These upgrades have not happened yet and their contents and order might still ch
 
 This is just a rough roadmap of what we have in mind
 
+## v9
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1436](https://github.com/ArnoldSmith86/virtualtabletop/pull/1436)
+
+Changes all existing instances of the compute function `numericSort` to `numericStringSort`. The function remains unchanged and still sorts a combination of numbers and letters, treating numbers as strings.  This makes way for a new function `numericSort` which sorts numbers as numbers.
+
 ## vX
 Breaking Changes / Required Actions: **none**<br>
 
