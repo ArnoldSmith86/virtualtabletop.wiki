@@ -99,7 +99,7 @@ Let's look at [PR #83 - changing SELECT mode default](https://github.com/ArnoldS
 The test for `Dice` mentioned above ran into this problem:
 
 ```
-user@host:virtualtabletop$ npm run testcafe-firefox -- --test-grep '.*Dice.*'
+user@host:virtualtabletop$ npm run testcafe-firefox-all -- --test-grep '.*Dice.*'
 
 > virtualtabletop@0.1.0 testcafe-firefox
 > testcafe firefox tests/testcafe/tests.js "--test-grep" ".*Dice.*"
@@ -147,7 +147,7 @@ For that we have to run the test against a reference PR so it will save the actu
 Call the test like this and it should pass (note the `REFERENCE=387`):
 
 ```
-user@host:virtualtabletop$ REFERENCE=387 npm run testcafe-firefox -- --test-grep '.*Dice.*'
+user@host:virtualtabletop$ REFERENCE=387 npm run testcafe-firefox-all -- --test-grep '.*Dice.*'
 
 > virtualtabletop@0.1.0 testcafe-firefox
 > testcafe firefox tests/testcafe/tests.js "--test-grep" ".*Dice.*"
@@ -165,7 +165,7 @@ user@host:virtualtabletop$ REFERENCE=387 npm run testcafe-firefox -- --test-grep
 Now run the test normally again and it should display a diff of the room state above a failing test:
 
 ```
-user@host:virtualtabletop$ npm run testcafe-firefox -- --test-grep '.*Dice.*'
+user@host:virtualtabletop$ npm run testcafe-firefox-all -- --test-grep '.*Dice.*'
 
 > virtualtabletop@0.1.0 testcafe-firefox
 > testcafe firefox tests/testcafe/tests.js "--test-grep" ".*Dice.*"
