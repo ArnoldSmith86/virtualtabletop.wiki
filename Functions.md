@@ -411,9 +411,10 @@ This function determines the size of a _collection_ and stores the result in a _
 
 Parameters:
 * collection: _collection_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
-* holder: _holder id_ (or an array)- specifies the holder that contains the widgets to count (optional). When counting a holder, only child widgets that match the holder's `dropTarget` property are included.
+* holder: _holder id_ (or an array)- specifies the holder that contains the widgets to count (optional). When counting a holder, only child widgets that match the holder's `dropTarget` property are included. Note that the widgets specified here need not be holders.
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
+For example,
 ```JS
 {
   "func": "COUNT",
@@ -421,6 +422,15 @@ Parameters:
   "variable": "myVariableName"
 }
 ```
+where `myCollection` contains the widgets `holder1`, `deck1`, and `holder2`, will return the size of the collection itself, namely `3`. In contrast,
+```JS
+{
+  "func": "COUNT",
+  "holder": ["holder1", "deck1", "holder2"],
+  "variable": "myVariableName"
+}
+```
+will count the number of children of each of these widgets that match their `dropTarget` specification and return that value.
 
 ## DELETE
 
