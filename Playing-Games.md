@@ -76,9 +76,9 @@ You can use the Escape key to exit the screens or pop-ups created by pressing on
 
 You cannot remove Public Library games. You control which games appear on your Game Shelf by the yellow star icon. And you control which games are in your In-Progress Games list by using the save and delete buttons described above.
 
-### Editing
+### Editing Metadata
 
-You cannot edit the version of a public library game that is in your Game Shelf (the one with a yellow star). If you want to edit a public library game, make a new copy for your shelf (see Adding Games, above). For those games and other non-public library games in your Game Shelf, you have some edit options. Click on the hamburger (3-lines) icon and select Edit. You can change any metadata about the game. Press the green Save button to save your changes or the red Discard button (and the pop-up confirmation) to discard any changes. 
+You cannot edit the metadata of a public library game that is in your Game Shelf (the one with a yellow star). If you want to edit a public library game, make a new copy for your shelf (see Adding Games, above). For those games and other non-public library games in your Game Shelf, you have some edit options. Click on the hamburger (3-lines) icon and select Edit. You can change any metadata about the game. Press the green Save button to save your changes or the red Discard button (and the pop-up confirmation) to discard any changes. 
 
 ### Working with Variants
 
