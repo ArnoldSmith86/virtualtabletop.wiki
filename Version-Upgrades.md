@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v9
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1436](https://github.com/ArnoldSmith86/virtualtabletop/pull/1436)
+
+Changes all existing instances of the compute function `numericSort` to `numericStringSort`. The function remains unchanged and still sorts a combination of numbers and letters, treating numbers as strings.  This makes way for a new function `numericSort` which sorts numbers as numbers, including negative numbers which was not possible before.
+
 ## v8 (implemented 2022-11-08)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1357](https://github.com/ArnoldSmith86/virtualtabletop/pull/1357)
@@ -154,12 +160,6 @@ v2
 These upgrades have not happened yet and their contents and order might still change.
 
 This is just a rough roadmap of what we have in mind
-
-## v9
-Breaking Changes / Required Actions: **none**<br>
-Pull Request: [#1436](https://github.com/ArnoldSmith86/virtualtabletop/pull/1436)
-
-Changes all existing instances of the compute function `numericSort` to `numericStringSort`. The function remains unchanged and still sorts a combination of numbers and letters, treating numbers as strings.  This makes way for a new function `numericSort` which sorts numbers as numbers.
 
 ## vX
 Breaking Changes / Required Actions: **none**<br>
