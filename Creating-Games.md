@@ -68,6 +68,8 @@ If you have a deck from PCIO, you can import the PCIO file into virtualtabletop.
 
 To upload card decks in virtualtabletop.io, first add an empty card holder widget (the middle one in the first column). Then go to the edit mode by clicking the Edit Mode button on the menu toolbar. Click on the circle with two overlapping rectangles and the number 0 in it (representing a deck with 0 cards). In the edit deck menu that appears, you can then click on the button that says "Upload Card Image(s)." From here, you can bulk upload multiple images that you want to appear on the faces of your cards. After upload, you can see each card listed and can adjust the number of each type of cards individually in the "Count" column, or by pressing the "All -1" or "All +1" buttons towards the bottom of the screen.  To edit the back image of the card, the sizes of the cards, or to add any text to the cards, you can click on the "Advanced: manually edit JSON" button at the bottom of the screen.  However, you should use the JSON Editor (ctrl-J) for that kind of work. Click on "Update" to save your changes.
 
+You can also import a deck in CSV format.
+
 </details>
 
 <details>
