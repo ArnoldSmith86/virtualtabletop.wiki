@@ -1,10 +1,10 @@
 Creating games with VirtualTabletop involves both creation of a user interface with provided widgets as well as programming those widgets by writing [JSON](https://www.json.org/json-en.html).
 
-You should read section 2, Developer Documentation, to understand the programming capabilities provided by the system.
+You should become familiar with section 2, Developer Documentation, to understand the programming capabilities provided by the system.
 
 In addition, there are a number of [Tutorials](https://github.com/ArnoldSmith86/virtualtabletop-library/tree/master/Tutorials) (see also the [[Tutorials]]) that explain system programming concepts through extended examples. You may also want to look at the [[Demonstration Features]] to see some concepts that could be useful to you.
 
-Finally, there are a large number of publicly available games that can be loaded, examined, and played from the [VirtualTabletop](https://virtualtabletop.io) home page  (see also [[Games]]).
+Finally, there are a large number of publicly available games that can be loaded, examined, and played from the [VirtualTabletop](https://virtualtabletop.io) Public Library (see also [[Games]]).
 
 If you want to contribute to the games in the public library or to the tutorials, look at the [[Public Library Guidelines]].
 
@@ -21,34 +21,34 @@ Start by:
 <details>
 <summary>Do I have to know how to program?</summary>
 
-No. VirtualTabletop.io runs mostly on JavaScript, a little CSS, and some HTML. But games are all built in JavaScript Object Notation ([JSON](https://www.json.org/json-en.html)). While it doesn't hurt to have some knowledge of how computers work, if you can follow the examples in the resources listed in the answer to the previous question, you can adapt the JSON to suit your needs.
+No. Virtualtabletop.io runs mostly on JavaScript, CSS, and some HTML. But games are all built in JavaScript Object Notation ([JSON](https://www.json.org/json-en.html)). While it doesn't hurt to have some knowledge of how computers work, if you can follow the examples in the resources listed in the answer to the previous question, you can adapt the JSON to suit your needs.  To highly customize the appearance of a game, it is helpful to understand the capabilities of CSS. 
 
 </details>
 
 <details>
 <summary>What if I need more help?</summary>
 
-Post your questions in the #help channel on our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]].
+Post your questions in the #help channel on our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]] or on the About page on [VirtualTabletop](https://virtualtabletop.io).
 
 </details>
 
 <details>
 <summary>I'm ready to get started.  What should I do?</summary>
 
-Make sure you know how to open, play, save, update, download, and remove games. See the questions and answers in the [[Playing Games]] topic.
+Make sure you know how to open, play, save, update, download, and remove games. See the explanations in the [[Playing Games]] topic.
 
 If you want to start with a pre-existing game, then just load that game up.
 
-If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the chess pieces Game list icon and you will be presented with an empty room. If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room or use the JSON Editor to copy the state from another empty room. You can find one at https://virtualtabletop.io/EmptyRoom.
+If you want to start with an empty room, just open a new default URL and instead of loading a game from the public library or a file, just click on the Active Game button and you will be presented with an empty room. **If the room already has existing content in it, you cannot just open an empty room.  You will need to load a .vtt file that has an empty room or use the JSON Editor to copy the state from another empty room. You can find one at https://virtualtabletop.io/EmptyRoom.**
 
 </details>
 
 <details>
 <summary>How do I add items to my room?</summary>
 
-To add new items to the room, click on the blue and white plus sign "Add widget" button on the main toolbar. Alternatively, you can click on the "add widget" button in the [JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor). From there, you can add several types of widgets (we refer to anything in the room as a widget, although some have special names and properties). Most of the items are self explanatory and you can add any of them by just clicking on the representative image.
+To add new items to the room, click on the blue and white Add Widget menu button (it is the first button in the group of buttons in a smaller font size). Alternatively, you can click on the "add new widget" button (green plus) in the [JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor). From there, you can add several types of widgets (we refer to anything in the room as a widget, although some have special names and properties). Most of the items are self-explanatory and you can add any of them by just clicking on the representative image.
 
-On the far right, you will see a column labeled "Custom." Click the "Upload board" button to load a file that will default to a full-screen background image (with a negative layer number so it will be "below" other objects in the room).  Click on the "Upload token" button to upload any image you want to use in the room. Click on the "Add custom widget" button to open a light JSON editor that starts with nothing more than one entry.
+On the far right, you will see a column labeled "Custom." Click the "Upload Board" button to load a file that will default to a full-screen background image (with a negative layer number so it will be "below" other objects in the room).  Click on the "Upload Token" button to upload any image you want to use in the room. Click on the "Add Basic Widget" button to create a small square widget in the upper-left corner of the room that can serve many different purposes.
 
 If you see an image in another game you want, you don't have to upload it again.  You just need the file location/URL. For example, to use one of the red marbles from Chinese Checkers, you could put "image": "/assets/1885401927_2961" in your JSON. If you want to download a copy of the image to edit or save for other purposes, just include that information in the URL like this: https://virtualtabletop.io/assets/1885401927_2961.
 
@@ -64,9 +64,9 @@ This is discussed in some detail on the [Editing JSON](https://github.com/Arnold
 <details>
 <summary>How do I upload and edit cards?</summary>
 
-If you have a deck from PCIO, you can import the PCIO file into VirtualTabletop.io and edit it from there.
+If you have a deck from PCIO, you can import the PCIO file into virtualtabletop.io and edit it from there.
 
-To upload card decks in VirtualTabletop.io, first add an empty card holder widget (the middle one in the first column). Then go to the edit mode by clicking the blue and white icon on the main toolbar that looks like a pencil on paper. Click on the circle with two overlapping rectangles and the number 0 in it (representing a deck with 0 cards). In the edit widget menu that appears, you can then click on the button that says "Upload Card Image(s)." From here, you can bulk upload multiple images that you want to appear on the faces of your cards. After upload, you can see each card listed and can adjust the number of each type of cards individually in the "Count" column, or by pressing the "All -1" or "All +1" buttons towards the bottom of the screen.  To edit the back image of the card, the sizes of the cards, or to add any text to the cards, click on the "Advanced: manually edit JSON" button at the bottom of the screen (you can also do this by using the Ctrl-J JSON editor). Don't forget to click on "Update" to save your changes.
+To upload card decks in virtualtabletop.io, first add an empty card holder widget (the middle one in the first column). Then go to the edit mode by clicking the Edit Mode button on the menu toolbar. Click on the circle with two overlapping rectangles and the number 0 in it (representing a deck with 0 cards). In the edit deck menu that appears, you can then click on the button that says "Upload Card Image(s)." From here, you can bulk upload multiple images that you want to appear on the faces of your cards. After upload, you can see each card listed and can adjust the number of each type of cards individually in the "Count" column, or by pressing the "All -1" or "All +1" buttons towards the bottom of the screen.  To edit the back image of the card, the sizes of the cards, or to add any text to the cards, you can click on the "Advanced: manually edit JSON" button at the bottom of the screen.  However, you should use the JSON Editor (ctrl-J) for that kind of work. Click on "Update" to save your changes.
 
 </details>
 
@@ -98,9 +98,9 @@ Post the room or .vtt file in the #sharing-games channel on Discord.
 <details>
 <summary>I was creating a game in a PR-test room that was closed. Can I recover it?</summary>
 
-If the PR was merged your room should be transferred to https: //virtualtabletop.io/PR(NUMBER)-(OLD ROOM NAME).
+If the PR was merged your room should be transferred to https: //beta.virtualtabletop.io/editor/PR(NUMBER)-(OLD ROOM NAME).  
 
-The (NUMBER) should not contain a #.
+The (NUMBER) should not contain a #. For example: https://beta.virtualtabletop.io/editor/PR1443-pr-test.
 
 To search for old pull requests go to the "Pull Requests" tab and remove the "is:open" tag from the search bar.
 
