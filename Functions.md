@@ -236,10 +236,8 @@ This example shows the use of a sub-routine to calculate a random value in a giv
 
 This function simplifies the control of canvas widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The CANVAS function allows you to choose a color to draw with, change colors in the color map and draw using automations.
 
-
-
 Parameters:
-* canvas: _canvas id_ - specifies the target canvas (defaults to null)
+* canvas: _canvas id_ (or an array)- specifies the target canvas (defaults to null)
 * collection: _collection_ - specifies the collection of widgets to make changes to (defaults to DEFAULT collection)
 * color: _string_ - ONLY used in mode "change" as the input of the new color (defaults to vtt blue)
 * mode: _set/ inc/ dec/ change/ reset/ setPixel_ - specifies the mode to be applied to the canvas (the other parameters may be ignored depending on the mode)
@@ -412,7 +410,7 @@ This function determines the size of a _collection_ and stores the result in a _
 
 Parameters:
 * collection: _collection_ - specifies the collection of widgets to counts (defaults to DEFAULT collection)
-* holder: _holder id_ - specifies the holder that contains the widgets to count (optional). When counting a holder, only child widgets that match the holder's `dropTarget` property are included.
+* holder: _holder id_ (or an array)- specifies the holder that contains the widgets to count (optional). When counting a holder, only child widgets that match the holder's `dropTarget` property are included.
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 ```JS
