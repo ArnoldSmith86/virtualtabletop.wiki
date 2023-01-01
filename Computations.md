@@ -240,8 +240,9 @@ These operations work only with a pre-existing variable that contains an array. 
 - `insert`: Inserts operand1 at index operand2 of array in variable
 - `push`: Adds the string in operand1 as the last element in the array in variable
 - `remove`: Removes elements starting at index operand1 of array in variable, limited to operand2 elements
-- `sort`: Sorts the array alphabetically (numbers are treated as strings)
-- `numericSort`: Sorts the array numerically
+- `sort`: Sorts the array alphabetically; strings with mixed letters and numbers should use `numericStringSort` for better sorting
+- `numericSort`: Sorts the array numerically, treating numbers as numbers
+- `numericStringSort`: Sorts the array alphabetically, treating numbers as strings
 - `reverse`: Reverses the order of the elements in the array. To reverse numbers, first perform a `numericSort` and then a `reverse`
 - `unshift`: Adds the string in operand1 as the first element in the array in variable
 - `setIndex`: Adds the string in operand2 as the nth (operand1) element in the array in variable. If the number in operand1 is larger than the existing length, then null elements will be added between the end of the initial array and the new array created by inserting operand2.
