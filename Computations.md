@@ -301,6 +301,9 @@ In the code section above, the `var` dynamic expression above appear to only act
 </details>
 
 ## Color Operations
+
+The color operations in VTT work with the following common color formats: CSS words (for example, red or black), hex (#ffffff or #fff), rgb, rgba, hsl, and hsla.
+
   <details>
     <summary>Converting color formats</summary>
     
