@@ -43,6 +43,7 @@ Each routine begins with a number of predefined variables:
 * `playerName` - name of the player clicking the widget
 * `playerColor` - color of player clicking the widget
 * `activePlayers` - list of active players' names in room
+* `activeColors` - array of colors of active players in room
 * `mouseCoords` - [x,y] array of mouse/cursor coordinates of player clicking the widget
 * `thisID` - _id_ of the widget that contains the routine
 
