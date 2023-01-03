@@ -11,7 +11,7 @@
  - **[[Widgets]]**
  - **[Functions, automation, and routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions)**
  - **[Dynamic Expressions and using variables](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions)**
- - **[Mathematical, string, and array functions](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Computations)**
+ - **[Mathematical, string, array, color functions](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Computations)**
  - **[[Cards and Decks]]**
  - **[[Editing JSON]]**
    - **[Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)**
