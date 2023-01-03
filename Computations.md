@@ -299,3 +299,22 @@ In the code section above, the `var` dynamic expression above appear to only act
 
   <https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array>
 </details>
+
+## Color Operations
+  <details>
+    <summary>Converting color formats</summary>
+    
+- `colorToRGB`: Accepts most color formats in operand1 and returns a value in the format "rgb(0,99,255)"
+- `colorToHex`: Accepts most color formats in operand1 and returns a hex value in the format "#ffffff". Note: all of the color functions use this to try to convert non-hex color formats to hex. If the format or value is invalid, the output will be black (#000000). You can use this in your routines as an error check; if black is returned, it is likely an error unless black was the operand1 color.
+  </details>
+    
+<details>
+<summary>Creating contrasting color</summary>
+
+- `colorContrast`: Accepts most color formats in operand1 and returns a hex color value in the same hue but different luminance of the provided color to provide contrast. Operand2 (optional) can be a number between -1 and 1 to adjust the intensity of the contrasting change.  Defaults to 1.  The higher the number, the greater the contrast.  With the default, dark colors get lighter return values. Using negative values for operand2 will reverse the direction of the change so that dark colors get darker return values.
+
+- `colorContrastRatio`: Accepts most color formats in operand1 and operand2 to return a number between 1 and 21 that is the ratio of the relative luminance of the colors ([as defined in WCAG 2.1](https://www.w3.org/TR/WCAG21/#dfn-contrast-ratio)).
+- `colorLuminance`: Accepts most color formats in operand1 and returns a value between 0 and 1 reflecting the luminance of the color
+- `colorCreateHue`: Creates a semi-random color as distinct in hue as possible from active player colors. Operand1 (optional) can be an array of colors in most color formats to use instead of player colors.
+
+  </details>
