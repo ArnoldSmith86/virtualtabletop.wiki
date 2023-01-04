@@ -9,7 +9,7 @@ VirtualTabletop uses various types of _widgets_ as a visual representation of ob
 
 * Tokens (e.g. "flat" game pieces made out of cardboard or plastic). A token is typically represented as a [_BasicWidget_](#basicwidget) or a [_card_](#card). Use [_BasicWidgets_](#basicwidget) if all you need is to display an image and/or text. Use [_cards_](#card) when you need the tokens to be stackable in a pile, so players can see how many are stacked together and move them as a group.
 
-* Writeable objects (e.g. paper/cardboard with blank areas to write on). A writeable object is typically represented by a [_label_](#label) or a [_canvas_](#canvas) because these widget types allow players to write and update the label text, or to draw on the canvas.
+* Writeable objects (e.g. paper/cardboard with blank areas to write on). A writeable object is typically represented by a [_label_](#label), a [_canvas_](#canvas), or a [_scoreboard_](#scoreboard) because these widget types allow players to write and update the label text, draw on the canvas, or keep score.
 
 * 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a [_BasicWidget_](#basicwidget), a [_card_](#card) or a [_holder_](#holder). Use [_cards_](#card) when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a [_holder_](#holder) when you need the object to have one or more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
 
