@@ -362,8 +362,9 @@ Each widget has a variety of preset colors, most of which can be changed through
 |Holder|Background<br/>Border color (top and left)<br/>Border color (bottom and right)<br/>Border color onhover|white<br/>#d8d8d8<br/>#ccc<br/>#333<br/>|
 |Label|Text |#6d6d6d|
 |Pile handle|Background<br/>Text|#e4e4e4<br/>#6d6d6d<br/>|
+|Scoreboard |Overall background for vacant areas<br/>Cell background<br/>Border<br/>Header/Footer Row/Column background<br/>Current row<br/>Cell borders<br/>Text|white<br/>#f8f8f8<br/>black<br/>#ddd<br/>#fdf5e6<br/>#ddd<br/>#333</br>|
 |Seat|Background<br/>Text<br/>Border when vacant|#ffffff<br/>#222222<br/>#999999<br/>|
-|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text around edge<br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff<br/>black<br/>#d2d2d2<br/>#222222<br/>white<br/>|
+|Spinner|Solid center area<br/>Rotating swirling area<br/>Center text<br/>List of values text around edge<br/>Border<br/>Arrow<br/>Background|#1f5ca6 (--VTTblue)<br/>#1f5ca6 (--VTTblue) and #a9c6e8 (--VTTblueLight)<br/>#ffffff</br>black<br/>#d2d2d2<br/>#222222<br/>white<br/>|
 |Timer|Buttons<br/>Numbers text when active<br/>Numbers text when paused<br/>Numbers text when alert|Same as button widget<br/>#525252<br/>#6d6d6d<br/>red<br/>|
 
 *Notes: The pin piece has additional properties that give it a 3D effect. The color for the crown and inner ring of the checker is the same hexadecimal value with 51 added at the end for opacity. For example, purple would be #bc5bee51.
