@@ -36,6 +36,7 @@ VirtualTabletop offers the following widgets (in alphabetical order):
 - [Holder](#holder)
 - [Label](#label)
 - [Pile](#pile)
+- [Scoreboard](#scoreboard)
 - [Seat](#seat)
 - [Spinner](#spinner)
 - [Timer](#timer)
@@ -239,6 +240,52 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 | typeClasses | "widget pile"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "pile" the handle probably totally breaks. |
 | width, height | 1               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This is set to its first child when it is created on the fly. |
 | x, y      | 4                   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. It's 4 because the _dropOffsetX/Y_ on _holders_ is 4 by default. |
+
+# Scoreboard
+
+Scoreboard widgets work in connection with [Seats](#seat) to display numerical information in table form.  A typical use case would be displaying a score tally.  There can be one or more scoreboard widgets in a room.
+
+| Property  | Default value       | Description           | Tutorial              |
+| --------  | ------------------- | --------------------- | --------------------- |
+| autosizeColumns| true| When true (default), the various column sizes will all be equalized so that the entire table fits in the width of the widget (the widget may still scroll vertically). Note that this may result in crowding if there are too many players, in which case the game designer should adjust the widget width. When false, the column sizes will be whatever the default rendering assigns them.
+| currentRound| null| If set to a number, the corresponding round in the table will be highlighted in a different color (default `#fdf5e6`, governed by `.scoreboard .currentRound`). If the value is not a number, or there is no round corresponding to its value, it is ignored.
+| editPaneTitle| "Set score"| Sets the title of the overlay opened when clicking on a scoreboard.
+| playersInColumns| true| When true, player scores are displayed in columns with the player name in the top header row. When false, player scores are displayed in rows with the player names in the far left column.
+| roundLabel| 'Round'| The text for the column or row of round names.
+| rounds| null| When null, the rounds are filled out with consecutive whole numbers starting with 1. Otherwise, this should be an array containing the names of the various scoring rounds. If there are fewer rounds in this array than there are scoring rounds, subsequent round names will be blank.
+| scoreProperty| 'score'| Says which field in the associated `seat`s will be displayed in the scoreboard. Each seat with an active player should have an array or scalar property with this name. If it is an array, the elements of the array will be used for scoring the various rounds. Otherwise, if it is just a number, that value will be used for the total and no round-by-round scoring will be done for that player. Strings are converted to numbers if possible (for example, "7" is converted to 7). Non-numbers displayed as-is but are treated as 0 for purposes of computing totals.
+| seats| null| This is used to specify seats, or alternatively to define teams, that will be displayed in the scoreboard. When null, all seats are included. See below for a more detailed discussion. See also `showAllSeats`.
+| showAllRounds| false| When false, only the first _n_ round names are displayed in the scoreboard, where _n_ is the length of the largest score array for the scoreboard. When true, all round names from the `round` array will be shown, even if there is no score in those rounds.
+| showAllSeats| false| When false, only seats with players in them are displayed in the scoreboard.  When true, all seats specified by the `seats` property will be included in the scoreboard, even if nobody is sitting there.
+| showPlayerColors| true| When true, the row or column header containing each player's name will have that player's background color. Otherwise, all player name background colors will be gray.|
+| showTotals| true| When true, a row (or column) will be added to the display in the scoreboard that will contain the sum of the scores for each seat or team. Note that non-numbers in the scores will be treated as zero.
+| sortAscending| true| When true, the sorting specified by `sortField` will be ascending. When false, the sorting specified by `sortField` will be descending.
+| sortField| 'index'| By default, sorting in the scoreboard is by the `index` property of the seat. This can be changed to be any property of a seat. It can also be set to `total`, which will sort by the scoreboard's calculated total row.
+| _totals | (read-only)| This property is an array of scores; the _i_ th element of the array is the score for the player whose seat index is _i_. (Note that indices start at 1 in both cases; the zeroth element of the property array is null). Players not included in the scoreboard display have the corresponding elements of the array set to `null`. Non-numeric values are treated as 0. See below for more details.
+| width, height| 300, 200 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
+
+To add basic scoreboard functionality to a room, add seats and a scoreboard using the Add Widget overlay. Then add a "score" property to each seat. The initial value of the score should be 0 if using totals only and [0] if using rounds. Players can then click on the scoreboard to update their scores.  It is up to the game designer to keep the number of rounds in sync among the various seats if desired. Note in particular that if some seats in a scoreboard use rounds (i.e. their score property is an array) while others just use totals (i.e. their score property is just a number), the results ***are undefined***.
+
+The `seat` parameter can have several forms. If it is of the form
+```JSON
+"seat": [ "Seat1", "Seat2", "Seat3" ]
+```
+where `"Seat?"` is a seat widget id, then these three seats will be included in the scoreboard display. (If `seat` is null, all seats in the room will be included). Alternatively, `"seat": "Seat1"` is shorthand for `"seat": [ "Seat1" ]`.
+
+If instead `seat` is of the form
+```JSON
+"seat": {
+  "team1": ["Seat1", "Seat4"],
+  "team2": ["Seat2", "Seat3"]
+}
+```
+then this defines two teams, named `team1` and `team2`. The scoreboard will display, in each round, the combined scores of the seats participating in that team. Note that the team scores will be displayed in the order in which they were specified in the parameter, and that `sortField` and `showPlayerColors` are ignored. Again, `"team1": "Seat1"` is shorthand for `"team1": ["Seat1"]`.
+
+In all forms, the seats that are actually displayed are also modified by the `showAllSeats` parameter.
+
+If `seat` specifies an array of seats (or is null), then the `_totals` property is an array as described above. If it specifies teams, then `_totals` is an array whose zeroth entry is null and whose subsequent entries are the total score for each team in turn, again in the same order as specified in the `seat` parameter. In all cases, if `showTotals` is false, `_totals` will be null.
+
+Clicking on a scoreboard will bring up a dialog that allows the user to set the score of any existing round (or to add a new round) of any player in that scoreboard (or, if the scoreboard shows totals only, to set the total for any player). Note that the current value of the player's score is *not* populated in the edit field.
 
 # Seat
 
