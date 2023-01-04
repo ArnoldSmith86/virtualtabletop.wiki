@@ -18,6 +18,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 * [MOVEXY](#movexy) to move widgets to or on the surface (i.e. outside any holders)
 * [RECALL](#recall) to move back cards into the holder they are related to
 * [ROTATE](#rotate) to change the rotation of widgets
+* [SCORE](#score) to change the score in one or more seats
 * [SELECT](#select) to create a _collection_ of widgets for subsequent operations
 * [SET](#set) to change the property value of widgets
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
@@ -882,6 +883,31 @@ Parameters:
   "mode": "add"
 }
 ```
+
+## SCORE
+
+This function modifies a property, named `score` by default, in one or more seats.
+
+Parameters:
+* mode: _set_ / _inc_ / _dec_  - specifies how the value should be treated (defaults to set)
+* property: _property_ name. The property containing the score arrays. (defaults to `score`)
+* seats: _seat id_ (or array), or _null_ (default). Specifies which seat or seats are to be affected. _null_, the default, specifies that every seat in the room should be affected.
+* round: _integer_ / _null_ . If _integer_ , this is the 1-based index value of the score arrays to be changed. If _null_ (default), will append a new round to the score of each affected seat before applying the specified operation.
+* value: _number_ / _null_. The amount by which each score is to be affected. The default (applied if the given value is _null_) is 1 when `mode` is `inc` or `dec`, and 0 when `mode` is `set`.
+
+If `round` exceeds the number of rounds for a particular seat, the missing rounds for that seat will be filled with zeros before the operation is performed. Note, however, that a null value for `round` will add a new scoring round to each seat without equalizing the number of rounds among the seats.
+
+As an example, to add 1 to the scores in round 2 for seats `Seat3` and `Seat5`, one could do:
+```JSON
+{
+  "func": "SCORE",
+  "round": 2,
+  "seats": ["Seat3", "Seat5"]
+}
+```
+`SCORE` cannot be used to modify team scores directly; instead, you must modify the player scores and let the scoreboard compute the new team scores.
+
+`SCORE` is used when using rounds.  If the scoreboard is using totals only, use [SET](#set) to change the score property.
 
 ## SELECT
 
