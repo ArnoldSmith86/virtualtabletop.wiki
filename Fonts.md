@@ -241,6 +241,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * pile_widgets
 * pile
 * play_arrow
+* play_pause
 * poker_chip
 * property_add (+property)
 * property_off (property\)
@@ -271,6 +272,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * routine
 * sand_timer
 * save
+* scoreboard
 * screen_change
 * screen
 * seat
