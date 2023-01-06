@@ -3,12 +3,12 @@
 ### To be included in the library, your game MUST comply with these guidelines:
 
 1. You have **permission for everything** the game uses.
-   1. You either created the layout or assets yourself or have explicit permission to use them and share that permission with the library managers.
-   2. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see [Resources](#resources) below.
-   3. Make sure every asset, the library preview image and the layout itself (the JSON) is covered in the field **attribution**. For an example of how attribution can look in a simple case, look at the public library game Bulls. For a more complicated example, look at Agra.
+   a. You either created the layout or assets yourself or have explicit permission to use them and share that permission with the library managers.
+   b. The best way is for everything to be licensed under a Creative Commons license or to be in the public domain. For a list of resources that can get you started, see [Resources](#resources) below.
+   c. Make sure every asset, the library preview image and the layout itself (the JSON) is covered in the field **attribution**. For an example of how attribution can look in a simple case, look at the public library game Bulls. For a more complicated example, look at Agra.
 2. Make sure that the **metadata** is as complete as possible.
-3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game or its metadata - only in the similar to column in the library list. To be safe, leave the BGG link and rules link (unless you wrote the rules yourself) in the game metadata empty.
-4. Upload the VTT file to the #public-library channel in Discord when ready for review and publication. If you have a room where the file is loaded, provide that link also. Finally, provide a 2-3 sentence summary of the game to be included on the library table listing.
+3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game - only in the similar to name in the meta data.
+4. Upload the VTT file to the #public-library channel in Discord when ready for review and publication. If you have a room where the file is loaded, provide that link also. Finally, provide a 2-3 sentence summary of the game to be included on the library summary.
 
 ### To be included in the library, your game SHOULD follow these guidelines:
 1. Use simple control mechanisms.  The rules may be complex, but the room mechanics should be easily understood by everyone.
