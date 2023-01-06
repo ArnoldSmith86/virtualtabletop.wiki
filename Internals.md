@@ -7,6 +7,7 @@
 * [Conflict Resolution](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#conflict-resolution)
 * [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#json-editor)
 * [Editing VTT Symbols Font](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-vtt-symbols-font)
+* [Editing Public Library](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-public-library)
 
 # Node.js, NPM and nodemon
 
@@ -159,3 +160,7 @@ Additionally, changes to the room from other clients are reflected when you are 
 # Editing VTT Symbols Font
 
 The VTT Symbols font files (.woff and .woff2 file types in the assets/fonts directory) contain a number of specialized symbols/glyphs created specifically for VTT. The custom glyphs start in position number 59648. You can view and edit them using a font editor such as FontForge (which is open source and free to use). To add new glyphs, create it using a graphics editor and/or a font editor. Add the glyph to the next open position in the font file. Then add the ligature (shorthand VTT uses to display the glyph) to the file using the font editor. (See [[Fonts]] for examples of the the types of ligatures currently in use). Finally, export the file as both a .woff and .woff2 and add those files to a pull request.
+
+# Editing Public Library
+
+In the file config.json in the main directory, set `"allowPublicLibraryEdits": true,`  After making this changed, you will have the option to edit public library games, tutorials, and assets.  When creating a new game, tutorial, or asset from your Game Shelf, you will have a new option to add game to public library.
