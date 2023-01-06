@@ -18,7 +18,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 * [MOVEXY](#movexy) to move widgets to or on the surface (i.e. outside any holders)
 * [RECALL](#recall) to move back cards into the holder they are related to
 * [ROTATE](#rotate) to change the rotation of widgets
-* [SCORE](#score) to change the score in one or more seats
+* [SCORE](#score) to change the score in one or more seats *
 * [SELECT](#select) to create a _collection_ of widgets for subsequent operations
 * [SET](#set) to change the property value of widgets
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
@@ -26,7 +26,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 * [TIMER](#timer) to execute automations related to the timer widget *
 * [TURN](#turn) to change whose turn it is in a game from among participating seats
 
-*[CANVAS](#canvas), [TIMER](#timer), and [TURN](#turn) are functions directly related to one specific widget type. They were created according to the need of the composed widgets created for canvas, timers, and seats.
+*[CANVAS](#canvas), [SCORE](#score), [TIMER](#timer), and [TURN](#turn) are functions directly related to one specific widget type. They were created according to the need of the composed widgets created for canvas, scoreboards, timers, and seats.
 
 In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function deprecated and should not be used in new games, as the [IF](#if) statement provides better functionality and is easier to understand.
 
