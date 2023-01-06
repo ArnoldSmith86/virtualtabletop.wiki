@@ -163,4 +163,4 @@ The VTT Symbols font files (.woff and .woff2 file types in the assets/fonts dire
 
 # Editing Public Library
 
-In the file config.json in the main directory, set `"allowPublicLibraryEdits": true,`  After making this changed, you will have the option to edit public library games, tutorials, and assets.  When creating a new game, tutorial, or asset from your Game Shelf, you will have a new option to add game to public library.
+In the file config.json in the main directory, set `"allowPublicLibraryEdits": true,`  After making this change, you will have the option to edit public library games, tutorials, and assets.  When creating a new game, tutorial, or asset from your Game Shelf, you will have a new option to add game to public library.
