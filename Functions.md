@@ -6,7 +6,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 * [CANVAS](#canvas) to execute automations related to the canvas widget *
 * [CLICK](#click) to trigger a mouse-click on widgets
 * [CLONE](#clone) to duplicate a widget
-* [COUNT](#count) to determine the size of a _collection_
+* [COUNT](#count) to determine the number of widgets in a _collection_ or holder
 * [DELETE](#delete) to delete a widget
 * [FLIP](#flip) to flip widgets to their next face
 * [FOREACH](#foreach) to iterate over an object, array, string, range of values, or collection
