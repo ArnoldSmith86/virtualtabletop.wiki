@@ -1,4 +1,4 @@
-The VirtualTabletop library is structured as a main module, at https://github.com/ArnoldSmith86/virtualtabletop, and a submodule containing the public library, which is at https://github.com/ArnoldSmith86/virtualtabletop-library. Note that we are currently discussing removing the submodule structure and placing all of this code into the main module.
+The VirtualTabletop library is structured as a main module, at https://github.com/ArnoldSmith86/virtualtabletop, that also contains all of the public library games.
 
 You should feel free (in fact, you are encouraged) to open an issue for anything you feel is working incorrectly or could be improved.
 
