@@ -1,4 +1,4 @@
-Probably more than anything else, right now we need help with the **user interface**. If you want to help, let us know in the #general channel in Discord.
+Probably more than anything else, right now we need help with the **edit mode user interface**. If you want to help, let us know in the #general channel in Discord.
 
 If you can **program in JavaScript** and want to help write code to address issues posted on GitHub, go ahead and start coding. We need people who want to focus on client-side issues and server-side issues, although most are client-side.
 
