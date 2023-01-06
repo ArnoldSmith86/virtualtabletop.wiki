@@ -414,7 +414,7 @@ This function determines the size of a _collection_ and stores the result in a _
 Parameters:
 * collection: _collection_ - specifies the collection of widgets to counts (defaults to DEFAULT collection).
 * holder: _holder id_ (or an array) - specifies the holder that contains the widgets to count (optional). When counting a holder, only child widgets that match the holder's `dropTarget` property are included. Note that the widgets specified here need not be holders.
-* owner: _playerName_ - filters the widgets in the collection or holder to only count cards owned by the specified player. The default value, _null_, results in no filtering by owner.
+* owner: _playerName_ - filters the widgets in the collection or holder to only count widgets owned by the specified player. The default value, _null_, results in no filtering by owner.
 * variable: _variable name_ - specifies the variable to store the result in (defaults to variable "COUNT").
 
 For example,
