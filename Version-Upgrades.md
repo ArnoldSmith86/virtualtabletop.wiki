@@ -5,7 +5,7 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
-## v9
+## v9 (implemented 2023-01-01)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1436](https://github.com/ArnoldSmith86/virtualtabletop/pull/1436)
 
