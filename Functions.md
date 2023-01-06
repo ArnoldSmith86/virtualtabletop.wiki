@@ -28,9 +28,9 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 
 *[CANVAS](#canvas), [SCORE](#score), [TIMER](#timer), and [TURN](#turn) are functions directly related to one specific widget type. They were created according to the need of the composed widgets created for canvas, scoreboards, timers, and seats.
 
-In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. This function deprecated and should not be used in new games, as the [IF](#if) statement provides better functionality and is easier to understand.
+In addition, a special parameter, [skip](#skip), is provided to skip any of these operations under a given condition. **This function is deprecated and should not be used in new games,** as the [IF](#if) statement provides better functionality and is easier to understand.
 
-[Link to code implementation](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
+[Link to code implementation of widgets](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/client/js/widgets/widget.js).
 
 ## Routines
 
