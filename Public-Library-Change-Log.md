@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|January 2023| |Scoreboard<br/>FUNCTIONS: SCORE<br/>CSS (Transitions)<br/>CSS (Transform) | |
 |September 2022|Dungeon Speeders| | |
 |August 2022|Blue Winter Alcove<br/>Scrivener<br/>Small Settlements<br/>Surveyor<br/>Tik Tak Toe Extreme<br/>Universal| | |
 |July 2022|Agra<br/>Dog Eat Dog World<br/>Investors<br/>No Cheese No Coin<br/>Peak Performance<br/>Scrappet Kaiser Princess<br/>Stardust Butterfly| | |
