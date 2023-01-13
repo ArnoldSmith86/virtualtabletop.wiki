@@ -219,6 +219,7 @@ A label provides the ability to place arbitrary text on the game board. The text
 | height    | 20                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | layer     | -2                  | Same property as in the global properties but with a different default value. Above boards and holders but below everything else. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
+| spellCheck | false              | If true and if _editable_ is also true, the browser's built-in spell check will be applied when typing in the label.
 | text      | ""                  | The text displayed on the label. |
 | twoRowBottomAlign | false       | This is a pretty hack way to make the label resemble playingcards.io holder labels. If the text does not span two rows, a padding-top value is applied to make it bottom aligned. The problem is that labels are always a \<textarea\>. That will probably change. |
 | typeClasses | "widget label"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "label" it will be weird. Because _editable_. |
