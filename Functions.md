@@ -817,7 +817,7 @@ The parameter _face_ can optionally set the face of the moved widgets to the giv
 
 ## MOVEXY
 
-This function moves widgets to a specific position on the surface (i.e. outside any holders). In case the widgets are currently contained in a another widget (e.g. pile or holder), they will be moved out before being moved to the given coordinates.
+This function moves widgets to a specific position on the surface (i.e. outside any holders). In case the widgets are currently contained in another widget (e.g. pile or holder), they will be moved out before being moved to the given coordinates.
 
 Parameters:
 * from: _holderID_ (or an array) - specifies the holder that contains the widgets to move
