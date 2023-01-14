@@ -165,6 +165,42 @@ In the following often requested example from the default deck, a `properties` p
 
 Additional properties that will not be displayed on the cards can be added to each _cardType_ directly.  For example, it is possible to create a _changeRoutine_ or _clickRoutine_.
 
+## _faceTemplates_: html
+
+The _faceTemplate_ examples discussed in the previous section objects consisting of either image or text. A third available category is html. This allows for styled text, inline embedded images, and generally most anything that is allowed in html.  Here is an example where html is the 3rd element on this particular object. Additional examples are in the Decks tutorial, HTML variant.
+
+```
+"faceTemplates": [
+    {
+      ...
+    },
+    {
+      "objects": [
+       {
+          "type": "image",
+          ...
+        },
+        {
+          "type": "text",
+          ...
+        },
+        {
+          "type": "html",
+          "css": {
+            "body": { "display": "flex"; "flex-direction": "column" },
+            ".desc": { "flex": 1 },
+            ".footer": { "font-size": "12px" },
+          }
+          "x": 0,
+          "y": 60,
+          "width": 140,
+          "height": 64,
+          "value": "<div class=desc>${PROPERTY description}</div><div class=footer>${PROPERTY summary}</div>"
+        },
+      ]
+    }
+  ]
+```
 
 ## Editing decks and cards
 
