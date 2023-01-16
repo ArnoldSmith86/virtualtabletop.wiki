@@ -2,7 +2,7 @@ Creating games with VirtualTabletop involves both creation of a user interface w
 
 You should become familiar with section 2, Developer Documentation, to understand the programming capabilities provided by the system.
 
-In addition, there are a number of [Tutorials](https://github.com/ArnoldSmith86/virtualtabletop-library/tree/master/Tutorials) (see also the [[Tutorials]]) that explain system programming concepts through extended examples. You may also want to look at the [[Demonstration Features]] to see some concepts that could be useful to you.
+In addition, there are a number of see also the [[Tutorials]] that explain system programming concepts through extended examples. You may also want to look at the [[Demonstration Features]] to see some concepts that could be useful to you.
 
 Finally, there are a large number of publicly available games that can be loaded, examined, and played from the [VirtualTabletop](https://virtualtabletop.io) Public Library (see also [[Games]]).
 
@@ -14,7 +14,7 @@ If you want to contribute to the games in the public library or to the tutorials
 Start by:
 * Reviewing games in the public library and looking at their JSON.
 * Reading the other wiki pages devoted to explaining how the code and how the JSON works.
-* Look at the tutorials (and the JSON in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room. Also, please do not modify these tutorials or add or delete any tutorials from that room.
+* Look at the tutorials (and the JSON in them) available as individual files in the public library or conveniently placed in one room at [https://virtualtabletop.io/Tutorials](https://virtualtabletop.io/Tutorials#tutorials). Note, this room may be used by multiple people at the same time, so please be considerate if changing to a different tutorial while someone else is in the room. Also, please do not modify these tutorials or add or delete any tutorials from that room.
 
 </details>
 
