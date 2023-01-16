@@ -78,6 +78,7 @@ The following list of resources is provided to get you started with websites tha
 * https://freesvgclipart.com
 * https://game-icons.net
 * https://www.hiclipart.com
+* https://icons8.com/
 * https://www.kenney.nl
 * https://kenney.nl/assets/board-game-icons
 * http://maps.stamen.com/
