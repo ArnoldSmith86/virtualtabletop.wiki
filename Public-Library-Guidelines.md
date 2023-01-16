@@ -77,6 +77,7 @@ The following list of resources is provided to get you started with websites tha
 * https://freesvg.org
 * https://freesvgclipart.com
 * https://game-icons.net
+* https://heropatterns.com/
 * https://www.hiclipart.com
 * https://icons8.com/
 * https://www.kenney.nl
