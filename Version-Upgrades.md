@@ -159,7 +159,13 @@ v2
 
 These upgrades have not happened yet and their contents and order might still change.
 
-This is just a rough roadmap of what we have in mind
+## vx (implemented x-x-x)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1527](https://github.com/ArnoldSmith86/virtualtabletop/pull/1527)
+
+Adds a new parameter _resetOwner_ to MOVEXY. The new parameter defaults to true, but game behavior before this change acted as if the value was false. So the file updater added `"resetOwner": true` to all existing instances of MOVEXY.
+
+The following ideas are really old as of January 2023.  They may or may not ever be implemented.
 
 ## vX
 Breaking Changes / Required Actions: **none**<br>
