@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v10 (implemented 2023-01-18)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1524](https://github.com/ArnoldSmith86/virtualtabletop/pull/1524)
+
+Grids now align by default using the widget's upper left-hand corner and a bug in the grid formula was fixed. The alignment location can be changed from the default by using _alignX_ and _alignY_, which reflect percentage change from the default location using 0 to 1.
+
 ## v9 (implemented 2023-01-01)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1436](https://github.com/ArnoldSmith86/virtualtabletop/pull/1436)
@@ -159,7 +165,7 @@ v2
 
 These upgrades have not happened yet and their contents and order might still change.
 
-## vx (implemented x-x-x)
+## v11 (implemented x-x-x)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1527](https://github.com/ArnoldSmith86/virtualtabletop/pull/1527)
 
