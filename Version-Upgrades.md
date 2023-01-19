@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v11 (implemented 2023-01-19)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1527](https://github.com/ArnoldSmith86/virtualtabletop/pull/1527)
+
+Adds a new parameter _resetOwner_ to MOVEXY. The new parameter defaults to true, but game behavior before this change acted as if the value was false. So the file updater added `"resetOwner": true` to all existing instances of MOVEXY.
+
 ## v10 (implemented 2023-01-18)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1524](https://github.com/ArnoldSmith86/virtualtabletop/pull/1524)
@@ -165,11 +171,7 @@ v2
 
 These upgrades have not happened yet and their contents and order might still change.
 
-## v11 (implemented x-x-x)
-Breaking Changes / Required Actions: **none**<br>
-Pull Request: [#1527](https://github.com/ArnoldSmith86/virtualtabletop/pull/1527)
 
-Adds a new parameter _resetOwner_ to MOVEXY. The new parameter defaults to true, but game behavior before this change acted as if the value was false. So the file updater added `"resetOwner": true` to all existing instances of MOVEXY.
 
 The following ideas are really old as of January 2023.  They may or may not ever be implemented.
 
