@@ -825,6 +825,7 @@ Parameters:
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
 * x: _number_ - the x position on the surface (defaults to 0)
 * y: _number_ - the y position on the surface (defaults to 0)
+* resetOwner: _true/false_ - specifies whether the _owner_ property of the widget is reset to null (defaults to true)
 
 The parameter _z_ can optionally set the z-order of the widget. If omitted, the z-order will be determined automatically.
 
