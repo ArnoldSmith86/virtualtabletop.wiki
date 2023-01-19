@@ -48,7 +48,7 @@ This PR modified the default "clickable" property for various widget types. The 
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1036](https://github.com/ArnoldSmith86/virtualtabletop/pull/1036)
 
-This updated the css and appearance for the default pin and pawn pieces in VTT.  The old pin is available as "legacyPinPiece" and the own pawn is available as "legacyClassicPiece."
+This updated the css and appearance for the default pin and pawn pieces in VTT.  The old pin is available as "legacyPinPiece" and the old pawn is available as "legacyClassicPiece."  (Note PR 1506 further changed the game pieces to svg files which also changes the default appearance, but that PR did not change the appearance for existing games).
 
 ## v5 (implemented 2021-11-30)
 Breaking Changes / Required Actions: **none**<br>
