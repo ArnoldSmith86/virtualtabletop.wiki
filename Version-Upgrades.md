@@ -9,7 +9,7 @@ We will try our best to make the migration process painless for you, so existing
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1527](https://github.com/ArnoldSmith86/virtualtabletop/pull/1527)
 
-Adds a new parameter _resetOwner_ to MOVEXY. The new parameter defaults to true, but game behavior before this change acted as if the value was false. So the file updater added `"resetOwner": true` to all existing instances of MOVEXY.
+Adds a new parameter _resetOwner_ to MOVEXY. The new parameter defaults to true, but game behavior before this change acted as if the value was false. So the file updater added `"resetOwner": false` to all existing instances of MOVEXY.
 
 ## v10 (implemented 2023-01-18)
 Breaking Changes / Required Actions: **none**<br>
