@@ -337,7 +337,7 @@ Timers can be used to count up to (or down to) a prespecified value. Each time _
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
-| alert | false               | If set to true and if the timer reaches a set "end" time, then the timer's CSS will change to red.|
+| alert | false               | If set to true the timer color is set to red. When _end_ time is set and timer reaches the end time, this property changes to true automatically.|
 | countdown | false               | If set to true the timer will countdown when activated. |
 | end | null | Time, in milliseconds, used as a reference to activate the alert property. |
 | height    | 36                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
