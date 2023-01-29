@@ -40,18 +40,6 @@ An operation is either an invocation of one of the functions listed above, and d
 
 Many routines operate on a collection of widgets (which may, of course, contain just a single widget). [Collections](#collections) are discussed further below.
 
-Each routine begins with a number of predefined variables:
-* `playerName` - name of the player clicking the widget
-* `playerColor` - color of player clicking the widget
-* `activePlayers` - list of active players' names in room
-* `activeColors` - array of colors of active players in room
-* `mouseCoords` - [x,y] array of mouse/cursor coordinates of player clicking the widget
-* `thisID` - _id_ of the widget that contains the routine
-
-Each routine begins with a predefined collection:
-* `thisButton` - a collection consisting of the widget that contains the routine
-
-
 Here's what flipping the top card of a holder to its back side ("face") would look like in a button:
 
 ```JS
@@ -125,7 +113,23 @@ If you'd like to better understand a routine, you can get detailed execution inf
 
 Previously, debugging was done using the _debug_ property of each widget. The _debug_ property is no longer a predefined property and will have no effect on the execution of your game.
 
-### Predefined-Routines
+### Predefined Variables
+
+Each routine begins with a number of predefined variables:
+* `activePlayers` - list of active players' names in the room
+* `activeColors` - array of colors of active players in the room
+* `mouseCoords` - [x,y] array of mouse/cursor coordinates of player clicking the widget
+* `playerName` - name of the player clicking the widget
+* `playerColor` - color of player clicking the widget
+* `seatID` - _id_ of the first seat the active player is in. Set to _null_ if the player is not in a seat
+* `seatIndex` - the index number of the _seatID_. Set to _null_ if the player is not in a seat
+* `thisID` - _id_ of the widget that contains the routine
+
+Each routine begins with a predefined collection:
+* `thisButton` - a collection consisting of the widget that contains the routine
+*  `playerSeats` - a collection consisting of all the seat _id_`s that the active player is in
+
+### Predefined Routines
 
 [Tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D).  Press F5/refresh browser after opening room.
 
