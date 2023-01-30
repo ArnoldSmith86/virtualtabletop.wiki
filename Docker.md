@@ -7,15 +7,11 @@ This section explains how to _run_ virtualtabletop in a [Docker](https://www.doc
 Save this as `Dockerfile` in an empty directory (I use `/path/to/vtt` as an example):
 
 ```dockerfile
-FROM node:15-alpine
+FROM node:18-alpine
 RUN apk add curl unzip \
     && curl -LO https://github.com/ArnoldSmith86/virtualtabletop/archive/refs/heads/main.zip \
     && unzip main.zip \
-    && curl -LO https://github.com/ArnoldSmith86/virtualtabletop-library/archive/refs/heads/master.zip \
-    && unzip master.zip \
-    && mv virtualtabletop-library-master/* virtualtabletop-main/library \
-    && rm main.zip master.zip \
-    && rmdir virtualtabletop-library-master \
+    && rm main.zip \
     && apk del curl unzip \
     && cd virtualtabletop-main \
     && npm install --prod
