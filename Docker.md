@@ -27,9 +27,10 @@ Now run `docker build` to create an image (named `virtualtabletop` in this examp
 
 Afterwards you can run it in a new container (also named `virtualtabletop`) like this:
 
-`sudo docker run --name virtualtabletop -v vtt:/virtualtabletop-main/save -p 0.0.0.0:80:8272 virtualtabletop`
+`sudo docker run --name virtualtabletop -v vtt:/virtualtabletop-main/save -p 0.0.0.0:80:8272 -e "NODE_ENV=production" virtualtabletop`
 
 * `--name` names the resulting container. This can be anything you want.
+* `-e` sets an environment variable.
 * `-v` creates a persistent volume in `/var/lib/docker/volumes/vtt` to store save data.
 * `-p` makes the internal port `8272` available from the outside of the machine as port `80`.
 
