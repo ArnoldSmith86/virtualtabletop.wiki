@@ -248,7 +248,9 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * property_remove (-property)
 * property
 * recall_dice
+* recall_dice_right
 * recall (recall_cards)
+* recall_right (recall_cards to the right)
 * redo
 * reload
 * remove_circle_hollow
