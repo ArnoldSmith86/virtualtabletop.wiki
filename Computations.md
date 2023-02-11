@@ -206,7 +206,6 @@ Note that all array functions also work on strings.
 - `from`: Builds an array from the list of strings in operand1
 - `reverse`: Returns a new array after reversing the order of the elements of the array in operand1 (first becomes last, last becomes first)
 - `sort`: Returns a new array after sorting the elements of the array in operand1 lexically
-- `numericSort`: Returns a new array after sorting the elements of the array in operand1 numerically
 - `concatArray`: Takes the array (or string) in operand1, appends the array (or string) in operand2 and returns a new array. If both operands are simply strings, then the result is a concatenated string and not an array
 - `slice`: Returns a new array consisting of the elements of the array in operand1 from index position operand2 to index position operand3
   </details>
