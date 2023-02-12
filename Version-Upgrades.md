@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v12 (implemented 2023-02-10)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1501](https://github.com/ArnoldSmith86/virtualtabletop/pull/1501)
+
+Adds a new 'dropShadow' property holders. While dragging a widget to a holder with `"dropShadow": true`, a temporary clone of the widget is added to the holder to visually indicate where that widget will be dropped.
+
 ## v11 (implemented 2023-01-19)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1527](https://github.com/ArnoldSmith86/virtualtabletop/pull/1527)
