@@ -84,11 +84,15 @@ For each browser there are `headless` versions that run the tests in the backgro
 
 ## Running tests in Gitpod
 
-By default Gitpod does not have a browser or a server side graphical display installed. To run the tests headless in Gitpod, use `npm run testcafe-gitpod-all`. This first ensures that Firefox is installed then runs `npm run testcafe-firefox-headless-all`.
+### gitpod/workspace-full-vnc
 
-If you wish to watch tests run in Gitpod, you can install noVNC (and Firefox) using `./tests/testcafe/gitpod-vnc/install.sh` then open a browser to port 6080 to see the noVNC desktop. Open a new terminal in Gitpod (details about how this noVNC setup works requires use of a terminal that was opened after the install script runs) and run `npm run testcafe-firefox-all` to start the tests.
+If the branch you are working in is up to date with main, Gitpod will create new workspaces from gitpod/workspace-full-vnc. This image has Chrome installed. The normal method for running tests in Chrome should work by default. To watch the tests you can open a browser to the noVNC client being served on port 6080 in the container. Firefox can be installed with `sudo apt-get update && sudo apt-get -y firefox` (Firefox will be deleted when the container is stopped, so this command is needed every time the container is started).
 
-Note: Gitpod directions must be followed in each Gitpod workspace each time it is started up, they are not saved when the workspace is stopped.
+### gitpod/workspace-full
+
+Older branches of virtual tabletop may still be configured to create new Gitpod workspaces in Gitpod's default image (gitpod/workspace-full) which does not have any browser or graphical desktop installed. To run the tests headless in these containers, use `npm run testcafe-gitpod-all`. This first ensures that Firefox is installed then runs `npm run testcafe-firefox-headless-all`. You can install noVNC (and Firefox) using `source ./tests/testcafe/gitpod-vnc/install.sh` then open a browser to port 6080 to see the noVNC desktop. Then run `npm run testcafe-firefox-all` to start the tests.
+
+Note: Gitpod deletes all software installed in the container outside of the /workspace directory whenever the container is stopped so any commands that install software must be repeated each time the container is restarted.
 
 # When tests fail
 
