@@ -88,7 +88,7 @@ Note: Gitpod deletes all software installed in the container outside of the `/wo
 
 ### gitpod/workspace-full-vnc
 
-If the branch you are working in is up to date with main, Gitpod will create new workspaces from gitpod/workspace-full-vnc. This image has Chrome installed. The normal method for running tests in Chrome should work by default. To watch the tests you can open a browser to the noVNC client being served on port 6080 in the container. Firefox can be installed with `sudo apt-get update && sudo apt-get -y firefox`.
+If the branch you are working in is up to date with main, Gitpod will create new workspaces from gitpod/workspace-full-vnc. This image has Chrome installed. The normal method for running tests in Chrome should work by default. To watch the tests you can open a browser to the noVNC client being served on port 6080 in the container. Firefox can be installed with `sudo apt-get update && sudo apt-get -y install firefox`.
 
 ### gitpod/workspace-full
 
