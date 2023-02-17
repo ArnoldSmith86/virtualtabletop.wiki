@@ -654,6 +654,8 @@ The field types are listed below, along with field-specific parameters. In addit
   * `number`: _displays a number input field_ - stores numeric value
     * `min`: _number_ - the lowest allowed value for a number input field using the built-in scrolling tool; users can type a lower value that will be stored in the variable
     * `max`: _number_ - the highest allowed value for a number input field using the built-in scrolling tool; users can type a higher value that will be stored in the variable
+  * `palette`:_displays colored radio buttons_-stores the selected value. Unlike the `color` field, this offers a consistent viewing experience across browsers and forces the players to choose from a curated palette of options.
+     * `colors`: _array_ - displays the color choices available to the player. Accepts most color formats (html-friendly, hex, rgb, rgba, hsl, hsla).
    * `select`: _displays a dropdown_ - stores a string. See below for more detailed information about `select`.
      * `options`: _array_ - the selectable options for a `select` dropdown:
        * `value`: _string_ - the value that will be set to the variable when this option was selected by the player
