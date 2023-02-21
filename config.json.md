@@ -18,6 +18,10 @@ If you set this to `"/vtt"`, a random room URL would look like `http://example.c
 
 If this is set to true, all Javascript will be minified when starting the server. This saves a bit of bandwidth to the clients but it makes debugging using the browser tools (F12) nearly impossible.
 
+# allowPublicLibraryEdits
+
+If this is set to true, you will be able to make changes to public library games on a local instance of the VTT engine. This is necessary to create pull requests for changing the public library.
+
 # directories.library
 
 The path on the server to the library. The default is a directory called `"library"` inside the main VTT directory. You might want to provide your own library on your own server or have multiple instances of VTT point to the same directory. Absolute paths work as well.
