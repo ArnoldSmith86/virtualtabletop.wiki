@@ -30,6 +30,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Use enterRoutine with new pile](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Use-enterRoutine-with-new-pile-1)
 
+### [Shuffle in place](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Shuffle-in-place-1)
+
 ***
 
 
@@ -769,4 +771,57 @@ Pile formation and `enterRoutines` do not work together in an intuitive way. For
       ]
     }
   },
+```
+
+## Shuffle in place
+At the start of a game you may have widgets already laid out in the room in the position that you want them, but you want random widgets in each of those positions. For example, there are 5 face down widgets on the table at the start at certain x,y coordinates but they are not in a holder. You could use a routine like the following to randomize those face down widgets.
+```
+{
+      "func": "SELECT",
+      "property": "faceDown",
+      "value": true
+    },
+    {
+      "func": "SELECT",
+      "source": "DEFAULT",
+      "property": "parent",
+      "value": null
+    },
+    {
+      "func": "GET",
+      "property": "x",
+      "aggregation": "array"
+    },
+    {
+      "func": "GET",
+      "property": "y",
+      "aggregation": "array"
+    },
+    {
+      "func": "SHUFFLE"
+    },
+    {
+      "func": "SELECT",
+      "source": "DEFAULT",
+      "property": "parent",
+      "value": null,
+      "sortBy": "z"
+    },
+    "var i = 0",
+    {
+      "func": "FOREACH",
+      "loopRoutine": [
+        {
+          "func": "SET",
+          "property": "x",
+          "value": "${x.$i}"
+        },
+        {
+          "func": "SET",
+          "property": "y",
+          "value": "${y.$i}"
+        },
+        "var i = ${i} + 1"
+      ]
+    }
 ```
