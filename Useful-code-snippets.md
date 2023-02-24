@@ -774,7 +774,7 @@ Pile formation and `enterRoutines` do not work together in an intuitive way. For
 ```
 
 ## Shuffle in place
-At the start of a game you may have widgets already laid out in the room in the position that you want them, but you want random widgets in each of those positions. For example, there are 5 face down widgets on the table at the start at certain x,y coordinates but they are not in a holder. You could use a routine like the following to randomize those face down widgets.
+At the start of a game you may have widgets already laid out in the room in the position that you want them, but you want random widgets in each of those positions. For example, there are 5 face down widgets on the table at the start at certain x,y coordinates but they are not in a holder. You could use a routine like the following to randomize those face down widgets. If you put this in a `gameStartRoutine`, this would be randomized every time the game is loaded.
 ```
 {
       "func": "SELECT",
