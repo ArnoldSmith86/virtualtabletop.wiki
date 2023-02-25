@@ -394,6 +394,7 @@ Parameters:
 * xOffset: _number_ - the x offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
 * yOffset: _number_ - the y offset applied to the cloned widget(s) relative to the position of the original widget (default: 0)
 * properties: _array of properties_ - properties to be set in each cloned widget.
+* recursive: _true/false_ - if true, all descendants of the source will also be cloned (default: false)
 * collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_). Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
 ```JS
