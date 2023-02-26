@@ -15,10 +15,11 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 7. Place your cursor on the "cardTypes" row.
 8. Click the blue button "card type template."
 9. Change the name of the card to something meaningful like "Blue 1".
-10. Change "image" to "text" and enter the number 1 so it looks like this:
+10. We want each card to have customizable face with color, shape, and number, so change it so it looks like this:
 ```
   "cardTypes": {
-    "Blue 1": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
       "text": 1
     }
   },
@@ -31,8 +32,6 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
       "objects": [
         {
           "type": "image",
-          "x": 0,
-          "y": 0,
           "width": 100,
           "height": 100,
           "color": "white",
@@ -45,3 +44,121 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     },
 ```
 12. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults." Add this new line there `"newColor": "#1f5ca6"`.
+13. Now we want to work on main face (face 1). This is going to have 2 objects. The first is a background color with its associated shape and the second is the text. More complicated cards may have many object layers that are either images or text and either static or dynamic. Both the objects on this face are dynamic and will be set by what is on each cardType. So change that face to look liks this:
+```
+   {
+      "border": 1,
+      "radius": 8,
+      "objects": [
+        {
+          "type": "image",
+          "width": 100,
+          "height": 100,
+          "svgReplaces": {
+            "currentColor": "shapeColor"
+          },
+          "dynamicProperties": {
+            "color": "shade",
+            "value": "shape"
+          }
+        },
+        {
+          "type": "text",
+          "y": 18,
+          "color": "black",
+          "fontSize": 50,
+          "textAlign": "center",
+          "width": 100,
+          "dynamicProperties": {
+            "value": "text"
+          }
+        }
+      ]
+    }
+```
+14. Now go back and copy and make a cardType for each card. I've made blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with starts, like this:
+```
+  "cardTypes": {
+    "Blue 1": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 1
+    },
+    "Blue 2": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 2
+    },
+    "Blue 3": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 3
+    },
+    "Blue 4": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 4
+    },
+    "Red 1": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 1
+    },
+    "Red 2": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 2
+    },
+    "Red 3": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 3
+    },
+    "Red 4": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 4
+    },
+    "Green 1": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 1
+    },
+    "Green 2": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 2
+    },
+    "Green 3": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 3
+    },
+    "Green 4": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 4
+    },
+    "Orange 1": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 1
+    },
+    "Orange 2": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 2
+    },
+    "Orange 3": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 3
+    },
+    "Orange 4": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 4
+    }
+  },
+```
+
