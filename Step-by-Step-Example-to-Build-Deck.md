@@ -37,7 +37,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
           "color": "white",
           "value": "/i/icons/vtt_logo.svg",
           "svgReplaces": {
-            "currentColor": "newColor"
+            "currentColor": "logoColor"
           }
         }
       ]
@@ -78,7 +78,8 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     }
 ```
 15. Flip the card onto its main face and make sure it looks like you want. Change you make on the faceTemplates will show up as you make them on the card.
-16. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type and text. Repeat. This deck has blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with stars, like this:
+16. We added another new svgReplaces color. That needs to be added to the cardDefaults: "shapeColor": "#ffffff80". This is the color white with transparency added so it will let the card background color show through some.
+17. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type and text. Repeat. This deck has blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with stars, like this:
 ```
   "cardTypes": {
     "Blue 1": {
@@ -165,7 +166,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 ```
 17. Now click on the blue button "add one card of all 16 cardTypes." You will have two Blue 1 cards. Delete one by selecting it in the room and then clicking the red minus button at the top right of the screen.
 
-When you are done, the complete deck widget will look like this:
+18. When you are done, the complete deck widget will look like this:
 ```
 {
   "type": "deck",
