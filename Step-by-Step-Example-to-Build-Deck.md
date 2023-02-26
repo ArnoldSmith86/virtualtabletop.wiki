@@ -5,7 +5,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 3. Select the deck (use the mouse and F-keys in the room or select the deck in the widget tree).
 4. Place your cursor on a line in the JSON in the editor that is not inside of something with brackets. A good place to put it is at the top.
 5. Click the blue button "cardDefaults".
-6. A new property is created and your cursor is placed there. Enter this a width and height so that it looks like this: 
+6. A new property is created and your cursor is placed there. Enter a width and height so that it looks like this: 
 ```
   "cardDefaults": {
     "width": 100,
@@ -24,7 +24,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     }
   },
 ```
-11. In the "faceTemplates" area, there will be two faces to this card. We are going to change what is there.  Face 0 (listed first) is the back of the card. By default, it has an image of a card back on it. We want to make it an image of the VTT logo on a white background.  Make the first face JSON look like this:
+11. In the "faceTemplates" area, there will be two faces to this card. We are going to change what is added by default.  Face 0 (listed first) is the back of the card. By default, it has an image of a card back on it. We want to make it an image of the VTT logo on a white background.  Make the first face JSON look like this:
 ```
    {
       "border": 1,
@@ -43,8 +43,9 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
       ]
     },
 ```
-12. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults." Add this new line there `"newColor": "#1f5ca6"`.
-13. Now we want to work on main face (face 1). This is going to have 2 objects. The first is a background color with its associated shape and the second is the text. More complicated cards may have many object layers that are either images or text and either static or dynamic. Both the objects on this face are dynamic and will be set by what is on each cardType. So change that face to look liks this:
+12. Now is a good time to add a card so we can see what we are doing in the room. Put the cursor on a line somewhere inside the brackets of "Blue 1". Click the "add card 1" button. You should see the card with a back appear. If you click it to flip it over, it will disappear because nothing is on it, but you can click it again and the back will reappear.
+13. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults." Add this new line into the "cardDefaults": `"newColor": "#1f5ca6"`.
+14. Now we want to work on the main face (face 1). This is going to have 2 objects. The first is a background color with its associated shape and the second is the text. More complicated cards may have many object layers that are either images or text and either static or dynamic. Both the objects on this face are dynamic and will be set by what is on each cardType. So change that face to look like this:
 ```
    {
       "border": 1,
@@ -76,7 +77,8 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
       ]
     }
 ```
-14. Now go back and copy and make a cardType for each card. I've made blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with starts, like this:
+15. Flip the card onto its main face and make sure it looks like you want. Change you make on the faceTemplates will show up as you make them on the card.
+16. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type and text. Repeat. This deck has blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with stars, like this:
 ```
   "cardTypes": {
     "Blue 1": {
@@ -161,4 +163,4 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     }
   },
 ```
-
+17. Now click on the blue button "add one card of all 16 cardTypes." You will have two Blue 1 cards. Delete one by selecting it in the room and then clicking the red minus button at the top right of the screen.
