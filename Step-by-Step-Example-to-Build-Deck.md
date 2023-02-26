@@ -1,4 +1,4 @@
-This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color background with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 x 4) cards.
+This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards.
 
 1. On the Add Widget overlay, add a blank deck (the one with a holder and recall button but with no cards in it - middle of the far left column).
 2. Open the JSON Editor.
