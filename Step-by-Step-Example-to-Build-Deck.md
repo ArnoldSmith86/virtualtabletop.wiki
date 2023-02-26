@@ -164,3 +164,161 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
   },
 ```
 17. Now click on the blue button "add one card of all 16 cardTypes." You will have two Blue 1 cards. Delete one by selecting it in the room and then clicking the red minus button at the top right of the screen.
+
+When you are done, the complete deck widget will look like this:
+```
+{
+  "type": "deck",
+  "id": "7qj7D",
+
+  "parent": "7qj7",
+
+  "x": 12,
+  "y": 41,
+  "width": 86,
+  "height": 86,
+
+  "movable": true,
+  "movableInEdit": true,
+
+  "cardDefaults": {
+    "width": 100,
+    "height": 100,
+    "logoColor": "#1f5ca6",
+    "shapeColor": "#ffffff80"
+  },
+  "cardTypes": {
+    "Blue 1": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 1
+    },
+    "Blue 2": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 2
+    },
+    "Blue 3": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 3
+    },
+    "Blue 4": {
+      "shade": "blue",
+      "shape": "/i/icons/circle.svg",
+      "text": 4
+    },
+    "Red 1": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 1
+    },
+    "Red 2": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 2
+    },
+    "Red 3": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 3
+    },
+    "Red 4": {
+      "shade": "red",
+      "shape": "/i/icons/property.svg",
+      "text": 4
+    },
+    "Green 1": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 1
+    },
+    "Green 2": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 2
+    },
+    "Green 3": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 3
+    },
+    "Green 4": {
+      "shade": "green",
+      "shape": "/i/icons/hexagon_horizontal.svg",
+      "text": 4
+    },
+    "Orange 1": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 1
+    },
+    "Orange 2": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 2
+    },
+    "Orange 3": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 3
+    },
+    "Orange 4": {
+      "shade": "orange",
+      "shape": "/i/icons/auto_awesome.svg",
+      "text": 4
+    }
+  },
+  "faceTemplates": [
+    {
+      "border": 1,
+      "radius": 8,
+      "objects": [
+        {
+          "type": "image",
+          "width": 100,
+          "height": 100,
+          "color": "white",
+          "value": "/i/icons/vtt_logo.svg",
+          "svgReplaces": {
+            "currentColor": "logoColor"
+          }
+        }
+      ]
+    },
+    {
+      "border": 1,
+      "radius": 8,
+      "objects": [
+        {
+          "type": "image",
+          "width": 100,
+          "height": 100,
+          "svgReplaces": {
+            "currentColor": "shapeColor"
+          },
+          "dynamicProperties": {
+            "color": "shade",
+            "value": "shape"
+          }
+        },
+        {
+          "type": "text",
+          "y": 18,
+          "color": "black",
+          "fontSize": 50,
+          "textAlign": "center",
+          "width": 100,
+          "dynamicProperties": {
+            "value": "text"
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+And the cards will look like this:
+
+![Cards](https://user-images.githubusercontent.com/76912527/221432742-796f216c-fa5c-468c-ab15-3cbbee251a30.png)
