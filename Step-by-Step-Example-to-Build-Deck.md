@@ -76,16 +76,16 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
  {
     "type": "text",
     "y": 18,
-    "width": 100,
     "color": "black",
     "fontSize": 50,
     "textAlign": "center",
+    "width": 100,
     "dynamicProperties": {
       "value": "text"
     }
   }
 ```
-  - Comments: This layer will be made up of text. It is being positioned at 18px down the y axis so it will be centered on the card. The width of the text area is 100px, the full width of the card. The color of the text is black (although the default is black, so you could just delete this line; or you could make it different on each card by putting color in the dynamicProperties area). The text will be aligned horizontally in the center of its width. And there is one dynamic property: the value of the text (what text will be displayed on the card), will depend on what is listed in each cardType for the parameter "text" (but again, you could make that anything, such as "value" or "display" or whatever).
+  - Comments: This layer will be made up of text. It is being positioned at 18px down the y axis so it will be centered on the card.  The color of the text is black. The default color is black, so you could just delete this line; or you could make it different on each card by putting color in the dynamicProperties area using something like `"color":"textColor"` and then specify the textColor value on each cardType. The text will be aligned horizontally in the center of its width. The width of the text area is 100px, the full width of the card (which is why we don't need an x value). And there is one dynamic property: the value of the text (what text will be displayed on the card), will depend on what is listed in each cardType for the parameter "text" (but again, you could make that anything, such as "value" or "display" or whatever).
 16. Flip the card onto its main face and make sure it looks like you want. Changes you make on the faceTemplates will show up as you make them on the card.
 17. We added another new svgReplaces color. That needs to be added to the cardDefaults: "shapeColor": "#ffffff80". This is the color white with transparency added so it will let the card background color show through some.
 18. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type, shade, shape, and text. Repeat. This deck has blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with stars, like this:
@@ -315,10 +315,10 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
         {
           "type": "text",
           "y": 18,
-          "width": 100,
           "color": "black",
           "fontSize": 50,
           "textAlign": "center",
+          "width": 100,
           "dynamicProperties": {
             "value": "text"
           }
