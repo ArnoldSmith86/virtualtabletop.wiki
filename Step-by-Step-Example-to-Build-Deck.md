@@ -1,4 +1,4 @@
-This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards.
+This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards. If you have not already done so, review [[Cards and Decks]] for an overview of the various parts that make up a deck widget.
 
 1. On the Add Widget overlay, add a blank deck (the one with a holder and recall button but with no cards in it - middle of the far left column).
 2. Open the JSON Editor (ctrl-J).
@@ -190,9 +190,8 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
   },
 ```
 19. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then click the red minus button at the top right of the screen. The next steps are either/or depending on your preference.
-
-  19a. JSON Editor method: Select the deck again by moving your mouse over the holder and pressing the F-key for the deck or by selecting it in the widget tree. Then put your cursor on one of the "cardTypes." Finally, click the blue button "add one card of all 16 cardTypes".
-  19b. Edit Mode method: Click the Edit Mode button on the main blue and white toolbar. Click on the deck (the circle with 0). Scroll to the bottom of the overlay.  Click the blue button "All +1". Click the blue button "Update widget". Then press the Active Game button on the main toolbar.
+  * (19a). JSON Editor method: Select the deck again by moving your mouse over the holder and pressing the F-key for the deck or by selecting it in the widget tree. Then put your cursor on one of the "cardTypes." Finally, click the blue button "add one card of all 16 cardTypes".
+ *  (19b). Edit Mode method: Click the Edit Mode button on the main blue and white toolbar. Click on the deck (the circle with 0). Scroll to the bottom of the overlay.  Click the blue button "All +1". Click the blue button "Update widget". Then press the Active Game button on the main toolbar.
 
 20. If you want to make the holder the correct size for the cards, change the width and height of the holder to 108. 
 21. When you are done, the complete deck widget will look like this:
