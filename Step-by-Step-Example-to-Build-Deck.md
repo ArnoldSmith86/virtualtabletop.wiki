@@ -3,7 +3,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 1. On the Add Widget overlay, add a blank deck (the one with a holder and recall button but with no cards in it - middle of the far left column).
 2. Open the JSON Editor (ctrl-J).
 3. Select the deck (use the mouse and F-keys in the room or select the deck in the widget tree).
-4. Place your cursor on a line in the JSON in the editor that is not inside of something with brackets. A good place to put it is at the top.
+4. Your cursor should already been in a good location for the next step, but make sure your cursor is on a line in the JSON in the editor that is not inside of something with brackets. A good place to put it is at the top.
 5. Click the blue button "cardDefaults".
 6. A new property is created and your cursor is placed there. Enter a width and height so that it looks like this: 
 ```
@@ -12,11 +12,11 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     "height": 100
   },
 ```
-  - Comments: Width and height are the most common things to include in cardDefaults. The width and height that are in gray on the deck are the width and height for the deck itself (essentially useless because players do not interact with decks). This is where you would put any properties that you want on all cards. So this is where you define how high and wide your cards are. For more complicated cards, you could also put custom pile handle information, clickRoutines, etc. here.
+  - Comments: Recall that "cardDefaults" is where you would put any properties that you want on all cards. Width and height are the most common things to include in "cardDefaults" since you want at least those properties to be identical on all cards in most decks. (The width and height that are in gray on the deck are the width and height for the deck itself, which is essentially useless because players do not interact with decks). For more complicated cards, you could also put custom pile handle information, clickRoutines, etc. here.
 7. Place your cursor on the "cardTypes" row.
 8. Click the blue button "card type template."
 9. Change the name of the card type to something meaningful like "Blue 1".
-  - Commnets: This is just a reference for this type of card; it can be anything. It is not displayed on the card (unless you want it to be). It is not the "id" of a card (those are randomly generated 4 digits when the card is added using buttons as described below).
+  - Comments: This is just a reference for this type of card; it can be anything. It is not displayed on the card (unless you want it to be). It is not the "id" of a card (those are randomly generated 4 digits when the card is added using buttons as described below).
 10. We want each card to have customizable face with color, shape, and number, so change it so it looks like this:
 ```
   "cardTypes": {
@@ -26,7 +26,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
       "text": 1
    },
 ```
-  - Comments: the parameters "shade", "shape"," and "text" are just convenient labels being used. They could be changed to anything you want. The values will be specified on each card. For shade, "blue" is the color. You could use hex color values, RGB, etc. For shape, this is a link to an SVG that is part of VTT. You can also upload your own images and the link then would look like "/assets/-1187321250_39408". For text, this is a numerical value; if you want a string, put it in quotes like `"text": "Blue"`
+  - Comments: the parameters "shade", "shape"," and "text" are just convenient labels being used. They could be changed to anything you want. The values will be specified on each card using those names. The values provided in "cardTypes" are defaults that will take effect if not overridden by a particular card. For shade, "blue" is the color. You could use hex color values, RGB, etc. For shape, this is a link to an SVG that is part of VTT. You can also upload your own images and the link then would look like "/assets/-1187321250_39408". For text, this is a numerical value; if you want a string, put it in quotes like `"text": "Blue"`
 11. In the "faceTemplates" area, there will be two faces to this card. We are going to change what is added by default.  Face 0 (listed first) is the back of the card. By default, it has an image of a card back on it. We want to make it an image of the VTT logo on a white background.  Make the first face JSON look like this:
 ```
    {
@@ -173,15 +173,17 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     }
   },
 ```
-17. Now click on the blue button "add one card of all 16 cardTypes." You will have two Blue 1 cards. Delete one by selecting it in the room and then clicking the red minus button at the top right of the screen.
-18. If you want to make the holder the correct size for the cards, change the width and height of the holder to 108.
+17. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then click the red minus button at the top right of the screen. The next steps are either/or depending on your preference.
+  17a. JSON Editor method: Select the deck again by moving your mouse over the holder and pressing the F-key for the deck or by selecting it in the widget tree. Then put your cursor on one of the "cardTypes." Finally, click the blue button "add one card of all 16 cardTypes".
+  17b. Edit Mode method: Click the Edit Mode button on the main blue and white toolbar. Click on the deck (the circle with 0). Scroll to the bottom of the overlay.  Click the blue button "All +1". Click the blue button "Update widget". Then press the Active Game button on the main toolbar.
+18. If you want to make the holder the correct size for the cards, change the width and height of the holder to 108. 
 19. When you are done, the complete deck widget will look like this:
 ```
 {
   "type": "deck",
-  "id": "7qj7D",
+  "id": "ayshD",
 
-  "parent": "7qj7",
+  "parent": "aysh",
 
   "x": 12,
   "y": 41,
