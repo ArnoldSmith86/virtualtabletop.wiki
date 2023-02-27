@@ -3,6 +3,10 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 1. On the Add Widget overlay, add a blank deck (the one with a holder and recall button but with no cards in it - middle of the far left column).
 2. Open the JSON Editor (ctrl-J).
 3. Select the deck. Move the mouse over the holder and look for the F-key at the top of the screen to press to select the deck, or select the deck name in the widget tree on the right of the screen.
+
+![Step3](https://user-images.githubusercontent.com/76912527/221624031-e90c5717-ef5a-4d4f-8d11-f654153bd55e.png)
+
+
 4. Your cursor should already been in a good location for the next step, but make sure your cursor is on a line in the JSON in the editor that is not inside of something with brackets. A good place to put it is at the top.
 5. Click the blue button "cardDefaults".
 6. A new property is created and your cursor is placed there. Enter a width and height so that it looks like this: 
@@ -48,7 +52,13 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 ```
   - Comments: This adds a border 1px wide. It rounds the corners (radius) 8px. Those 2 settings apply to the entire face. After that are the objects (think "layers" of either images or text) that are on the face. This is an image type of object that is 100 x 100 (the same size as the card). The background of the image is white. The "value" is what we want the image to be; in this case it will be the VTT logo on all the cards. And it uses a VTT feature "svgReplaces" to change the color of the logo (called "currentColor") to another color to be specified on the cards (called "logoColor"). "currentColor" is the name of the color used in the SVG file. It renders as black unless changed by "svgReplaces." "logoColor" is just the label used to refer to the new color to be assigned.
 12. Now is a good time to add a card so we can see what we are doing in the room. Put the cursor on a line somewhere inside the brackets of "Blue 1". Click the "add card 1" button. You should see the card with a back appear. If you click it to flip it over, it will disappear because nothing is on the other face yet, but you can click it again and the back will reappear.
+
+![Step12](https://user-images.githubusercontent.com/76912527/221624145-5d245f39-36e5-4e15-9c69-1c35ff7fd3e6.png)
+
 13. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults." Add this new line into the "cardDefaults": `"logoColor": "#1f5ca6"`.
+
+![Step13](https://user-images.githubusercontent.com/76912527/221624202-75f6a39d-c9d2-4f6a-b74f-922ecbb6ae2a.png)
+
 14. Now we want to work on the main face (face 1). This is going to have 2 objects. The first is a background color with its associated shape and the second is the text. More complicated cards may have as many object layers that you need. So change that face to look like this:
 ```
    {
@@ -87,7 +97,13 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 ```
   - Comments: This layer will be made up of text. It is being positioned at 18px down the y axis so it will be centered on the card based on our chosen font size.  The color of the text is black. The default color is black, so you could just delete this line; or you could make it different on each card by putting color in the dynamicProperties area using something like `"color":"textColor"` and then specify the textColor value on each cardType. The size of the font is 50px. The text will be aligned horizontally in the center of its width. The width of the text area is 100px, the full width of the card (which is why we don't need an x value). And there is one dynamic property: the value of the text (what text will be displayed on the card), will depend on what is listed in each cardType for the parameter "text" (but again, you could make that anything, such as "value" or "display" or whatever).
 16. Flip the card onto its main face and make sure it looks like you want. Changes you make on the faceTemplates will show up as you make them on the card. You cannot see the text number yet because it is black on black. That is fixed in the next step.
+
+![Step16](https://user-images.githubusercontent.com/76912527/221624362-90f8c3c4-496e-4002-a47c-611543e4fd7d.png)
+
 17. We added another new svgReplaces color. That needs to be added to the "cardDefaults": `"shapeColor": "#ffffff80"`. This is the color white with transparency added so it will let the card background color show through some.
+
+![Step17](https://user-images.githubusercontent.com/76912527/221624393-bbada757-c36b-47a0-b8e9-b1b625bdef02.png)
+
 18. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type, shade, shape, and text. Repeat. This deck has blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with stars, like this:
 ```
   "cardTypes": {
@@ -173,11 +189,13 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     }
   },
 ```
-17. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then click the red minus button at the top right of the screen. The next steps are either/or depending on your preference.
-  17a. JSON Editor method: Select the deck again by moving your mouse over the holder and pressing the F-key for the deck or by selecting it in the widget tree. Then put your cursor on one of the "cardTypes." Finally, click the blue button "add one card of all 16 cardTypes".
-  17b. Edit Mode method: Click the Edit Mode button on the main blue and white toolbar. Click on the deck (the circle with 0). Scroll to the bottom of the overlay.  Click the blue button "All +1". Click the blue button "Update widget". Then press the Active Game button on the main toolbar.
-18. If you want to make the holder the correct size for the cards, change the width and height of the holder to 108. 
-19. When you are done, the complete deck widget will look like this:
+19. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then click the red minus button at the top right of the screen. The next steps are either/or depending on your preference.
+
+  19a. JSON Editor method: Select the deck again by moving your mouse over the holder and pressing the F-key for the deck or by selecting it in the widget tree. Then put your cursor on one of the "cardTypes." Finally, click the blue button "add one card of all 16 cardTypes".
+  19b. Edit Mode method: Click the Edit Mode button on the main blue and white toolbar. Click on the deck (the circle with 0). Scroll to the bottom of the overlay.  Click the blue button "All +1". Click the blue button "Update widget". Then press the Active Game button on the main toolbar.
+
+20. If you want to make the holder the correct size for the cards, change the width and height of the holder to 108. 
+21. When you are done, the complete deck widget will look like this:
 ```
 {
   "type": "deck",
