@@ -2,12 +2,11 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 
 1. On the Add Widget overlay, add a blank deck (the one with a holder and recall button but with no cards in it - middle of the far left column).
 2. Open the JSON Editor (ctrl-J).
-3. Select the deck. Move the mouse over the holder and look for the F-key at the top of the screen to press to select the deck, or select the deck name in the widget tree on the right of the screen.
+3. Select the deck by moving the mouse over the holder and look for the F-key at the top of the screen to press to select the deck, or by selecting the deck name in the widget tree on the right of the screen.
 
 ![Step3](https://user-images.githubusercontent.com/76912527/221624031-e90c5717-ef5a-4d4f-8d11-f654153bd55e.png)
 
-
-4. Your cursor should already been in a good location for the next step, but make sure your cursor is on a line in the JSON in the editor that is not inside of something with brackets. A good place to put it is at the top.
+4. Your cursor should already be in a good location for the next step, but make sure your cursor is on a line in the JSON in the editor that is not inside of something with brackets. A good place to put it is at the top.
 5. Click the blue button "cardDefaults".
 6. A new property is created and your cursor is placed there. Enter a width and height so that it looks like this: 
 ```
