@@ -79,7 +79,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
       ]
     }
 ```
-  - Comments: This sets the same border and rounded corners. This is another image type object that is the same size as the card. The image color is also being replaced, this time with "shapeColor". And this object layer uses dyanmicProperties which will be set on each card in "cardTypes". The color of the image will be referred to as its shade and the value (the image link itself) is being called its shape, but those labels could be anything.
+  - Comments: This sets the same border and rounded corners. This is another image type object that is the same size as the card. The image color is also being replaced, this time with "shapeColor". And this object layer uses "dynamicProperties" which will be set on each card in "cardTypes". The color of the image will be referred to as its shade and the value (the image link itself) is being called its shape, but those labels could be anything.
 15. Position the cursor in the objects area of this face. Click the blue button "text template" to add another object layer. Change it to:
 ```
  {
