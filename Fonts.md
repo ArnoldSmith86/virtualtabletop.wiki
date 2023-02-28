@@ -338,7 +338,9 @@ Hundreds more glyphs are available through Google's Material Icon font.  To use 
 
 `"classes":"material-icons"`
 
-Once the font has been activated, the text property of the widget should be changed to the name of the icon as it appears on https://fonts.google.com/icons. There are too many to list here, but you should use all lowercase letters and if the name of the icon is more than one word, use an underscore, just like is used in the VTT-Symbols font.
+This is the equivalent of the "filled" style. You can also use the other styles. Instead of "material-icons", you can also use "material-icons-outline", "material-icons-round", "material-icons-sharp", and "material-icons-twotone".
+
+Once the font has been activated, the text property of the widget should be changed to the name of the icon as it appears on https://fonts.google.com/icons?icon.set=Material+Icons. There are too many to list here, but you should use all lowercase letters and if the name of the icon is more than one word, use an underscore, just like is used in the VTT-Symbols font.
 
 On the Google page, you will also options to view Material Symbols. These are a newer version of Material Icons and there is not perfect overlap between the two groups.  VTT does not natively support Material Symbols but you could also download the icons you need as SVGs and just upload it to your room as an image.
 
