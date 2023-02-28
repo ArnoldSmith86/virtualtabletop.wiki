@@ -8,6 +8,7 @@
 * [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#json-editor)
 * [Editing VTT Symbols Font](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-vtt-symbols-font)
 * [Editing Public Library](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-public-library)
+* [Editing Custom CSS](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-custom-CSS)
 
 # Node.js, NPM and nodemon
 
@@ -164,3 +165,7 @@ The VTT Symbols font files (.woff and .woff2 file types in the assets/fonts dire
 # Editing Public Library
 
 In the file config.json in the main directory, set `"allowPublicLibraryEdits": true,`  After making this change, you will have the option to edit public library games, tutorials, and assets.  When creating a new game, tutorial, or asset from your Game Shelf, you will have a new option to add game to public library.
+
+# Editing Custom CSS
+
+In the client/css folder is an empty "custom.css" file. This exists to support a particular use case of someone running a custom server. If you want to run your own server and customize the css, you can add that in this file and it will be applied to your server. You could use custom fonts, colors, or logos; limit the visibility of parts of the user interface; and do almost anything else that css can do.
