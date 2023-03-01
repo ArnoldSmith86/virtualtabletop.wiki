@@ -395,7 +395,7 @@ Parameters:
 * yOffset: _number_ - the y offset applied to the cloned widget(s) relative to the position of the original widget (default: 0). When `"recursive":true`, then only the y value of the root widgets are modified.
 * properties: _array of properties_ - properties to be set in each cloned widget. When `"recursive":true`, then only the properties of the root widgets are set.
 * recursive: _true/false_ - if true, all descendants of the source will also be cloned (default: false)
-* collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_). Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
+* collection: _collection name_ - specifies a collection to receive all the widgets created by this command (defaults to _DEFAULT_). Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection. When `"recursive":true`, then only the root widgets are included in the collection.
 
 ```JS
 {
