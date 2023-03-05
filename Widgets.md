@@ -13,7 +13,7 @@ VirtualTabletop uses various types of _widgets_ as a visual representation of ob
 
 * 3D objects (e.g. meeples, chess pieces, etc.). A 3D object is typically represented as a [_BasicWidget_](#basicwidget), a [_card_](#card) or a [_holder_](#holder). Use [_cards_](#card) when you need the object to be stackable in a pile, so players can see how many are stacked together and move them as a group. Use a [_holder_](#holder) when you need the object to have one or more "slots" where other game pieces can be placed in or taken out (e.g. a card holder).
 
-* Randomizer objects (e.g. dice, spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a [_spinner_](#spinner) or a [_card_](#card). Use [_cards_](#card) if you need the objects to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that [_cards_](#card) in VirtualTabletop can have more than two sides/faces, so a typical die could be represented by a 6-sided [_card_](#card) which can be flipped to a random side using [routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).
+* Randomizer objects (e.g. [_dice_](#dice), spin wheels, "tossable" figures, etc.). Anything that is used to determine a random value is typically represented as a [_spinner_](#spinner) or a [_card_](#card). Use [_cards_](#card) if you need the objects to be stackable in a pile, so players can see how many are stacked together and move them as a group. Note that [_cards_](#card) in VirtualTabletop can have more than two sides/faces, so a typical die could be represented by a 6-sided [_card_](#card) which can be flipped to a random side using [routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).
 
 * Timers are represented by [_timers_](#timer), which are programmable count-down or count-up widgets that can cause routines to execute at prespecified times.
 
@@ -33,6 +33,7 @@ VirtualTabletop offers the following widgets (in alphabetical order):
 - [Canvas](#canvas)
 - [Card](#card)
 - [Deck](#deck)
+- [Dice](#dice)
 - [Holder](#holder)
 - [Label](#label)
 - [Pile](#pile)
@@ -185,6 +186,36 @@ See [[Cards and Decks]] for more detailed information regarding these properties
 | faceTemplates | []              | The definition of how the different faces of the cards look like. Here is an example from the Rotation tutorial: `[ {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "static", "value": "/i/cards-default/2B.svg"}] }, {"border": false,"radius": 8,"objects": [{"type": "image", "x": 0, "y": 0, "width": 103, "height": 160, "valueType": "dynamic", "value": "image"  }] } ]`.|
 | typeClasses | "widget deck"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the deck its default appearance and hides it in play mode. |
 | width, height | 86              | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Please note that this has nothing to do with the cards and only affects the edit mode representation of the deck. |
+
+# Dice
+
+Dice consist of 1 to n faces. When clicked, a random face is chosen and displayed and a short animation activates to indicate that a dice roll has taken place. Dice faces can be pips, alphanumeric text, images, or any combination of those. Several standard dice types that have analogs in the physical world can also have a 3D appearance.
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| activeFace  | 0      | The index of the currently visible dice face. This is what changes when you click the dice (or activate the dice using a `routine`). The faces are defined in the _faces_.  |
+| borderColor | null | The border color to use. If not set, pipColor is used. It is exposed as css variable  `--borderColor` and used in building the css variable `--faceBorder`. Set `--faceBorder` in a css property if further customization of the border is desired.  Works as a property on the dice for all faces or as an individual parameter on specific faces. |
+| borderRadius  | 16%   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.  Ignored for 3D dice except d2 and d6. |
+| classes  | "shaking"  | Same property as in the [the global properties](#global-properties-for-every-widget) but with a different default value. "shaking" triggers a shaking animation when 2D dice are rolled. "shaking" has no effect on 3D dice. 2D dice can also be shaped with shape classes: "triangle", "pentagon". |
+| clickable  | true   |Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.  |
+| color  | "white"   | This is the color of the die face. The color can be any value supported by CSS.  It is exposed as the CSS variable `--backgroundColor`.  Works as a property on the dice for all faces or as an individual parameter on specific faces.|
+| layer  | 1    |Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.  This puts dice on the same layer as basic widgets.  |
+| movable  | false   |  Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.  |
+| faces  | [1,2,3,4,5,6]  | Sets the number of faces and what displays on each face. To display text, use something like ["A","B","C"]. To display images, use something like ["/assets/-842670760_893","/assets/1040634397_2463"]. Array items can also be objects that set widget properties similar to faces on [Basic Widget](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#basicwidget). |
+| faceCSS | null  | When used as a property on the dice, sets css parameters for all faces. Can also be used on individual face(s) when using the object form of faces in which case it sets css parameters only for that face. |
+| image | null |The url to an image to display on dice faces. Typically set via an object in _faces_. If set in the widget, it will be applied as a background image for any face that does not specify an image. If set via an object in _faces_, _value_ will not be used to create text on the face (use _text_ or _pips_ if both the image and text should appear).|
+| imageScale | 0.8 |  When using images on a die, this property provides a convenient way to adjust the image size. Decrease this value to make the image smaller if undesired clipping occurs, increase this value to make the image larger (clipping image edges). Works as a property on the dice for all faces or as an individual parameter on specific faces.|
+| pips | null | If set to an integer from 1 to 9, the dice face will display a pip symbol for the number (regardless of other properties). Returned for _value_ if neither _text_ nor _value_ are set. Typically set via an object in _faces_.|
+| pipColor  | null  (but displays as either black or white)  | This is the color of the pips (or text) on the dice as well as the border (unless _borderColor_ is set).  It is exposed as the CSS variable `--pipColor`. If not set, it defaults to black or white to contrast with _color_. Works as a property on the dice for all faces or as an individual parameter on specific faces. |
+| pipSymbols  | null   | This property controls how _value_ is displayed if it is a whole number 1-9. When _true_, pip symbols will be used. When _false_ numerals will be used. For 2D dice and "d6" the default is equivalent to _true_, otherwise the default is equivalent to _false_. Does not apply to faces created from an object. |
+| rollCount  | 0  | Used in the randomization and animation process. Increments by 1 each time the dice is rolled.  Changing this will trigger an animation but will return to the same face. |
+| rollTime | 800  |  The length of time the dice animation displays, in milliseconds. Applies to both 3D roll animation and 2D shaking animation |
+| shape3d  | false  | When _false_, will display a dice with a 2-dimensional appearance. When _true_, will display a dice with a 3-dimensional appearance. Shapes with 2, 4, 6, 8, 10, 12, and 20 sides are available. The shape with the fewest excess sides is chosen. For example, with 5 faces in _faces_ and this property set to true, a 6-sided dice will display with one side missing (the missing side will never come up in a roll). When clicked, the dice is "rolled" in 3-dimensions.<br><br>Setting this property to a number that matches the number of sides on an available shape will force that shape to be used regardless of the number of faces defined by _faces_. If more faces are defined then the shape has sides, some faces will share a side. Each face in _faces_ will still have equal probability of being rolled and the correct face will be displayed.<br><br>Specific shape options can also be selected by name. The shapes are "d2", "d4", "d6", "d8", "d12", and "d20". The "d2" shape is 2-sided but has some thickness and spins around the horizontal axis when rolled. The color of the "d2-flip" edge is exposed as css variable `--edgeColor` and defaults to `--borderColor`. |
+| swapTime | 500  |  The length of time of the transition between face changes, in milliseconds. Effective only for 3D dice. Should not be greater than rollTime. |
+| text | null | The text to display on the dice face (ignored if pips is defined). Use empty string `""` if image without text is desired. Returned for _value_ if _value_ is not set. Typically set via an object in _faces_. | 
+| typeClasses  | "widgetDice"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the dice its appearance and should not be changed. |
+| value  | null | The value associated with a face. This property is not visible in the JSON Editor. Will be displayed on the face if neither _pips_ nor _text_ is set. Can be read by `routines` to take actions based on what dice face is visible after a roll. If set by a routine, the _activeFace_ will be changed to the first face matching the value (if one exists, this check includes values returned from _pips_ and _text_ in a face object). This is the default property set if the item from _faces_ is not an object. |
+| width, height  | 50   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.  |
 
 # Holder
 
