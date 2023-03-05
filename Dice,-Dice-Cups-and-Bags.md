@@ -1,3 +1,5 @@
+Note: this is an old entry. As of March 2023 (PR #1167), a Dice widget type has been added. This should be reviewed and updated or deleted.
+
 Dice can be represented in VTT as Spinners, Cards or BasicWidgets, each having their own merits and drawbacks as described in the following list:
 
 |  #  |                                            Requirement                                            | Spinner  |    Card    | BasicWidget |
