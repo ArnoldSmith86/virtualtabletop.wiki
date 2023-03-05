@@ -73,4 +73,33 @@ Property replacement only works in the widget's css property, not properties tha
 
 Note that child widgets can also be targeted by starting the selector with a space according to css selector rules; however, a planned change to the DOM structure of widgets and their children may mean that selectors using this feature may need to be changed in the near future.
 
-Finally, note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
+Also note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color, or dice as described below). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
+
+Like some other widgets, [dice](#dice) have their own set of css values that can be changed.  The easiest way is using the "faceCSS" property.  It works as a property on the dice for all faces or as an individual parameter on specific faces. 
+
+For example, to change the font size for all faces, place the following as a property on the dice:
+
+```
+"faceCSS": {
+   "font-size": "25px"
+ }
+```
+Or to set a different font size on each face, put the "faceCSS" as a parameter in the "faces" object like this:
+
+```
+ "faces": [
+    {
+      "text": "Hello",
+      "faceCSS": {
+        "font-size": "25px"
+      }
+    },
+    {
+      "text": "Hi",
+      "faceCSS": {
+        "font-size": "30px"
+      }
+    }
+ ]
+```
+A few dice specific css variables are also available to further tweak the appearance, including:  `--faceBorder`, `--borderColor`, `--pipColor`, and `--edgeColor`, which are explained at [Dice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#dice).
