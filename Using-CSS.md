@@ -75,7 +75,7 @@ Note that child widgets can also be targeted by starting the selector with a spa
 
 Also note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color, or dice as described below). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
 
-Like some other widgets, [dice](#dice) have their own set of css values that can be changed.  The easiest way is using the "faceCSS" property.  It works as a property on the dice for all faces or as an individual parameter on specific faces. 
+Like some other widgets, [dice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#dice) have their own set of css values that can be changed.  The easiest way is using the "faceCSS" property.  It works as a property on the dice for all faces or as an individual parameter on specific faces. 
 
 For example, to change the font size for all faces, place the following as a property on the dice:
 
