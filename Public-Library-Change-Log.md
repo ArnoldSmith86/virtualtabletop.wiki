@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|March 2023|Alphabet Soup<br/>Easy Flow<br/>Into the Castle<br/>Maki Roll<br/>Sashimi Dice<br/>| Dice | |
+|March 2023|Alphabet Soup<br/>Easy Flow<br/>Into the Castle<br/>Maki Roll<br/>Sashimi Dice<br/>King of Dice| Dice | |
 |February 2023|Fowl Play| Routines (gameStartRoutine)<br/>CSS (animatePropertyChange) | |
 |January 2023|Egyptian Epochs<br/>Flight<br/>Senet<br/>Cards Against Humanity |Scoreboard<br/>FUNCTIONS: SCORE<br/>CSS (Transitions)<br/>CSS (Transform)<br/>Color<br/>Seats and TURN (Routines)<br/>~Skip~ | |
 |September 2022|Dungeon Speeders| | |
