@@ -41,5 +41,4 @@
 ### 6. Changes
  - **[Potential Upcoming Changes](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Upcoming-Changes)**
  - **[[Version Upgrades]]**
- - **[[Dice, Dice Cups and Bags]]**
  - **[[Public Library Change Log]]**
