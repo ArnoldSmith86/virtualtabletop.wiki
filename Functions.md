@@ -411,8 +411,6 @@ Parameters:
 }
 ```
 
-
-
 ## COUNT
 
 This function determines the size of a _collection_ and stores the result in a _variable_.
@@ -573,6 +571,8 @@ This function reads a given _property_ (default _id_) of a single widget in a _c
 Parameters:
 * collection: _collection_ - specifies the collection of widgets to use (defaults to DEFAULT collection).
 * property: _property name_
+   * Scalar value: In the form `"property": "foobar"`, `GET` will return the value of the "foobar" property from the widget(s) in the collection.
+   * Array value: In the form `"property": ["css","default","background"]`, `GET` will return the value of the subproperty of an object from the widget(s) in the collection. In this example, it will return the value "red" if the css is: `"css":{"default":{"background":"red"}}`. The array form of `GET` uses the value at the 0 index position as the name of the property and subsequent values are layers within the object.
 * variable: _variable name_ - specifies the variable to store the result in (defaults to the name of the _property_ parameter).
 * aggregation: _first / last / sum / average / median / min / max / array_ - specifies how the value is determined for multiple widgets (defaults to "first")
 * skipMissing: _true / false_ - allows to skip properties that have no value (not even "" or 0)
