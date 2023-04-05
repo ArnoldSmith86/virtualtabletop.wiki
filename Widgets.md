@@ -321,7 +321,7 @@ In all forms, the seats that are actually displayed are also modified by the `sh
 
 If `seat` specifies an array of seats (or is null), then the `_totals` property is an array as described above. If it specifies teams, then `_totals` is an array whose zeroth entry is null and whose subsequent entries are the total score for each team in turn, again in the same order as specified in the `seat` parameter. In all cases, if `showTotals` is false, `_totals` will be null.
 
-Clicking on a scoreboard will bring up a dialog that allows the user to set the score of any existing round (or to add a new round) of any player in that scoreboard (or, if the scoreboard shows totals only, to set the total for any player). Note that the current value of the player's score is *not* populated in the edit field.
+Clicking on a scoreboard will bring up a dialog that allows the user to set the score of any existing round (or to add a new round) of any player in that scoreboard (or, if the scoreboard shows totals only, to set the total for any player). Note that the current value of the player's score is *not* populated in the edit field. However, the `playerName` and `currentRound are pre-selected in the drop-down menu.
 
 # Seat
 
