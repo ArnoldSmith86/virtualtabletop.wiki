@@ -83,8 +83,6 @@ About 200 glyphs have been incorporated into a special font with icons specifica
 
 To see examples of what each symbol looks like, go to [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). Once the font has been activated, the text property of the widget should be changed to the liga shorthand for the symbol according to the following list. Items listed in parenthesis are alternate liga for the same icon:
 
-
-* book (book_closed)
 * +0 (add_circle_hollow)
 * +O (add_circle)
 * +[] (add_square)
@@ -93,9 +91,9 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * <- (←) (arrow_left)
 * -> (→) (arrow_right)
 * ^- (arrow_up)
-* magic (auto_awesome)
-* magic_settings (auto_settings)
+* book (book_closed)
 * book_open
+* book_open_lines
 * book_page
 * card_0
 * card_1
@@ -160,6 +158,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * close_circle (cancel_circle)
 * close_square (cancel_square)
 * close (cancel)
+* clubs
 * coin_3d
 * collection
 * color (palette)
@@ -172,6 +171,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * deck_remove (-deck)
 * deck
 * delete
+* diamonds
 * die_add (+die)
 * die_face_1
 * die_face_2
@@ -198,6 +198,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * group (team)
 * hand_back (hand)
 * hand_front
+* hearts
 * height
 * help_circle_hollow
 * help_circle (help)
@@ -219,6 +220,8 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * location_pin
 * location_target (location)
 * locked
+* magic (auto_awesome)
+* magic_settings (auto_settings)
 * map
 * meeple_3d
 * meeple
@@ -275,6 +278,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * skip_previous (previous_turn)
 * sort_ascending
 * sort_descending
+* spades
 * square (cube)
 * square (cube)
 * subproperty_add (+subproperty)
