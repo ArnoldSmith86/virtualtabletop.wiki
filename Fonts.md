@@ -83,16 +83,7 @@ About 200 glyphs have been incorporated into a special font with icons specifica
 
 To see examples of what each symbol looks like, go to [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). Once the font has been activated, the text property of the widget should be changed to the liga shorthand for the symbol according to the following list. Items listed in parenthesis are alternate liga for the same icon:
 
-* vtt_logo
-* triangle_hollow
 
-
-* paw_print (track)
-* thumbs_down
-* thumbs_up
-* triangle
-* warning
-* book_open_lines
 * book (book_closed)
 * +0 (add_circle_hollow)
 * +O (add_circle)
@@ -232,6 +223,7 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * meeple_3d
 * meeple
 * nolock (lock\)
+* paw_print (track)
 * pawn
 * people (couple)
 * person_circle
@@ -283,16 +275,21 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * skip_previous (previous_turn)
 * sort_ascending
 * sort_descending
-* style
+* square (cube)
+* square (cube)
 * subproperty_add (+subproperty)
 * subproperty_remove (-subproperty)
 * subproperty
 * tag
+* thumbs_down
+* thumbs_up
 * time
 * timer
 * to_bottom
 * to_top
 * trash
+* triangle
+* triangle_hollow
 * tutorial
 * undo
 * unlocked (unlock)
@@ -306,6 +303,8 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * volume_down (volume-)
 * volume_off (volume\)
 * volume_up (volume+)
+* vtt_logo
+* warning
 * widget_add (+widget)
 * widget_remove (-widget)
 * widget
