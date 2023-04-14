@@ -84,17 +84,9 @@ About 200 glyphs have been incorporated into a special font with icons specifica
 To see examples of what each symbol looks like, go to [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). Once the font has been activated, the text property of the widget should be changed to the liga shorthand for the symbol according to the following list. Items listed in parenthesis are alternate liga for the same icon:
 
 * vtt_logo
-* circle_hollow
-* circle (cylinder)
 * triangle_hollow
-* square (cube)
-* check_round_hollow
-* check_round
-* check_square
-* check
-* check_double (double_check)
-* hand_back (hand)
-* hand_front
+
+
 * paw_print (track)
 * thumbs_down
 * thumbs_up
@@ -165,8 +157,14 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * card_Z
 * card
 * cards
-* chair_square
 * chair
+* check
+* check_double (double_check)
+* check_round_hollow
+* check_round
+* chair_square
+* circle_hollow
+* circle (cylinder)
 * close_circle_hollow (cancel_circle_hollow)
 * close_circle (cancel_circle)
 * close_square (cancel_square)
@@ -207,6 +205,8 @@ To see examples of what each symbol looks like, go to [https://virtualtabletop.i
 * functions (function)
 * grid
 * group (team)
+* hand_back (hand)
+* hand_front
 * height
 * help_circle_hollow
 * help_circle (help)
