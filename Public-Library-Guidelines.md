@@ -96,6 +96,7 @@ The following list of resources is provided to get you started with websites tha
 * https://purepng.com
 * https://pxhere.com
 * https://rawpixel.com
+* https://www.skeletoncodemachine.com/p/public-domain-art-resources
 * https://speakthesky.itch.io/typeface-dicier
 * https://www.svgrepo.com/
 * https://thenounproject.org
