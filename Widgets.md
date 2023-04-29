@@ -278,7 +278,7 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 
 # Scoreboard
 
-Scoreboard widgets work in connection with [Seats](#seat) to display numerical information in table form.  A typical use case would be displaying a score tally.  There can be one or more scoreboard widgets in a room.
+Scoreboard widgets work in connection with [Seats](#seat) to display information in table form.  A typical use case would be displaying a score tally.  There can be one or more scoreboard widgets in a room.
 
 | Property  | Default value       | Description           | Tutorial              |
 | --------  | ------------------- | --------------------- | --------------------- |
