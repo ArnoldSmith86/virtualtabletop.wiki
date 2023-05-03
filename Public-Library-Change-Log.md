@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|May 2023|Floodplain Frenzy| | |
+|May 2023|Floodplain Frenzy<br/>Safari Scramble| | |
 |April 2023|Knaves| | |
 |March 2023|Alphabet Soup<br/>Easy Flow<br/>Into the Castle<br/>Maki Roll<br/>Sashimi Dice<br/>King of Dice<br/>Hnefatafl| Dice<br/>FUNCTIONS: GET (Sub-Properties) | |
 |February 2023|Fowl Play| Routines (gameStartRoutine)<br/>CSS (animatePropertyChange) | |
