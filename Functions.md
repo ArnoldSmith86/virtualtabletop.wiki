@@ -861,8 +861,8 @@ Note that cards are the only widgets with a deck property. In case you add this 
 
 Parameters:
 * holder: _holderID_ - specifies the holder that contains the widgets to recall.
-* inHolder: _true/false_ - determines whether cards that are not in holders are affected as well. The default is _true_ causing all cards, even those in holders, to be moved.
-* owned: _true/false_ - determines whether cards belonging to a player (in their hand) are affected as well. The default is _true_, causing all cards of the deck to be moved.
+* inHolder: _true/false_ - determines whether cards that are not in holders are affected as well. The default is _true_ causing all cards to be recalled. If set to _false_, cards that in holders will not be recalled.
+* owned: _true/false_ - determines whether cards belonging to a player (in their hand) are affected as well. The default is _true_, causing all cards of the deck to be recalled.
 
 ```JS
 {
