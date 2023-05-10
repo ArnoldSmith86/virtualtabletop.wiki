@@ -860,7 +860,8 @@ This functions moves cards back into the holder they are associated with via _de
 Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
 
 Parameters:
-* holder: _holderID_ - specifies the holder that contains the widgets to recall
+* holder: _holderID_ - specifies the holder that contains the widgets to recall.
+* inHolder: _true/false_ - determines whether cards that are not in holders are affected as well. The default is _true_ causing all cards, even those in holders, to be moved.
 * owned: _true/false_ - determines whether cards belonging to a player (in their hand) are affected as well. The default is _true_, causing all cards of the deck to be moved.
 
 ```JS
