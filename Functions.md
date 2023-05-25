@@ -599,7 +599,7 @@ Any variables or collections of the main routine are also available in the then/
 
 Parameters:
 * condition: _number or string_ - a value that is evaluated as true or false
-* relation: _< / <= / == / === / != / >= / > / in_  - the comparison operator for operand 1 & 2 (defaults to ==)
+* relation: _< / <= / == / != / >= / >_  - the comparison operator for operand 1 & 2 (defaults to ==)
 * operand1: _number or string_ - the value being compared to operand2
 * operand2: _number or string_ - the value to compare against (omitted to compare against `null`)
 * thenRoutine: _routine_ - the routine to execute if the condition evaluated as true
