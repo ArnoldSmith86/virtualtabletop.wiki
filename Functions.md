@@ -24,7 +24,7 @@ VTT offers the following functions (in alphabetical order) for use in [_routines
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
 * [SORT](#sort) to rearrange the stacking order of widgets by order
 * [TIMER](#timer) to execute automations related to the timer widget *
-* [TURN](#turn) to change whose turn it is in a game from among participating seats
+* [TURN](#turn) to change whose turn it is in a game from among participating seats *
 
 *[CANVAS](#canvas), [SCORE](#score), [TIMER](#timer), and [TURN](#turn) are functions directly related to one specific widget type. They were created according to the need of the composed widgets created for canvas, scoreboards, timers, and seats.
 
