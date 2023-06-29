@@ -4,6 +4,8 @@ To play a game, in a modern browser or newish mobile device, go to [https://virt
 
 The room has a menu bar with blue and white buttons (text and/or icons depending on the screen size) as well as an area for playing games.
 
+Here is a link to a video that shows how to do some of the basics:  https://www.youtube.com/watch?v=hcmuitzpEo4
+
 ## Game Shelf
 
 The Game Shelf is the first in a series of buttons on the blue and white menu sidebar.
