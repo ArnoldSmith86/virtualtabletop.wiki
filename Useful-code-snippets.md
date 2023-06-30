@@ -736,6 +736,7 @@ This will prevent cards added to a holder from extending beyond the right edge o
         }
       ]
     }
+  ]
 ```
 
 ## Use enterRoutine with new pile
