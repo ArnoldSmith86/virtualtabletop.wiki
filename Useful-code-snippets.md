@@ -457,7 +457,7 @@ Given an array in `array`, this code returns a de-duplicated array in `result` (
 
 ## Autosize holder
 
-To make a holder exactly fit the size of the stacked and aligned widgets it contains (assuming they are all the same width), insert the following code into the holder. Set `hAnchorPos` to be "left", "right", or "center", depending on which way you want the holder to expand. Set `minWidth` to the size that contains one widget, which in the case of a standard deck of cards is 111. `stackOffsetX` can be whatever number best suits the layout. This routine does not work properly for "hands" (`childrenPerOwner:true`). If you need this technique for hands, see the Autosize Holder demo room (Hands variant) in [https://virtualtabletop.io/DemoLibrary](https://virtualtabletop.io/DemoLibrary).
+To make a holder exactly fit the size of the stacked and aligned widgets it contains (assuming they are all the same width), insert the following code into the holder. Set `hAnchorPos` to be "left", "right", or "center", depending on which way you want the holder to expand. Set `minWidth` to the size that contains one widget, which in the case of a standard deck of cards is 111. `stackOffsetX` can be whatever number best suits the layout. This routine does not work properly for "hands" (`childrenPerOwner:true`). If you need this technique for hands, see the Autosize Holder demo room (Hands variant) in [https://virtualtabletop.io/DemoLibrary](https://virtualtabletop.io/DemoLibrary). The hand option does not make the cards fit into the given space, however. It expands the hand to be the size of the cards.
 
 ```JSON
 "enterRoutine": [
