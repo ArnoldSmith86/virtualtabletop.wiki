@@ -14,4 +14,4 @@ If you want to modify an existing game, or do game development, you should start
 
 Finally, if you want to contribute to VTT development, please read [[Helping Out]].
 
-Enjoy! And don't be shy about asking questions in Discord; you will find a helpful and responsive audience.
+Enjoy! And don't be shy about asking questions in [Discord](https://discord.gg/CEZz7wny9T); you will find a helpful and responsive audience.
