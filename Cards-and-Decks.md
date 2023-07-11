@@ -75,6 +75,8 @@ _cardDefaults_ contain default properties that apply to every card in a _deck_. 
 
 _cardTypes_ contains properties that only apply to a specific type of card (e.g. an Ace of Clubs, shown).  The values of properties for each _cardType_ that are entered in the Deck Editor are stored in _cardTypes_.  Properties set in _cardTypes_ override properties set in _cardDefaults_.
 
+Each _cardType_ will often contain specific images.  For example, a `dynamicProperties` reference in a _faceTemplates_ object may be `"nest": "/assets/-1177660470_1251"`.  "Nest" is the variable and that assets reference is the link to an image uploaded into VTT. An a different card, the nest might reference a difference asset image. Another (more complicated, but easier to adjust once completed) method is demonstrated in the [Demo Library](https://virtualtabletop.io/DemoLibrary) in the Card Images with CSS Classes room. Using the methods demonstrated there, you could do something like `"nest": "bigNest"` and `"nest": "littleNest"`. In that case bigNest and littleNest would have the asset links on the card deck and changes to the image would be applied across all the cards.
+
 ## _faceTemplates_
 
 _faceTemplates_ is used to define the layout for each face of the cards. 
