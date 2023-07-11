@@ -180,6 +180,7 @@ Note that the first character in a string has index 0.
    
 - `replace`: Searches operand1 for the first occurrence of the string in operand2 and replaces it with the string in operand3
 - `replaceAll`: Searches operand1 for all occurrences of the string in operand2 and replaces them with the string in operand3
+- `shuffle`: Shuffles the elements in operand1 (a string or array) and returns the resulting string or array
 - `toLocaleLowerCase`: Converts operand1 to lower case with respect to current locale settings
 - `toLocaleUpperCase`: Converts operand1 to uper case with respect to current locale settings
 - `toLowerCase`: Converts operand1 to lower case
@@ -228,6 +229,7 @@ Note that all array functions also work on strings.
 
 - `pop`: Removes the last element of the array in operand1 and returns that element
 - `shift`: Removes the first element of the array in operand1 and returns that element
+- `shuffle`: Shuffles the elements in operand1 (a string or array) and returns the resulting string or array
 
   </details>
   
