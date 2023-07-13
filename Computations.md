@@ -1,17 +1,21 @@
 ## Computations overview
 
-These functions perform various computations with the given operands. The `operation` is one of the functions listed below. There up to three operands, each of which may in general be a number, a string, or an array. Any missing required operand defaults to 1.
-Operations accepting a single parameter should be written
+These functions perform various computations with the given operands. The `operation` is one of the functions listed below. There up to three operands, each of which may in general be a number, a string, or an array. Any missing required operand defaults to 1.  There are three possible ways to write the operations, depending on the computation being performed.
+
+1. Operations accepting a single parameter should be written:
 
   `operation` _operand1_
   
-Operations accepting two or three parameters may be written either as 
+2. Operations accepting two or three parameters may be written in either of these formats: 
 
-  _operand1_ `operation` _operand2_ _[operand3]_ 
-
-or as 
+  _operand1_ `operation` _operand2_ _[operand3]_
+  
 
   `operation` _operand1_ _operand2_ _[operand3]_.
+
+3. Most mathematical functions and the logical comparison functions can have unlimited operations and be nested using parenthesis:
+
+  _operand1_ `operation` _operand2_ `operation` _operand3_ `operation` _operand4_ 
 
 ## Mathematical Functions and Constants
 
@@ -19,12 +23,15 @@ or as
 <summary>Basic math</summary>  
 
 These operations work with numbers only, except for addition. Otherwise, if the operands contain a string, the result is 0:
+
 - `+` (Addition):  Returns _operand1 + operand2_. If the operands are strings, they will be concatenated   
 - `-` (Subtraction): Returns _operand1 - operand2_.
 - `*` (Multiplication): Returns _operand1 * operand2_.
 - `**` (Exponentiation): Returns _operand1^operand2_.
 - `/` (Division): Returns _operand1/operand2_.
 - `%` (Remainder): Returns the integer remainder of dividing operand1 by operand2  
+
+Each of these operations except for `%`can be combined using any number of operations and can be nested using parenthesis. For example, `"var total = ((${a} + ${b} + ${c}) * (${d} * ${e})) / (9 + 1) ** 5"` is a valid syntax.
 </details>
 
 <details>
@@ -132,6 +139,8 @@ These operations work with numbers and strings:
 - `&&` (Logical AND): Returns true if both operand1 and operand2 are true
 - `||` (Logical OR): Returns true if either operand1 or operand2 is true
 - `!` (Logical NOT): Inverts the truthiness of operand1. Returns true if operand1 can not be converted to true
+
+Each of these operations can be combined using any number of operations and can be nested using parenthesis. For example, `"var check = ${a} && !${b} || ${c} && ${d}"` is a valid syntax.
 </details>
 
 <details>
