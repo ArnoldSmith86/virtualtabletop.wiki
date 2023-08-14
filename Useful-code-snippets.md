@@ -32,7 +32,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Shuffle in place](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Shuffle-in-place-1)
 
-### [Move to holders connected to occupied seats](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Move-to-holders-connected-to-occupied-seats-1)
+### [Move to holders connected to occupied seats](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Move-to-holders-connected-to-occupied-seats-1)
 
 ***
 
