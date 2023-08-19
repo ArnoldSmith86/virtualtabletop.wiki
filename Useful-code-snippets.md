@@ -34,6 +34,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Move to holders connected to occupied seats](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#move-to-holders-connected-to-occupied-seats-1)
 
+### [Toggle visibility to seats as an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#toggle-visibility-to-seats-as-an-array-1)
+
 ***
 
 
@@ -857,4 +859,41 @@ This code looks for seats that are occupied.  For each seat that is occupied, it
     }
   ]
 }
+```
+
+## Toggle visibility to seats as an array
+This code will toggle visibility for "myWidget" on and off for each player that presses the button. This only works for players that are in seats. 
+
+```
+"var visibleToSeats = ${PROPERTY onlyVisibleForSeat OF myWidget}",
+"var checkArray = ${visibleToSeats} isArray",
+{
+  "func": "IF",
+  "condition": "${checkArray}",
+  "elseRoutine": [
+    "var visibleToSeats = []"
+  ]
+},
+"var inVisibility = ${visibleToSeats} indexOf ${seatID}",
+{
+  "func": "IF",
+  "operand1": "${inVisibility}",
+  "relation": ">",
+  "operand2": -1,
+  "thenRoutine": [
+    "var visibleToSeats = remove ${inVisibility} 1"
+  ],
+  "elseRoutine": [
+    "var visibleToSeats = push ${seatID}"
+  ]
+},
+{
+  "func": "SET",
+  "collection": [
+  "myWidget"
+   ],
+  "property": "onlyVisibleForSeat",
+  "value": "${visibleToSeats}"
+ }
+]
 ```
