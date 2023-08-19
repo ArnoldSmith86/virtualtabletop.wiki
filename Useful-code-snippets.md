@@ -894,6 +894,5 @@ This code will toggle visibility for "myWidget" on and off for each player that 
    ],
   "property": "onlyVisibleForSeat",
   "value": "${visibleToSeats}"
- }
-]
+}
 ```
