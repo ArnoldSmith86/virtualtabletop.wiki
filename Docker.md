@@ -95,4 +95,4 @@ $ docker-compose exec -u root virtualtabletop sh
 Note that this setup does not support `testcafe`, which requires a graphic setup in the container. While there there various techniques (e.g. mount X sockets, vnc, `ssh -X`, etc.), it is beyond the scope here. If you have a simple setup that can achieve this, please share with us.
 
 ## Adding games to the library on a local server
-If you want to put your own games files on your local server, you must set the `allowPublicLibraryEdits` property in the json.config file to true. For more info, see https://github.com/ArnoldSmith86/virtualtabletop/wiki/config.json#allowpubliclibraryedits
+If you want to put your own games files on your local server, you must set the `allowPublicLibraryEdits` property in the config.json file to true. For more info, see https://github.com/ArnoldSmith86/virtualtabletop/wiki/config.json#allowpubliclibraryedits
