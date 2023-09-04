@@ -68,6 +68,11 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ## Menu
 
+When clicking on a Menu button, the Text Area will be filled with information based on which button you press. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right.
+
+![Menu](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/cf634864-baf2-433c-aff1-c4c7e47810a4)
+
+
 * Properties. Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual or groups of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
 2. When widget is selected. The Text Area will display key attributes in table form about each selected widget. You can directly change those attributes by changing the text displayed for each attribute. If the widget selected is a card, it shows information about the back and front faces as well as the other basic attributes.
@@ -80,7 +85,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 * Debug. Displays the debug information for recently activated routines. More details on debugging are below.
 
-* Assets.
+* Assets. Allows you to download all assets (images) from the game to a zip file.
 
 ## Selecting widgets
 
