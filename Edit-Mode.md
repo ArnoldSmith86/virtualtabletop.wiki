@@ -45,25 +45,25 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![10](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4d512f17-1823-4fbf-9d3b-a0914bc7c7de) Delete the selected widgets. All currently selected widgets will be deleted (same as pressing the hotkey Delete).
 
-![11](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5dd63aed-9d92-43a6-941b-06983c3db3bb)
+![11](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5dd63aed-9d92-43a6-941b-06983c3db3bb) Align the selected widgets to the left. All selected widgets will be aligned to the lowest x value of the widgets (same as pressing the hotkey ArrowLeft).
 
-![12](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b1fadb7c-d513-49b9-b8b8-a32d32f26546)
+![12](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b1fadb7c-d513-49b9-b8b8-a32d32f26546) Align the selected widgets to the center. All selected widgets will be aligned to the average x value of the widgets.
 
-![13](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/50508040-68bb-4e3a-81d7-3fa2d2b683fe)
+![13](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/50508040-68bb-4e3a-81d7-3fa2d2b683fe) Align the selected widgets to the right. All selected widgets will be aligned to the highest x value of the widgets (same as pressing the hotkey ArrowRight).
 
-![14](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/0a4db5ff-4391-44d3-bd46-b4e75011843a)
+![14](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/0a4db5ff-4391-44d3-bd46-b4e75011843a) Align the selected widgets to the top. All selected widgets will be aligned to the lowest y value of the widgets (same as pressing the hotkey ArrowUp).
 
-![15](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/8e528040-e16f-4a45-bf9e-1fdc790d4c65)
+![15](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/8e528040-e16f-4a45-bf9e-1fdc790d4c65) Align the selected widgets to the center. All selected widgets will be aligned to the average y value of the widgets.
 
-![16](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/093219d9-1427-4f0c-b737-a542461087fc)
+![16](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/093219d9-1427-4f0c-b737-a542461087fc) Align the selected widgets to the top. All selected widgets will be aligned to the highest y value of the widgets (same as pressing the hotkey ArrowDown).
 
-![17](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/748dbb70-3d6b-4bcf-90c0-035b6e1d9837)
+![17](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/748dbb70-3d6b-4bcf-90c0-035b6e1d9837) Equalize the spacing between the selected widgets horizontally (same as pressing the hotkey h). Use this to create an even horizontal distribution across the selected widgets. This uses the far left and the far right widgets as anchor points that will not be moved. 
 
-![18](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/77a005ee-8160-4cfc-8e87-9c566ac44262)
+![18](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/77a005ee-8160-4cfc-8e87-9c566ac44262) Equalize the spacing between the selected widgets vertically (same as pressing the hotkey v). Use this to create an even vertical distribution across the selected widgets. This uses the topmost and the bottommost widgets as anchor points that will not be moved. 
 
-![19](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e26c347e-8756-443e-a07e-154fea24e915)
+![19](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e26c347e-8756-443e-a07e-154fea24e915) Change the layering of the selected widgets so that the bottom and right most widgets are on top. Optionally use this when duplicating widgets. Depending on the direction of the duplication, widgets may be hidden because of the widget layering. This changes the layering (in the JSON, z values, but not layer) so the bottom and right most widgets are on top.
 
-![20](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ee18d9c7-232a-4519-8ab2-59afd49eb17a)
+![20](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ee18d9c7-232a-4519-8ab2-59afd49eb17a) Group the selected widgets by inserting an invisible parent widget. Each of the selected widgets will become the child (in the same relative position) of a newly created parent widget.
 
 
 
