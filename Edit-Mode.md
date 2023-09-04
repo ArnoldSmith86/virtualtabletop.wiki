@@ -6,6 +6,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Overview)
 * [Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Top-toolbar)
 * [Menu](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Menu)
+* [JSON Editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#JSON-editor)
 * [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Selecting-widgets)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
 * [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Interpreting-trace-information)
@@ -17,7 +18,7 @@ From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit M
 ![Overview](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab207925-3206-4867-a4c1-a88bad8c1e70)
 
 
-As you can see, the room with the Game Area takes up the left-hand portion of the screen. There is the Top Toolbar with a blue background and white icons. To its right, is the Text Display Area that is currently empty. Then there is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. And on the far right is the Menu. Each of these areas is described below.
+As you can see, the room with the Game Area takes up the left-hand portion of the screen. There is the Top Toolbar with a blue background and white icons. To its right, is the Text Display Area that is currently empty. Then there is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. And on the far right is the Menu. Each of these areas is described below.
 
 ## Top Toolbar
 
@@ -68,10 +69,9 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ## Menu
 
-When clicking on a Menu button, the Text Area will be filled with information based on which button you press. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right.
+When clicking on a Menu button, the Text Area will be filled with information based on which button you press. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
 ![Menu](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/cf634864-baf2-433c-aff1-c4c7e47810a4)
-
 
 * Properties. Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual or groups of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
@@ -86,6 +86,34 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 * Debug. Displays the debug information for recently activated routines. More details on debugging are below.
 
 * Assets. Allows you to download all assets (images) from the game to a zip file.
+
+## JSON Editor
+
+When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type.
+
+![JSON1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/d73d806f-f379-4c5f-8064-53fd96ff3aa7)
+
+Across the top of the Text Area where the JSON has been opened are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The function of the icons is described below in icon order from left to right.
+
+![1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/631385ae-a9d3-4c1b-8bad-077764eecf0f) Copy state from another room/server. Clicking this button prompts you to enter the full URL to another VTT room. After pressing Go, the current state of that room will be downloaded into the current room and replace all the contents of the current room. If the URL does not specify a valid VTT room, the command silently has no effect.
+
+![2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/726d6e45-d9f5-45b8-a886-17ff50aae7ff) Macro. This button brings up a JavaScript code snippet in the editing area:
+
+[[/images/macro.png|Macros]]
+
+As noted in the comment in the screen, any macro defined here will be executed for each widget in the room. This allows you to code an arbitrarily complex set of actions to take on various widgets. Pressing the macro button again (which now appears as ▶) will execute the macro. [**NOTE: Macro execution will proceed without a request for confirmation. It is very easy to completely mess up your room. We strongly suggest that you back up your VTT file before executing a macro. It should be obvious that some knowledge of JavaScript and the code base would be useful if you want to use this feature.**]
+
+![3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/685bdc21-b5da-40bd-81bf-17247a11ee8d) Show this widget below. This button shows an uncolorized copy of the current widget's JSON at the bottom of the context-specific panel (below the blue and white buttons). This can be useful if you want to navigate to another widget but want to be able to simultaneously view the current widget.
+
+![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ec64dba8-d164-4509-be24-bf2e53f2f3b5) Reverse order of F-key shortcuts. When the mouse is moving over the Game Area, the context-sensitive blue and white buttons are covered with an area that displays F-keys with the `type` and `id` of the widget(s) the mouse is over. Initially, when the mouse is over a point containing multiple widgets, the widgets are assigned F-keys with the topmost widget getting F1. Clicking this button will reverse the ordering so that the bottom-most widget will instead get F1. Note that regardless of this setting, cards are always sorted below (assigned higher F-key numbers) than other widgets, and that widgets owned by a different player are always sorted below cards.
+
+![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/cbb5ce6b-5ab4-4f55-ac30-9f48b83630d4) Duplicate widget. Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). See the section on duplicating widgets below for more information.
+
+![6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/8e3847cc-7708-439a-9612-c102f41f1644) Open parent. This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
+
+![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/9b54e6e9-6942-423f-b252-edf370d5a1d9) Toggle wide editor. This button does not work. It's function has been replaced by the magnifying glass button on the Top Toolbar.
+
+![8](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/a9026974-8f56-4f3f-bdcb-ffb36f124733) Toggle widget highlighting. This button, initially on (yellow), controls whether selected widgets are highlighted in the room. If clicked, the button turns off (white) and the selected widgets will still be highlighted in the Tree display (if used at the same time as the JSON display), but there will be no yellow highlight around the widgets in the room.
 
 ## Selecting widgets
 
