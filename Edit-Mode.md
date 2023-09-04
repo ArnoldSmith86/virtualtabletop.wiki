@@ -3,8 +3,8 @@ NOTE: This is a draft of the new Edit Mode being created in PR 1482. This is not
 Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine trace information that can help you diagnose problems.
 
 
-* [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Overview)
-* [Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#top-toolbar)
+* [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Overview)
+* [Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#top-toolbar)
 * [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
 * [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
