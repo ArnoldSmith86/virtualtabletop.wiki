@@ -5,20 +5,67 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 * [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Overview)
 * [Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#top-toolbar)
-* [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets)
-* [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
-* [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
-* [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Using-the-global-commands)
-* [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
+* [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Selecting-widgets)
+* [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
+* [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Interpreting-trace-information)
+* [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Using-the-global-commands)
+* [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Duplicating-and-aligning-widgets)
 
 ## Overview
 From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this:
-![wiki1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e27e047b-f69d-48cd-9676-a39b5b6cb0bc)
+![Overview](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab207925-3206-4867-a4c1-a88bad8c1e70)
 
 
-As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is a tree listing of each widget in the game, showing widget types, location, and parent relationships; below it is an area (currently empty) that will contain the JSON describing a widget during widget editing. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, zooming in, and the like), while the area below that, currently containing only the words "No widget selected.", will contain buttons that allow you to insert context-specific properties into the widget being edited.
+As you can see, the room with the Game Area takes up the left-hand portion of the screen. There is the Top Toolbar with a blue background and white icons. To its right, is the Text Display Area that is currently empty. Then there is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. And on the far right is the Menu. Each of these areas is described below.
 
 ## Top Toolbar
+
+![TopToolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/a789c7ac-0968-4b8f-a63c-7bc78d7f8343)
+
+Across the top of the screen are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The function of the icons is described below in icon order from left to right.
+
+
+![1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/769a80bf-81b2-491c-a7c5-997294fe1630) Start with a new blank room. This will instantly delete everything in the room and create a new blank room. You can undo this by using the History menu (discussed below), but only if you use the History menu before you leave the room or refresh the browser.
+
+![2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/bbdf65a0-dc7e-4d7b-bf4c-0998c9b81703) Save changes to the currently loaded game. This feature is not yet implemented.
+
+![3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/106fb72f-303f-44aa-a945-f3f27ca629a7) Toggle between light and dark mode in the editor. As the description suggests, toggles the background color of the JSON editor portion of the room (on the right) from light to dark.
+
+![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/c5a43e50-e559-4549-ac61-7a1ac764f703) Toggle fullscreen mode. Does exactly what it says.
+
+![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/398bab4a-1ee9-42c1-8361-e675b040d2e9) Close the editor and return to playing the game. Does exactly what it says. Pressing Ctrl-J does the same thing.
+
+![6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/2ceaf244-2c94-4b68-af06-52e64480f218) Undo the last change. Works in conjunction with the History menu to go back one change for each press of the button (or the hotkey z). It undoes virtually everything, including dragging widgets manually and the routine operations of buttons. The only way to redo something you just undid, however, is to use the History menu.
+
+![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/2aa27e47-5006-4b51-b0e1-a0f9f1c7e274) Toggle between drag to move and drag to select. When you first enter Edit Mode, the primary mouse button (usually the left), continues to operate in "game" mode. This means that you use the primary mouse button to click on buttons in the Game Area to interact with those widgets as if you were not in Edit Mode. The secondary mouse button (usually the right), is how you select and interact with the widgets in Edit Mode. This icon toggles that behavior so the primary and secondary mouse buttons swap roles. If there is a third mouse button/clickable scroll button, clicking it always acts in game mode.
+
+![8](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/2a8691b1-7080-4b7d-b2f5-376c14ad15bc) Toggle between the normal view and a zoomed out view that allows to hide widgets off screen. In many rooms, some widgets are maintained offscreen and out of the view of the players. This button zooms out to display area outside of the regular playing surface. By setting sufficiently large or small values of x/y in individual widgets, they can still be displayed outside the area visible even by using this button.
+
+![9](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/83cca5b5-03c8-48df-81fd-23f7b11de35a) Add a new widget. Opens a pop-up screen to allow you to add a new widget (same as pressing the hotkey a).
+
+![10](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4d512f17-1823-4fbf-9d3b-a0914bc7c7de) Delete the selected widgets. All currently selected widgets will be deleted (same as pressing the hotkey Delete).
+
+![11](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5dd63aed-9d92-43a6-941b-06983c3db3bb)
+
+![12](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b1fadb7c-d513-49b9-b8b8-a32d32f26546)
+
+![13](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/50508040-68bb-4e3a-81d7-3fa2d2b683fe)
+
+![14](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/0a4db5ff-4391-44d3-bd46-b4e75011843a)
+
+![15](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/8e528040-e16f-4a45-bf9e-1fdc790d4c65)
+
+![16](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/093219d9-1427-4f0c-b737-a542461087fc)
+
+![17](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/748dbb70-3d6b-4bcf-90c0-035b6e1d9837)
+
+![18](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/77a005ee-8160-4cfc-8e87-9c566ac44262)
+
+![19](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e26c347e-8756-443e-a07e-154fea24e915)
+
+![20](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ee18d9c7-232a-4519-8ab2-59afd49eb17a)
+
+
 
 ## Selecting widgets
 
