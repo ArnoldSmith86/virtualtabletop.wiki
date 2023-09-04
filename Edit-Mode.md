@@ -1,3 +1,5 @@
+NOTE: This is a draft of the new Edit Mode being created in PR 1482. This is not currently live and available on VTT yet.
+
 Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine trace information that can help you diagnose problems.
 
 
@@ -9,8 +11,9 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Duplicating-and-aligning-widgets)
 
 ## Overview
-From the game screens, pressing Ctrl-J will enter the JSON editor. (Another Ctrl-J will return you to normal game mode.) You will be presented with a screen similar to this:
-![wiki1](https://user-images.githubusercontent.com/76912527/199821229-821bb05d-ea2e-4bde-9eb4-c3e6c40b3473.png)
+From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this:
+![wiki1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e27e047b-f69d-48cd-9676-a39b5b6cb0bc)
+
 
 As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is a tree listing of each widget in the game, showing widget types, location, and parent relationships; below it is an area (currently empty) that will contain the JSON describing a widget during widget editing. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, zooming in, and the like), while the area below that, currently containing only the words "No widget selected.", will contain buttons that allow you to insert context-specific properties into the widget being edited.
 
