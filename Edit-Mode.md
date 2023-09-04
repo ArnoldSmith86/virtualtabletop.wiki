@@ -4,6 +4,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 
 * [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Overview)
+* [Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#top-toolbar)
 * [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Editing-widgets)
 * [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Interpreting-trace-information)
@@ -16,6 +17,8 @@ From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit M
 
 
 As you can see, the room containing the game takes up the left-hand portion of the screen. To its right, in the editing area, is a tree listing of each widget in the game, showing widget types, location, and parent relationships; below it is an area (currently empty) that will contain the JSON describing a widget during widget editing. The upper portion of the right-hand area contains commands that are applicable in most situations (such as adding or deleting a widget, zooming in, and the like), while the area below that, currently containing only the words "No widget selected.", will contain buttons that allow you to insert context-specific properties into the widget being edited.
+
+## Top Toolbar
 
 ## Selecting widgets
 
