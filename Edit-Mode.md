@@ -10,8 +10,8 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Selecting-widgets)
 * [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
-* [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Interpreting-trace-information)
-* [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Using-the-global-commands)
+* [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug)
+
 * [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Duplicating-and-aligning-widgets)
 
 ## Overview
@@ -184,7 +184,7 @@ If your edits produce syntactically invalid JSON, the changes will not take effe
 
 When this happens, entering Ctrl-space will move the cursor to the most likely location of the error. Generally this is a nesting error, or an extra or missing comma or quote mark.
 
-## Interpreting trace information
+## Debug
 
 If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. Then make sure the Debug button on the Menu is active. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
 
@@ -220,7 +220,6 @@ If you also click on the final line in the `CLICK` function invocation, labeled 
 Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `SET` function of the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
 
 ![JSON 6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b3c059e6-ae32-473f-9df0-044675e76f7a)
-
 
 From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
 
