@@ -13,11 +13,11 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug)
 
 ## Overview
-From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this:
+From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this (note that the content in red in this graphic is a guide to the sections below describing the different areas, and does not appear in the actual editor):
 ![Overview](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab207925-3206-4867-a4c1-a88bad8c1e70)
 
 
-As you can see, the room with the Game Area takes up the left-hand portion of the screen. There is the Top Toolbar with a blue background and white icons. To its right, is the Text Display Area that is currently empty. Then there is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. And on the far right is the Menu. Each of these areas is described below.
+As you can see, the room with the Game Area takes up the left-hand portion of the screen. Above it is the Top Toolbar with a blue background and white icons. To its right is the Text Display Area, which is currently empty. Following that is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. On the far right is the Menu. Each of these areas is described below.
 
 ## Top Toolbar
 
@@ -39,7 +39,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/2aa27e47-5006-4b51-b0e1-a0f9f1c7e274) Toggle between drag to move and drag to select. When you first enter Edit Mode, the primary mouse button (usually the left), continues to operate in "game" mode. This means that you use the primary mouse button to click on buttons in the Game Area to interact with those widgets as if you were not in Edit Mode. The secondary mouse button (usually the right), is how you select and interact with the widgets in Edit Mode. This icon toggles that behavior so the primary and secondary mouse buttons swap roles. If there is a third mouse button/clickable scroll button, clicking it always acts in game mode.
 
-![8](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/2a8691b1-7080-4b7d-b2f5-376c14ad15bc) Toggle between the normal view and a zoomed out view that allows to hide widgets off screen. In many rooms, some widgets are maintained offscreen and out of the view of the players. This button zooms out to display area outside of the regular playing surface. By setting sufficiently large or small values of x/y in individual widgets, they can still be displayed outside the area visible even by using this button.
+![8](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/2a8691b1-7080-4b7d-b2f5-376c14ad15bc) Toggle between the normal view and a zoomed out view that allows you to see widgets that are hidden off screen. In many rooms, some widgets are maintained offscreen and out of the view of the players. This button zooms out to display area outside of the regular playing surface. By setting sufficiently large or small values of x/y in individual widgets, they can still be displayed outside the area visible even by using this button.
 
 ![9](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/83cca5b5-03c8-48df-81fd-23f7b11de35a) Add a new widget. Opens a pop-up screen to allow you to add a new widget (same as pressing the hotkey a).
 
@@ -61,7 +61,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![18](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/77a005ee-8160-4cfc-8e87-9c566ac44262) Equalize the spacing between the selected widgets vertically (same as pressing the hotkey v). Use this to create an even vertical distribution across the selected widgets. This uses the topmost and the bottommost widgets as anchor points that will not be moved. 
 
-![19](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e26c347e-8756-443e-a07e-154fea24e915) Change the layering of the selected widgets so that the bottom and right most widgets are on top. Optionally use this when duplicating widgets. Depending on the direction of the duplication, widgets may be hidden because of the widget layering. This changes the layering (in the JSON, z values, but not layer) so the bottom and right most widgets are on top.
+![19](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e26c347e-8756-443e-a07e-154fea24e915) Change the layering of the selected widgets so that the bottom and right most widgets are on top. You can optionally use this when duplicating widgets. (Depending on the direction of the duplication, widgets may otherwise be hidden because of the widget layering. This changes the z-value so the bottom and right most widgets are on top.)
 
 ![20](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ee18d9c7-232a-4519-8ab2-59afd49eb17a) Group the selected widgets by inserting an invisible parent widget. Each of the selected widgets will become the child (in the same relative position) of a newly created parent widget.
 
@@ -119,7 +119,7 @@ The advantage to using this button over the grid (see the [Widget Toolbar](https
 
 ![6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/076b5dc4-98b4-40e5-90eb-9f4857ce33e5) Open parent. This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
 
-![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/9b54e6e9-6942-423f-b252-edf370d5a1d9) Toggle wide editor. This button does not work. It's function has been replaced by the magnifying glass button on the Top Toolbar.
+![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/9b54e6e9-6942-423f-b252-edf370d5a1d9) Toggle wide editor. This button does not work. Its function has been replaced by the magnifying glass button on the Top Toolbar.
 
 ![8](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/a9026974-8f56-4f3f-bdcb-ffb36f124733) Toggle widget highlighting. This button, initially on (yellow), controls whether selected widgets are highlighted in the room. If clicked, the button turns off (white) and the selected widgets will still be highlighted in the Tree display (if used at the same time as the JSON display), but there will be no yellow highlight around the widgets in the room.
 
