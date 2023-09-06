@@ -201,7 +201,7 @@ Here you can see what happened when the `letter J` routine caused a click on eac
 
 Next, note that the `CLICK` function in the `letter J` `clickRoutine` has no explicit parameters. To see how this function was interpreted, click on the line labeled "Original and applied operation". This shows you the function as it appears in the JSON together with the fully expanded version:
 
-![wiki5](https://user-images.githubusercontent.com/76912527/199826728-dd10acf5-e86c-4f09-97e1-26821ba69e6d.jpg)
+![JSON 4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/f69c22bd-efb0-4d16-9d74-2ee201b17187)
 
 If the original function invocation had had a variable expansion, for example
 ```
@@ -212,39 +212,17 @@ If the original function invocation had had a variable expansion, for example
 ```
 then the applied operation would show you what value had been substituted for `${number}`.
 
-If you also click on the final line in the `CLICK` function invocation, labeled "Variables and collections afterwards", you will see all the variables and collections that are defined at the end of that function invocation.
+If you also click on the final line in the `CLICK` function invocation, labeled "Variables and collections afterwards", you will see all the variables and collections that are defined at the end of that function invocation:
 
-Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
+![JSON 5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/38f25985-c1df-4167-8893-edf867d8a33f)
 
-![wiki6](https://user-images.githubusercontent.com/76912527/199828553-3aa3adbf-cfb8-4000-b426-308b93feeea6.jpg)
+
+Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `SET` function of the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
+
+![JSON 6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b3c059e6-ae32-473f-9df0-044675e76f7a)
+
 
 From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
-
-## Using the global commands
-
-At the top of the right-hand column are a number of buttons that are always available for use. (There are some situations in which one or more of them will be disabled because their use doesn't make sense in the current situation.)
-
-![wiki7](https://user-images.githubusercontent.com/76912527/199828816-390a66d2-f19d-469b-80b6-a392b6af32fd.jpg)
-
-These buttons perform the following functions. The descriptions below are in the same order as the buttons themselves:
-
-* Toggle zoom: Normally the room pane shows only the widgets whose xy coordinates place them in the visible room. Clicking this button will zoom the view out so that you can examine offscreen widgets as well. Any such widgets can be edited in the normal manner. The button turns yellow when zoomed in and is white when zoomed out.
-* Copy state from another room/server: This button requests a URL, then replaces the current contents of the room by the room at that URL. If the URL does not specify a valid VTT room, the command silently has no effect.
-* Macro: This button brings up a JavaScript code snippet in the editing area:
-
-[[/images/macro.png|Macros]]
-
-As noted in the comment in the screen, any macro defined here will be executed for each widget in the room. This allows you to code an arbitrarily complex set of actions to take on various widgets. Pressing the macro button again (which now appears as ▶) will execute the macro. [**NOTE: Macro execution will proceed without a request for confirmation, and cannot be undone. It is very easy to completely mess up your room. We strongly suggest that you back up your VTT file before executing a macro. It should be obvious that some knowledge of JavaScript and the code base would be useful if you want to use this feature.**]
-* Show this widget below: This button shows an uncolorized copy of the current widget's JSON at the bottom of the context-specific panel. This can be useful if you want to navigate to another widget but want to be able to simultaneously view the current widget.
-* Reverse order of F-key shortcuts: Initially, when the mouse is over a point containing multiple widgets, the widgets are assigned F-keys with the topmost widget getting F1. Clicking this button will reverse the ordering so that the bottom-most widget will instead get F1. Note that regardless of this setting, cards are always sorted below (assigned higher F-key numbers) than other widgets, and that widgets owned by a different player are always sorted below cards.
-* Add new widget: Pressing this button will bring up a screen that allows you to add a widget from a selection of predefined widgets including all the common widget types.
-* Remove widget: This button will remove the currently selected widget(s) from the game. **NOTE: this action will occur immediately, without a request for confirmation, and cannot be undone.**
-* Duplicate widget: Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). See the section on duplicating widgets below for more information.
-* Edit mode: This button sets the room into edit mode, so that you are then running the basic editor inside the JSON editor. The button is yellow when in edit mode and white when in normal mode.
-* Open parent: This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
-* Toggle wide: This button controls the relative width of the room area. At startup, the button is white and the room consumes about 2/3 of the entire window width, and the remaining width is divided between the editing pane and the commands pane. If you click this button, it turns yellow and the amount of space taken up by the room will be reduced to about half the window width. This can be useful if you are looking at the JSON for a complicated, deeply nested routine.
-* Toggle highlighting: This button, initially on (yellow), controls whether selected widgets are highlighted in the room. If clicked, the button turns off (white) and the selected widgets will still be highlighted in the widget tree display, but there will be no yellow highlight around the widgets in the room.
-* Toggle debug information: When clicked, this button turns yellow and displays the debug trace information in place of the room area of the screen. Click it again to hide the debug trace display and turn the button white.
 
 ## Duplicating and aligning widgets
 
