@@ -1,6 +1,6 @@
 NOTE: This is a draft of the new Edit Mode being created in PR 1482. This is not currently live and available on VTT yet.
 
-Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine trace information that can help you diagnose problems.
+Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine debug information that can help you diagnose problems.
 
 
 * [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Overview)
@@ -75,11 +75,11 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual or groups of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
 2. When widget is selected. The Text Area will display key attributes in table form about each selected widget. You can directly change those attributes by changing the text displayed for each attribute. If the widget selected is a card, it shows information about the back and front faces as well as the other basic attributes.
 
-* History. The Text Area displays the history of the changes made in the room (through Edit Mode and regular game play). The list is not infinite, but should be sufficiently long to fix most issues. Click on any numbered row (that when possible, includes which player made the change and what widget was changed) to return the room to the state after the described action. You can click on a higher numbered row to return to a later state, but only up until a new change is made after returning to a past state.
+* History. The Text Area displays the history of the changes made in the room (through Edit Mode and regular game play). The list is not infinite, but should be sufficiently long to fix most issues. Click on any numbered row (that when possible, includes which player made the change and what widget was changed) to return the room to the state after the described action. You can click on a higher numbered row to return to a later state, but only up until a new change is made after returning to a past state. WARNING: the history operation may occasionally glitch. It is a best practice to make regular backups or saved states of your room.
 
-* JSON. Displays the JSON for the selected widget. More details on viewing and editing JSON are below.
+* JSON. Displays the JSON for the selected widget. More details on viewing and editing JSON are in several of the following sections.
 
-* Tree. Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple). A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
+* Tree. Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple. A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
 
 * Debug. Displays the debug information for recently activated routines. See the [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug) section below.
 
