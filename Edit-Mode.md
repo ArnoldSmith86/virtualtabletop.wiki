@@ -87,7 +87,7 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 ## JSON Editor
 
-When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below).
+When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets) section below.
 
 ![JSON1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/d73d806f-f379-4c5f-8064-53fd96ff3aa7)
 
