@@ -70,7 +70,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ## Menu
 
-When clicking on a Menu button, the Text Area will be filled with information based on which button you press. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
+When clicking on a Menu button, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
 ![Menu](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/cf634864-baf2-433c-aff1-c4c7e47810a4)
 
@@ -168,7 +168,7 @@ The coloring conventions used are as follows; you can compare these with the scr
 
 When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel. In the screenshot below, the "K" key was selected, either by Ctrl-clicking on it or by clicking "letterK" in the tree display. Then, the cursor was placed in the highlighted area. (Note: you do not need to highlight information to use the context-dependent menus. All you need do is to click where you want to edit. The screenshot highlighted this area to make it easier to describe where the cursor was.)
 
-![wiki2](https://user-images.githubusercontent.com/76912527/199823160-f0b05b26-178f-496f-ace5-07722e9291ba.jpg)
+![JSON 1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab48cb44-ebfd-480f-b947-7b49ec123033)
 
 The actions you are likely to want to take are divided into several sections, with the most local (deeply nested) section first. The first section, then, presents several likely replacements for the value of the `property` key. The second section gives additional properties you might wish to add to the `SET` function, and the third gives additional functions that you might want to add to the `thenRoutine`. There are additional sections further down, reachable by scrolling, that contain information for outer contexts.
 
@@ -176,7 +176,7 @@ Clicking on any of the blue buttons in this section will take the appropriate ac
 
 In general, the code tries to figure out where the most likely desired location is for a new function. But it is always worth checking to make sure that the software correctly interpreted your intentions.
 
-Note that changes you make take effect immediately, and that at present **there is no undo capability in the editor** except for whatever might be provided by your browser or operating system.
+Note that changes you make take effect immediately, but you can use the History button in the Menu to undo any unwanted changes.
 
 If your edits produce syntactically invalid JSON, the changes will not take effect, and the context area will be replaced by information similar to the screenshot below:
 
