@@ -11,7 +11,6 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
 * [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug)
-
 * [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Duplicating-and-aligning-widgets)
 
 ## Overview
