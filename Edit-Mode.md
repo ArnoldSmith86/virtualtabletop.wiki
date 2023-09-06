@@ -23,7 +23,7 @@ As you can see, the room with the Game Area takes up the left-hand portion of th
 
 ![TopToolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/a789c7ac-0968-4b8f-a63c-7bc78d7f8343)
 
-Across the top of the screen are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The function of the icons is described below in icon order from left to right.
+Across the top of the screen are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
 ![1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/769a80bf-81b2-491c-a7c5-997294fe1630) Start with a new blank room. This will instantly delete everything in the room and create a new blank room. You can undo this by using the History menu (discussed below), but only if you use the History menu before you leave the room or refresh the browser.
 
@@ -91,7 +91,7 @@ When JSON is one of the selected Menu items, then a few icons along with text bu
 
 ![JSON1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/d73d806f-f379-4c5f-8064-53fd96ff3aa7)
 
-Across the top of the Text Area where the JSON has been opened are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The function of the icons is described below in icon order from left to right.
+Across the top of the Text Area where the JSON has been opened are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
 ![1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/631385ae-a9d3-4c1b-8bad-077764eecf0f) Copy state from another room/server. Clicking this button prompts you to enter the full URL to another VTT room. After pressing Go, the current state of that room will be downloaded into the current room and replace all the contents of the current room. If the URL does not specify a valid VTT room, the command silently has no effect.
 
@@ -105,7 +105,7 @@ As noted in the comment in the screen, any macro defined here will be executed f
 
 ![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ec64dba8-d164-4509-be24-bf2e53f2f3b5) Reverse order of F-key shortcuts. When the mouse is moving over the Game Area, the context-sensitive blue and white buttons are covered with an area that displays F-keys with the `type` and `id` of the widget(s) the mouse is over. Initially, when the mouse is over a point containing multiple widgets, the widgets are assigned F-keys with the topmost widget getting F1. Clicking this button will reverse the ordering so that the bottom-most widget will instead get F1. Note that regardless of this setting, cards are always sorted below (assigned higher F-key numbers) than other widgets, and that widgets owned by a different player are always sorted below cards.
 
-![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/214f3ad2-ddde-46ec-8134-9e6ae0597d97) Duplicate widget. Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected). See the section on duplicating widgets below for more information.
+![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/214f3ad2-ddde-46ec-8134-9e6ae0597d97) Duplicate widget. Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected).
 
 The advantage to using this button over the grid (see the [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar) section below) is more granular control over the resulting JSON as well as adding an `inheritFrom` property (discussed on the Widget page in the Global properties for every widget table at https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#global-properties-for-every-widget).
 
