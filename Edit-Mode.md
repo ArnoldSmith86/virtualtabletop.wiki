@@ -8,6 +8,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Menu](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Menu)
 * [JSON Editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#JSON-editor)
 * [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Selecting-widgets)
+* [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
 * [Interpreting trace information](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Interpreting-trace-information)
 * [Using the global commands](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Using-the-global-commands)
@@ -130,6 +131,24 @@ There are several ways to select a widget for editing:
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will select the referenced widget and display it in the editing area instead of the current widget.
 
 Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, if the tree is being displayed. If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. Then enter the name of the property in the white typing area and press the Go button.  Then scroll to the bottom of the widget and enter the new property value after the property name.  It will be applied to all selected widgets. In any event, the displayed JSON can be edited in place.
+
+## Widget Toolbar
+
+Once you have selected a widget, the Widget Toolbar will appear, usually directly below the widget. If you have multiple widgets selected, the toolbar is for the most recently selected widget.
+
+![Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/1257d8c3-2700-4db7-9b7e-5f70e63d306b)
+
+The buttons on this toolbar perform the following functions:
+
+![1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/af134726-4ae1-42f8-9fc6-e7f43e87e9f7) Drag to move this toolbar without doing anything because it is in the way.
+
+![2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab9c5774-77f5-4f80-9eee-848b81b8d9d8) Drag to clone the selected widgets into a grid. Once the desired widget(s) is/are selected, click and hold this button while dragging in the direction you want the grid. Release the button when the grid is the desired size.
+
+![3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5764f54e-bb76-4cc0-8800-a85d1a25bf73) Drag to adjust spacing between selected widgets. This button is only available when at least 2 widgets are selected. Click and hold this button while dragging in the direction that you want the spacing modified. Release the button when the desired spacing is attained.
+
+![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/dc886aa2-1eee-48d1-af93-eaa8fa606773) Drag to rotate the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging left/right (or up/down) to rotate the widgets left and right. Release the button when the desired rotation angle is attained.
+
+![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/eed647e6-97e1-4cf3-b089-7f86d211c1a4) Drag to move the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging to move the widgets. Release the button when the widgets are in the desired location. While dragging, a pop up will show how far the widget has changed from its previous x/y coordinates. Note, these are not the current widget coordinates, but the change since you started dragging. The pop also shows the distance from the play area boundaries.
 
 ## Editing widgets
 
