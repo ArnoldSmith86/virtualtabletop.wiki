@@ -11,7 +11,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 * [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar)
 * [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
 * [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug)
-* [Duplicating and aligning widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Duplicating-and-aligning-widgets)
+* [Duplicating widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Duplicating-widgets)
 
 ## Overview
 From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this:
@@ -129,7 +129,9 @@ There are several ways to select a widget for editing:
 
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will select the referenced widget and display it in the editing area instead of the current widget.
 
-Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, if the tree is being displayed. If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. Then enter the name of the property in the white typing area and press the Go button.  Then scroll to the bottom of the widget and enter the new property value after the property name.  It will be applied to all selected widgets. In any event, the displayed JSON can be edited in place.
+Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, if the tree is being displayed.
+
+If multiple widgets have been selected, the editing area will show their widget ids together with their `x`, `y`, `width`, `height`, `parent`, `z`, and `layer` properties. Additional properties can be added to the list by clicking on the "add property" button that appears in the context-specific area when multiple widgets are selected. Then enter the name of the property in the white typing area and press the Go button.  Then scroll to the bottom of the widget and enter the new property value after the property name.  It will be applied to all selected widgets. In any event, the displayed JSON can be edited in place. You can also use this view to align widgets. In the widget code area, put the cursor on either the x or y value that you want to modify. You will then see blue buttons with options to align, center in parent or distribute. Once you select the desired option, additional menu options will be presented to determine which coordinates to apply (center, top left, or bottom right), and which widget value to use as the baseline. Press the Go button to implement the change.
 
 ## Widget Toolbar
 
@@ -215,18 +217,15 @@ If you also click on the final line in the `CLICK` function invocation, labeled 
 
 ![JSON 5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/38f25985-c1df-4167-8893-edf867d8a33f)
 
-
 Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `SET` function of the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
 
 ![JSON 6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b3c059e6-ae32-473f-9df0-044675e76f7a)
 
 From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
 
-## Duplicating and aligning widgets
+## Duplicating widgets
 
-When duplicating a widget (using the yellow stars button), you will see the following options:
-
-![wiki8](https://user-images.githubusercontent.com/76912527/199830277-4d9848eb-7bcb-4d33-aeb3-586bf356ff82.jpg)
+In addition to using the Widget Toolbar to create a grid of new widgets, you can also use the yellow stars button (when looking at the JSON from the Menu) and you will see the options below. The advantage to using this button over the grid is more granular control over the resulting JSON as well as adding an `inheritFrom` property (discussed on the Widget page in the Global properties for every widget table at https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#global-properties-for-every-widget).
 
 * _Increment IDs_ controls how the widget `id` for created widgets is determined. The default is _Numbers_. With this setting, the last set of numbers in the source widget will be incremented for successive duplicates. For example, `v1x8` will have successive duplicates named `v1x9`, `v1x10`, and `v1x11`. If the source widget has no numbers in it, the first duplicate will have a `1` appended. Thus `vaxb` duplicates to `vaxb1`, `vaxb2`, and so forth. If you select _Letters_, the last set of capital letters in the source widget will be lexically incremented. Thus for example `PlayerA` is duplicated to `PlayerB`, `PlayerC`, and so forth. If the last set of capital letters consists of all `Z`s, the next value will be determined in "Excel style". Thus for example the widgets after `PlayerZZ` are `PlayerAAA`, `PlayerAAB`, and `PlayerAAC`. If the widget has no capital letters, the first duplicate will have an `A` appended, similarly to the _Numbers_ case. If you select _None_, widget copies will be given random `id`s.
 * _Increment In_ defaults to `dropTarget, hand, index, inheritFrom, linkedToSeat, onlyVisibleForSeat, text`. You can remove any of the default properties from the list or add other standard or custom properties. This setting is ignored if _Increment IDs_ is _None_. Otherwise, for each of those properties, if the `id` contains a number (if Numbers is selected) or a letter (if Letters is selected) and if the the value of that property contains the same number or last capital letter as in the `id`, then those properties will also be incremented in exactly the same way the `id` is. For example, if `"id":"widget1"` and `"linkedToSeat":"seat1"`, then the next copy will have `"id":"widget2"` and `"linkedToSeat":"seat2"`.
@@ -235,8 +234,3 @@ When duplicating a widget (using the yellow stars button), you will see the foll
 * _Recursive_ is initially selected. Leaving it selected means that all child widgets of the widget(s) being duplicated will also be duplicated and their parent properties will automatically be updated.
 * _X offset_ and _Y offset_ each default to `0`. Change this (to a positive or negative number) to make the copied widgets appear in a different location on the screen. For example, if the x value is set to 25 and you are making 3 copies of a widget at x coordinate 100, the first copy will be at 125, the second at 150, and the third at 175.
 * _# Copies X_ and _# Copies Y_:  _X_ defaults to 1 and _Y_ defaults to 0.  Use this to set the number of copies across (x) or up/down (y).  If you set a value in both x and y, a grid of copies will be made.
-
-To align widgets, multi-select the widgets you want (see [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor#Selecting-widgets) for how).  Then in the widget code area, put the cursor on either the x or y value that you want to modify. You will then see blue buttons with options to align, center in parent or distribute. Once you select the desired option, additional menu options will be presented to determine which coordinates to apply (center, top left, or bottom right), and which widget value to use as the baseline. Press the Go button to implement the change. As with many things in the JSON Editor, the effect is immediate and not reversible. So make a back-up copy of your room before changing the location of a lot of widgets.
-
-
-If you want to practice more with the JSON Editor, the JSON Editor User Guide in the tutorials section of the public library (also available at https://virtualtabletop.io/Tutorials) has some hands on demonstrations. The tutorial will lag slightly behind the wiki when new features are added. For example, the tutorial currently does not discuss the widget tree as currently implemented.
