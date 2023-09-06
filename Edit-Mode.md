@@ -197,7 +197,8 @@ When this happens, entering Ctrl-space will move the cursor to the most likely l
 
 If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. Then make sure the Debug button on the Menu is active. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
 
-![JSON 2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4348e657-c96c-45c4-9382-e81b1d0bc6a8)
+![JSON 2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/3db8f9fd-63b8-4316-99b5-9c1d23fa9031)
+
 
 The first line indicates that what follows is the `clickRoutine` for the `1Pbtn` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. The information on each line tells you what was done, and what the results were. 
  After the lines of that `clickRoutine`, you can see the `clickRoutine` for the `letter J` widget. Since you activated 2 clickRoutines for this example, the Debug shows the output of both of them. Take a look at the `letter J` entry. The first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection. At the end of the line, in grey, is the time in milliseconds that it took to complete the operation. If you notice lag time in your room during routine execution, you can look at these times to get an idea of where the slowdown is taking place.
