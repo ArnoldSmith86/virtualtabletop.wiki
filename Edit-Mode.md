@@ -186,16 +186,16 @@ When this happens, entering Ctrl-space will move the cursor to the most likely l
 
 ## Interpreting trace information
 
-If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Games section. Start a game by pressing the "1 player button", then select the "J" button and press that button in the room. Then click on the bug icon (Toggle debug information) in the upper right-hand corner. The bug will turn from white to yellow and you should see the following screen (the context-specific column is not shown):
+If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. Then make sure the Debug button on the Menu is active. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
 
-![wiki3](https://user-images.githubusercontent.com/76912527/199824415-0c126f3c-fccf-4db0-bf0b-61404c84ef42.jpg)
+![JSON 2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4348e657-c96c-45c4-9382-e81b1d0bc6a8)
 
+The first line indicates that what follows is the `clickRoutine` for the `1Pbtn` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. The information on each line tells you what was done, and what the results were. 
+ After the lines of that `clickRoutine`, you can see the `clickRoutine` for the `letter J` widget. Since you activated 2 clickRoutines for this example, the Debug shows the output of both of them. Take a look at the `letter J` entry. The first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection. At the end of the line, in grey, is the time in milliseconds that it took to complete the operation. If you notice lag time in your room during routine execution, you can look at these times to get an idea of where the slowdown is taking place.
 
-The first line indicates that what follows is the `clickRoutine` for the `letter J` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. the information on each line tells you what was done, and what the results were. For example, the first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection. At the end of the line, in yellow, is the time in milliseconds that it took to complete the operation. If you notice lag time in your room during routine execution, you can look at these times to get an idea of where the slowdown is taking place.
+You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line in the `letter J` debug information produces:
 
-You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line produces
-
-![wiki4](https://user-images.githubusercontent.com/76912527/199826180-6ec2fdc6-8950-4c7b-b715-57b6883e8aa0.jpg)
+![JSON 3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4f7bcb05-fbe9-4ea3-9cc4-534faeb441d5)
 
 Here you can see what happened when the `letter J` routine caused a click on each button in the `DEFAULT` collection (in this case, the `mainCheck` button). The purpose of this routine is to check if the guessed letter is in fact in the word, and to fill the appropriate blanks with the letter if it matches.
 
