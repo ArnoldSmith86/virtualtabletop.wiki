@@ -16,7 +16,7 @@
    - **[Step By Step Example](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Step-by-Step-Example-to-Build-Deck)**
  - **[[Editing JSON]]**
    - **[Edit Mode](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode)**
-   - **[Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)**
+   - **[Historical Edit Mode](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Historical-Edit-Mode)**
  - **[[Using CSS]]**
  - **[[Fonts]]**
 
