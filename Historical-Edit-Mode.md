@@ -1,3 +1,5 @@
+**This entry explained how to use the JSON Editor prior to September 20, 2023 when PR 1482 was merged and created the new edit mode. This information is now out of date. Refer to the Edit Mode wiki entry for information about current functions and capabilities.**
+
 The JSON editor provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine trace information that can help you diagnose problems.
 
 
