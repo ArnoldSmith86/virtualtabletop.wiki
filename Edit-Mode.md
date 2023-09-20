@@ -1,5 +1,3 @@
-NOTE: This is a draft of the new Edit Mode being created in PR 1482. This is not currently live and available on VTT yet.
-
 Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine debug information that can help you diagnose problems.
 
 
