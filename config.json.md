@@ -2,6 +2,9 @@ If there's no `config.json` in the main directory, it will be created by copying
 
 Possible options:
 
+# serverName
+Displays the server name in the browser tab. The default is "VirtualTabletop.io."  The `customTab` property also allows users to specify what will appear in the browser tab, but you can only use `serverName` or `customTab` and not both.
+
 # port
 
 The port the server is listening on. The default is 8272. If VTT is all you want to host, you might want to use port 80 which is the default for HTTP. If you want to host VTT in addition to other services and/or want to encrypt the connection using HTTPS, it is recommended to run an [nginx web server](https://nginx.org/en/) in front of it.
