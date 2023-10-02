@@ -1,4 +1,4 @@
-There are two primary ways to enter and modify the JSON for your game: by pressing Ctrl-J or you can click on the blue and white icon on the toolbar on the left that looks like a hammer and wrench and says "Edit Mode." There is a detailed description of this editor [here](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode). A major advantage of this mode of editing is that changes you make are live and instantaneous in the room.
+There are two primary ways to enter and modify the JSON for your game: by pressing Ctrl-J or you can click on the blue and white icon on the toolbar that looks like a hammer and wrench and says "Edit Mode." There is a detailed description of this editor [here](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode). A major advantage of this mode of editing is that changes you make are live and instantaneous in the room.
 
 There are a few of other ways of editing JSON as well.
 
