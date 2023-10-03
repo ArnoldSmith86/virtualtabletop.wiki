@@ -1,3 +1,7 @@
+This section is extremely outdated and has not been updated in a significant amount of time.
+
+------------------------
+
 This section gives an overview of some major projects that are in the works, generally for near-term improvements. Longer-range projects are discussed in various places in Discord, GitHub, and live meetings.
 
 # Collections for MOVE and MOVEXY
