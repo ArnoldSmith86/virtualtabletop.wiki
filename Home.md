@@ -12,6 +12,8 @@ To understand how to use VTT for playing or creating games, you should start by 
 
 If you want to modify an existing game, or do game development, after reading about Playing Games, you should next read [[Creating Games]]. This section will give you an overview of how to create a game, and will point you to the other sections in this Wiki that provide more detailed information. In particular, you will want to use the pages in section 2, Developer Documentation, as a reference, and we encourage you to at least read the introductory section to each of those pages.
 
-Finally, if you want to contribute to VTT development, please read [[Helping Out]].
+If you want to contribute to VTT development, please read [[Helping Out]].
+
+Finally, we appreciate donations that go towards paying for the domain name, the servers, and additional software supporting game development.  You can donate at https://www.patreon.com/virtualtabletop/about.
 
 Enjoy! And don't be shy about asking questions in [Discord](https://discord.gg/CEZz7wny9T); you will find a helpful and responsive audience.
