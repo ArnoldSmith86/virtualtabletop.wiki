@@ -5,7 +5,10 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|May 2023|Floodplain Frenzy<br/>Safari Scramble<br/>Ambagibus| | |
+|September 2023|Great Greece|~~JSON Tutorial~~<br/>Spinners (Changing Background) | |
+|July 2023|Hexagonal Chess| | |
+|June 2023|A Simple Life<br/>Nexus<br/>Nexus<br/>Chronology<br/>Dreamcatcher<br/>Word Whirl| | |
+|May 2023|Floodplain Frenzy<br/>Safari Scramble<br/>Ambagibus<br/>Card Games| | |
 |April 2023|Knaves| | |
 |March 2023|Alphabet Soup<br/>Easy Flow<br/>Into the Castle<br/>Maki Roll<br/>Sashimi Dice<br/>King of Dice<br/>Hnefatafl| Dice<br/>FUNCTIONS: GET (Sub-Properties) | |
 |February 2023|Fowl Play| Routines (gameStartRoutine)<br/>CSS (animatePropertyChange) | |
