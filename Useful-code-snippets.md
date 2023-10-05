@@ -920,9 +920,8 @@ This could be useful for visually aligning widgets when creating a room. Copy an
   "css": "background: red",
   "text": "\n\nClick for grid",
 
-  "activeGrid": true,
+  "activeGrid": false,
   "lineColor": "#c0c0c0",
-  "parentColor": "#c0c0c0",
 
   "clickRoutine": [
     {
@@ -947,12 +946,6 @@ This could be useful for visually aligning widgets when creating a room. Copy an
           "collection": "thisButton",
           "property": "activeGrid",
           "value": false
-        },
-        {
-          "func": "SET",
-          "collection": "thisButton",
-          "property": "parentColor",
-          "value": "${PROPERTY lineColor}"
         },
         {
           "func": "SELECT",
@@ -983,6 +976,12 @@ This could be useful for visually aligning widgets when creating a room. Copy an
             }
           ]
         },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "lineColor",
+          "value": "${lineColor}"
+        },
         "var gridSize = ${gridSize} * 1",
         "var gridX = 1600/${gridSize}",
         "var gridY = 1000/${gridSize}",
@@ -1010,6 +1009,7 @@ This could be useful for visually aligning widgets when creating a room. Copy an
                 "activeGrid": null,
                 "layer": null,
                 "text": null,
+                "clickRoutine": null,
                 "css": "background: ${PROPERTY lineColor}",
                 "inheritFrom": {
                   "gridParent": [
@@ -1043,6 +1043,7 @@ This could be useful for visually aligning widgets when creating a room. Copy an
                 "activeGrid": null,
                 "layer": null,
                 "text": null,
+                "clickRoutine": null,
                 "css": "background: ${PROPERTY lineColor}",
                 "inheritFrom": {
                   "gridParent": [
