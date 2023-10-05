@@ -900,7 +900,7 @@ This code will toggle visibility for "myWidget" on and off for each player that 
 ```
 
 ## Add grid to room
-Copy and paste the code for this widget into your room.  Go into Edit Mode and zoom out so you can see the red square to the top and left of the play area.  Click on it. Select the grid size and line color. Click the widget again to delete the grid. You can change layer of the widget to ensure it is visible in your room if needed. All the grids are children of this widget.
+This could be useful for visually aligning widgets when creating a room. Copy and paste the code for this widget into your room. Go into Edit Mode and zoom out so you can see the red square to the top and left of the play area.  Click on it. Select the grid size and line color. Click the widget again to delete the grid. You can change layer of the widget to ensure it is visible in your room if needed. All the grids are children of this widget.
 
 ```
 {
