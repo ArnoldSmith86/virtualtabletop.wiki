@@ -36,6 +36,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Toggle visibility to seats as an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#toggle-visibility-to-seats-as-an-array-1)
 
+### [Add grid to room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-grid-to-room-1)
+
 ***
 
 
@@ -894,5 +896,172 @@ This code will toggle visibility for "myWidget" on and off for each player that 
    ],
   "property": "onlyVisibleForSeat",
   "value": "${visibleToSeats}"
+}
+```
+
+## Add grid to room
+Copy and paste the code for this widget into your room.  Go into Edit Mode and zoom out so you can see the red square to the top and left of the play area.  Click on it. Select the grid size and line color. Click the widget again to delete the grid. You can change layer of the widget to ensure it is visible in your room if needed. All the grids are children of this widget.
+
+```
+{
+  "id": "gridParent",
+
+  "x": -100,
+  "y": -100,
+  "width": 100,
+  "height": 100,
+
+  "layer": -2,
+  "z": 3,
+
+  "movable": false,
+  "movableInEdit": false,
+
+  "css": "background: red",
+  "text": "\n\nClick for grid",
+
+  "activeGrid": true,
+  "lineColor": "#c0c0c0",
+  "parentColor": "#c0c0c0",
+
+  "clickRoutine": [
+    {
+      "func": "IF",
+      "condition": "${PROPERTY activeGrid}",
+      "thenRoutine": [
+        {
+          "func": "INPUT",
+          "fields": [
+            {
+              "type": "title",
+              "text": "Deleting existing grid ..."
+            },
+            {
+              "type": "subtitle",
+              "text": "This will delete the existing grid and reset this widget. Are you sure?"
+            }
+          ]
+        },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "activeGrid",
+          "value": false
+        },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "parentColor",
+          "value": "${PROPERTY lineColor}"
+        },
+        {
+          "func": "SELECT",
+          "property": "parent",
+          "value": "${PROPERTY id}"
+        },
+        {
+          "func": "DELETE"
+        }
+      ],
+      "elseRoutine": [
+        {
+          "func": "INPUT",
+          "fields": [
+            {
+              "type": "number",
+              "label": "Grid Width?",
+              "min": 10,
+              "max": 250,
+              "value": 100,
+              "variable": "gridSize"
+            },
+            {
+              "type": "color",
+              "label": "Choose grid line color",
+              "value": "${PROPERTY lineColor}",
+              "variable": "lineColor"
+            }
+          ]
+        },
+        "var gridSize = ${gridSize} * 1",
+        "var gridX = 1600/${gridSize}",
+        "var gridY = 1000/${gridSize}",
+        "var thisX = ${gridSize} + 100",
+        "var thisY = ${gridSize} + 100",
+        {
+          "func": "FOREACH",
+          "range": [
+            1,
+            "${gridX}"
+          ],
+          "loopRoutine": [
+            {
+              "func": "CLONE",
+              "source": [
+                "${PROPERTY id}"
+              ],
+              "properties": {
+                "parent": "${PROPERTY id}",
+                "x": "${thisX}",
+                "y": 100,
+                "width": 2,
+                "height": 1000,
+                "lineColor": null,
+                "activeGrid": null,
+                "layer": null,
+                "text": null,
+                "css": "background: ${PROPERTY lineColor}",
+                "inheritFrom": {
+                  "gridParent": [
+                    "lineColor"
+                  ]
+                }
+              }
+            },
+            "var thisX = ${thisX} + ${gridSize}"
+          ]
+        },
+        {
+          "func": "FOREACH",
+          "range": [
+            1,
+            "${gridY}"
+          ],
+          "loopRoutine": [
+            {
+              "func": "CLONE",
+              "source": [
+                "${PROPERTY id}"
+              ],
+              "properties": {
+                "parent": "${PROPERTY id}",
+                "y": "${thisY}",
+                "x": 100,
+                "width": 1600,
+                "height": 2,
+                "lineColor": null,
+                "activeGrid": null,
+                "layer": null,
+                "text": null,
+                "css": "background: ${PROPERTY lineColor}",
+                "inheritFrom": {
+                  "gridParent": [
+                    "lineColor"
+                  ]
+                }
+              }
+            },
+            "var thisY = ${thisY} + ${gridSize}"
+          ]
+        },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "activeGrid",
+          "value": true
+        }
+      ]
+    }
+  ]
 }
 ```
