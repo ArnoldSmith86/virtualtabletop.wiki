@@ -920,8 +920,9 @@ This could be useful for visually aligning widgets when creating a room. Copy an
   "css": "background: red",
   "text": "\n\nClick for grid",
 
-  "activeGrid": false,
+  "activeGrid": true,
   "lineColor": "#c0c0c0",
+  "major": true,
 
   "clickRoutine": [
     {
@@ -962,7 +963,7 @@ This could be useful for visually aligning widgets when creating a room. Copy an
           "fields": [
             {
               "type": "number",
-              "label": "Grid Width?",
+              "label": "Grid width in pixels?",
               "min": 10,
               "max": 250,
               "value": 100,
@@ -970,9 +971,15 @@ This could be useful for visually aligning widgets when creating a room. Copy an
             },
             {
               "type": "color",
-              "label": "Choose grid line color",
+              "label": "Choose grid line color:",
               "value": "${PROPERTY lineColor}",
               "variable": "lineColor"
+            },
+            {
+              "type": "checkbox",
+              "label": "Emphasize major grid lines at 25/50/75%?",
+              "value": "${PROPERTY major}",
+              "variable": "major"
             }
           ]
         },
@@ -981,6 +988,12 @@ This could be useful for visually aligning widgets when creating a room. Copy an
           "collection": "thisButton",
           "property": "lineColor",
           "value": "${lineColor}"
+        },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "major",
+          "value": "${major}"
         },
         "var gridSize = ${gridSize} * 1",
         "var gridX = 1600/${gridSize}",
@@ -1053,6 +1066,80 @@ This could be useful for visually aligning widgets when creating a room. Copy an
               }
             },
             "var thisY = ${thisY} + ${gridSize}"
+          ]
+        },
+        {
+          "func": "IF",
+          "condition": "${PROPERTY major}",
+          "thenRoutine": [
+            {
+              "func": "FOREACH",
+              "in": [
+                497,
+                897,
+                1297
+              ],
+              "loopRoutine": [
+                {
+                  "func": "CLONE",
+                  "source": [
+                    "${PROPERTY id}"
+                  ],
+                  "properties": {
+                    "parent": "${PROPERTY id}",
+                    "x": "${value}",
+                    "y": 100,
+                    "width": 6,
+                    "height": 1000,
+                    "lineColor": null,
+                    "activeGrid": null,
+                    "layer": null,
+                    "text": null,
+                    "clickRoutine": null,
+                    "css": "background: ${PROPERTY lineColor}",
+                    "inheritFrom": {
+                      "gridParent": [
+                        "lineColor"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "func": "FOREACH",
+              "in": [
+                347,
+                597,
+                847
+              ],
+              "loopRoutine": [
+                {
+                  "func": "CLONE",
+                  "source": [
+                    "${PROPERTY id}"
+                  ],
+                  "properties": {
+                    "parent": "${PROPERTY id}",
+                    "y": "${value}",
+                    "x": 100,
+                    "width": 1600,
+                    "height": 6,
+                    "lineColor": null,
+                    "activeGrid": null,
+                    "layer": null,
+                    "text": null,
+                    "clickRoutine": null,
+                    "css": "background: ${PROPERTY lineColor}",
+                    "inheritFrom": {
+                      "gridParent": [
+                        "lineColor"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
           ]
         },
         {
