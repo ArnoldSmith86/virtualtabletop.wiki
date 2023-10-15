@@ -19,7 +19,7 @@ As you can see, the room with the Game Area takes up the left-hand portion of th
 
 ## Top Toolbar
 
-![TopToolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/a789c7ac-0968-4b8f-a63c-7bc78d7f8343)
+![Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/aa0a878f-4091-40d1-94b2-eae72b18ac55)
 
 Across the top of the screen are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
@@ -30,6 +30,8 @@ Across the top of the screen are icons that perform a variety of functions. If a
 ![3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/106fb72f-303f-44aa-a945-f3f27ca629a7) Toggle between light and dark mode in the editor. As the description suggests, toggles the background color of the JSON editor portion of the room (on the right) from light to dark.
 
 ![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/c5a43e50-e559-4549-ac61-7a1ac764f703) Toggle fullscreen mode. Does exactly what it says.
+
+![4a](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/de755aef-3caf-4177-87c0-fa387d07398d) Toggles grid lines on and off. When on, you are prompted to choose a pixel size (default is 25px), a color (default is gray), and whether to show thicker lines that divide the room into quarters, thirds, or fifths (default is quarters). When on, the grid lines are also displayed when not in edit mode. All lines are only visible to the user that turned them on and not other players.
 
 ![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/398bab4a-1ee9-42c1-8361-e675b040d2e9) Close the editor and return to playing the game. Does exactly what it says. Pressing Ctrl-J does the same thing.
 
