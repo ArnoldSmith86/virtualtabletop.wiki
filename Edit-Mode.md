@@ -31,7 +31,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/c5a43e50-e559-4549-ac61-7a1ac764f703) Toggle fullscreen mode. Does exactly what it says.
 
-![4a](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/de755aef-3caf-4177-87c0-fa387d07398d) Toggles grid lines on and off. When on, you are prompted to choose a pixel size (default is 25px), a color (default is gray), and whether to show thicker lines that divide the room into quarters, thirds, or fifths (default is quarters). When on, the grid lines are also displayed when not in edit mode. All lines are only visible to the user that turned them on and not other players.
+![4a](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/de755aef-3caf-4177-87c0-fa387d07398d) Toggles grid lines on and off. When on, you are prompted to choose a pixel size (default is 25px), a color (default is gray), and whether to show thicker lines that divide the room into quarters, thirds, or fifths (default is quarters). When on, the grid lines are also displayed when not in edit mode. All lines are only visible to the user that turned them on and not other players. Grid lines are not visible over a background or other solid widgets. While editing, you can change the opacity of the background/widget to allow the lines to show through or set the layer to -11 or lower.
 
 ![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/398bab4a-1ee9-42c1-8361-e675b040d2e9) Close the editor and return to playing the game. Does exactly what it says. Pressing Ctrl-J does the same thing.
 
