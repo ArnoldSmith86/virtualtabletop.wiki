@@ -198,7 +198,7 @@ When this happens, entering Ctrl-space will move the cursor to the most likely l
 
 ## Debug
 
-If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. Then make sure the Debug button on the Menu is active. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
+If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Then make sure the Debug button on the Menu is active. Uncheck the box in the top right that says "Clear after each interaction." (Note: that is not displayed in the images below because this option was added later). Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
 
 ![JSON 2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/3db8f9fd-63b8-4316-99b5-9c1d23fa9031)
 
