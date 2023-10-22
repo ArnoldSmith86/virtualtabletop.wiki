@@ -656,7 +656,7 @@ This example checks if the variable aNumber is equal or greater than 4. If yes, 
 
 ## INPUT
 
-This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed.
+This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection.
 
 Parameters:
 
