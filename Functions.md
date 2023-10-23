@@ -827,8 +827,11 @@ This function moves widgets into a target holder. If the target of the move is a
 Parameters:
 * from: _widgetID_ (or an array) - specifies the widget(s) that contains the widgets to move. In the typical case, this would be a holder, but could be any widget with child widgets.
 * ~~collection: _collection_~~ - _not yet supported_
-* to: _widgetID_ (or an array) - specifies the widget(s) that widgets should be moved into. In the typical case, this would be a holder, but could be any widget.
+* to: _widgetID_ (or an array) - specifies the widget(s) that widgets should be moved into. In the typical case, this would be a holder or seats, but could be any widget.
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
+* fillTo: _number_ - fills the target holders/seats up to this number (defaults to null). If specified, it overrides the value in `count`.
+
+Note that both `count` and `fillTo` will move an entire group to one of the `to` widgets. If there are enough widgets remaining in the `from` source, then it will move to the next destination. The order that the function picks targets for moving `to` is not well understood, so if there are less widgets in the `from` source than are required, game designers may want to account for that in the JSON in some other way.
 
 The parameter _face_ can optionally set the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
 
