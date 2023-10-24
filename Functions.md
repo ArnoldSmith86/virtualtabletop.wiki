@@ -539,20 +539,20 @@ Here is a simple example:
   ```
 The `myResult` variable will be set to "hello0", "hello2", "hello4", and "hello6" as the `loopRoutine' steps through each iteration.
   
-As another example, suppose `<array>` is an array of strings.
+As another example, suppose `${myArray}` is an array of strings.
   ```
   "clickRoutine": [
     "var string = ''",
     {
       "func": "FOREACH",
-      "in": "<array>",
+      "in": "${myArray}",
       "loopRoutine": [
         "var string = ${string} + ${value}"
       ]
     }
   ]
   ```
-  concatenates all the string in `<array>` and returns the result in the variable `string`.
+  concatenates all the string in `${myArray}` and returns the result in the variable `string`.
   
   Finally, the routine
   ```
