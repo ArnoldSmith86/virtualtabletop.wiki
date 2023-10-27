@@ -476,7 +476,7 @@ Parameters:
 
 ## FLIP
 
-This function flips cards and basic widgets to the given face number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("forward", "backward" or "random").
+This function flips cards and basic widgets to the given face number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("forward", "backward" or "random"). If the holder parameter is a seat, then only the widgets belonging to that seat will be flipped.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to flip (optional)
@@ -656,7 +656,7 @@ This example checks if the variable aNumber is equal or greater than 4. If yes, 
 
 ## INPUT
 
-This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection.
+This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection or using the escape key.
 
 Parameters:
 
@@ -670,6 +670,15 @@ Parameters:
 The field types are listed below, along with field-specific parameters. In addition, there are parameters that are common to a group of fields; these are described below.
 * `type`: 
   * `checkbox`: _displays a checkbox_ - stores true or false
+  *  `choose`: _displays images or faces of a widget_ - stores result as variable and as a collection
+     * ` collection`: _text_ - the name of collection the widgets will be stored in
+     * `faces`: _array_ - if the mode is set to "faces", then this array limits the faces shown to the player
+     * `holder`: _`id` or array of `id`s_ - widgets in this holder will be displayed for players to choose from
+     * `max`: _number_ - the maximum number of selections the player can make
+     * `mode`: _"widgets" or "faces" (defaults to "widgets) - specifies whether individual widgets or the faces on widgets will be displayed for players
+     * `propertyOverride`: _object_ - used to set a specific property/properties while the widgets are displayed. For example: `{"activeFace": 1}` can be used to show the face up side of cards that are face down in the room
+     * `scale`: _number_ - alters the size of the widgets as they are displayed in the overlay.
+     * `source`: _`id` or array of `id`s or a named collection_ - widgets to be displayed for players to choose from. If both `source` and `holder` paramaters are included, the `source` parameter will be ignored.
   * `color`: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors). Note that the appearance of the color picker may vary among browsers and/or operating systems.
   * `number`: _displays a number input field_ - stores numeric value
     * `min`: _number_ - the lowest allowed value for a number input field using the built-in scrolling tool; users can type a lower value that will be stored in the variable
@@ -687,9 +696,9 @@ The field types are listed below, along with field-specific parameters. In addit
   * `text`: _displays text_ - displays text in the overlay to provide instructions or context. May not be customized with css.
   * `title`: _displays text_ - displays text in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
 
-For those field types that accept input and return a value (`checkbox`, `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.
+For those field types that accept input and return a value (`checkbox`, `choose', `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.
   * `label`: _string_ - to be displayed next to the input field
-  * `value`: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `switch`: left = off, right = "on"; defaults to "off"; for `select`, specifies the initial value of the dropdown)
+  * `value`: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `choose` the widget that is selected when the overlay opens; for `switch`: left = off, right = "on"; defaults to "off"; for `select`, specifies the initial value of the dropdown)
   * `variable`: _variable name_ - specifies the variable in which to store the value/result.
 
 For the `select` field, there is also an `options` field that defines the possibilities for what the user can scroll and select. The `options` field is an array of objects, and each object specifies an entry in the dropdown. An entry consists of a `value`, which specifies the string to be placed in the `variable` if that option is selected, together with the `text` to be displayed for that option. In addition, you can indicate which option will initially be displayed by declaring `"selected": true` inside that option. Note that if both `"selected": true` and `value` are used to define the starting option, then the information in `value` overrides `"selected": true`. The following example helps illustrate the point except that you would normally only use either `"value": "en-US"` or `"selected": true` and not both unless you use a dynamic property as the value and programmatically override the selected option:
@@ -741,6 +750,15 @@ A complete example of an input statement follows:
       "label": "Do you want to shuffle?",
       "variable": "shuffle",
       "value": true
+    },
+    {
+      "type": "choose",
+      "label": "Pick a dice face",
+      "source": [
+        "dice1"
+      ],
+      "mode": "faces",
+      "variable": "face"
     },
     {
       "type": "color",
@@ -897,7 +915,7 @@ Parameters:
 
 [Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520ROTATE.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
-This function changes the rotation of widgets. 
+This function changes the rotation of widgets. If the holder parameter is a seat, then only the widgets belonging to that seat will be rotated.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to rotate
@@ -1077,7 +1095,7 @@ However, if the more complex object contains a predefined variable, such as `thi
 
 This function "shuffles" widgets, i.e. randomizes their stacking order (_z position_)
 
-If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content.
+If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content. If the holder parameter is a seat, then only the widgets belonging to that seat will be shuffled.
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to shuffle
@@ -1098,7 +1116,7 @@ This function rearranges widgets, i.e. it changes their stacking order (_z posit
 
 Widgets with null values are sorted to the bottom of a pile of widgets, and widgets with identical key values retain their relative stacking order.
 
-If the sorted widgets are not in a pile or holder that arranges its child widgets, the sorted widgets may not appear to change at all - only the stacking order changes. It is recommended to use this operation on holders that auto-align their content.
+If the sorted widgets are not in a pile or holder that arranges its child widgets, the sorted widgets may not appear to change at all - only the stacking order changes. It is recommended to use this operation on holders that auto-align their content. If the holder parameter is a seat, then only the widgets belonging to that seat will be sorted. 
 
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to sort
@@ -1118,6 +1136,16 @@ In its simplest usage, key simply takes the name of a property as a string. The 
   "func": "SORT",
   "holder": "<holderID>",
   "key": "<propertyName>"
+}
+```
+
+To make a SORT button for a hand that will sort cards only for the player pressing the button, you can use the following to implement the predefined variable `${seatID}` (which is the `id` of the seat of the player pressing the button):
+
+```
+{
+    "func": "SORT",
+    "holder": "${seatID}",
+    "key": "rank"
 }
 ```
 
