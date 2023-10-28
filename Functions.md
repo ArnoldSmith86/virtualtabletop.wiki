@@ -696,7 +696,7 @@ The field types are listed below, along with field-specific parameters. In addit
   * `text`: _displays text_ - displays text in the overlay to provide instructions or context. May not be customized with css.
   * `title`: _displays text_ - displays text in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
 
-For those field types that accept input and return a value (`checkbox`, `choose', `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.
+For those field types that accept input and return a value (`checkbox`, `choose`, `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.
   * `label`: _string_ - to be displayed next to the input field
   * `value`: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `choose` the widget that is selected when the overlay opens; for `switch`: left = off, right = "on"; defaults to "off"; for `select`, specifies the initial value of the dropdown)
   * `variable`: _variable name_ - specifies the variable in which to store the value/result.
