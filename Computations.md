@@ -336,5 +336,5 @@ The color operations in VTT work with the following common color formats: CSS wo
 
 These are operations that do not fit neatly in one of the above categories. 
     
-- `fetch`: Downloads the URL specified in operand1 and returns its content as a string."
+- `fetch`: Downloads the URL specified in operand1 and returns its content as a string.
     
