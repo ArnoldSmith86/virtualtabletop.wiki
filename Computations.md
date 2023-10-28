@@ -332,9 +332,11 @@ The color operations in VTT work with the following common color formats: CSS wo
 
   </details>
 
-## Miscellaneous Operations
+## JSON Operations
 
-These are operations that do not fit neatly in one of the above categories. 
+These are operations that can be used to retrieve (including from external URLs) and work with JSON as functions similar to those in the categories above. 
     
 - `fetch`: Downloads the URL specified in operand1 and returns its content as a string.
+- `jsonParse`: Converts the JSON in operand1 to an object format usable in VTT (work in progress, not available on the main server yet).
+- `jsonStringify`: Encodes the data in operand1 into a JSON string (work in progress, not available on the main server yet).
     
