@@ -691,7 +691,7 @@ The field types are listed below, along with field-specific parameters. In addit
        * `text`: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
        * `select`: _boolean_ - if set to _true_, that option will be the default value, and will be displayed in the input dialog.
   * `string`: _displays a text input field_ - stores a string. Optionally may add a Javascript regular expression
-    * `regex`: _regex_ - will limit the user to the characters in the regular expression. For example, `^[0-9]+$` forces an entry consisting only of numbers.
+    * `regex`: _regex_ - will limit the user to responses that match the regular expression. For example, `^[0-9]+$` forces an entry consisting only of numbers.
      * `regexHint`: _text_ - this is the prompt that players see if the response does not meet the regex criteria. If no hint is provided, a default prompt shows the regex and informs the player that the string needs to comply with it.
   * `subtitle`: _displays text_ - displays text in the overlay to provide instructions or context. Can also be placed anywhere to provide visual variety and can be customized with css.
   * `switch`: _displays a slider switch_ - stores "on" or "off"
