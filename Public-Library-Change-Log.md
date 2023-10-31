@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|October 2023|Star Exhibit<br/>Wall Street Bets<br/>Delicious Deliveries|INPUT (Choose) | |
+|October 2023|Star Exhibit<br/>Wall Street Bets<br/>Delicious Deliveries|INPUT (Choose)<br/>JSON Operations (Master Score Example and Spectator Example) | |
 |September 2023|Great Greece|~~JSON Tutorial~~<br/>Spinners (Changing Background) | |
 |July 2023|Hexagonal Chess| | |
 |June 2023|A Simple Life<br/>Nexus<br/>Chronology<br/>Dreamcatcher<br/>Word Whirl| | |
