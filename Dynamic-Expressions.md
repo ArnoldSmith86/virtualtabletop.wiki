@@ -167,7 +167,7 @@ Another situation you might encounter is when using `fetch` and `jsonParse` to r
 ```
   "var thisSeatID = 'seat1'",
   "var json = fetch 'https://virtualtabletop.io/state/TutorialExampleSpectator'",
-  "var parsed = jsonParse ${json} ",
+  "var parsed = jsonParse ${json}",
   "var otherSeat = ${parsed.$thisSeatID} //You could also use the seat id and not a variable like ${parsed.seat1}",
   "var otherSeatPlayer = ${otherSeat.player}",
 
