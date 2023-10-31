@@ -162,6 +162,17 @@ If you want to add a new "color" property and change the "font-size" to 20px in 
 ```
 In the above example, you could just as easily replace "blue" and "20px" with variables such as "${newColor}" and "${newFont}" that contain the desired values.
 
+Another situation you might encounter is when using `fetch` to `jsonParse` to retrieve JSON from another website or from another VTT room. For example, assume you want to get the value of the `player` property of a seat with `id` of "seat1" from another VTT room. You could use this code:
+
+```
+  "var thisSeatID = 'seat1'",
+  "var json = fetch 'https://virtualtabletop.io/state/TutorialExampleSpectator'",
+  "var parsed = jsonParse ${json} ",
+  "var otherSeat = ${parsed.$thisSeatID} //You could also use the seat id and not a variable like ${parsed.seat1}",
+  "var otherSeatPlayer = ${otherSeat.player}",
+
+```
+
 ## Variable references
 
 Variables may be used in routines to dynamically determine the names of properties, values, and even functions. For example, consider the following example that would change CSS properties:
