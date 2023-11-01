@@ -123,7 +123,8 @@ Examples of valid `inheritFrom` syntax:
 {
   "inheritFrom": {
     "seat": [
-      "width", "height"
+      "width",
+      "height"
      ]
   }
 }
@@ -132,7 +133,8 @@ Examples of valid `inheritFrom` syntax:
 {
   "inheritFrom": {
     "seat": [
-      "!width", "!height"
+      "!width",
+      "!height"
     ]
   }
 }
