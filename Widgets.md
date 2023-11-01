@@ -122,14 +122,18 @@ Examples of valid `inheritFrom` syntax:
 ```
 {
   "inheritFrom": {
-    "seat": [ "width", "height" ]
+    "seat": [
+      "width", "height"
+     ]
   }
 }
 ```
 ```
 {
   "inheritFrom": {
-    "seat": [ "!width", "!height" ]
+    "seat": [
+      "!width", "!height"
+    ]
   }
 }
 ```
