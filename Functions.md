@@ -845,15 +845,16 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 This function moves widgets into a target holder. If the target of the move is an occupied _seat_, then the move will instead direct the widgets to the hand associated with the seat. In this case, if the hand is set to _childPerOwner_, the owner will be set to the player in the seat.
 
 Parameters:
-* from: _widgetID_ (or an array) - specifies the widget(s) that contains the widgets to move. In the typical case, this would be a holder, but could be any widget with child widgets.
-* ~~collection: _collection_~~ - _not yet supported_
+* from: _widgetID_ (or an array) - specifies the widget(s) that contains the widgets to move. In the typical case, this would be a holder, but could be any widget with child widgets. If `from` is not specified, then the "DEFAULT" collection will be moved.
+* collection: _collection_ - specifies the collection that is to be moved (defaults to "DEFAULT"). When using a collection, omit the `from` parameter.
 * to: _widgetID_ (or an array) - specifies the widget(s) that widgets should be moved into. In the typical case, this would be a holder or seats, but could be any widget.
 * count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
-* fillTo: _number_ - fills the target holders/seats up to this number (defaults to null). If specified, it overrides the value in `count`.
+* fillTo: _number_ - fills the target holders/seats up to this number (defaults to null). If specified, then `count` is ignored.
+* face: _number_ - optionally sets the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
 
 Note that both `count` and `fillTo` will move an entire group to one of the `to` widgets. If there are enough widgets remaining in the `from` source, then it will move to the next destination. The order that the function picks targets for moving `to` is not well understood, so if there are less widgets in the `from` source than are required, game designers may want to account for that in the JSON in some other way.
 
-The parameter _face_ can optionally set the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
+If the `dropTarget` property (when moving to a holder) does not match the widgets being moved, the widgets will become children of the holder, but will keep the original x,y coordinates. In other words, they will not follow the stackOffset rules for aligning child widgets.
 
 ```JS
 {
