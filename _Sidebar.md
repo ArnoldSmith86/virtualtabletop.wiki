@@ -40,6 +40,5 @@
  - **[Config.json file](https://github.com/ArnoldSmith86/virtualtabletop/wiki/config.json)**
 
 ### 6. Changes
- - **[Potential Upcoming Changes](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Upcoming-Changes)**
  - **[[Version Upgrades]]**
  - **[[Public Library Change Log]]**
