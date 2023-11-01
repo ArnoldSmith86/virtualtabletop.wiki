@@ -671,7 +671,7 @@ The field types are listed below, along with field-specific parameters. In addit
 * `type`: 
   * `checkbox`: _displays a checkbox_ - stores true or false
   *  `choose`: _displays images or faces of a widget_ - stores result as variable and as a collection
-     * ` collection`: _text_ - the name of collection the widgets will be stored in
+     * `collection`: _text_ - the name of collection the widgets will be stored in
      * `faces`: _array_ - if the mode is set to "faces", then this array limits the faces shown to the player
      * `holder`: _`id` or array of `id`s_ - widgets in this holder will be displayed for players to choose from
      * `max`: _number_ - the maximum number of selections the player can make
