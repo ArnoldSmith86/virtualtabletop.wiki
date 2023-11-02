@@ -334,7 +334,7 @@ The color operations in VTT work with the following common color formats: CSS wo
 
 ## JSON Operations
 
-These are operations that can be used to retrieve (including from external URLs) and work with JSON as functions similar to those in the categories above. 
+These are operations that can be used to retrieve (including from external URLs) and work with JSON as functions similar to those in the categories above. When fetching from a website, the server must have Cross-Origin Resource Sharing (CORS) enabled. When using another VTT room add "state" before the room name like: https://virtualtabletop.io/state/Tutorials
     
 - `fetch`: Downloads the URL specified in operand1 and returns its content as a string.
 - `jsonParse`: Converts the JSON in operand1 to an object format usable in VTT.
