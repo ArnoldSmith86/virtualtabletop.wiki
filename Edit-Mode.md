@@ -25,7 +25,13 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/769a80bf-81b2-491c-a7c5-997294fe1630) Start with a new blank room. This will instantly delete everything in the room and create a new blank room. You can undo this by using the History menu (discussed below), but only if you use the History menu before you leave the room or refresh the browser.
 
-![2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/bbdf65a0-dc7e-4d7b-bf4c-0998c9b81703) Save changes to the currently loaded game. This feature is not yet implemented.
+![2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/bbdf65a0-dc7e-4d7b-bf4c-0998c9b81703) Save changes to the currently loaded game. This feature will open a submenu with several options that allow you to make changes to the game without leaving Edit Mode and going to the Game Shelf:
+ - Save to Active Variant. This immediately saves the game  to the current variant. If a game has not yet been saved, this option is not available. This option is also not available for Public Library games.
+ - Save as New Variant (of ...). The button name displays the name of the game you are currently working on. This immediately creates a new variant in that game. If a game has not yet been saved, this option is not available. This option is also not available for Public Library games.
+ - Save as New Game. This button prompts you for the name of the new game and then saves it to the Game Shelf.
+ - Quick Download. This button will download the JSON, and only the JSON and not the assets, of the current variant. This is NOT the method you should use for saving offline versions of games. This is a simple function for limited purposes.
+ - Quick Save. This button will create (if it does not already exist) a saved version called "Quicksave". The variant name will be the date and time (UTC) of the save. Each additional press of the button will create a new variant with the new date and time.
+ - Auto-save every 5 minutes. If checked, this button does the same thing the Quick Save button does, but does so automatically every 5 minutes while you are in the room AND whenever you close out of the editor. This can create many, many Quicksave variants.
 
 ![3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/106fb72f-303f-44aa-a945-f3f27ca629a7) Toggle between light and dark mode in the editor. As the description suggests, toggles the background color of the JSON editor portion of the room (on the right) from light to dark.
 
