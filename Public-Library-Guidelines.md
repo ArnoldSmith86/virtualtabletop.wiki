@@ -15,7 +15,7 @@
 1. Use simple control mechanisms.  The rules may be complex, but the room mechanics should be easily understood by everyone.
 2. Design considering playability for people who do not speak your language.  Many games are language specific, but many are not.  If possible, include graphical elements rather than text so the room mechanics can be easily interpreted by everyone.
 3. Be a game you know how to play and test the game. Even simple games can benefit from techniques available in on online environment to make automated tasks easier. And you will have to work around the limitations of the platform in some cases.  That is easier if you build a game you already know how to play.
-4. If using a room with cards, minimize the number of pictures on cards by using layers. For example, if one of the suits of a custom deck of cards has a house on it, do not create a .jpg or other image with House 1, House 2, and so on. Create a generic house image. Add the 1, 2, etc. as text by using layers in the deck.
+4. If using a room with cards, minimize the number of pictures on cards by using layers. For example, if one of the suits of a custom deck of cards has a house on it, do not create an SVG or other image with House 1, House 2, and so on. Create a generic house image. Add the 1, 2, etc. as text by using layers in the deck.
 
 ### When possible, consider designing UN games by using little to no text:
 Please review the Guidelines for UN (Universal) Games section below.
