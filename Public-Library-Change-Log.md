@@ -1,11 +1,11 @@
-The purpose of this page is to display a timeline of public library, tutorial, and assets changes.  If you have been away from VirtualTabletop for a while and want to see what is new, this page can help get you up to date.  You should also review the #updates channel on Discord as well as the wiki entries for [[Upcoming Changes]] and [[Version Upgrades]].
+The purpose of this page is to display a timeline of public library, tutorial, and assets changes.  If you have been away from VirtualTabletop for a while and want to see what is new, this page can help get you up to date.  You should also review the #updates channel on Discord as well as the wiki entry for [[Version Upgrades]].
 
 The date entries on the page are listed in reverse chronological order. Within each month and each category, the changes are generally listed in chronological order. An entry that just contains a name is a new addition.  An entry with a parenthetical after it shows either a new variant or some other significant change to the library file. An entry with ~~strikethrough~~ text has been removed from the library. 
 
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|November 2023|Spring Cleaning<br/>Cirque de la Cascade<br/>8 sprengt<br/>Fact or Fiction<br/>Lobby the Vatican<br/>Road to Autarky<br/>Pumpkin Curse| | |
+|November 2023|Spring Cleaning<br/>Cirque de la Cascade<br/>8 sprengt<br/>Fact or Fiction<br/>Lobby the Vatican<br/>Road to Autarky<br/>Pumpkin Curse<br/>Flower Poker| | |
 |October 2023|Star Exhibit<br/>Wall Street Bets<br/>Delicious Deliveries|INPUT (Choose)<br/>JSON Operations (Master Score Example and Spectator Example) | |
 |September 2023|Great Greece|~~JSON Tutorial~~<br/>Spinners (Changing Background) | |
 |July 2023|Hexagonal Chess| | |
