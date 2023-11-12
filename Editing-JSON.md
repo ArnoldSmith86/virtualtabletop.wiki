@@ -1,4 +1,6 @@
-There are two primary ways to enter and modify the JSON for your game: by pressing Ctrl-J or you can click on the blue and white icon on the toolbar that looks like a hammer and wrench and says "Edit Mode." There is a detailed description of this editor [here](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode). A major advantage of this mode of editing is that changes you make are live and instantaneous in the room.
+If you want step-by-step instructions for how to use Edit Mode, look in the [[Edit-Mode]] link on the sidebar to the right.  Otherwise, this page contains just a brief overview.
+
+There are two primary ways to enter and modify the JSON for your game: by pressing Ctrl-J or you can click on the blue and white icon on the toolbar that looks like a hammer and wrench and says "Edit Mode." There is a detailed description of this editor in the [[Edit-Mode]] link. A major advantage of this mode of editing is that changes you make are live and instantaneous in the room.
 
 There are a few of other ways of editing JSON as well.
 
@@ -12,6 +14,6 @@ where fpxb is the room ID. After editing, you can return it to the room using
 
     curl -X PUT -H "Content-Type: application/json" --data-binary @json.txt https://virtualtabletop.io/state/fpxb
 
-(Note that if you use curl, you have to save the room in order to have your changes to the JSON persisted.)
+(Note that if you use curl, you have to save the room in order to have your changes to the JSON persist.)
 
 3. You can use a VSCode extension that has limited documentation and support at https://github.com/ArnoldSmith86/virtualtabletop-misc/blob/main/vscode-extension/README.md.
