@@ -184,6 +184,38 @@ will set the `x` property of each of the three named widgets to 150. If any of t
 
 ---
 
+## Comments
+
+VTT supports comments inside of routines of all types and inside of functions. Buttons are available in the JSON Editor to help. For example, depending on where the cursor is placed in the routine, you can get the following placeholder comment entries:
+
+```
+"clickRoutine": [
+    {
+      "func": "CLICK",
+      "comment": "Write a quick comment to make the operation more human-readable."
+    },
+    {
+      "func": "CLONE"
+    },
+    "// Comment",
+    {
+      "func": "FOREACH",
+      "range": [],
+      "loopRoutine": [
+        {
+          "func": "MOVE",
+          "comment": "Write a quick comment to make the operation more human-readable."
+        },
+        "// Comment",
+        {
+          "func": "FLIP"
+        }
+      ]
+    }
+  ]
+```
+
+
 ## AUDIO
 
 This function causes a sound to play.  A url for the audio file is required.  Do not put this function inside of an audioChangeRoutine or it will cause an infinite loop.  It will not trigger any other changeRoutine.
