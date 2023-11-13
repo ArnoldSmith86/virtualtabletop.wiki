@@ -902,7 +902,8 @@ This functions moves cards back into the holder they are associated with via _de
 Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
 
 Parameters:
-* holder: _holderID_ - specifies the holder that contains the widgets to recall.
+* excludeCollection: _collection_ - specifies a collection of cards that will not be subject to recall (default: null).
+* holder: _holderID_ - specifies the holder that contains the cards to recall.
 * inHolder: _true/false_ - determines whether cards that are not in holders are affected as well. The default is _true_ causing all cards to be recalled. If set to _false_, cards that are in holders will not be recalled.
 * owned: _true/false_ - determines whether cards owned by a player (the "owner" property is not null) are affected as well. The default is _true_, causing all cards of the deck to be recalled. If _false_ then cards owned by players are not recalled.
 
