@@ -208,7 +208,6 @@ VTT supports comments inside of routines of all types and inside of functions. B
     "// Comment",
     {
       "func": "FOREACH",
-      "range": [],
       "loopRoutine": [
         {
           "func": "MOVE",
