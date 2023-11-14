@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|November 2023|Spring Cleaning<br/>Cirque de la Cascade<br/>8 sprengt<br/>Fact or Fiction<br/>Lobby the Vatican<br/>Road to Autarky<br/>Pumpkin Curse<br/>Flower Poker<br/>Sunshine and Rainbows<br/>Naval Warfare<br/>Dice Conflict<br/>WORD STAX<Cheer Up!>| | |
+|November 2023|Spring Cleaning<br/>Cirque de la Cascade<br/>8 sprengt<br/>Fact or Fiction<br/>Lobby the Vatican<br/>Road to Autarky<br/>Pumpkin Curse<br/>Flower Poker<br/>Sunshine and Rainbows<br/>Naval Warfare<br/>Dice Conflict<br/>WORD STAX<br/>Cheer Up>| | |
 |October 2023|Star Exhibit<br/>Wall Street Bets<br/>Delicious Deliveries|INPUT (Choose)<br/>JSON Operations (Master Score Example and Spectator Example) | |
 |September 2023|Great Greece|~~JSON Tutorial~~<br/>Spinners (Changing Background) | |
 |July 2023|Hexagonal Chess| | |
