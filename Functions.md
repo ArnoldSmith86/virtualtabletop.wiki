@@ -1295,6 +1295,7 @@ Parameters:
     * forward or backward: the active players from among the seats being considered (see _source_, below) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of _backward_) the value in _turn_. Computations are done modulo the length of the list.
     * random: chooses a player at random from among active seats. _turn_ is ignored.
     * position: if _turn_ = "first", chooses the active player with the smallest index. If _turn_ = "last", chooses the active player with the largest index.
+    * seat: sets the turn to the specified `id` of a seat
 * source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all occupied seats at the table are considered when deciding whose turn it is next. Note, if the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used as the source.
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
