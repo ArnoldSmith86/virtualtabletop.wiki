@@ -90,7 +90,7 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 * ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug) section below.
 
-* ![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file.
+* ![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size.
 
 * ![Menu7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Allows you to save the currently selected widget(s) and all of the child widgets to a buffer to transfer them to a different room. To use, go to the room with the widgets you want and select them in the Editor. Then click on the Toolbox menu button. On the following pop-up screen, click on the Save Widgets to Buffer button. Then go to the room you want (using the same browser, but it can be in a different tab), then click the Put Widgets into the Game button. If you click it more than once, the widgets will not be duplicated.
 
