@@ -10,7 +10,7 @@ A deck consists of a number of cards, each of which is an instance of a _cardTyp
 
 A particular property of an individual card in a deck takes its value from the card widget if it is defined there. Otherwise, if it is defined in the card's _cardType_, it takes its value from that definition. Otherwise, if it is defined in the deck's _cardDefaults_, it takes its value from that definition. Finally, if it is not defined in any of those places, it takes a default value assigned by the system. In addition, properties specific to a given face may be defined in the _properties_ object of the _faceTemplate_ describing a given face; these become the default for that property when that face is active, and will override properties set in _cardDefaults_ but not properties set in _cardTypes_ or directly on the card.
 
-_Decks_ appear in edit mode as a circle with two rectangles and a number inside it. The number reflects the number of cards in the deck. For example, the default deck shows 52, because the jokers are not in the _deck_ but are included as one of the _cardTypes_ and can be added to the deck using the Deck Editor. Editing a deck by this method allows you to edit each card in the deck. _Decks_ can also be selected in the JSON editor by using the appropriate function key, but editing individual cards in the JSON editor requires actually selecting the card in question; cards cannot be accessed from the _deck_ from within the JSON editor.
+_Decks_ appear in edit mode as a circle with a pile of cards icon and a number inside it. The number reflects the number of cards actually available in the room for that deck. For example, the default deck shows 52, because the jokers are not in the _deck_ but are included as one of the _cardTypes_.
 
 A portion of the JSON for the default deck is shown below. The various elements are described after that.
 ```json
@@ -71,11 +71,13 @@ A portion of the JSON for the default deck is shown below. The various elements 
 
 _cardDefaults_ contain default properties that apply to every card in a _deck_.  Usually the `width` and `height` of every card in a deck is the same, so they would normally be set in _cardDefaults_. (Note that the _cardDefaults_ given here do not actually appear in the JSON for the default deck, as these are the default values for the `width` and `height` parameters.)
 
+_cardDefaults_ is where you would put a _clickRoutine_ that you want to have happen every time a card from the deck is clicked. Also, you can modify the attributes of piles by putting an _onPileCreation_ property here.
+
 ## _cardTypes_
 
 _cardTypes_ contains properties that only apply to a specific type of card (e.g. an Ace of Clubs, shown).  The values of properties for each _cardType_ that are entered in the Deck Editor are stored in _cardTypes_.  Properties set in _cardTypes_ override properties set in _cardDefaults_.
 
-Each _cardType_ will often contain specific images.  For example, a `dynamicProperties` reference in a _faceTemplates_ object may be `"nest": "/assets/-1177660470_1251"`.  "Nest" is the variable and that assets reference is the link to an image uploaded into VTT. An a different card, the nest might reference a difference asset image. Another (more complicated, but easier to adjust once completed) method is demonstrated in the [Demo Library](https://virtualtabletop.io/DemoLibrary) in the Card Images with CSS Classes room. Using the methods demonstrated there, you could do something like `"nest": "bigNest"` and `"nest": "littleNest"`. In that case bigNest and littleNest would have the asset links on the card deck and changes to the image would be applied across all the cards.
+Each _cardType_ will often contain specific images.  For example, a `dynamicProperties` reference in a _faceTemplates_ object may be `"nest": "/assets/-1177660470_1251"`.  "Nest" is the variable and that assets reference is the link to an image uploaded into VTT. In a different card, the nest might reference a difference asset image. Another (more complicated, but easier to adjust once completed) method is demonstrated in the [Demo Library](https://virtualtabletop.io/DemoLibrary) in the Card Images with CSS Classes room. Using the methods demonstrated there, you could do something like `"nest": "bigNest"` and `"nest": "littleNest"`. In that case bigNest and littleNest would have the asset links on the card deck and changes to the image would be applied across all the cards.
 
 ## _faceTemplates_
 
@@ -206,8 +208,18 @@ The _faceTemplate_ examples discussed in the previous section objects consisting
 
 ## Editing decks and cards
 
-Once defined, decks and cards can be edited in two different ways. The Deck Editor (accessed by clicking on the Edit button on the main screen and then clicking on the deck) is used to edit the ID of _cardTypes_, the _dynamicProperties_ of _cardTypes_, and the number of cards for each _cardType_.  The Upload Card Image(s) button is used to add new _cardTypes_ with new dynamic images.  Existing _cardTypes_ with images in _dynamicProperties_ will have their own upload button.
+Some of the information below is duplicated from the [[Edit-Mode]] discussion about the Properties section of the Menu.
 
-The Deck Editor deals with values similar to the way the JSON editor does.  Literals (true, false, and numbers) remain as literals.  Empty strings appear as "" (as in the JSON editor).  Blank spaces in the Deck Editor will result in the property being deleted in the cardType. Carriage returns can be indicated with \n.  Anything with letters or with quotation marks around is treated as a string. The Deck Editor will allow you to change, for each cardType, any property that appears in a _dynamicProperties_ object of the deck's _faceTemplates_. Note that cards may define other properties (such as `"suit": "S"` in the example above) that are properties of the cards but which are not editable in the deck editor. 
+You can start a new deck by uploading cards (or picking from some pre-defined suits) by using the Properties button in the JSON Editor.
 
-The second way of editing decks and cards is by using the JSON editor. This method allows you to edit the JSON directly, which has the advantage that you can zero in immediately on what to change, and gives you the ability to edit properties that may not show up in the Deck Editor. However, you may find the Deck Editor more intuitive, particularly when adding additional instances of a particular card. Also note that If you delete the `cardType` entry while a widget with that `cardType` still exists, the widget does not get automatically deleted. It remains in the room as a card with a transparent front until you refresh.
+Once a deck is created, decks and cards can be edited in two different ways.
+
+1. The most powerful way of editing decks and cards is by editing the JSON directly. While in the JSON Editor, on the Menu to the right, click on "{} JSON". This method allows you to edit the JSON directly, which has the advantage that you can zero in immediately on what to change, and gives you the ability to add and create properties whereas with the other method, you can only change existing properties. Note, if you delete the `cardType` entry while a widget with that `cardType` still exists, the widget does not get automatically deleted. It remains in the room as a card with a transparent front until you refresh. You can adjust the number of cards actually available in the room by placing the cursor on the _cardType_ for that specific card and looking for the blue buttons on the right to "add card _n_" or "remove card _n_" (where _n_ will be the new number of cards of that type).
+
+2. The other way to edit cards is by using the Properties button. While in the JSON Editor, on the Menu to the right, click on "Properties" (or the icon that looks like 3 parallel lines with knobs). Then select a card or deck from the room.
+
+    a. If the widget selected is a card, you see the card properties, which can be changed directly. It also shows information about the card type. There you can immediately add or remove the count of that type of card in the room or click on the edit button below the card to make additional changes to the details from the card's faceTemplate.
+
+    b. If the widget selected is a deck, you see all of the card types. There are buttons to add or remove one of every card type of each button press. Or you can individually add or remove cards or edit data from the cards' faceTemplate. The deck view also shows how each individual layer from the faceTemplate looks for each card face. Finally, you can also view and edit the cardDefaults from this deck view as well.
+
+(Note: Some changes in the deck manager are instant and some require you to push the apply changes button. Instant: adding or removing cards using +/- buttons; card default properties, and card properties if viewing a single card and not the whole deck. Button approval: card layers and edits to cardTypes properties on individual cards.
