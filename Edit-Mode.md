@@ -80,9 +80,12 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 * ![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual or groups of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
-2. When widget is selected.
+2. When a widget is selected.
+
    a. If the widget selected is anything but a card or a deck, the Text Area will display key attributes in table form about each selected widget. You can directly change those attributes by changing the text displayed for each attribute.
+
    b. If the widget selected is a card, you see the card properties, which can be changed directly. It also shows information about the card type. There you can immediately add or remove the count of that type of card in the room or click on the edit button below the card to make additional changes to the details from the card's faceTemplate.
+
    c. If the widget selected is a deck, you see all of the card types. There are buttons to add or remove one of every card type of each button press. Or you can individually add or remove cards or edit data from the cards' faceTemplate. The deck view also shows how each individual layer from the faceTemplate looks for each card face. Finally, you can also view and edit the cardDefaults from this deck view as well.
 
 (Note:  Some changes in the deck manager are instant and some require you to push the apply changes button. Instant: adding or removing cards using +/- buttons; card default properties, and card properties if viewing a single card and not the whole deck. Button approval: card layers and edits to cardTypes properties on individual cards.
