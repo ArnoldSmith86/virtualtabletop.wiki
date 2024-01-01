@@ -70,7 +70,7 @@ And keep in mind that any of these properties (except _type_ and read-only prope
 | classes   | ""                  | CSS classes separated by spaces that will be added to the widget. This is currently mainly used for _BasicWidget_s and for transparent _Holder_s. |
 | clickable | true                | When set to false, the widget will ignore clicking (manually as well as via CLICK operation) |
 | clickRoutine | []   |  This [routine](../Functions#Routines) is called when the widget is clicked, assuming its _clickable_ property is true.  |
-| clickSound | null | Indicates the url of a sound to automatically play when the widget is clicked on.  Placing an AUDIO function in a clickRoutine will override this. ||
+| clickSound | null | Indicates the url of a sound to automatically play when the widget is clicked on. The sound plays for all players. Placing an AUDIO function in a clickRoutine will override this. ||
 | css       | ""                  | Custom CSS that will be added to the widget. For example "border-radius: 100%; background: red". [More details](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Using-CSS)|
 | dragging | null  | The playerName of the player currently dragging the widget. Used internally along with `hoverTarget` to implement behavior of `hoverInheritVisibleForSeat`; not intended to be set by game. |
 | dragLimit | {}  | If values in the object are set, the widget's top-left corner coordinates cannot go beyond the boundaries set. Each value is optional. Takes the form `"dragLimit": { "minX": 0, "maxX": 100, "minY": 0, "maxY": 100}`  |
