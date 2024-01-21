@@ -300,7 +300,7 @@ A label provides the ability to place arbitrary text on the game board. The text
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | clickable | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
-| editable  | false               | If this is set to true, players can edit the _text_ while playing. |
+| editable  | false               | If this is set to true, players can edit the _text_ while playing. A label that is editable cannot be moved by dragging in the text area, but dragging the border does work.|
 | height    | 20                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | layer     | -2                  | Same property as in the global properties but with a different default value. Above boards and holders but below everything else. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
