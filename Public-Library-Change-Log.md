@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|January 2024|TriTaxTix |Seats and TURN (Turn and Deal)<br/>Holders (Stackable Tokens) | |
+|January 2024|TriTacTix |Seats and TURN (Turn and Deal)<br/>Holders (Stackable Tokens) | |
 |November 2023|Spring Cleaning<br/>Cirque de la Cascade<br/>8 sprengt<br/>Fact or Fiction<br/>Lobby the Vatican<br/>Road to Autarky<br/>Pumpkin Curse<br/>Flower Poker<br/>Sunshine and Rainbows<br/>Naval Warfare<br/>Dice Conflict<br/>WORD STAX<br/>Cheer Up<br/>Unspeakables<br/>Riverside Rulers<br/>Property Tycoon<br/>Terra versus Aqua<br/>Rockets and Robots<br/>Ticket to Rome<br/>Zen Poker<br/>Godaigo<br/>Bear Necessities<br/>Frontiers<br/>Carnival| | |
 |October 2023|Star Exhibit<br/>Wall Street Bets<br/>Delicious Deliveries|INPUT (Choose)<br/>JSON Operations (Master Score/Spectator) | |
 |September 2023|Great Greece|~~JSON Tutorial~~<br/>Spinners (Changing Background) | |
