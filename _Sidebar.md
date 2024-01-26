@@ -22,7 +22,7 @@
 
 ### 3. Available Resources
  - **[Publicly available games](https://github.com/ArnoldSmith86/virtualtabletop/wiki/games)**
- - **[VTT Feature tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Tutorials)**
+ - **[Tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Tutorials)**
  - **[Available icons, card backs, button styles, and other images](https://github.com/ArnoldSmith86/virtualtabletop/wiki/assets)**
  - **[[Demonstration Features]]**
  - **[[Useful Code Snippets]]**
