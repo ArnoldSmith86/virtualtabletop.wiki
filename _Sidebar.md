@@ -2,9 +2,10 @@
 
 ### [[Home]]
 
-### 1. Playing, Creating, and Helping
+### 1. Basics
  -  **[[Playing Games]]**
  -  **[[Creating Games]]**
+ -  **[[Sharing Games]]**
  -  **[[Helping out]]**
  
 ### 2. Developer Documentation
