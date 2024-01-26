@@ -28,10 +28,12 @@ There are multiple ways to add a game to your room.
 * You can also add a game by pressing the "Add Game" button in the upper-right, which opens a pop-up with 3 choices.
    * You can save the current active game state as a new game.
    * You can upload a .vtt or .pcio game file directly. For .pcio files, some of its newest features may not be incorporated into virtualtabletop.io yet. Compatibility is something we are always working on. Please post a message in Discord if you notice a compatibility problem.
-   * You can enter a link (given to you by someone else) of one of their games. In this same area, you can also input a link from the Steam Tabletop Simulator Workshop available at: https://steamcommunity.com/app/286160/workshop/. This will import all of the widgets/assets from the linked game, but will not create a playable game. You can use this as a starting point with a room that already has many of the widgets you need.
+   * You can either:
+     - Enter a link (given to you by someone else) of one of their games, or
+     - Enput a link from the Steam Tabletop Simulator Workshop available at: https://steamcommunity.com/app/286160/workshop/. This will import all of the widgets/assets from the linked game, but will not create a playable game. You can use this as a starting point with a room that already has many of the widgets you need.
 * Finally, you can add a game by dragging and dropping a .vtt or .vtts file onto the Game Shelf. A .vtt file will appear in the Game Shelf and a .vtts file will be placed in the in-progress saved games area. If you want to convert a .vtts file to a regular game file, open the file with a text editor, find the "_meta" widget and delete the entries: "saveState", "saveVariant", "savePlayers", and "saveDate". Then rename the file extension to .vtt and add it to a room as described above.
 
-Some observations about linked games: To share a link with someone, click on a game in your Game Shelf. You cannot share links to public library games even if they are in your Game Shelf, and you cannot share links to In-Progress Games. After clicking on an eligible game title, click the hamburger icon (3 lines) in the sidebar. Then click on the Share Link icon. Copy the link on the pop-up screen and share that with others. Other players will be able to play and modify your game, but will NOT know the room the game is in and therefore will not have access to the original source. Any changes you make to the game you linked will automatically take effect the next time other players open the linked game. Finally, if you delete the linked game, the others will no longer have access to it.
+To share a link with someone, see the instructions in [[Sharing-Games]].
 
 ### Saving Active Game
 
