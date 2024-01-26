@@ -95,7 +95,7 @@ Yes! Read the [[Public Library Guidelines]]. Post any questions or links to game
 <details>
 <summary>My game isn't for the public library but I still want to share it. How can I do that?</summary>
 
-Post the room or .vtt file in the #sharing-games channel on Discord.
+Post the room or .vtt file in the #sharing-games channel on Discord. Also see [[Sharing-Games]].
 
 </details>
 
