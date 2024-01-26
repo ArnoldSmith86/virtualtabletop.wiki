@@ -46,7 +46,7 @@ If you want to start with an empty room, just open a new default URL and instead
 <details>
 <summary>How do I add items to my room?</summary>
 
-To add new items to the room, click on the blue and white Add Widget menu button (it is the first button in the group of buttons in a smaller font size). Alternatively, you can click on the "add new widget" button (green plus) in the [JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor). From there, you can add several types of widgets (we refer to anything in the room as a widget, although some have special names and properties). Most of the items are self-explanatory and you can add any of them by just clicking on the representative image.
+To add new items to the room, click on the blue and white Edit Mode menu button on the left hand side (or press Ctrl-J). Then click on the blue and white plus button at the top of the screen. From there, you can add several types of widgets (we refer to anything in the room as a widget, although some have special names and properties). Most of the items are self-explanatory and you can add any of them by just clicking on the representative image.
 
 On the far right, you will see a column labeled "Custom." Click the "Upload Board" button to load a file that will default to a full-screen background image (with a negative layer number so it will be "below" other objects in the room).  Click on the "Upload Token" button to upload any image you want to use in the room. Click on the "Add Basic Widget" button to create a small square widget in the upper-left corner of the room that can serve many different purposes.
 
