@@ -42,6 +42,8 @@ In addition, a special parameter, [skip](#skip), is provided to skip any of thes
 
 ## Routines
 
+### [Tutorial](https://virtualtabletop.io/tutorial/routines) 
+
 A routine is a sequence of operations that is executed when a specific action happens. There are several kinds of predefined routines, and you can also define arbitrary routines (all of which must end in the string _Routine_) for use with the [CALL](#call) function. The predefined routine names are discussed in more detail [below](#predefined-routines).
 
 An operation is either an invocation of one of the functions listed above, and detailed below, or it is a `"var"` statement. `"var"` statements and the dynamic expressions used below are employed to define and use variables inside a routine. They are described in detail in the section on [[Dynamic Expressions]].
@@ -225,6 +227,8 @@ VTT supports comments inside of routines of all types and inside of functions. B
 
 ## AUDIO
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-audio) 
+
 This function causes a sound to play.  A url for the audio file is required.  Do not put this function inside of an audioChangeRoutine or it will cause an infinite loop.  It will not trigger any other changeRoutine.
 
 Parameters:
@@ -247,7 +251,7 @@ Parameters:
 
 ## CALL
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CALL.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-call) 
 
 This function allows the execution of a custom routine defined in the same or another widget. It is most useful for "bundling" a sequence of operations that you want to use several times in order to avoid redundancy and improve readability. 
 
@@ -298,6 +302,7 @@ Parameters:
 This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it back to the _clickRoutine_, in which it is then used for the ROTATE operation.  Note: for integer values, randInt or randRange would be easier to use.
 
 ## CANVAS
+
 
 This function simplifies the control of canvas widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The CANVAS function allows you to choose a color to draw with, change colors in the color map and draw using automations.
 
