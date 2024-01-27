@@ -303,6 +303,7 @@ This example shows the use of a sub-routine to calculate a random value in a giv
 
 ## CANVAS
 
+### [Tutorial](https://virtualtabletop.io/tutorial/canvas)
 
 This function simplifies the control of canvas widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The CANVAS function allows you to choose a color to draw with, change colors in the color map and draw using automations.
 
@@ -405,7 +406,7 @@ Mode `setPixel` example:
 
 ## CLICK
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520CLICK.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-click)
 
 This function clicks widgets as if they were clicked by a player. 
 
@@ -444,6 +445,8 @@ These modes may be used, for example, to have a widget that is not clickable by 
 
 ## CLONE
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-clone-and-delete)
+
 This function creates copies of all widgets in a given collection, replicating all properties of the original (except for _id_). Optionally, new properties can be added to each clone, and the location of the clones can be offset from the location of the original.
 
 In addition, each clone is given a property `clonedFrom: <id of original>`.
@@ -475,6 +478,8 @@ Parameters:
 
 ## COUNT
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-count)
+
 This function determines the size of a _collection_ and stores the result in a _variable_.
 
 Parameters:
@@ -503,6 +508,8 @@ will count the number of children of each of these widgets that match their `dro
 
 ## DELETE
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-clone-and-delete)
+
 This function removes all widgets in a given collection. It is primarily intended to remove cloned widgets, but can be used for any purpose.
 
 Note that this function does _not_ delete any children of the widgets being deleted; any such children will be changed to be on the tabletop rather than in their now-deleted parent.
@@ -519,6 +526,8 @@ Parameters:
 ```
 
 ## FLIP
+
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-flip)
 
 This function flips cards and basic widgets to the given face number (for "normal" cards, 0 would be the back and 1 would be the front). If no parameter _face_ is given, they will just be flipped to their "next" face, which is determined by the _faceCycle_ property ("forward", "backward" or "random"). If the holder parameter is a seat, then only the widgets belonging to that seat will be flipped.
 
@@ -548,7 +557,7 @@ Parameters:
 
 ## FOREACH
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520FOREACH.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-foreach)
 
 This function allows for iteration over a collection, object, array, string, or range of values. The _loopRoutine_ parameter specifies the actions to be taken.
 
@@ -626,7 +635,7 @@ invokes the routine named `myRoutine` in the current widget, passing it in turn 
 
 ## GET
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520GET.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-get)
 
 This function reads a given _property_ (default _id_) of a single widget in a _collection_, or determines an aggregated property value of multiple widgets in a _collection_, and stores the result in a _variable_.
 
@@ -651,7 +660,7 @@ Parameters:
 
 ## IF
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520IF.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-if)
 
 This function checks a condition (e.g. is x >= 10 ?) that is evaluated as true or false, and then branches into the corresponding thenRoutine or elseRoutine before continuing with the remaining operations in the current routine.
 
@@ -699,6 +708,8 @@ Parameters:
 This example checks if the variable aNumber is equal or greater than 4. If yes, it selects widget "flipThis", else widget "flipThat". It then flips the selected widget.
 
 ## INPUT
+
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-input)
 
 This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection or using the escape key.
 
@@ -862,6 +873,8 @@ A complete example of an input statement follows:
 
 ## LABEL
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-label)
+
 This function changes the text (property) of widgets.
 
 Parameters:
@@ -885,6 +898,8 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 ```
 
 ## MOVE
+
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-move)
 
 This function moves widgets into a target holder. If the target of the move is an occupied _seat_, then the move will instead direct the widgets to the hand associated with the seat. In this case, if the hand is set to _childPerOwner_, the owner will be set to the player in the seat.
 
@@ -910,6 +925,8 @@ If the `dropTarget` property (when moving to a holder) does not match the widget
 ```
 
 ## MOVEXY
+
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-movexy)
 
 This function moves widgets to a specific position on the surface (i.e. outside any holders). In case the widgets are currently contained in another widget (e.g. pile or holder), they will be moved out before being moved to the given coordinates.
 
@@ -941,6 +958,8 @@ Please note that the moved widgets can form _piles_ as if they were moved by pla
 
 ## RECALL
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-recall-and-shuffle)
+
 This functions moves cards back into the holder they are associated with via _deck_. All cards belonging to that deck will be moved to the holder. _Do not use this operation on holders that have no deck!_
 
 Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
@@ -961,7 +980,7 @@ Parameters:
 
 ## ROTATE
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520ROTATE.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-rotate)
 
 This function changes the rotation of widgets. If the holder parameter is a seat, then only the widgets belonging to that seat will be rotated.
 
@@ -983,6 +1002,8 @@ Parameters:
 ```
 
 ## SCORE
+
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-score)
 
 This function modifies a property, named `score` by default, in one or more seats.
 
@@ -1011,7 +1032,7 @@ It is not necessary to use `SCORE` when using a scoreboard. The scoreboard has a
 
 ## SELECT
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SELECT.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-select)
 
 This function first identifies widgets that match the criteria given by the _source_, _type_, _property_, _relation_, _value_, and _max_ parameters. The _mode_ parameter then defines how that set of widgets gets used to determine the result of the `SELECT` function, which is returned in the collection given by the _collection_ parameter (or the `DEFAULT` collection if there is no _collection_ parameter). That collection is sorted as requested by the _sortBy_ parameter.
 
@@ -1075,6 +1096,8 @@ The following example shows how to SELECT all the piles in a room:
 ```
 
 ## SET
+
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-set)
 
 This function changes the given widgets' property.
 
@@ -1141,6 +1164,8 @@ However, if the more complex object contains a predefined variable, such as `thi
 
 ## SHUFFLE
 
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-recall-and-shuffle)
+
 This function "shuffles" widgets, i.e. randomizes their stacking order (_z position_)
 
 If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content. If the holder parameter is a seat, then only the widgets belonging to that seat will be shuffled.
@@ -1158,7 +1183,7 @@ Parameters:
 
 ## SORT
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Functions%2520-%2520SORT.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/functions-sort)
 
 This function rearranges widgets, i.e. it changes their stacking order (_z position_) according to the given sort criteria.
 
@@ -1247,10 +1272,9 @@ Important: The property referenced in _key_ applies a standard string comparison
 
 ## TIMER
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Timer.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/timer)
 
 This function simplifies the control of timer widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The TIMER function allows you to change the time in timers and pause or unpause them.
-
 
 
 Parameters:
@@ -1290,7 +1314,7 @@ Parameters:
 
 ## TURN
 
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Seats.vtt%22%0A%7D). Press F5/refresh browser after opening room.
+### [Tutorial](https://virtualtabletop.io/tutorial/seats-and-turn)
 
 In a game with several seat widgets, this function can be used to change whose turn it is.
 
@@ -1305,8 +1329,6 @@ Parameters:
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
 ## skip
-
-[Tutorial Example](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520Skip.vtt%22%0A%7D). Press F5/refresh browser after opening room.
 
 _skip_ is deprecated and should not be used in new games; [IF](#if) should be used in its place. Some existing games may still use _skip_.
 
