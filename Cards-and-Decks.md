@@ -6,6 +6,8 @@ Although one normally thinks of cards as having two faces, a front and a back, c
 
 ## Decks
 
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/decks)
+
 A deck consists of a number of cards, each of which is an instance of a _cardType_. A deck may have multiple instances of a given _cardType_ (for example, a standard 54-card deck might have two identical jokers); it may also have no instances of a given _cardType_ (for example, the default deck contains _cardTypes_ defining jokers, but the deck itself contains no jokers, so contains no _cards_ of that _cardType_). 
 
 A particular property of an individual card in a deck takes its value from the card widget if it is defined there. Otherwise, if it is defined in the card's _cardType_, it takes its value from that definition. Otherwise, if it is defined in the deck's _cardDefaults_, it takes its value from that definition. Finally, if it is not defined in any of those places, it takes a default value assigned by the system. In addition, properties specific to a given face may be defined in the _properties_ object of the _faceTemplate_ describing a given face; these become the default for that property when that face is active, and will override properties set in _cardDefaults_ but not properties set in _cardTypes_ or directly on the card.
