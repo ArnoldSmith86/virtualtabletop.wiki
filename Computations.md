@@ -322,6 +322,7 @@ In the code section above, the `var` dynamic expression above appear to only act
 
 ## Color Operations
 
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/color)
 
 The color operations in VTT work with the following common color formats: CSS words (for example, red or black), hex (#ffffff or #fff), rgb, rgba, hsl, and hsla.
 
@@ -344,6 +345,8 @@ The color operations in VTT work with the following common color formats: CSS wo
   </details>
 
 ## JSON Operations
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/json-operations)
 
 These are operations that can be used to retrieve (including from external URLs) and work with JSON as functions similar to those in the categories above. When fetching from a website, the server must have Cross-Origin Resource Sharing (CORS) enabled. When using another VTT room add "state" before the room name like: https://virtualtabletop.io/state/Tutorials
     
