@@ -19,6 +19,8 @@ These functions perform various computations with the given operands. The `opera
 
 ## Mathematical Functions and Constants
 
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/math)
+
 <details>
 <summary>Basic math</summary>  
 
@@ -117,7 +119,10 @@ These operations return a numeric constant and do not use any operands:
 </details>
   
 ## Comparison Operations
-  <details>
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/comparisons)
+
+<details>
 <summary>Alphanumeric Comparison</summary>  
 
 These operations work with numbers and strings. In the case of strings, the ordering used is lexical ordering with Unicode values:
@@ -150,11 +155,13 @@ Each of these operations can be combined using any number of operations and can 
 </details>
   
 
-## String Operations  
+## String Operations
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/strings)
 
 Note that the first character in a string has index 0.
-  <details>
-    <summary>Creating strings</summary>
+<details>
+<summary>Creating strings</summary>
     
 - `concat`: Combines the text of operand1 and operand2 and returns a new string
 - `padEnd`: Returns a string consisting of operand1 padded with operand2 spaces at the end
@@ -210,6 +217,9 @@ Note that all array functions also work on strings.
 </details>
 
 ## Array Operations
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/arrays)
+
   <details>
     <summary>Creating arrays</summary>
     
@@ -311,6 +321,7 @@ In the code section above, the `var` dynamic expression above appear to only act
 </details>
 
 ## Color Operations
+
 
 The color operations in VTT work with the following common color formats: CSS words (for example, red or black), hex (#ffffff or #fff), rgb, rgba, hsl, and hsla.
 
