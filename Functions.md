@@ -141,8 +141,6 @@ Each routine begins with a predefined collection:
 
 ### Predefined Routines
 
-[Tutorial Example for _changeRoutine_ and _globalUpdateRoutine_](https://virtualtabletop.io/#%7B%0A%20%20%22load%22%3A%20%22https%3A%2F%2Fvirtualtabletop.io%2Flibrary%2FTutorial%2520-%2520changeRoutine.vtt%22%0A%7D).  Press F5/refresh browser after opening room.
-
 As noted above, all routines start with a number of predefined variables and collections. In addition, some of the predefined routines below provide additional variables and/or collections.
 
 * _clickRoutine_: A _clickRoutine_ may be placed in any widget, and if that widget is clicked (and its _clickable_ property is _true_), the _clickRoutine_ will be executed. _clickRoutines_ have no additional predefined variables or collections.
