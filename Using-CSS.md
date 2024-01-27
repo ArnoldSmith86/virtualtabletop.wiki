@@ -1,5 +1,7 @@
 # Introduction to CSS
 
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/css)
+
 The `css` widget property can be set to a string, a simple object, or a compound object. Using a string or a simple object are functionally equivalent, while compound objects provide more functionality. For more information on the structure of css itself, see [here](https://www.w3schools.com/css/). That site also provides links to more detailed css documentation.
 
 If `css` is a string or a simple object, its contents will be applied to the style attribute of the widget as inline css. Note that some widgets have css-specific properties (for example, `width`, `height`, `rotation`, `scale`, `borderRadius` as well as others); css properties corresponding to these additional widget properties are added to the widget's inline styles by the game engine.
@@ -85,9 +87,11 @@ Note that child widgets can also be targeted by starting the selector with a spa
 
 ## VTT Specific CSS Variables
 
-Also note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color, or dice as described below). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
+Also note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color ([Click to see tutorial](https://virtualtabletop.io/tutorial/button-appearance)), or dice as described below). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
 
 ## Dice
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/dice)
 
 Like some other widgets, [dice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#dice) have their own set of css values that can be changed.  The easiest way is using the "faceCSS" property.  It works as a property on the dice for all faces or as an individual parameter on specific faces. 
 
