@@ -175,6 +175,9 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 # Button
 
 This widget is intended to reflect actions that a player might take during a game. For example, a button labeled _Deal_ might deal a card to one or more players. While actions can be associated with any widget, they are more naturally associated with _buttons_.
+
+[Click to see tutorial on Button Appearance](https://virtualtabletop.io/tutorial/button-appearance)
+[Click to see tutorial on button operation/routines](https://virtualtabletop.io/tutorial/routines)
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -199,6 +202,8 @@ This widget is intended to reflect actions that a player might take during a gam
 # Canvas
 
 A canvas is a surface upon which players may do free-form drawing. The resolution of the canvas is 100x100 pixels which gets scaled to the size of the widget. It supports 64 colors that can be defined in the property _colorMap_ (only the first 6 are currently defined by default). When drawing it uses the color at index _activeColor_.
+
+[Click to see tutorial](https://virtualtabletop.io/tutorial/canvas)
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -215,6 +220,8 @@ A canvas is a surface upon which players may do free-form drawing. The resolutio
 
 See [[Cards and Decks]] for more information.
 
+[Click to see tutorial about decks](https://virtualtabletop.io/tutorial/decks)
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | activeFace | 0                  | The index of the currently visible card face. This is what changes when you click the card (or flip the card using a button). The faces are defined in the _deck_. |
@@ -229,6 +236,8 @@ See [[Cards and Decks]] for more information.
 
 See [[Cards and Decks]] for more detailed information regarding these properties.
 
+[Click to see tutorial](https://virtualtabletop.io/tutorial/decks)
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | cardDefaults | {}               | An object of any properties that will be "added" to all the cards belonging to this deck. See _cards_. Example: { "width": 70, "height": 70 } |
@@ -241,6 +250,8 @@ See [[Cards and Decks]] for more detailed information regarding these properties
 # Dice
 
 Dice consist of 1 to n faces. When clicked, a random face is chosen and displayed and a short animation activates to indicate that a dice roll has taken place. Dice faces can be pips, alphanumeric text, images, or any combination of those. Several standard dice types that have analogs in the physical world can also have a 3D appearance.
+
+[Click to see tutorial](https://virtualtabletop.io/tutorial/dice)
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -272,6 +283,8 @@ Dice consist of 1 to n faces. When clicked, a random face is chosen and displaye
 
 Holders are marked areas on a board you can put cards (or other widgets if you override _dropTarget_) into. If multiple cards are inside a holder (or piled anywhere on the board), by default they form a _pile_ with the number of cards attached to it as a drag handle.
 
+[Click to see tutorial](https://virtualtabletop.io/tutorial/holders)
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | alignChildren | true            | If set to false, a new child will not be aligned to the holder. So you can have a hand area where the player can put widgets wherever he wants. |
@@ -296,6 +309,8 @@ Holders are marked areas on a board you can put cards (or other widgets if you o
 # Label
 
 A label provides the ability to place arbitrary text on the game board. The text is not editable by default, but can be made editable to allow game players to alter the text.
+
+[Click to see tutorial](https://virtualtabletop.io/tutorial/functions-label)
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -314,6 +329,8 @@ A label provides the ability to place arbitrary text on the game board. The text
 # Pile
 
 Piles are multiple cards with a handle to move, shuffle or flip all of them.
+
+[Click to see tutorial](https://virtualtabletop.io/tutorial/piles)
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -334,6 +351,8 @@ Piles are multiple cards with a handle to move, shuffle or flip all of them.
 # Scoreboard
 
 Scoreboard widgets work in connection with [Seats](#seat) to display information in table form.  A typical use case would be displaying a score tally.  There can be one or more scoreboard widgets in a room.
+
+[Click to see tutorial](https://virtualtabletop.io/tutorial/scoreboard)
 
 | Property  | Default value       | Description           | Tutorial              |
 | --------  | ------------------- | --------------------- | --------------------- |
@@ -383,6 +402,8 @@ Clicking on a scoreboard will bring up a dialog that allows the user to set the 
 
 Seats are a indicators of a player's position (seat) in the room. Seats take on the playerColor of the player in the seat and can be used to indicate whose turn it is by a glow effect.
 
+[Click to see tutorial](https://virtualtabletop.io/tutorial/seats)
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | borderRadius | 5 | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. ||
@@ -406,6 +427,8 @@ Seats are a indicators of a player's position (seat) in the room. Seats take on 
 
 Spinners are round objects with an arrow that spins when clicked to indicate a random selection.
 
+[Click to see tutorial](https://virtualtabletop.io/tutorial/spinners)
+
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
 | angle     | 0                   | The angle of the arrow in degrees. It determines the _value_ but if you edit the widget directly, they can differ until someone spins the spinner again. Right is 0, Bottom is 90. |
@@ -424,6 +447,8 @@ Spinners are round objects with an arrow that spins when clicked to indicate a r
 # Timer
 
 Timers can be used to count up to (or down to) a prespecified value. Each time _precision_ milliseconds passes, the _milliseconds_ property of the timer is updated. This can be used in conjunction with a _changeRoutine_ to cause an action to happen on a regular basis.
+
+[Click to see tutorial](https://virtualtabletop.io/tutorial/timer)
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
