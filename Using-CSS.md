@@ -1,6 +1,8 @@
 # Introduction to CSS
 
-### [Click to see tutorial](https://virtualtabletop.io/tutorial/css)
+### [Click to see tutorial on CSS](https://virtualtabletop.io/tutorial/css)
+
+### [Click to see tutorial on changing cursors with CSS](https://virtualtabletop.io/tutorial/cursors)
 
 The `css` widget property can be set to a string, a simple object, or a compound object. Using a string or a simple object are functionally equivalent, while compound objects provide more functionality. For more information on the structure of css itself, see [here](https://www.w3schools.com/css/). That site also provides links to more detailed css documentation.
 
