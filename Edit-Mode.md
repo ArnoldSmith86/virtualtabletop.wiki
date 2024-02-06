@@ -174,7 +174,7 @@ The buttons on this toolbar perform the following functions:
 
 ![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/dc886aa2-1eee-48d1-af93-eaa8fa606773) Drag to rotate the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging left/right (or up/down) to rotate the widgets left and right. Release the button when the desired rotation angle is attained.
 
-![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/eed647e6-97e1-4cf3-b089-7f86d211c1a4) Drag to move the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging to move the widgets. Release the button when the widgets are in the desired location. While dragging, a pop up will show how far the widget has changed from its previous x/y coordinates. Note, these are not the current widget coordinates, but the change since you started dragging. The pop also shows the distance from the play area boundaries.
+![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/eed647e6-97e1-4cf3-b089-7f86d211c1a4) Drag to move the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging to move the widgets. Release the button when the widgets are in the desired location. While dragging, a pop up will show how far the widget has changed from its previous x/y coordinates. Note, these are not the current widget coordinates, but the change since you started dragging. The pop up also shows the distance from the play area boundaries.
 
 ## Editing widgets
 
