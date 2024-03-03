@@ -801,13 +801,7 @@ The above routine will not work with a "hand" where multiple players have cards 
           "property": "x",
           "value": "${newX}"
         },
-        "var newX = ${newX} + ${offset}",
-        {
-          "func": "SET",
-          "collection": "thisButton",
-          "property": "stackOffsetX",
-          "value": "${normalOffset}"
-        }
+        "var newX = ${newX} + ${offset}"
       ]
     }
   ]
