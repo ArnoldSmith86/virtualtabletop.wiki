@@ -786,7 +786,6 @@ The above routine will not work with a "hand" where multiple players have cards 
     "var available = ${available} - ${dropOffset}",
     "var perCard = ${available} / ${modCount}",
     "var offset = ${perCard} min ${normalOffset}",
-    "var offset = min ${normalOffset} ${offset}",
     "var newX = ${PROPERTY dropOffsetX}",
     {
       "func": "FOREACH",
