@@ -803,10 +803,6 @@ The above routine will not work with a "hand" where multiple players have cards 
         },
         "var newX = ${newX} + ${offset}",
         {
-          "func": "GET",
-          "property": "dropShadowOwner"
-        },
-        {
           "func": "SET",
           "collection": "thisButton",
           "property": "stackOffsetX",
