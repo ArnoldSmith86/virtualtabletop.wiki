@@ -761,47 +761,79 @@ The above routine will not work with a "hand" where multiple players have cards 
     }
   ],
   "offSetRoutine": [
-    "var normalOffset = ${PROPERTY stackOffsetX}",
+     "var normalOffset = ${PROPERTY stackOffsetX}",
+    "var owners = []",
     {
       "func": "SELECT",
       "property": "parent",
       "value": "${PROPERTY id}"
     },
     {
-      "func": "SELECT",
-      "source": "DEFAULT",
-      "property": "owner",
-      "value": "${playerName}",
-      "sortBy": {
-        "key": "z"
-      }
-    },
-    {
       "func": "GET",
-      "property": "width",
-      "variable": "cardWidth"
+      "property": "owner",
+      "aggregation": "array",
+      "variable": "ownersArray"
     },
-    {
-      "func": "COUNT"
-    },
-    "var modCount = ${COUNT} - 1",
-    "var available = ${PROPERTY width} - ${cardWidth}",
-    "var dropOffset = ${PROPERTY dropOffsetX} * 2",
-    "var available = ${available} - ${dropOffset}",
-    "var perCard = ${available} / ${modCount}",
-    "var offset = ${perCard} min ${normalOffset}",
-    "var newX = ${PROPERTY dropOffsetX}",
     {
       "func": "FOREACH",
-      "collection": "DEFAULT",
+      "in": "${ownersArray}",
+      "loopRoutine": [
+        "var firstIndex = ${ownersArray} indexOf ${value}",
+        {
+          "func": "IF",
+          "operand1": "${key}",
+          "relation": "==",
+          "operand2": "${firstIndex}",
+          "thenRoutine": [
+            "var owners = push ${value}"
+          ]
+        }
+      ]
+    },
+    {
+      "func": "FOREACH",
+      "in": "${owners}",
       "loopRoutine": [
         {
-          "func": "SET",
-          "collection": "DEFAULT",
-          "property": "x",
-          "value": "${newX}"
+          "func": "SELECT",
+          "source": "DEFAULT",
+          "property": "owner",
+          "value": "${value}",
+          "collection": "ownedCards",
+          "sortBy": {
+            "key": "z"
+          }
         },
-        "var newX = ${newX} + ${offset}"
+        {
+          "func": "GET",
+          "source": "ownedCards",
+          "property": "width",
+          "variable": "cardWidth"
+        },
+        {
+          "func": "COUNT",
+          "collection": "ownedCards"
+        },
+        "var modCount = ${COUNT} - 1",
+        "var available = ${PROPERTY width} - ${cardWidth}",
+        "var dropOffset = ${PROPERTY dropOffsetX} * 2",
+        "var available = ${available} - ${dropOffset}",
+        "var perCard = ${available} / ${modCount}",
+        "var offset = ${perCard} min ${normalOffset}",
+        "var newX = ${PROPERTY dropOffsetX}",
+        {
+          "func": "FOREACH",
+          "collection": "ownedCards",
+          "loopRoutine": [
+            {
+              "func": "SET",
+              "collection": "DEFAULT",
+              "property": "x",
+              "value": "${newX}"
+            },
+            "var newX = ${newX} + ${offset}"
+          ]
+        }
       ]
     }
   ]
