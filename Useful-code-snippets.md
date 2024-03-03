@@ -761,8 +761,7 @@ The above routine will not work with a "hand" where multiple players have cards 
     }
   ],
   "offSetRoutine": [
-    "var cardWidth = 103",
-    "var normalOffset = 40",
+    "var normalOffset = ${PROPERTY stackOffsetX}",
     {
       "func": "SELECT",
       "property": "parent",
@@ -776,6 +775,11 @@ The above routine will not work with a "hand" where multiple players have cards 
       "sortBy": {
         "key": "z"
       }
+    },
+    {
+      "func": "GET",
+      "property": "width",
+      "variable": "cardWidth"
     },
     {
       "func": "COUNT"
