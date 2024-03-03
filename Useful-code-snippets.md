@@ -745,7 +745,7 @@ This will prevent cards added to a holder from extending beyond the right edge o
   ]
 ```
 
-The above routine will not work with a "hand" where multiple players have cards only visible to themselves. The modified routine below will work with hands. You need to set `"dropShadow": false` on the holder as this routine does not work well with that feature active.
+The above routine will not work with a "hand" where multiple players have cards only visible to themselves. The modified routine below will work with hands. You need to set `"dropShadow": false` on the holder as this routine does not work well with that feature active. If using a routine that `MOVE`'s cards to seats, you need to `CALL` the "offSetRoutine" after the `MOVE` to get it to work.
 
 ```JSON
 "enterRoutine": [
