@@ -745,6 +745,97 @@ This will prevent cards added to a holder from extending beyond the right edge o
   ]
 ```
 
+The above routine will not work with a "hand" where multiple players have cards only visible to themselves. The modified routine below will work with hands. You need to determine how many cards normally fit into the hand without narrowing the offset and put that value in the "normalMax" variable. Also, you need to set `"dropShadow": false` on the holder as this routine does not work well with that feature active.
+
+```JSON
+"enterRoutine": [
+    {
+      "func": "CALL",
+      "routine": "offSetRoutine"
+    }
+  ],
+  "leaveRoutine": [
+    {
+      "func": "CALL",
+      "routine": "offSetRoutine"
+    }
+  ],
+  "offSetRoutine": [
+    "var cardWidth = 103",
+    "var normalOffset = 40",
+    "var normalMax = 10",
+    {
+      "func": "SELECT",
+      "property": "parent",
+      "value": "${PROPERTY id}"
+    },
+    {
+      "func": "SELECT",
+      "source": "DEFAULT",
+      "property": "owner",
+      "value": "${playerName}",
+      "sortBy": {
+        "key": "z"
+      }
+    },
+    {
+      "func": "COUNT"
+    },
+    {
+      "func": "IF",
+      "operand1": "${COUNT}",
+      "relation": ">",
+      "operand2": "${normalMax}",
+      "thenRoutine": [
+        "var modCount = ${COUNT} - 1",
+        "var available = ${PROPERTY width} - ${cardWidth}",
+        "var dropOffset = ${PROPERTY dropOffsetX} * 2",
+        "var available = ${available} - ${dropOffset}",
+        "var perCard = ${available} / ${modCount}",
+        "var offset = ${perCard} min ${normalOffset}"
+      ],
+      "elseRoutine": [
+        "var offset = ${normalOffset}"
+      ]
+    },
+    "var newX = ${PROPERTY dropOffsetX}",
+    {
+      "func": "FOREACH",
+      "collection": "DEFAULT",
+      "loopRoutine": [
+        {
+          "func": "SET",
+          "collection": "DEFAULT",
+          "property": "x",
+          "value": "${newX}"
+        },
+        "var newX = ${newX} + ${offset}",
+        {
+          "func": "GET",
+          "property": "dropShadowOwner"
+        },
+        {
+          "func": "IF",
+          "operand1": "${dropShadowOwner}",
+          "operand2": "${playerName}",
+          "thenRoutine": [
+            {
+              "func": "CALL",
+              "routine": "doItAgainRoutine"
+            }
+          ]
+        },
+        {
+          "func": "SET",
+          "collection": "thisButton",
+          "property": "stackOffsetX",
+          "value": 40
+        }
+      ]
+    }
+  ]
+```
+
 ## Use enterRoutine with new pile
 Pile formation and `enterRoutines` do not work together in an intuitive way. For example, if you have an `enterRoutine` that you want to do something to the pile (for example, make it not movable), the `enterRoutine` will not work as the pile is formed (when you put a second card in the holder). Of course, it will also not work after that (when you add a third card) because the pile already exists in the holder.  However, if you drag an existing pile into the holder, the `enterRoutine` will work.  So instead of an `enterRoutine`, put the code in the `cardDefaults` portion of the deck like in the example below. This code below works on only 1 "myHolder" (so it doesn't prevent piles from moving in other locations).
 
