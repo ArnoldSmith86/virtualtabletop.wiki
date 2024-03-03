@@ -745,7 +745,7 @@ This will prevent cards added to a holder from extending beyond the right edge o
   ]
 ```
 
-The above routine will not work with a "hand" where multiple players have cards only visible to themselves. The modified routine below will work with hands. You need to determine how many cards normally fit into the hand without narrowing the offset and put that value in the "normalMax" variable. Also, you need to set `"dropShadow": false` on the holder as this routine does not work well with that feature active.
+The above routine will not work with a "hand" where multiple players have cards only visible to themselves. The modified routine below will work with hands. You need to set `"dropShadow": false` on the holder as this routine does not work well with that feature active.
 
 ```JSON
 "enterRoutine": [
@@ -763,7 +763,6 @@ The above routine will not work with a "hand" where multiple players have cards 
   "offSetRoutine": [
     "var cardWidth = 103",
     "var normalOffset = 40",
-    "var normalMax = 10",
     {
       "func": "SELECT",
       "property": "parent",
@@ -781,23 +780,13 @@ The above routine will not work with a "hand" where multiple players have cards 
     {
       "func": "COUNT"
     },
-    {
-      "func": "IF",
-      "operand1": "${COUNT}",
-      "relation": ">",
-      "operand2": "${normalMax}",
-      "thenRoutine": [
-        "var modCount = ${COUNT} - 1",
-        "var available = ${PROPERTY width} - ${cardWidth}",
-        "var dropOffset = ${PROPERTY dropOffsetX} * 2",
-        "var available = ${available} - ${dropOffset}",
-        "var perCard = ${available} / ${modCount}",
-        "var offset = ${perCard} min ${normalOffset}"
-      ],
-      "elseRoutine": [
-        "var offset = ${normalOffset}"
-      ]
-    },
+    "var modCount = ${COUNT} - 1",
+    "var available = ${PROPERTY width} - ${cardWidth}",
+    "var dropOffset = ${PROPERTY dropOffsetX} * 2",
+    "var available = ${available} - ${dropOffset}",
+    "var perCard = ${available} / ${modCount}",
+    "var offset = ${perCard} min ${normalOffset}",
+    "var offset = min ${normalOffset} ${offset}",
     "var newX = ${PROPERTY dropOffsetX}",
     {
       "func": "FOREACH",
