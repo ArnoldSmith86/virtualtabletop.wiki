@@ -804,21 +804,10 @@ The above routine will not work with a "hand" where multiple players have cards 
           "property": "dropShadowOwner"
         },
         {
-          "func": "IF",
-          "operand1": "${dropShadowOwner}",
-          "operand2": "${playerName}",
-          "thenRoutine": [
-            {
-              "func": "CALL",
-              "routine": "doItAgainRoutine"
-            }
-          ]
-        },
-        {
           "func": "SET",
           "collection": "thisButton",
           "property": "stackOffsetX",
-          "value": 40
+          "value": "${normalOffset}"
         }
       ]
     }
