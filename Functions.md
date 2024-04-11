@@ -1323,10 +1323,8 @@ Parameters:
     * random: chooses a player at random from among active seats. _turn_ is ignored.
     * position: if _turn_ = "first", chooses the active player with the smallest index. If _turn_ = "last", chooses the active player with the largest index.
     * seat: sets the turn to the specified `id` of a seat
-* source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all occupied seats at the table are considered when deciding whose turn it is next. Note, if the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used as the source.
+* source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all occupied seats at the table are considered when deciding whose turn it is next. If a seat has `"skipTurn":true`, then that seat will not be included in TURN operation even if the seat is part of the source. If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used as the source.
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
-
-Note: if a seat has `"skipTurn":true`, then that seat will not be included in TURN operation even if the seat is part of the source.
 
 ## skip
 
