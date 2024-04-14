@@ -688,7 +688,7 @@ This can be placed as an `enterRoutine` on a holder to automatically move a card
 
 ## Auto adjust stackOffsetX
 
-This will prevent cards added to a holder from extending beyond the right edge of the holder by adjusting the stackOffsetX as needed.  To use, set the "cardWidth" variable to the width of the cards in the older and the "normalOffset" variable to the offset value that will be used until space runs out.
+This will prevent cards added to a holder from extending beyond the right edge of the holder by adjusting the stackOffsetX as needed.  To use, set the "cardWidth" variable to the width of the cards in the holder and the "normalOffset" variable to the offset value that will be used until space runs out.
 
 ```JSON
   "enterRoutine": [
