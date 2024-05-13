@@ -378,15 +378,15 @@ Scoreboard widgets work in connection with [Seats](#seat) to display information
 
 To add basic scoreboard functionality to a room, add seats and a scoreboard using the Add Widget overlay. Then add a "score" property to each seat. The initial value of the score should be 0 if using totals only and [0] if using rounds. Players can then click on the scoreboard to update their scores.  It is up to the game designer to keep the number of rounds in sync among the various seats if desired. Note in particular that if some seats in a scoreboard use rounds (i.e. their score property is an array) while others just use totals (i.e. their score property is just a number), the results ***are undefined***.
 
-The `seat` parameter can have several forms. If it is of the form
+The `seats` parameter can have several forms. If it is of the form
 ```JSON
-"seat": [ "Seat1", "Seat2", "Seat3" ]
+"seats": [ "Seat1", "Seat2", "Seat3" ]
 ```
-where `"Seat?"` is a seat widget id, then these three seats will be included in the scoreboard display. (If `seat` is null, all seats in the room will be included). Alternatively, `"seat": "Seat1"` is shorthand for `"seat": [ "Seat1" ]`.
+where `"Seat?"` is a seat widget id, then these three seats will be included in the scoreboard display. (If `seats` is null, all seats in the room will be included). Alternatively, `"seast": "Seat1"` is shorthand for `"seats": [ "Seat1" ]`.
 
-If instead `seat` is of the form
+If instead `seats` is of the form
 ```JSON
-"seat": {
+"seats": {
   "team1": ["Seat1", "Seat4"],
   "team2": ["Seat2", "Seat3"]
 }
@@ -395,7 +395,7 @@ then this defines two teams, named `team1` and `team2`. The scoreboard will disp
 
 In all forms, the seats that are actually displayed are also modified by the `showAllSeats` parameter.
 
-If `seat` specifies an array of seats (or is null), then the `_totals` property is an array as described above. If it specifies teams, then `_totals` is an array whose zeroth entry is null and whose subsequent entries are the total score for each team in turn, again in the same order as specified in the `seat` parameter. In all cases, if `showTotals` is false, `_totals` will be null.
+If `seats` specifies an array of seats (or is null), then the `_totals` property is an array as described above. If it specifies teams, then `_totals` is an array whose zeroth entry is null and whose subsequent entries are the total score for each team in turn, again in the same order as specified in the `seats` parameter. In all cases, if `showTotals` is false, `_totals` will be null.
 
 Clicking on a scoreboard will bring up a dialog that allows the user to set the score of any existing round (or to add a new round) of any player in that scoreboard (or, if the scoreboard shows totals only, to set the total for any player). Note that the current value of the player's score is *not* populated in the edit field. However, the `playerName` and `currentRound are pre-selected in the drop-down menu.
 
