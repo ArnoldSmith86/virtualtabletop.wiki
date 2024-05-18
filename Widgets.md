@@ -360,6 +360,7 @@ Scoreboard widgets work in connection with [Seats](#seat) to display information
 | autosizeColumns| true| When true (default), the various column sizes will all be equalized so that the entire table fits in the width of the widget (the widget may still scroll vertically). Note that this may result in crowding if there are too many players, in which case the game designer should adjust the widget width. When false, the column sizes will be whatever the default rendering assigns them.
 | currentRound| null| If set to a number, the corresponding round in the table will be highlighted in a different color (default `#fdf5e6`, governed by `.scoreboard .currentRound`). If the value is not a number, or there is no round corresponding to its value, it is ignored.
 | editPaneTitle| 'Set score'| Sets the title of the overlay opened when clicking on a scoreboard.
+| firstColWidth| 50| Sets the width, in pixels, of the first column.
 | playersInColumns| true| When true, player scores are displayed in columns with the player name in the top header row. When false, player scores are displayed in rows with the player names in the far left column.
 | roundLabel| 'Round'| The text for the column or row of round names.
 | rounds| null| When null, the rounds are filled out with consecutive whole numbers starting with 1. Otherwise, this should be an array containing the names of the various scoring rounds. If there are fewer rounds in this array than there are scoring rounds, subsequent round names will be blank.
