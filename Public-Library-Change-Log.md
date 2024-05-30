@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|May 2024|Patolli<br/>Agon<br/>Hexagonal Checkers<br/>Hex<br/>Hubris Season| | |
+|May 2024|Patolli<br/>Agon<br/>Hexagonal Checkers<br/>Hex<br/>Hubris Season<br/>Surakarta<br/>Four Field Kono<br/>French Military Game<br/>Lines of Action| | |
 |April 2024|Searching for Sasquatch<br/>Code Numbers<br/>Königrufen<br/>Creation| | |
 |March 2024|Word Heist<br/>L-Game<br/>Whodunit<br/>Cubeo<br/>Pachyderm Push<br/>Ascent| | |
 |February 2024|Wildscapes | | |
