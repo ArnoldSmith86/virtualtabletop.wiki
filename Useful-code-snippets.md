@@ -36,7 +36,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Toggle visibility to seats as an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#toggle-visibility-to-seats-as-an-array-1)
 
-### [Add grid to room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-grid-to-room-1)
+### [Add undo properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-undo-properties-1)
 
 ***
 
@@ -993,257 +993,173 @@ This code will toggle visibility for "myWidget" on and off for each player that 
 }
 ```
 
-## Add grid to room
-This could be useful for visually aligning widgets when creating a room. Copy and paste the code for this widget into your room. Go into Edit Mode and zoom out so you can see the red square to the top and left of the play area.  Click on it. Select the grid size and line color. Click the widget again to delete the grid. You can change layer of the widget to ensure it is visible in your room if needed. All the grids are children of this widget.
+## Undo properties
+A complete undo functionality is currently beyond the scope of what VTT can handle easily. But these snippets allow you to restore specified properties on widgets to a previous state. You need several things to implement this. First you need to specify the properties and the widgets you want to include in the undo button and add an `undoProperties` array on each widget. For example, in the array below, the parent, x/y coords, and activeFace of the widget will be recorded. Be sure to list parent before x and y in this situation.
+
+```
+ "undoProperties": [
+    "parent",
+    "x",
+    "y",
+    "activeFace"
+  ],
+
+```
+Next, you need a widget with a function to create and store the arrays. You should use an off-screen widget for this named `undoRoutine` with the property `"resetArray":[]` and the following routine:
+
+```
+"undoArrayRoutine": [
+    "var resetTempArray = []",
+    "var resetTempObj = {}",
+    "var resetArray = ${PROPERTY resetArray}",
+    "var resetStates = 100",
+    {
+      "func": "SELECT",
+      "property": "undoProperties",
+      "relation": "!=",
+      "value": null,
+      "sortBy": {
+        "key": "id",
+        "reverse": false
+      }
+    },
+    {
+      "func": "GET",
+      "aggregation": "array",
+      "property": "id"
+    },
+    {
+      "func": "FOREACH",
+      "in": "${id}",
+      "loopRoutine": [
+        "var widgetID = ${value}",
+        {
+          "func": "GET",
+          "collection": [
+            "${widgetID}"
+          ],
+          "property": "undoProperties"
+        },
+        {
+          "func": "FOREACH",
+          "in": "${undoProperties}",
+          "loopRoutine": [
+            {
+              "func": "GET",
+              "collection": [
+                "${widgetID}"
+              ],
+              "property": "${value}",
+              "variable": "propValue"
+            },
+            "var resetTempArray = push ${propValue}",
+            "var resetTempObj.$widgetID = ${resetTempArray}"
+          ]
+        },
+        "var resetTempArray = []"
+      ]
+    },
+    "var arrayLen = length ${PROPERTY resetArray}",
+    "var resetArray.$arrayLen = ${resetTempObj}",
+    {
+      "func": "IF",
+      "operand1": "${arrayLen}",
+      "operand2": ${resetStates},
+      "thenRoutine": [
+        "var resetArray = remove 0 1"
+      ]
+    },
+    {
+      "func": "SET",
+      "collection": "thisButton",
+      "property": "resetArray",
+      "value": "${resetArray}"
+    }
+  ]
+```
+In this example, the maximum number of times the undo button can be clicked is 100. That can be changed on the needs of the game. At large values or with large numbers of widgets/properties, players may have laggy performance.
+
+Next you need to decide when the array should be updated. For example, every time a widget changes holders, after a turn button is pressed, after the game is restarted, etc. That trigger event should:
 
 ```
 {
-  "id": "gridParent",
+  "func": "CALL",
+  "widget": "undoRoutine",
+  "routine": "undoArrayRoutine"
+}
+```
+When that routine is activated, the `resetArray` is updated. The array contains a series of arrays with each array, in order, being the saved states of the properties. Within each inner arrary are a series of objects, each labeled with the name of the widget. Each object has the property values associated with that widget during that update.
 
-  "x": -100,
-  "y": -100,
-  "width": 100,
-  "height": 100,
+Finally, you need a way for players to activate the undo capability.  A button with this clickRoutine should be added:
 
-  "layer": -2,
-  "z": 3,
-
-  "movable": false,
-  "movableInEdit": false,
-
-  "css": "background: red",
-  "text": "\n\nClick for grid",
-
-  "activeGrid": true,
-  "lineColor": "#c0c0c0",
-  "major": true,
-
-  "clickRoutine": [
+```
+"clickRoutine": [
+    "var resetArray = ${PROPERTY resetArray OF undoRoutine}",
+    "var arrayLen = length ${resetArray}",
+    "var lastIndex = ${arrayLen} - 1",
+    "var resetArray = remove ${lastIndex} 1",
+    "var newArray = []",
+    "var newLastIndex = ${lastIndex} - 1",
+    {
+      "func": "SET",
+      "collection": [
+        "undoRoutine"
+      ],
+      "property": "resetArray",
+      "value": "${resetArray}"
+    },
     {
       "func": "IF",
-      "condition": "${PROPERTY activeGrid}",
+      "operand1": "${newLastIndex}",
+      "relation": ">=",
+      "operand2": 0,
       "thenRoutine": [
-        {
-          "func": "INPUT",
-          "fields": [
-            {
-              "type": "title",
-              "text": "Deleting existing grid ..."
-            },
-            {
-              "type": "subtitle",
-              "text": "This will delete the existing grid and reset this widget. Are you sure?"
-            }
-          ]
-        },
-        {
-          "func": "SET",
-          "collection": "thisButton",
-          "property": "activeGrid",
-          "value": false
-        },
+        "var newProps = ${resetArray.$newLastIndex}",
         {
           "func": "SELECT",
-          "property": "parent",
-          "value": "${PROPERTY id}"
+          "property": "undoProperties",
+          "relation": "!=",
+          "value": null,
+          "sortBy": {
+            "key": "id",
+            "reverse": false
+          }
         },
         {
-          "func": "DELETE"
-        }
-      ],
-      "elseRoutine": [
-        {
-          "func": "INPUT",
-          "fields": [
-            {
-              "type": "number",
-              "label": "Grid width in pixels?",
-              "min": 10,
-              "max": 250,
-              "value": 100,
-              "variable": "gridSize"
-            },
-            {
-              "type": "color",
-              "label": "Choose grid line color:",
-              "value": "${PROPERTY lineColor}",
-              "variable": "lineColor"
-            },
-            {
-              "type": "checkbox",
-              "label": "Emphasize major grid lines at 25/50/75%?",
-              "value": "${PROPERTY major}",
-              "variable": "major"
-            }
-          ]
-        },
-        {
-          "func": "SET",
-          "collection": "thisButton",
-          "property": "lineColor",
-          "value": "${lineColor}"
-        },
-        {
-          "func": "SET",
-          "collection": "thisButton",
-          "property": "major",
-          "value": "${major}"
-        },
-        "var gridSize = ${gridSize} * 1",
-        "var gridX = 1600/${gridSize}",
-        "var gridY = 1000/${gridSize}",
-        "var thisX = ${gridSize} + 100",
-        "var thisY = ${gridSize} + 100",
-        {
-          "func": "FOREACH",
-          "range": [
-            1,
-            "${gridX}"
-          ],
-          "loopRoutine": [
-            {
-              "func": "CLONE",
-              "source": [
-                "${PROPERTY id}"
-              ],
-              "properties": {
-                "parent": "${PROPERTY id}",
-                "x": "${thisX}",
-                "y": 100,
-                "width": 2,
-                "height": 1000,
-                "lineColor": null,
-                "activeGrid": null,
-                "layer": null,
-                "text": null,
-                "clickRoutine": null,
-                "css": "background: ${PROPERTY lineColor}",
-                "inheritFrom": {
-                  "gridParent": [
-                    "lineColor"
-                  ]
-                }
-              }
-            },
-            "var thisX = ${thisX} + ${gridSize}"
-          ]
+          "func": "GET",
+          "aggregation": "array",
+          "property": "id"
         },
         {
           "func": "FOREACH",
-          "range": [
-            1,
-            "${gridY}"
-          ],
+          "in": "${id}",
           "loopRoutine": [
+            "var widgetID = ${value}",
+            "var props = ${newProps.$widgetID}",
             {
-              "func": "CLONE",
-              "source": [
-                "${PROPERTY id}"
+              "func": "GET",
+              "collection": [
+                "${widgetID}"
               ],
-              "properties": {
-                "parent": "${PROPERTY id}",
-                "y": "${thisY}",
-                "x": 100,
-                "width": 1600,
-                "height": 2,
-                "lineColor": null,
-                "activeGrid": null,
-                "layer": null,
-                "text": null,
-                "clickRoutine": null,
-                "css": "background: ${PROPERTY lineColor}",
-                "inheritFrom": {
-                  "gridParent": [
-                    "lineColor"
-                  ]
-                }
-              }
-            },
-            "var thisY = ${thisY} + ${gridSize}"
-          ]
-        },
-        {
-          "func": "IF",
-          "condition": "${PROPERTY major}",
-          "thenRoutine": [
-            {
-              "func": "FOREACH",
-              "in": [
-                497,
-                897,
-                1297
-              ],
-              "loopRoutine": [
-                {
-                  "func": "CLONE",
-                  "source": [
-                    "${PROPERTY id}"
-                  ],
-                  "properties": {
-                    "parent": "${PROPERTY id}",
-                    "x": "${value}",
-                    "y": 100,
-                    "width": 6,
-                    "height": 1000,
-                    "lineColor": null,
-                    "activeGrid": null,
-                    "layer": null,
-                    "text": null,
-                    "clickRoutine": null,
-                    "css": "background: ${PROPERTY lineColor}",
-                    "inheritFrom": {
-                      "gridParent": [
-                        "lineColor"
-                      ]
-                    }
-                  }
-                }
-              ]
+              "property": "undoProperties"
             },
             {
               "func": "FOREACH",
-              "in": [
-                347,
-                597,
-                847
-              ],
+              "in": "${undoProperties}",
               "loopRoutine": [
                 {
-                  "func": "CLONE",
-                  "source": [
-                    "${PROPERTY id}"
+                  "func": "SET",
+                  "collection": [
+                    "${widgetID}"
                   ],
-                  "properties": {
-                    "parent": "${PROPERTY id}",
-                    "y": "${value}",
-                    "x": 100,
-                    "width": 1600,
-                    "height": 6,
-                    "lineColor": null,
-                    "activeGrid": null,
-                    "layer": null,
-                    "text": null,
-                    "clickRoutine": null,
-                    "css": "background: ${PROPERTY lineColor}",
-                    "inheritFrom": {
-                      "gridParent": [
-                        "lineColor"
-                      ]
-                    }
-                  }
+                  "property": "${value}",
+                  "value": "${props.$key}"
                 }
               ]
             }
           ]
-        },
-        {
-          "func": "SET",
-          "collection": "thisButton",
-          "property": "activeGrid",
-          "value": true
         }
       ]
     }
   ]
-}
 ```
