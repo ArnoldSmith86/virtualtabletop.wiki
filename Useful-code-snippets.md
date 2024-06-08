@@ -1003,7 +1003,6 @@ A complete undo functionality is currently beyond the scope of what VTT can hand
     "y",
     "activeFace"
   ],
-
 ```
 Next, you need a widget with a function to create and store the arrays. You should use an off-screen widget for this named `undoRoutine` with the property `"resetArray":[]` and the following routine:
 
