@@ -36,7 +36,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [Toggle visibility to seats as an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#toggle-visibility-to-seats-as-an-array-1)
 
-### [Add undo properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-undo-properties-1)
+### [Undo properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-undo-properties-1)
 
 ***
 
