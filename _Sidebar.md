@@ -33,6 +33,7 @@
  - **[[Public Library Guidelines]]**
 
 ### 5. Other Technical Information
+ - **[Download Repository](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Download-Repository)**
  - **[Using GitHub and creating Pull Requests](https://github.com/ArnoldSmith86/virtualtabletop/wiki/GitHub-and-Pull-Requests)**
  - **[Internals Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals)**
  - **[Testing with TestCafé](https://github.com/ArnoldSmith86/virtualtabletop/wiki/TestCafé)**
