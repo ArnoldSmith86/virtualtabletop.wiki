@@ -16,4 +16,4 @@ where fpxb is the room ID. After editing, you can return it to the room using
 
 (Note that if you use curl, you have to save the room in order to have your changes to the JSON persist.)
 
-3. You can use a VSCode extension that has limited documentation and support at https://github.com/ArnoldSmith86/virtualtabletop-misc/blob/main/vscode-extension/README.md.
+3. You can use a VSCode extension that has limited documentation and support at https://github.com/ArnoldSmith86/virtualtabletop-misc/tree/main/vscode-extension.
