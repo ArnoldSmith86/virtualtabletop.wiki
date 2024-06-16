@@ -50,7 +50,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 * Use cards and other game pieces with little to no text
 * Use the VirtualTabletop.io custom icons instead of text
 * Color-code players when possible
-* Keep in mind limitations of those who are color-blind and consider also providing numbers or simple shapes (such as square, circle, diamond, cross, heart, etc.) to differentiate players. For additional information about making games that are color-blind friendly, see https://jfly.uni-koeln.de/color/.
+* Keep in mind limitations of those who are color-blind and consider also providing numbers or simple shapes (such as square, circle, diamond, cross, heart, etc.) to differentiate players. For additional information about making games that are color-blind friendly, see https://jfly.uni-koeln.de/color/ and https://www.color-blindness.com/coblis-color-blindness-simulator/.
 * Keep the game mechanics as simple as possible so that explanatory notes are not needed
 
 ## Acceptable Uses of English
