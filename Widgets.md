@@ -420,7 +420,7 @@ Seats are a indicators of a player's position (seat) in the room. Seats take on 
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Above boards, holders, labels, and piles; at the same level as buttons and timers. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
 | player    | ''                  | When a seat is empty, this property will be ''. When someone sits down, the default value of this property will be the _playerName_. The property may be altered in code to change the displayed player name. |
-| skipTurn  | false               | NOTE: This is currently NOT working. The plan is to fix it. (Any seat(s) with this property set to true will be skipped during a `TURN` function.)|
+| skipTurn  | false               | Any seat(s) with this property set to true will be skipped during a `TURN` function. However, if the `turn` is set using `"turnCycle":"seat"`, then that overrides `"skipTurn":true` on a seat.|
 | turn      | false               | Indicates whether it is this seat's turn (_true_) or not (_false_). |
 | typeClasses | "widget seat"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the seat its default appearance. No guarantees if you change this. |
 | width, height | 400, 150      | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. |
