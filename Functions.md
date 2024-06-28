@@ -1279,13 +1279,15 @@ This function swap cards in the hands of the given collection of seats. This avo
 When SWAPHANDS involves more than two seats, it is instead a rotation with each player passing their cards to the next player in order.
 
 Parameters:
-- interval: This parameter, which should be an integer, is used as specified below under `direction` to determine how many positions each seat's hand is passed around the table. The default is 1, such that each hand will be passed to the next player in the given order.
-- direction: This string parameter specifies the way that the "next player" that each hand is passed to will be identified:
-  - forward or backward: the active players from among the seats being considered (see seats, below) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of backward) the value in turn. Computations are done modulo the length of the list
-  - random: the order of the seats is randomised with each seat passing to one other
-- source: *all* or *collection* - specifies the collection of seats involved in the swap. The default is all; that is, all occupied seats at the table are considered when deciding who can receive swapped widgets. If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used.
+- interval: _integer_ - Used as specified below under `direction` to indicate how many positions each seat's hand is passed around the table (defaults to 1)
+- direction: _forward/backward/random_ - specifies the way that the "next player" that each hand is passed to will be identified:
+  - forward or backward: the active players from among the seats being considered (see [seats](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#seat)) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of backward) the value in turn. Computations are done modulo the length of the list.
+  - random: the order of the seats is randomized with each seat passing to one other
+- source: _all_ or _collection_ - specifies the collection of seats involved in the swap (default is all). If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used.
 
 The `hand` property on each seat in the given collection of `source` is used to identify the cards which will be passed, and also as the destination for cards which are received by that seat.
+
+Example usage:
 
 ```
 {
