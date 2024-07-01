@@ -1,4 +1,4 @@
-If you want step-by-step instructions for how to use Edit Mode, look in the [[Edit-Mode]] link on the sidebar to the right.  Otherwise, this page contains just a brief overview.
+If you want step-by-step instructions for how to use Edit Mode, look in the [[Edit-Mode]] link on the sidebar to the right.  Also check out the video on our YouTube channel for an Edit Mode Guided Tour at https://www.youtube.com/watch?v=xmdMTWuRO-E. Otherwise, this page contains just a brief overview.
 
 There are two primary ways to enter and modify the JSON for your game: by pressing Ctrl-J or you can click on the blue and white icon on the toolbar that looks like a hammer and wrench and says "Edit Mode." There is a detailed description of this editor in the [[Edit-Mode]] link. A major advantage of this mode of editing is that changes you make are live and instantaneous in the room.
 
