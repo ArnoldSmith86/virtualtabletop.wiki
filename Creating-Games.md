@@ -2,7 +2,7 @@ Creating games with VirtualTabletop involves both creation of a user interface w
 
 You should become familiar with section 2, Developer Documentation, to understand the programming capabilities provided by the system.
 
-In addition, there are a number of see also the [[Tutorials]] that explain system programming concepts through extended examples. You may also want to look at the [[Demonstration Features]] to see some concepts that could be useful to you.
+In addition, there are a number of see also the [[Tutorials]] that explain system programming concepts through extended examples. You may also want to look at the [[Demonstration Features]] to see some concepts that could be useful to you. We also have a YouTube channel (https://www.youtube.com/@VirtualTabletop) with information on how to use VTT to create games. 
 
 Finally, there are a large number of publicly available games that can be loaded, examined, and played from the [VirtualTabletop](https://virtualtabletop.io) Public Library (see also [[Games]]).
 
