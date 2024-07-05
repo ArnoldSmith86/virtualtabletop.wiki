@@ -79,7 +79,7 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 
 * ![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
-1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual or groups of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
+1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual images, groups of images, or tiles of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
 2. When a widget is selected.
 
    a. If the widget selected is anything but a card or a deck, the Text Area will display key attributes in table form about each selected widget. You can directly change those attributes by changing the text displayed for each attribute.
