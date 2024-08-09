@@ -31,7 +31,6 @@ Then you can learn about the specific functions (listed in alphabetical order):
 * [SET](#set) to change the property value of widgets
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
 * [SORT](#sort) to rearrange the stacking order of widgets by order
-* [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
 * [SWAPHANDS](#swaphands) to swap widgets in a collection of seats
 * [TIMER](#timer) to execute automations related to the timer widget *
 * [TURN](#turn) to change whose turn it is in a game from among participating seats *
