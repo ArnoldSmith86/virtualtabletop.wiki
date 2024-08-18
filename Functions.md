@@ -733,6 +733,7 @@ The field types are listed below, along with field-specific parameters. In addit
      * `propertyOverride`: _object_ - used to set a specific property/properties while the widgets are displayed. For example: `{"activeFace": 1}` can be used to show the face up side of cards that are face down in the room
      * `scale`: _number_ - alters the size of the widgets as they are displayed in the overlay.
      * `source`: _`id` or array of `id`s or a named collection_ - widgets to be displayed for players to choose from. If both `source` and `holder` paramaters are included, the `source` parameter will be ignored.
+     * `visibleChildWidgets`: _boolean or "all"_ - determines which child widgets of the source or holder widgets will be displayed. Defaults to false. When true, will display child widgets except those in a holder and matching the holder's `dropTarget`. When "all", will display all child widgets.
   * `color`: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors). Note that the appearance of the color picker may vary among browsers and/or operating systems.
   * `number`: _displays a number input field_ - stores numeric value
     * `min`: _number_ - the lowest allowed value for a number input field using the built-in scrolling tool; users can type a lower value that will be stored in the variable
