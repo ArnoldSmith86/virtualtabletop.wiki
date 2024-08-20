@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|August 2024|Golderymander<br/>Property Poobah | | |
+|August 2024|Golderymander<br/>Property Poobah<br/>Runway Roll| | |
 |July 2024|~~Spring Cleaning~~<br/>Business Guy| | |
 |June 2024|Union Station <br/>Avocado Auction | | |
 |May 2024|Patolli<br/>Agon<br/>Hexagonal Checkers<br/>Hex<br/>Hubris Season<br/>Surakarta<br/>Four Field Kono<br/>French Military Game<br/>Lines of Action<br/>Dice Duel<br/>TacTix| | |
