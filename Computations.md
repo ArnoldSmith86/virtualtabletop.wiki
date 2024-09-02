@@ -241,8 +241,8 @@ Note that all array functions also work on strings.
 - `indexOf`: Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
 - `join`: Returns a string by joining all elements of the array in operand1 with the connector (such as a comma) in operand2
 - `lastIndexOf`: Returns the last index number of the array in operand1 that contains the string in operand2, or -1 if no match
-  </details>
 - `sum`: Adds the values of a numerical array
+ </details>
   
 <details>
   <summary>Modifying arrays</summary>
