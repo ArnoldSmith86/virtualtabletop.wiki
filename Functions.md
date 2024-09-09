@@ -1358,13 +1358,12 @@ Parameters:
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/var)
 
-This function can set multiple variables directly and simultaneously. For simple cases, use something like `"var x = ${PROPERTY x}"`. However, using this function, you can directly set any alphanumeric or Unicode inside of a string without worrying about escape sequences and you can also set arrays or object literals.
-
+This function can set multiple variables directly and simultaneously. For simple cases, use something like `"var x = ${PROPERTY x}"` see [Variable Declarations](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions#variable-declarations). However, using this function, you can directly set any alphanumeric or Unicode inside of a string without worrying about escape sequences and you can also set arrays or object literals.
 
 Parameters:
 * variables: _object_ - specifies the variables and the values to be set. 
 
-### Examples:
+### Example:
 ```JS
   "func": "VAR",
   "variables": {
