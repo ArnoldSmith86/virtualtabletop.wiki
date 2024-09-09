@@ -34,6 +34,7 @@ Then you can learn about the specific functions (listed in alphabetical order):
 * [SWAPHANDS](#swaphands) to swap widgets in a collection of seats
 * [TIMER](#timer) to execute automations related to the timer widget *
 * [TURN](#turn) to change whose turn it is in a game from among participating seats *
+* [VAR](#var) to set one or more variables directly *
 
 *[CANVAS](#canvas), [SCORE](#score), [TIMER](#timer), and [TURN](#turn) are functions directly related to one specific widget type. They were created according to the need of the composed widgets created for canvas, scoreboards, timers, and seats.
 
@@ -1352,6 +1353,35 @@ Parameters:
     * seat: sets the turn to the specified `id` of a seat
 * source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all occupied seats at the table are considered when deciding whose turn it is next. If a seat has `"skipTurn":true`, then that seat will not be included in TURN operation even if the seat is part of the source. If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used as the source.
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
+
+## VAR
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/var)
+
+This function can set multiple variables directly and simultaneously. For simple cases, use something like `"var x = ${PROPERTY x}"`. However, using this function, you can directly set any alphanumeric or Unicode inside of a string without worrying about escape sequences and you can also set arrays or object literals.
+
+
+Parameters:
+* variables: _object_ - specifies the variables and the values to be set. 
+
+### Examples:
+```JS
+  "func": "VAR",
+  "variables": {
+      "thisX": 4,
+      "thatX": "${PROPERTY x OF anotherWidgetID}",
+      "thisString": "You have ${COUNT} cards.",
+      "someObject": {
+         "key1": "value1",
+         "key2": "value2"
+      },
+      "myArray": [
+       1,
+       5,
+       9
+      ]
+    }
+```
 
 ## skip
 
