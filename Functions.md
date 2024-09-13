@@ -534,7 +534,7 @@ This function flips cards and basic widgets to the given face number (for "norma
 Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to flip (optional)
 * collection: _collection_ - specifies the collection of widgets to flip (defaults to DEFAULT collection)
-* count: _number_ - limits the amount of flipped widgets (defaults to 0 if omitted; use 0 to indicate no limit)
+* count: _number_ - limits the amount of flipped widgets (defaults to "all"). Can be 0 to flip none, "all" to flip every selected widget, a positive number to flip that many of the selected widgets, or a negative number to leave that many of the selected widgets not flipped.
 * face: _number_ - specifies the target face number. When omitted, flips to the next or a random face as configured in the widgets _faceCycle_ property
 * faceCycle: _forward_/_backward_/_random_ - allows to temporarily override the faceCycle property for this operation
 
@@ -908,7 +908,7 @@ Parameters:
 * from: _widgetID_ (or an array) - specifies the widget(s) that contains the widgets to move. In the typical case, this would be a holder, but could be any widget with child widgets. If `from` is not specified, then the "DEFAULT" collection will be moved.
 * collection: _collection_ - specifies the collection that is to be moved (defaults to "DEFAULT"). When using a collection, omit the `from` parameter.
 * to: _widgetID_ (or an array) - specifies the widget(s) that widgets should be moved into. In the typical case, this would be a holder or seats, but could be any widget.
-* count: _number_ - limits the amount of moved widgets (defaults to 1) When 1 (or any other positive number), that many cards are moved. When 0, all the cards are moved. When a negative number, that many cards are left in the pile that is being moved from.
+* count: _number_ - limits the amount of moved widgets (defaults to 1).  Can be 0 to move none, "all" to move every selected widget, a positive number to move that many of the selected widgets, or a negative number to leave that many of the selected widgets not moved.
 * fillTo: _number_ - fills the target holders/seats up to this number (defaults to null). If specified, then `count` is ignored.
 * face: _number_ - optionally sets the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
 
@@ -934,7 +934,7 @@ This function moves widgets to a specific position on the surface (i.e. outside 
 Parameters:
 * from: _holderID_ (or an array) - specifies the holder that contains the widgets to move
 * ~~collection: _collection_~~ - _not yet supported_
-* count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
+* count: _number_ - limits the amount of moved widgets (defaults to 1). Can be 0 to move none, "all" to move every selected widget, a positive number to move that many of the selected widgets, or a negative number to leave that many of the selected widgets not moved.
 * x: _number_ - the x position on the surface (defaults to 0)
 * y: _number_ - the y position on the surface (defaults to 0)
 * resetOwner: _true/false_ - specifies whether the _owner_ property of the widget is reset to null (defaults to true)
@@ -989,7 +989,7 @@ Parameters:
 * holder: _holderID_ (or an array) - specifies the holder that contains the widgets to rotate
 * collection: _collection_ - specifies the collection of widgets to change (defaults to DEFAULT collection)
 * angle: _number_ - specifies by how many degrees the widgets will be rotated (positive numbers indicate clockwise rotation; defaults to 90)
-* count: _number_ - limits the amount of rotated widgets (defaults to 1 if omitted; use 0 to indicate no limit)
+* count: _number_ - limits the amount of rotated widgets (defaults to 1). Can be 0 to rotate none, "all" to rotate every selected widget, a positive number to rotate that many of the selected widgets, or a negative number to leave that many of the selected widgets not rotated.
 * mode: _set_ or _add_ - specifies whether the rotation is changed by or set to the given angle (defaults to add)
 
 ```JS
