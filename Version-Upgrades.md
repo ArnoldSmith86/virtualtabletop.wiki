@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v16 (implemented TBD)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#1466](https://github.com/ArnoldSmith86/virtualtabletop/pull/1466)
+
+Modifies how the `count` parameter works for MOVE, MOVEXY, FLIP, and ROTATE. The value 0 now moves/flips/rotates 0 cards. To make the function work on all of the cards, use "all." Positive numbers move that many cards. Negative numbers leave that many cards behind. The file updater converted any 0 values in those functions to "all".
+
 ## v15 (implemented 2023-11-16)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1942](https://github.com/ArnoldSmith86/virtualtabletop/pull/1942)
