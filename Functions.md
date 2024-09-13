@@ -908,7 +908,7 @@ Parameters:
 * from: _widgetID_ (or an array) - specifies the widget(s) that contains the widgets to move. In the typical case, this would be a holder, but could be any widget with child widgets. If `from` is not specified, then the "DEFAULT" collection will be moved.
 * collection: _collection_ - specifies the collection that is to be moved (defaults to "DEFAULT"). When using a collection, omit the `from` parameter.
 * to: _widgetID_ (or an array) - specifies the widget(s) that widgets should be moved into. In the typical case, this would be a holder or seats, but could be any widget.
-* count: _number_ - limits the amount of moved widgets (defaults to 1 if omitted; use 0 to indicate no limit)
+* count: _number_ - limits the amount of moved widgets (defaults to 1) When 1 (or any other positive number), that many cards are moved. When 0, all the cards are moved. When a negative number, that many cards are left in the pile that is being moved from.
 * fillTo: _number_ - fills the target holders/seats up to this number (defaults to null). If specified, then `count` is ignored.
 * face: _number_ - optionally sets the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
 
