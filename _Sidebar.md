@@ -10,21 +10,21 @@
  
 ### 2. Developer Documentation
  - **[[Widgets]]**
- - **[Functions, automation, and routines](Functions)**
- - **[Dynamic Expressions and using variables](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions)**
- - **[Math, string, array, color, JSON functions](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Computations)**
+ - **[[Functions, automation, and routines|Functions]]**
+ - **[[Dynamic Expressions and using variables|Dynamic-Expressions]]**
+ - **[[Math, string, array, color, JSON functions|Computations]]**
  - **[[Cards and Decks]]**
-   - **[Step By Step Example](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Step-by-Step-Example-to-Build-Deck)**
+   - **[[Step By Step Example|Step-by-Step-Example-to-Build-Deck]]**
  - **[[Editing JSON]]**
-   - **[Edit Mode](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode)**
-   - **[Historical Edit Mode](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Historical-Edit-Mode)**
+   - **[[Edit Mode|Edit-Mode]]**
+   - **[[Historical Edit Mode|Historical-Edit-Mode]]**
  - **[[Using CSS]]**
  - **[[Fonts]]**
 
 ### 3. Available Resources
- - **[Publicly available games](https://github.com/ArnoldSmith86/virtualtabletop/wiki/games)**
- - **[Tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Tutorials)**
- - **[Available icons, card backs, button styles, and other images](https://github.com/ArnoldSmith86/virtualtabletop/wiki/assets)**
+ - **[[Publicly available games|games]]**
+ - **[[Tutorials]]**
+ - **[[Available icons, card backs, button styles, and other images|assets]]**
  - **[[Demonstration Features]]**
  - **[[Useful Code Snippets]]**
 
@@ -33,13 +33,13 @@
  - **[[Public Library Guidelines]]**
 
 ### 5. Other Technical Information
- - **[Download Repository](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Download-Repository)**
- - **[Using GitHub and creating Pull Requests](https://github.com/ArnoldSmith86/virtualtabletop/wiki/GitHub-and-Pull-Requests)**
- - **[Internals Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals)**
- - **[Testing with TestCafé](https://github.com/ArnoldSmith86/virtualtabletop/wiki/TestCafé)**
- - **[URL-addressing rooms](https://github.com/ArnoldSmith86/virtualtabletop/wiki/URL-Properties)**
- - **[Using Docker containers](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Docker)**
- - **[Config.json file](https://github.com/ArnoldSmith86/virtualtabletop/wiki/config.json)**
+ - **[[Download Repository|Download-Repository]]**
+ - **[[Using GitHub and creating Pull Requests|GitHub-and-Pull-Requests]]**
+ - **[[Internals Overview|Internals]]**
+ - **[[Testing with TestCafé|TestCafé]]**
+ - **[[URL-addressing rooms|URL-Properties]]**
+ - **[[Using Docker containers|Docker]]**
+ - **[[Config.json file|config.json]]**
 
 ### 6. Changes
  - **[[Version Upgrades]]**
