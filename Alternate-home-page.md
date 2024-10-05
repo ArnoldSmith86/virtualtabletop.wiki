@@ -9,18 +9,18 @@ Welcome to the VirtualTabletop.io wiki!
  
 ### 2. Developer Documentation
  - **[[Widgets]]**
- - **[Functions, automation, and routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions)**
- - **[Dynamic Expressions and using variables](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions)**
- - **[Mathematical, string, and array functions](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Computations)**
+ - **[[Functions, automation, and routines|Functions]]**
+ - **[[Dynamic Expressions and using variables|Dynamic-Expressions]]**
+ - **[[Mathematical, string, and array functions|Computations]]**
  - **[[Cards and Decks]]**
  - **[[Editing JSON]]**
-   - **[Using the JSON editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/JSON-editor)**
+   - **[[Using the JSON editor|JSON-editor]]**
 
 ### 3. Available Resources
  - **[[FAQ for Newcomers]]**
- - **[Publicly available games](https://github.com/ArnoldSmith86/virtualtabletop/wiki/games)**
- - **[VTT Feature tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Tutorials)**
- - **[Available icons, card backs, button styles, and other images](https://github.com/ArnoldSmith86/virtualtabletop/wiki/assets)**
+ - **[[Publicly available games|games]]**
+ - **[[VTT Feature tutorials|Tutorials]]**
+ - **[[Available icons, card backs, button styles, and other images|assets]]**
  - **[[Demonstration Features]]**
  - **[[Useful Code Snippets]]**
 
@@ -29,14 +29,14 @@ Welcome to the VirtualTabletop.io wiki!
  - **[[Public Library Guidelines]]**
 
 ### 5. Other Technical Information
- - **[Using GitHub and creating Pull Requests](https://github.com/ArnoldSmith86/virtualtabletop/wiki/GitHub-and-Pull-Requests)**
- - **[Internals Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals)**
- - **[Testing with TestCafé](https://github.com/ArnoldSmith86/virtualtabletop/wiki/TestCafé)**
- - **[URL-addressing rooms](https://github.com/ArnoldSmith86/virtualtabletop/wiki/URL-Properties)**
- - **[Using Docker containers](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Docker)**
+ - **[[Using GitHub and creating Pull Requests|GitHub-and-Pull-Requests]]**
+ - **[[Internals Overview|Internals]]**
+ - **[[Testing with TestCafé|TestCafé]]**
+ - **[[URL-addressing rooms|URL-Properties]]**
+ - **[[Using Docker containers|Docker]]**
 
 ### 6. Changes
- - **[Potential Upcoming Changes](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Upcoming-Changes)**
+ - **[[Potential Upcoming Changes|Upcoming-Changes]]**
  - **[[Version Upgrades]]**
  - **[[Dice, Dice Cups and Bags]]**
  - **[[Public Library Change Log]]**

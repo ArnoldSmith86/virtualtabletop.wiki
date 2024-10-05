@@ -1,14 +1,14 @@
-* [HTTP environment](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals#nodejs-npm-and-nodemon)
-* [Downloading and setup](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#downloading-this-repository-and-dealing-with-dependencies)
+* [[HTTP environment|Internals#nodejs-npm-and-nodemon]]
+* [[Downloading and setup|Internals#downloading-this-repository-and-dealing-with-dependencies
 * [Debugging](#debugging)
 * [Testing](#testing)
-* [Overview of Server Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#overview-of-server-processing)
-* [Overview of Client Processing](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#overview-of-client-processing)
-* [Conflict Resolution](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#conflict-resolution)
-* [JSON editor internals](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#json-editor)
-* [Editing VTT Symbols Font](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-vtt-symbols-font)
-* [Editing Public Library](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-public-library)
-* [Editing Custom CSS](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals/#editing-custom-CSS)
+* [[Overview of Server Processing|Internals#overview-of-server-processing
+* [[Overview of Client Processing|Internals#overview-of-client-processing
+* [[Conflict Resolution|Internals#conflict-resolution
+* [[JSON editor internals|Internals#json-editor
+* [[Editing VTT Symbols Font|Internals#editing-vtt-symbols-font
+* [[Editing Public Library|Internals#editing-public-library
+* [[Editing Custom CSS|Internals#editing-custom-CSS
 
 # Node.js, NPM and nodemon
 

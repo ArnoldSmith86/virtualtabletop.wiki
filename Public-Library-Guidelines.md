@@ -59,7 +59,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 * Small details in game pieces or boards that are not essential to the game being played (but avoid if possible as the players may not know that the text is trivial)
 
 ## Universal Game Symbols Characters
-VTT has created custom glyphs that can be used instead of text to represent many of the common activities. The glyphs can be used as text or as images that accept svgReplaces to alter the color. Examples of all the symbols are at [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). For more information about how to use them, see [Fonts](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Fonts).
+VTT has created custom glyphs that can be used instead of text to represent many of the common activities. The glyphs can be used as text or as images that accept svgReplaces to alter the color. Examples of all the symbols are at [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). For more information about how to use them, see [[Fonts|Fonts]].
 
 # Resources
 

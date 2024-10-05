@@ -1,14 +1,14 @@
 Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine debug information that can help you diagnose problems.
 
 
-* [Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Overview)
-* [Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Top-toolbar)
-* [Menu](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Menu)
-* [JSON Editor](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#JSON-editor)
-* [Selecting widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Selecting-widgets)
-* [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar)
-* [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets)
-* [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug)
+* [[Overview|Edit-Mode#Overview]]
+* [[Top Toolbar|Edit-Mode#Top-toolbar]]
+* [[Menu|Edit-Mode#Menu]]
+* [[JSON Editor|Edit-Mode#JSON-editor]]
+* [[Selecting widgets|Edit-Mode#Selecting-widgets]]
+* [[Widget Toolbar|Edit-Mode#Widget-toolbar]]
+* [[Editing widgets|Edit-Mode#Editing-widgets]]
+* [[Debug|Edit-Mode#Debug]]
 
 ## Overview
 From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this (note that the content in red in this graphic is a guide to the sections below describing the different areas, and does not appear in the actual editor):
@@ -96,7 +96,7 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 * ![Menu4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5bf3c9b2-f993-4328-8be5-c90e41ebf59e) Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. Also, you can filter by properties. For example, type "text:small" will filter to only those widgets with a text property containing the word small. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple. A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
 
-* ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [Debug](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Debug) section below.
+* ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
 
 * ![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size. After compression, remember to save your variant for the changes to become permanent.
 
@@ -106,7 +106,7 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 ## JSON Editor
 
-When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [Editing widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Editing-widgets) section below.
+When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [[Editing widgets|Edit-Mode#Editing-widgets]] section below.
 
 ![JSON1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/d73d806f-f379-4c5f-8064-53fd96ff3aa7)
 
@@ -126,11 +126,11 @@ As noted in the comment in the screen, any macro defined here will be executed f
 
 ![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/214f3ad2-ddde-46ec-8134-9e6ae0597d97) Duplicate widget. Pressing this button will allow you to make one or more duplicates of the selected widget (or widgets, if more than one is selected).
 
-The advantage to using this button over the grid (see the [Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Edit-Mode#Widget-toolbar) section below) is more granular control over the resulting JSON as well as adding an `inheritFrom` property (discussed on the Widget page in the Global properties for every widget table at [Global properties for every widget](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#global-properties-for-every-widget).
+The advantage to using this button over the grid (see the [[Widget Toolbar|Edit-Mode#Widget-toolbar]] section below) is more granular control over the resulting JSON as well as adding an `inheritFrom` property (discussed on the Widget page in the Global properties for every widget table at [[Global properties for every widget|Widgets#global-properties-for-every-widget]].
 
 * _Increment IDs_ controls how the widget `id` for created widgets is determined. The default is _Numbers_. With this setting, the last set of numbers in the source widget will be incremented for successive duplicates. For example, `v1x8` will have successive duplicates named `v1x9`, `v1x10`, and `v1x11`. If the source widget has no numbers in it, the first duplicate will have a `1` appended. Thus `vaxb` duplicates to `vaxb1`, `vaxb2`, and so forth. If you select _Letters_, the last set of capital letters in the source widget will be lexically incremented. Thus for example `PlayerA` is duplicated to `PlayerB`, `PlayerC`, and so forth. If the last set of capital letters consists of all `Z`s, the next value will be determined in "Excel style". Thus for example the widgets after `PlayerZZ` are `PlayerAAA`, `PlayerAAB`, and `PlayerAAC`. If the widget has no capital letters, the first duplicate will have an `A` appended, similarly to the _Numbers_ case. If you select _None_, widget copies will be given random `id`s.
 * _Increment In_ defaults to `dropTarget, hand, index, inheritFrom, linkedToSeat, onlyVisibleForSeat, text`. You can remove any of the default properties from the list or add other standard or custom properties. This setting is ignored if _Increment IDs_ is _None_. Otherwise, for each of those properties, if the `id` contains a number (if Numbers is selected) or a letter (if Letters is selected) and if the the value of that property contains the same number or last capital letter as in the `id`, then those properties will also be incremented in exactly the same way the `id` is. For example, if `"id":"widget1"` and `"linkedToSeat":"seat1"`, then the next copy will have `"id":"widget2"` and `"linkedToSeat":"seat2"`.
-* _Copy using inheritFrom_ is not initially selected.  Selecting it means that all copied widgets will have the `inheritFrom` property applied rather than duplicating all of the source widget's properties. You can learn more about that at [Global properties for every widget](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#global-properties-for-every-widget).
+* _Copy using inheritFrom_ is not initially selected.  Selecting it means that all copied widgets will have the `inheritFrom` property applied rather than duplicating all of the source widget's properties. You can learn more about that at [[Global properties for every widget|Widgets#global-properties-for-every-widget]].
 * _Inherit properties_ is ignored if _Copy using inheritFrom_ is unchecked. Otherwise, this allows you to select the individual properties that will be inherited from the specified widget. If the box is empty, all heritable properties will be inherited.
 * _Recursive_ is initially selected. Leaving it selected means that all child widgets of the widget(s) being duplicated will also be duplicated and their parent properties will automatically be updated.
 * _X offset_ and _Y offset_ each default to `0`. Change this (to a positive or negative number) to make the copied widgets appear in a different location on the screen. For example, if the x value is set to 25 and you are making 3 copies of a widget at x coordinate 100, the first copy will be at 125, the second at 150, and the third at 175.

@@ -11,7 +11,7 @@ VTT offers the following widgets (in alphabetical order):
 * Spinner
 * Timer
 
-See the [Widget Properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widget-Properties#Overview) page for more details.
+See the [[Widget Properties|Widget-Properties#Overview]] page for more details.
 
 ## Introduction to Widgets
 

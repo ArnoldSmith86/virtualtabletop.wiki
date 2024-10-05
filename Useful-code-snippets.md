@@ -1,42 +1,42 @@
-This page holds small code snippets that you might find useful when building a game. The intent is that they should require minimal modification to be used in line or as a callable [Routine](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions#routines).  If you want more complete tools that do more complicated activities (such as generate tooltips or game tiles), check out https://virtualtabletop.io/DemoLibrary. This wiki entry is for smaller bits of code.
+This page holds small code snippets that you might find useful when building a game. The intent is that they should require minimal modification to be used in line or as a callable [[Routine|Functions#routines]].  If you want more complete tools that do more complicated activities (such as generate tooltips or game tiles), check out https://virtualtabletop.io/DemoLibrary. This wiki entry is for smaller bits of code.
 
-### [Retrieve the top card inside a given holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#retrieve-the-top-card-inside-a-given-holder-1)
+### [[Retrieve the top card inside a given holder|Useful-code-snippets#retrieve-the-top-card-inside-a-given-holder-1]]
 
-### [Take an action when a players enters or leaves the room](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#take-an-action-when-a-player-enters-or-leaves-the-room)
+### [[Take an action when a players enters or leaves the room|Useful-code-snippets#take-an-action-when-a-player-enters-or-leaves-the-room]]
 
-### [Add background image to a holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-background-image-to-a-holder-1)
+### [[Add background image to a holder|Useful-code-snippets#add-background-image-to-a-holder-1]]
 
-### [Add holders to every card in a deck](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#add-holders-to-every-card-in-a-deck-1)
+### [[Add holders to every card in a deck|Useful-code-snippets#add-holders-to-every-card-in-a-deck-1]]
 
-### [Display count of cards in each player hand](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#display-count-of-cards-in-each-player-hand-1)
+### [[Display count of cards in each player hand|Useful-code-snippets#display-count-of-cards-in-each-player-hand-1]]
 
-### [Set reset properties for individual widgets](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#set-reset-properties-for-individual-widgets-1)
+### [[Set reset properties for individual widgets|Useful-code-snippets#set-reset-properties-for-individual-widgets-1]]
 
-### [Disallow multiple people with same name](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#disallow-multiple-people-with-same-name-1)
+### [[Disallow multiple people with same name|Useful-code-snippets#disallow-multiple-people-with-same-name-1]]
 
-### [Remove duplicates from an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#remove-duplicates-from-an-array-1)
+### [[Remove duplicates from an array|Useful-code-snippets#remove-duplicates-from-an-array-1]]
 
-### [Autosize holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#autosize-holder-1)
+### [[Autosize holder|Useful-code-snippets#autosize-holder-1]]
 
-### [Counteract leaveRoutine activating twice](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#counteract-leaveRoutine-activating-twice-1)
+### [[Counteract leaveRoutine activating twice|Useful-code-snippets#counteract-leaveRoutine-activating-twice-1]]
 
-### [Check if variable is a number](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#check-if-variable-is-a-number-1)
+### [[Check if variable is a number|Useful-code-snippets#check-if-variable-is-a-number-1]]
 
-### [Move card to bottom of holder](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#move-card-to-bottom-of-holder-1)
+### [[Move card to bottom of holder|Useful-code-snippets#move-card-to-bottom-of-holder-1]]
 
-### [Append value to an array property](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Append-value-to-an-array-property-1)
+### [[Append value to an array property|Useful-code-snippets#Append-value-to-an-array-property-1]]
 
-### [Auto adjust stackOffsetX](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Auto-adjust-stackOffsetX-1)
+### [[Auto adjust stackOffsetX|Useful-code-snippets#Auto-adjust-stackOffsetX-1]]
 
-### [Use enterRoutine with new pile](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Use-enterRoutine-with-new-pile-1)
+### [[Use enterRoutine with new pile|Useful-code-snippets#Use-enterRoutine-with-new-pile-1]]
 
-### [Shuffle in place](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#Shuffle-in-place-1)
+### [[Shuffle in place|Useful-code-snippets#Shuffle-in-place-1]]
 
-### [Move to holders connected to occupied seats](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#move-to-holders-connected-to-occupied-seats-1)
+### [[Move to holders connected to occupied seats|Useful-code-snippets#move-to-holders-connected-to-occupied-seats-1]]
 
-### [Toggle visibility to seats as an array](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#toggle-visibility-to-seats-as-an-array-1)
+### [[Toggle visibility to seats as an array|Useful-code-snippets#toggle-visibility-to-seats-as-an-array-1]]
 
-### [Undo properties](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Useful-code-snippets#undo-properties-1)
+### [[Undo properties|Useful-code-snippets#undo-properties-1]]
 
 ***
 

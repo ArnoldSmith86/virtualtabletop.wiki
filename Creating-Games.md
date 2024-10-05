@@ -57,18 +57,18 @@ If you see an image in another game you want, you don't have to upload it again.
 <details>
 <summary>How do I edit the JSON?</summary>
  
-This is discussed in some detail on the [Editing JSON](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Editing-JSON) page.
+This is discussed in some detail on the [[Editing JSON|Editing-JSON]] page.
 
 </details>
 
 <details>
 <summary>How do I upload and edit cards?</summary>
 
-If you want to make a brand new deck from nothing (it isn't that hard once you get used to it), look at our [Step By Step Example](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Step-by-Step-Example-to-Build-Deck).
+If you want to make a brand new deck from nothing (it isn't that hard once you get used to it), look at our [[Step By Step Example|Step-by-Step-Example-to-Build-Deck]].
 
 If you have a deck from PCIO, you can import the PCIO file into virtualtabletop.io and edit it from there.
 
-The JSON Editor also has a lot of nice tools discussed in [Cards and Decks](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Cards-and-Decks#editing-decks-and-cards).
+The JSON Editor also has a lot of nice tools discussed in [[Cards and Decks|Cards-and-Decks#editing-decks-and-cards]].
 
 You can also import a deck in CSV format.
 

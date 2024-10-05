@@ -333,7 +333,7 @@ Although it is not possible to combine regular text with one of these symbols in
   "text": "       2"
 }
 ```
-For an explanation of how to edit the VTT-Symbols font, see [Internals Overview](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Internals).
+For an explanation of how to edit the VTT-Symbols font, see [[Internals Overview|Internals]].
 
 ## Material Icon
 
