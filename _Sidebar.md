@@ -10,7 +10,7 @@
  
 ### 2. Developer Documentation
  - **[[Widgets]]**
- - **[Functions, automation, and routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions)**
+ - **[Functions, automation, and routines](Functions)**
  - **[Dynamic Expressions and using variables](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Dynamic-Expressions)**
  - **[Math, string, array, color, JSON functions](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Computations)**
  - **[[Cards and Decks]]**
