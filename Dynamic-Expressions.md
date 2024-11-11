@@ -185,6 +185,7 @@ Variables may be used in routines to dynamically determine the names of properti
     "var borderWidth = 5",
     {
      "func": "SET",
+     "collection": "thisButton",
      "property": "css",
      "value": "background: ${color1}; color: ${color2}; border-color: ${color3}; border-width: ${borderWidth}px"
    }
