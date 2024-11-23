@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|November 2024|Mystic Tiles<br/>| | |
 |October 2024|Guan Dan<br/>Celtic Knots<br/>Uncheckered| | |
 |September 2024|A Night on' Town<br/>8 ballin'<br/>Mauer<br/>Alakazap!|VAR | |
 |August 2024|Golderymander<br/>Property Poobah<br/>Runway Roll<br/>Logicards| | |
