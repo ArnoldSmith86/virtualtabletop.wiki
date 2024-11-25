@@ -967,7 +967,7 @@ Note that cards are the only widgets with a deck property. In case you add this 
 
 Parameters:
 * excludeCollection: _collection_ - specifies a collection of cards that will not be subject to recall (default: null).
-* holder: _holderID_ - specifies the holder that contains the cards to recall.
+* holder: _holderID_ (or an array)- specifies the holder that contains the cards to recall.
 * inHolder: _true/false_ - determines whether cards that are not in holders are affected as well. The default is _true_ causing all cards to be recalled. If set to _false_, cards that are in holders will not be recalled.
 * owned: _true/false_ - determines whether cards owned by a player (the "owner" property is not null) are affected as well. The default is _true_, causing all cards of the deck to be recalled. If _false_ then cards owned by players are not recalled.
 
