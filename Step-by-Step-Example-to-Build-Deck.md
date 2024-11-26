@@ -56,7 +56,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 
 ![Step12](https://user-images.githubusercontent.com/76912527/221624145-5d245f39-36e5-4e15-9c69-1c35ff7fd3e6.png)
 
-13. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults." Add this new line into the "cardDefaults": `"logoColor": "#1f5ca6"`.
+13. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults" property of the deck. Add this new line into the "cardDefaults": `"logoColor": "#1f5ca6"`.
 
 ![Step13](https://user-images.githubusercontent.com/76912527/221624202-75f6a39d-c9d2-4f6a-b74f-922ecbb6ae2a.png)
 
