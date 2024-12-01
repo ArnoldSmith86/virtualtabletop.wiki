@@ -234,10 +234,12 @@ This function causes a sound to play.  A url for the audio file is required.  Au
 Parameters:
 
 - source: _url_ - the url of the audio file. It can play an audio clip from another website, or audio assets can be uploaded through the JSON editor. (defaults to "")
-- type:  deprecated.  Including or excluding an audio type will not affect the AUDIO function.  Note: **iOS and Safari do not natively support ogg** files.
 - maxVolume: _number_ - the maximum volume is set by the game maker on a range from 0 to 1 where 1 is equal to 100%.  The actual volume played will be the product of the game maker's maxVolume setting and the volume setting chosen by the player with the volume slider.  The game maker can thus equalize the volume of all the sounds in their game, while the player still has some control over the overall volume. (defaults to 1)
 - length: _milliseconds_ - length the audio clip should play in milliseconds.  Null will play full duration. (defaults to null)
 - player: _playerName_ - limits which player will hear the sound.  Player also accepts arrays of names.  Null which means every player hears the sound. (defaults to null)
+- count: _number or "loop"_ - the number of times the sound clip will play. Defaults to 1. "loop" plays an infinite loop. If set to 0, sound will not play. If length is anything other than null, the count parameter is ignored.
+- silence: _true/false_ - when true, all sound playing in the room is stopped. Defaults to false.
+- _[type:  deprecated.  Including or excluding an audio type will not affect the AUDIO function.  Note: **iOS and Safari do not natively support ogg** files.]_
 
 ```json
     {
