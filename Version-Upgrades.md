@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v17 (implemented 2025-01-09)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#2342](https://github.com/ArnoldSmith86/virtualtabletop/pull/2342)
+
+Removes all usage of Google Material Icons and replaces with Google Material Symbols.
+
 ## v16 (implemented 2024-09-13)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#1466](https://github.com/ArnoldSmith86/virtualtabletop/pull/1466)
