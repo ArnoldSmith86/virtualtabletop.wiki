@@ -19,7 +19,7 @@
    - **[[Edit Mode|Edit-Mode]]**
    - **[[Historical Edit Mode|Historical-Edit-Mode]]**
  - **[[Using CSS]]**
- - **[[Fonts]]**
+ - **[[Fonts and Symbols]]**
 
 ### 3. Available Resources
  - **[[Publicly available games|games]]**
