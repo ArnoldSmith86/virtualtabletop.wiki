@@ -7,7 +7,7 @@ We will try our best to make the migration process painless for you, so existing
 
 ## v17 (implemented 2025-01-09)
 Breaking Changes / Required Actions: **none**<br>
-Pull Request: [#2342](https://github.com/ArnoldSmith86/virtualtabletop/pull/2342)
+Pull Request: [#2432](https://github.com/ArnoldSmith86/virtualtabletop/pull/2432)
 
 Removes all usage of Google Material Icons and replaces with Google Material Symbols.
 
