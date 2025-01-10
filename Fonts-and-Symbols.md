@@ -119,7 +119,7 @@ To add a symbol as text, change the "classes" property to one of the categories 
 
 About 200 glyphs have been incorporated into a special font with icons specifically tailored for use on VTT as either icon fonts or SVGs. To use these fonts, add a `classes` property or a `font-family` parameter as follows:
 
-Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. For example, you can create a button with the number 2 and the 3d meeple using the following:
+Although it is not possible to combine regular text with one of these symbols in the same widget, there is a workaround using SVGs. Each of the symbols works with `svgReplaces` (using "currentColor" as the color to be replaced). For example, you can create a button with the number 2 and the 3d meeple using the following:
 
 ```JS
 {
@@ -155,13 +155,9 @@ About 1,900 monochrome emojis are available for selection. If you use emojis, re
 
 To add a symbol as text, put the cursor on the "image" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search based on tags. You can combine symbols from images with regular text or symbols from text on the same widget.
 
-### VTT-Symbols
-
-These are the same glyphs that are available as text, but these are in an SVG format. Each of the symbols works with `svgReplaces` (using "currentColor" as the color to be replaced).
-
 ### Game-Icons.Net
 
-Over 4,100 SVGs from https://game-icons.net/ are available for insertion. These also work with `svgReplaces`. Try using "#000" as the color to be replaced. That should work for most of them, but if not, open the SVG file in a text editor and see what the default value is.
+Over 4,100 SVGs from https://game-icons.net/ are available for insertion. These work with `svgReplaces`. Try using "#000" as the color to be replaced. That should work for most of them, but if not, open the SVG file in a text editor and see what the default value is.
 
 ### Noto Emoji
 
