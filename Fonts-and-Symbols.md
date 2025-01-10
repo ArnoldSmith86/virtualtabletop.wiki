@@ -163,6 +163,6 @@ These are the same glyphs that are available as text, but these are in an SVG fo
 
 Over 4,100 SVGs from https://game-icons.net/ are available for insertion. These also work with `svgReplaces`. Try using "#000" as the color to be replaced. That should work for most of them, but if not, open the SVG file in a text editor and see what the default value is.
 
-### Emojis
+### Noto Emoji
 
 These are the same standard emojis as in the text version, except that these are in full color. 
