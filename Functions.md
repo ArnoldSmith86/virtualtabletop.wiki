@@ -128,16 +128,18 @@ Previously, debugging was done using the _debug_ property of each widget. The _d
 ### Predefined Variables
 
 Each routine begins with a number of predefined variables:
-* `activePlayers` - list of active players' names in the room
+* `activePlayers` - array of active players' names in the room
+* `activeSeats` - array of the _id_ of every seat in the room with a seated player
 * `activeColors` - array of colors of active players in the room
 * `mouseCoords` - [x,y] array of mouse/cursor coordinates of player clicking the widget
 * `playerName` - name of the player clicking the widget
 * `playerColor` - color of player clicking the widget
 * `seatID` - _id_ of the first seat the active player is in. Set to _null_ if the player is not in a seat
-* `seatIndex` - the index number of the _seatID_. Set to _null_ if the player is not in a seat
+* `seatIndex` - _index_ number of the _seatID_. Set to _null_ if the player is not in a seat
 * `thisID` - _id_ of the widget that contains the routine
 
-Each routine begins with a predefined collection:
+Each routine begins with these predefined collections:
+* `activeSeats` - a collection consisting of all the seat _id_`s occupied by any player
 * `thisButton` - a collection consisting of the widget that contains the routine
 *  `playerSeats` - a collection consisting of all the seat _id_`s that the active player is in
 
