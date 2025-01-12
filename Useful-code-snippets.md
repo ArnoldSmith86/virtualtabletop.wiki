@@ -930,20 +930,12 @@ At the start of a game you may have widgets already laid out in the room in the 
 ```
 
 ## Move to holders connected to occupied seats
-This code looks for seats that are occupied.  For each seat that is occupied, it will move from specified "origin_holders" (change to suit your room) to a specified "destination_holder" associated with that seat.  The destination holder must have a number at the end of the name that is the same as the `index` of the seat.
+For each seat that is occupied, this code will move from specified "origin_holders" (change to suit your room) to a specified "destination_holder" associated with that seat.  The destination holder must have a number at the end of the name that is the same as the `index` of the seat.
 
 ```
 {
-  "func": "SELECT",
-  "type": "seat",
-  "property": "player",
-  "relation": "!=",
-  "value": "",
-  "collection": "playerSeats"
-},
-{
   "func": "FOREACH",
-  "collection": "playerSeats",
+  "collection": "activeSeats",
   "loopRoutine": [
     "var playerID = ${PROPERTY index OF $widgetID}",
     {
