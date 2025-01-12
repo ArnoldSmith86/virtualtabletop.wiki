@@ -1166,7 +1166,7 @@ Finally, you need a way for players to activate the undo capability.  A button w
 ```
 
 ## Actions for different player counts
-In a room with seats, there is an easy way to take different actions depending on how many players there are.  You could use this to `SELECT` only certain cards to be included in a deal, deal a certain number of cards, etc. To use this, just add the functions appropriate for each player count or `CALL` a routine for code related to that player count. The following example assumes a player count will be between 1 and 5. Player counts of 1-3 are handled one way, with 4 players something else happens, and with 5 players other things happen.
+In a room with seats, there is an easy way to take different actions depending on how many players there are.  You could use this to `SELECT` only certain cards to be included in a deal, deal a certain number of cards, etc. To use this, just add the functions appropriate for each player count or `CALL` a routine for code related to that player count. The following example assumes a player count will be between 1 and 6. Player counts of 1-3 are handled one way, with 4 players something else happens, and 5 and 6 players each have other things happening.
 
 ```
     "var playerCount = length ${activeSeats}",
@@ -1187,9 +1187,18 @@ In a room with seats, there is an easy way to take different actions depending o
             "// 4p actions"
           ],
           "elseRoutine": [
-            "// 5p actions"
+            {
+              "func": "IF",
+              "condition": "${5p}",
+              "thenRoutine": [
+                "// 5p actions"
+              ],
+              "elseRoutine": [
+                "// More than 5p actions"
+              ]
+            }
           ]
         }
       ]
-    },
+    }
 ```
