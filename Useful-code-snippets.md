@@ -38,6 +38,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Undo properties|Useful-code-snippets#undo-properties-1]]
 
+### [[Actions for different player counts|Useful-code-snippets#actions-for-different-player-counts-1]]
+
 ***
 
 
@@ -1161,4 +1163,33 @@ Finally, you need a way for players to activate the undo capability.  A button w
       ]
     }
   ]
+```
+
+## Actions for different player counts
+In a room with seats, there is an easy way to take different actions depending on how many players there are.  You could use this to `SELECT` only certain cards to be included in a deal, deal a certain number of cards, etc. To use this, just add the functions appropriate for each player count or `CALL` a routine for code related to that player count. The following example assumes a player count will be between 1 and 5. Player counts of 1-3 are handled one way, with 4 players, something else happens, and with 5 players other things happen.
+
+```
+    "var playerCount = length ${activeSeats}",
+    "var 3p = ${playerCount} < 4",
+    "var 4p = ${playerCount} == 4",
+    "var 5p = ${playerCount} == 5",
+    {
+      "func": "IF",
+      "condition": "${3p}",
+      "thenRoutine": [
+        "// 3p actions"
+      ],
+      "elseRoutine": [
+        {
+          "func": "IF",
+          "condition": "${4p}",
+          "thenRoutine": [
+            "// 4p actions"
+          ],
+          "elseRoutine": [
+            "// 5p actions"
+          ]
+        }
+      ]
+    },
 ```
