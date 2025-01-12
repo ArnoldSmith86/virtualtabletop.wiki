@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|January 2025|Henny's Star Buffet<br/>| | |
+|January 2025|Henny's Star Buffet<br/>Hikari<br/>| | |
 |December 2024|2036 Daimyo<br/>Arlo and Isla<br/>Flipz<br/>4-Letter Words<br/>CONTEST| | |
 |November 2024|Mystic Tiles<br/>District Development<br/>Green Streams| | |
 |October 2024|Guan Dan<br/>Celtic Knots<br/>Uncheckered| | |
