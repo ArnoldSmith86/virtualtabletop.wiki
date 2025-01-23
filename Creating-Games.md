@@ -102,10 +102,6 @@ Post the room or .vtt file in the #sharing-games channel on Discord. Also see [[
 <details>
 <summary>I was creating a game in a PR-test room that was closed. Can I recover it?</summary>
 
-If the PR was merged your room should be transferred to https: //beta.virtualtabletop.io/editor/PR(NUMBER)-(OLD ROOM NAME).  
-
-The (NUMBER) should not contain a #. For example: https://beta.virtualtabletop.io/editor/PR1443-pr-test.
-
-To search for old pull requests go to the "Pull Requests" tab and remove the "is:open" tag from the search bar.
+If the PR was merged your room should still be available at the same link listed in the PR. For example: https://test.virtualtabletop.io/PR-2457/pr-test. To search for old pull requests go to the "Pull Requests" tab and remove the "is:open" tag from the search bar.
 
 </details>
