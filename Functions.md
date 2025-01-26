@@ -1181,10 +1181,10 @@ However, if the more complex object contains a predefined variable, such as `thi
 
 This function "shuffles" widgets, i.e. randomizes their stacking order (_z position_)
 
-If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content. If the holder parameter is a seat, then only the widgets belonging to that seat will be shuffled.
+If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content. If the holder parameter is a seat, then only the widgets belonging to that seat's hand will be shuffled. The hand is usually a holder with `id` of "hand", but that can be changed on the seat.
 
 Parameters:
-* holder: _holderID_ (or an array) - specifies the holder that contains the widgets to shuffle
+* holder: _holderID_ or _seatID_ (or an array) - specifies the holder that contains the widgets to shuffle
 * collection: _collection_ - specifies the collection of widgets to shuffle (defaults to DEFAULT collection)
 
 ```JS
