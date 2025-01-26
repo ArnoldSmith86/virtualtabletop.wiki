@@ -93,6 +93,8 @@ These operations return a numeric constant and do not use any operands:
 - `SQRT1_2`: Returns the square root of 1/2, or one half the square root of 2 (~0.70711)
 - `SQRT2`: Returns the square root of 2 (~1.41421)
 
+To use these in a calculation, you must create a new variable equal to the constant as the constants cannot be used directly in math operations. For example, `"var p = PI"`. Then use `${p}` in your calculations
+
 </details>
 
 <details>
