@@ -500,13 +500,13 @@ This can be placed as an `enterRoutine` on a holder to automatically move a card
           "func": "MOVE",
           "from": "myHolder",
           "to": "tempHolder",
-          "count": 0
+          "count": "all"
         },
         {
           "func": "MOVE",
           "from": "tempHolder",
           "to": "myHolder",
-          "count": 0
+          "count": "all
         },
         {
           "func": "SET",
