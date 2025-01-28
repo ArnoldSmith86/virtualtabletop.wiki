@@ -25,6 +25,7 @@ Then you can learn about the specific functions (listed in alphabetical order):
 * [MOVE](#move) to move widgets into a holder
 * [MOVEXY](#movexy) to move widgets to or on the surface (i.e. outside any holders)
 * [RECALL](#recall) to move back cards into the holder they are related to
+* [RESET](#reset) to restore specified properties of a widget to a pre-defined state
 * [ROTATE](#rotate) to change the rotation of widgets
 * [SCORE](#score) to change the score in one or more seats *
 * [SELECT](#select) to create a _collection_ of widgets for subsequent operations
@@ -990,6 +991,43 @@ Parameters:
   "owned": false
 }
 ```
+
+## RESET
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-reset)
+
+This function selects widgets with the property specified in the parameter `property`. If that property is an object, it loops through the key:value pairs and applies them to the widget. It is primarily intended to reset widgets to a previously defined state.
+
+Parameters:
+* property: _property name_ - specifies the property name on the widgets to be reset (defaults to "resetProperties")
+
+```JS
+{
+  "func": "RESET"
+}
+```
+
+Widgets to be reset should have the specified property in object form. In this example, when the RESET function is used, the widget function will set the x to 50, y to 100, and rotation to 0. 
+
+```JS
+"resetProperties": {
+  "x": 50,
+  "y": 100,
+  "rotation": 0
+}
+```
+
+If "parent" is one of the properties being reset, the order it appears in the object in relation to x/y values is important. For example, to just move widgets to a pre-defined holder parent, use `"parent": "thisWidget"`. The widgets being moved will behave normally and will pile, or stackOffset, or whatever else is appropriate for the holder. The order the widgets appear in the holder is not controllable. You can also set to a non-holder parent. In that case, you also may want to set x/y in relation to the parent, so set the parent first in the `resetProperties` and then set the x/y, like this:
+
+```JS
+"resetProperties": {
+  "parent": "widget1",
+  "x": 0,
+  "y": -10
+}
+```
+
+If you set x/y first, the widget moves to those coordinates in the room, then the parent is set and the widget's x/y position is not relative to the parent.
 
 ## ROTATE
 
