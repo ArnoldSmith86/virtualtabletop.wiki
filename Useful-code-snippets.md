@@ -8,8 +8,6 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Add holders to every card in a deck|Useful-code-snippets#add-holders-to-every-card-in-a-deck-1]]
 
-### [[Set reset properties for individual widgets|Useful-code-snippets#set-reset-properties-for-individual-widgets-1]]
-
 ### [[Disallow multiple people with same name|Useful-code-snippets#disallow-multiple-people-with-same-name-1]]
 
 ### [[Remove duplicates from an array|Useful-code-snippets#remove-duplicates-from-an-array-1]]
@@ -174,48 +172,6 @@ Finally, the "targetHolder" (with id of "stackHolder") should be:
 ```
 
 Once you use the button, you can delete it and "stackHolder".
-
-## Set reset properties for individual widgets
-
-Resetting specific widgets to starting positions can make a reset button very large and hard to understand.  One solution to that is to designate specific properties in each widget that needs to be reset.  For example:
-```
-{
-  "id": "myBasicWidget",
-  "resetProperties": {
-    "parent": "anotherWidget",
-    "x": 438,
-    "y": 466.5,
-    "activeFace": 0
-  }
-```
-Then, in the reset button use the following JSON in a routine to set each widget with the designated reset properties back to the designated state.
-
-```
-{
-      "func": "SELECT",
-      "property": "resetProperties",
-      "relation": "!=",
-      "value": null
-    },
-    {
-      "func": "FOREACH",
-      "loopRoutine": [
-        {
-          "func": "FOREACH",
-          "in": "${PROPERTY resetProperties OF $widgetID}",
-          "loopRoutine": [
-            {
-              "func": "SET",
-              "property": "${key}",
-              "value": "${value}"
-            }
-          ]
-        }
-      ]
-    }
-```
-
-Some properties may need to be listed before others. For example, `parent` needs to be listed before x and y coordinates in order to work properly. There may be others. If you experience problems, try reordering the properties. 
 
 ## Disallow multiple people with same name
 
