@@ -28,7 +28,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
   "cardTypes": {
     "Blue 1": {
       "shade": "blue",
-      "shape": "/i/game-icons.net/lorc/lyre.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 1
    },
 ```
@@ -55,11 +55,11 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
   - Comments: This adds a border 1px wide. It rounds the corners (radius) 8px. Those 2 settings apply to the entire face. After that are the objects (think "layers" of either images or text) that are on the face. This is an image type of object that is 100 x 100 (the same size as the card). The background of the image is white. The "value" is what we want the image to be; in this case it will be the VTT logo on all the cards. And it uses a VTT feature "svgReplaces" to change the color of the logo (called "currentColor") to another color to be specified on the cards (called "logoColor"). "currentColor" is the name of the color used in the SVG file. It renders as black unless changed by "svgReplaces." "logoColor" is just the label used to refer to the new color to be assigned.
 13. Now is a good time to add a card so we can see what we are doing in the room. Put the cursor on a line somewhere inside the brackets of "Blue 1". Click the "add card 1" button. You should see the card with a back appear. If you click it to flip it over, it will disappear because nothing is on the other face yet, but you can click it again and the back will reappear.
 
-![Step12](https://user-images.githubusercontent.com/76912527/221624145-5d245f39-36e5-4e15-9c69-1c35ff7fd3e6.png)
+![Step13](https://github.com/user-attachments/assets/b835f927-5fde-4c18-891a-9fdbd753104e)
 
-14. Because we are using an SVG file that we want to recolor, we put that information on the "cardDefaults" property of the deck. Add this new line into the "cardDefaults": `"logoColor": "#1f5ca6"`.
+14. Because we are using an SVG file that we want to recolor on every card in the deck, we put that information on the "cardDefaults" property of the deck. Add this new line into the "cardDefaults": `"logoColor": "#1f5ca6"`.
 
-![Step13](https://user-images.githubusercontent.com/76912527/221624202-75f6a39d-c9d2-4f6a-b74f-922ecbb6ae2a.png)
+![Step14](https://github.com/user-attachments/assets/c100d445-98b4-4fe6-88bc-41e17c13f7d8)
 
 15. Now we want to work on the main face (face 1). This is going to have 2 objects. The first is a background color with its associated shape and the second is the text. More complicated cards may have as many object layers that you need. So change that face to look like this:
 ```
@@ -72,7 +72,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
           "width": 100,
           "height": 100,
           "svgReplaces": {
-            "currentColor": "shapeColor"
+            "#000": "shapeColor"
           },
           "dynamicProperties": {
             "color": "shade",
@@ -82,11 +82,12 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
       ]
     }
 ```
-  - Comments: This sets the same border and rounded corners. This is another image type object that is the same size as the card. The image color is also being replaced, this time with "shapeColor". And this object layer uses "dynamicProperties" which will be set on each card in "cardTypes". The color of the image will be referred to as its shade and the value (the image link itself) is being called its shape, but those labels could be anything.
-16. Position the cursor in the objects area of this face. Click the blue button "text template" to add another object layer. Change it to:
+  - Comments: This sets the same border and rounded corners. This is another image type object that is the same size as the card. An image color is also being replaced. This time, we are replacing #000 instead of currentColor. The reason is because the VTT icons use currentColor and the game-icons.net symbols use #000. Those are common ones, but the values could be anything for symbols from other sources so you may have to view the SVG in a text editor offline to find the colors to be replaced. This time, the new color will be specified as "shapeColor". And this object layer uses "dynamicProperties" which will be set on each card in "cardTypes". The color of the image will be referred to as its shade and the value (the image link itself) is being called its shape, but those labels could be anything.
+16. Position the cursor in the objects area of this face. Click the blue button "text template" to add another object layer. Change the "y" and "fontSize" properties and add a "color" property so it looks like this:
 ```
  {
     "type": "text",
+    "x": 0,
     "y": 18,
     "color": "black",
     "fontSize": 50,
@@ -97,10 +98,10 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
     }
   }
 ```
-  - Comments: This layer will be made up of text. It is being positioned at 18px down the y axis so it will be centered on the card based on our chosen font size.  The color of the text is black. The default color is black, so you could just delete this line; or you could make it different on each card by putting color in the dynamicProperties area using something like `"color":"textColor"` and then specify the textColor value on each cardType. The size of the font is 50px. The text will be aligned horizontally in the center of its width. The width of the text area is 100px, the full width of the card (which is why we don't need an x value). And there is one dynamic property: the value of the text (what text will be displayed on the card), will depend on what is listed in each cardType for the parameter "text" (but again, you could make that anything, such as "value" or "display" or whatever). The order of the layers is important; they build up from bottom to top. So, for example, if you put the text layer first in the object list, it will be "behind" the colored background and shape and not visible.
-17. Flip the card onto its main face and make sure it looks like you want. Changes you make on the faceTemplates will show up as you make them on the card. You cannot see the text number yet because it is black on black. That is fixed in the next step.
+  - Comments: This layer will be made up of text. It is being positioned at 18px down the y axis so it will be centered on the card based on our chosen font size.  The color of the text is black. The default color is black, so you could just delete this line; or you could make it different on each card by putting color in the dynamicProperties area using something like `"color":"textColor"` and then specify the textColor value on each cardType. The size of the font is 50px. The text will be aligned horizontally in the center of its width. The width of the text area is 100px, the full width of the card (which is why we don't need to change the x value). And there is one dynamic property: the value of the text (what text will be displayed on the card) will depend on what is listed in each cardType for the parameter "text" (but again, you could make that anything, such as "value" or "display" or whatever). The order of the layers is important; they build up from bottom to top. So, for example, if you put the text layer first in the object list, it will be "behind" the colored background and shape and not visible.
+17. Flip the card onto its main face and make sure it looks like you want. Changes you make on the faceTemplates will show up as you make them on the card. You cannot see the text number yet because it is black on black. That is fixed in the next step. Note that the buttons you see on the right side of the screen may differ from what is in the image. Those buttons are context sensitive and change based on where the cursor is.
 
-![Step16](https://user-images.githubusercontent.com/76912527/221624362-90f8c3c4-496e-4002-a47c-611543e4fd7d.png)
+![Step17](https://github.com/user-attachments/assets/37dc960a-95dc-46e5-9ffb-9be84601ac35)
 
 18. We added another new svgReplaces color. That needs to be added to the "cardDefaults": `"shapeColor": "#ffffff80"`. This is the color white with transparency added so it will let the card background color show through some.
 
