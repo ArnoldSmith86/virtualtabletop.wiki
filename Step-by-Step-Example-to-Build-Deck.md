@@ -2,9 +2,9 @@
 
 This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards. If you have not already done so, review [[Cards and Decks]] for an overview of the various parts that make up a deck widget.
 
-1. On the Add Widget overlay, add a blank deck (the one with a holder and recall button but with no cards in it - middle of the far left column).
-2. Open the JSON Editor (ctrl-J).
-3. Select the deck by moving the mouse over the holder and look for the F-key at the top of the screen to press to select the deck, or by selecting the deck name in the widget tree on the right of the screen.
+1. Open the JSON Editor (ctrl-J or Edit Mode on the left menu bar). Make sure you are viewing the JSON by pressing the {} JSON toolbar option on the far right of the screen. It will show just `{}` on some screens and is third from the top. It will show `{} JSON` on wider screens.
+2. On the top toolbar, press the + button to add a new widget. Then click the blank deck (the one with a holder and recall button with 0 cards in it - middle of the far-left column).
+3. Select the deck by moving the mouse over the holder and the deck circle and ctrl-clicking on the circle. Or move the mouse over the circle and look for the F-key at the top right of the screen and press it. Or click on the TREE toolbar item on the right (directly below the {} JSON) and find the deck and click on it (then click on {} JSON again). Any of these methods work. They are just demonstrated here to help you get familiar with the JSON Editor.
 
 ![Step3](https://user-images.githubusercontent.com/76912527/221624031-e90c5717-ef5a-4d4f-8d11-f654153bd55e.png)
 
