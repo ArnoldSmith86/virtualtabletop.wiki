@@ -28,11 +28,11 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
   "cardTypes": {
     "Blue 1": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/lorc/lyre.svg",
       "text": 1
    },
 ```
-  - Comments: the parameters "shade", "shape"," and "text" are just convenient labels being used. They could be changed to anything you want. The values will be specified on each card using those names. The values provided in "cardTypes" are defaults that will take effect if not overridden by a particular card. For shade, "blue" is the color. You could use hex color values, RGB, etc. For shape, this is a link to an SVG that is part of VTT. You can also upload your own images and the link then would look like "/assets/-1187321250_39408". For text, this is a numerical value; if you want a string, put it in quotes like `"text": "Blue"`
+  - Comments: the parameters "shade", "shape"," and "text" are just convenient labels being used. They could be changed to anything you want. The values will be specified on each card using those names. The values provided in "cardTypes" are defaults that will take effect if not overridden by a particular card. For shade, "blue" is the color. You could use hex color values, RGB, etc. For shape, this is a link to a game-icons.net SVG that is available in VTT. You can also upload your own images or select different ones. To try that, in the JSON Editor, with your mouse and cursor, select the entire "shape" line and you should see two new buttons appear. One is to choose a symbol from within VTT and one is to upload your own. For the "text" property, this is a numerical value; if you want a string, put it in quotes like `"text": "Blue"`
 12. In the "faceTemplates" area, there will be two faces to this card. We are going to change what is added by default.  Face 0 (listed first) is the back of the card. By default, it has an image of a card back on it. We want to make it an image of the VTT logo on a white background.  Make the first face JSON look like this:
 ```
    {
