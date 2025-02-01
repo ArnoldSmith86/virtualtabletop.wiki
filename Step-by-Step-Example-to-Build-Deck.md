@@ -1,4 +1,4 @@
-This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch) and how to use the deck editor with has 5 [default configurations](#Customized-default-decks).
+This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch) and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
 
 ## Deck from scratch
 
