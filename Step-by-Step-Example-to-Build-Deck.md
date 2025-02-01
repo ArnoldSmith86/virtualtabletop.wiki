@@ -105,107 +105,107 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 
 18. We added another new svgReplaces color. That needs to be added to the "cardDefaults": `"shapeColor": "#ffffff80"`. This is the color white with transparency added so it will let the card background color show through some.
 
-![Step17](https://user-images.githubusercontent.com/76912527/221624393-bbada757-c36b-47a0-b8e9-b1b625bdef02.png)
+![Step18](https://github.com/user-attachments/assets/c79306ef-6104-42cb-ab19-b8d6e207b84b)
 
-19. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type, shade, shape, and text. Repeat. This deck has blue cards with circles, red cards with a tag, green cards with a hexagon, and orange cards with stars, like this:
+19. Now go back and make a cardType for each card. You can use the blue button "card type template" or copy and paste your Blue 1 card and then change the card type, shade, shape, and text. Repeat. This deck has blue cards with eggs, red cards with a heart, green cards with a circle, and orange cards with an arrow, like this:
 ```
   "cardTypes": {
     "Blue 1": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 1
     },
     "Blue 2": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 2
     },
     "Blue 3": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 3
     },
     "Blue 4": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 4
     },
     "Red 1": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 1
     },
     "Red 2": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 2
     },
     "Red 3": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 3
     },
     "Red 4": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 4
     },
     "Green 1": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 1
     },
     "Green 2": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 2
     },
     "Green 3": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 3
     },
     "Green 4": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 4
     },
     "Orange 1": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 1
     },
     "Orange 2": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 2
     },
     "Orange 3": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 3
     },
     "Orange 4": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 4
     }
   },
 ```
-20. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then click the red minus button at the top right of the screen. The next steps are either/or depending on your preference.
-  * (19a). JSON method: Select the deck again by moving your mouse over the holder and pressing the F-key for the deck or by selecting it in the widget tree. Then put your cursor on one of the "cardTypes." Finally, click the blue button "add one card of all 16 cardTypes".
- *  (19b). Properties method: Select the deck again, and click on the Properties button at the top of the Menu on the right-hand side. This will show a graphical representation of each card with the number of each card in the room. You can add cards individually or collectively. The image below shows what this looks like after adding one card of each type.
+20. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then you can either press the Delete button on your keyboard, or click white x on a trashcan icon on the top toolbar. The next steps are either/or depending on your preference.
+  * (20a). JSON method: Select the deck again. Then put your cursor anywhere in the "cardTypes." On the right, click the blue button "add one card of all 16 cardTypes".
+ *  (20b). Properties method: Select the deck. Click on the Properties button at the top of the Menu on the right-hand side. This will show a graphical representation of each card with the number of each card in the room. You can add cards individually or collectively. A disadvantage of doing it this way is that initially, the pile structure is very messed up. The image below shows what this looks like after adding one card of each type.
 
-![Deck Editor](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/f26de9b2-38cd-497d-8406-6ad686a6dc3e)
+![Step20b](https://github.com/user-attachments/assets/d0bc70bc-3b08-40e0-9a70-b83f6429f353)
 
 21. If you want to make the holder the correct size for the cards, change the width and height of the holder to 108. 
-22. When you are done, the complete deck widget will look like this:
+22. When you are done, the complete deck widget will look like this (of course the name of your deck and your parent will be different randomly generated characters):
 ```
 {
   "type": "deck",
-  "id": "ayshD",
+  "id": "r4zjD",
 
-  "parent": "aysh",
+  "parent": "r4zj",
 
   "x": 12,
   "y": 41,
@@ -216,90 +216,90 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
   "movableInEdit": true,
 
   "cardDefaults": {
-    "width": 100,
     "height": 100,
+    "width": 100,
     "logoColor": "#1f5ca6",
     "shapeColor": "#ffffff80"
   },
   "cardTypes": {
     "Blue 1": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 1
     },
     "Blue 2": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 2
     },
     "Blue 3": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 3
     },
     "Blue 4": {
       "shade": "blue",
-      "shape": "/i/icons/circle.svg",
+      "shape": "/i/game-icons.net/sbed/big-egg.svg",
       "text": 4
     },
     "Red 1": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 1
     },
     "Red 2": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 2
     },
     "Red 3": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 3
     },
     "Red 4": {
       "shade": "red",
-      "shape": "/i/icons/property.svg",
+      "shape": "/i/game-icons.net/skoll/hearts.svg",
       "text": 4
     },
     "Green 1": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 1
     },
     "Green 2": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 2
     },
     "Green 3": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 3
     },
     "Green 4": {
       "shade": "green",
-      "shape": "/i/icons/hexagon_horizontal.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-circle.svg",
       "text": 4
     },
     "Orange 1": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 1
     },
     "Orange 2": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 2
     },
     "Orange 3": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 3
     },
     "Orange 4": {
       "shade": "orange",
-      "shape": "/i/icons/auto_awesome.svg",
+      "shape": "/i/game-icons.net/delapouite/plain-arrow.svg",
       "text": 4
     }
   },
@@ -329,7 +329,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
           "width": 100,
           "height": 100,
           "svgReplaces": {
-            "currentColor": "shapeColor"
+            "#000": "shapeColor"
           },
           "dynamicProperties": {
             "color": "shade",
@@ -338,6 +338,7 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
         },
         {
           "type": "text",
+          "x": 0,
           "y": 18,
           "color": "black",
           "fontSize": 50,
@@ -355,4 +356,4 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 
 And the cards will look like this:
 
-![Cards](https://user-images.githubusercontent.com/76912527/221432742-796f216c-fa5c-468c-ab15-3cbbee251a30.png)
+![Cards](https://github.com/user-attachments/assets/18f85317-29ad-4145-8517-6720454b563e)
