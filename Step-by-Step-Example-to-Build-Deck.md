@@ -1,5 +1,3 @@
-**Note, this page was written before some changes to the JSON Editor user interface were implemented. The mechanics of using the JSON Editor as essentially the same, but there is now a toolbar at the top and a menu to the right that add additional functionality. To follow along with this example, you should be sure the "{} JSON" menu button on the far right is active.**
-
 This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards. If you have not already done so, review [[Cards and Decks]] for an overview of the various parts that make up a deck widget.
 
 1. Open the JSON Editor (ctrl-J or Edit Mode on the left menu bar). Make sure you are viewing the JSON by pressing the {} JSON toolbar option on the far right of the screen. It will show just `{}` on some screens and is third from the top. It will show `{} JSON` on wider screens.
