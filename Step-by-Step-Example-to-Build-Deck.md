@@ -12,7 +12,7 @@ Let's assume you want a deck that has 4 solid color backgrounds with a shape als
 
 4. Your cursor should already be in a good location for the next step, but make sure your cursor is on a line in the JSON in the editor that is not inside the lines with cardTypes or faceTemplates (lines 15+).
 5. Click the blue button on the right "cardDefaults".
-6. A new property is created and your cursor is placed there. You also get a new button option for height and width. Click that so that it looks like this: 
+6. A new property is created and your cursor is placed there. You also get a new button option for height and width. Click that button to make the JSON look like this: 
 ```
   "cardDefaults": {
     "width": 160,
