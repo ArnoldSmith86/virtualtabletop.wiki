@@ -1,4 +1,8 @@
-This page contains a step-by-step demonstration of how to build a basic deck of cards from scratch. Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards. If you have not already done so, review [[Cards and Decks]] for an overview of the various parts that make up a deck widget.
+This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch) and how to use the deck editor with has 5 [default configurations](#Customized-default-decks).
+
+## Deck from scratch
+
+Let's assume you want a deck that has 4 solid color backgrounds with a shape also representing the color (for color-impaired people). Each color will also have a number from 1 to 4, so this deck will have 16 (4 color x 4 number) cards. If you have not already done so, review [[Cards and Decks]] for an overview of the various parts that make up a deck widget.
 
 1. Open the JSON Editor (ctrl-J or Edit Mode on the left menu bar). Make sure you are viewing the JSON by pressing the {} JSON toolbar option on the far right of the screen. It will show just `{}` on some screens and is third from the top. It will show `{} JSON` on wider screens.
 2. On the top toolbar, press the + button to add a new widget. Then click the blank deck (the one with a holder and recall button with 0 cards in it - middle of the far-left column).
@@ -355,3 +359,18 @@ This page contains a step-by-step demonstration of how to build a basic deck of 
 And the cards will look like this:
 
 ![Cards](https://github.com/user-attachments/assets/18f85317-29ad-4145-8517-6720454b563e)
+
+## Customized default decks
+
+To use the deck editor to add a new deck, when the JSON Editor open, ctrl-click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards.
+
+After clicking on the radio button, you will get areas for choosing the suit symbols.  You can choose from 9 (but you can manually change them later).
+
+You also have an area to select suit properties including color and the available ranks.
+
+Finally, at the bottom, choose from one of these 5 default card designs:
+
+![Default](https://github.com/user-attachments/assets/0fbace37-c895-4e31-bc3c-2ddeb23c64e3)
+
+Once you are satisfied with the options, click on the green + Add to Game button. The deck will be added to the upper left hand corner (probably behind a card) and the cards will be spread out in rank order by suit. At this point, if you want to change the suit symbols, click on the {} JSON button on the right toolbar. Select the deck (remember, it is in the upper left corner, so move that card and ctrl-click on it, use the F-keys, or use the Tree. Then, for each symbol you want to change, select and highlight that entire row with your mouse and cursor and look for the blue and white button that appears in the upper right to either pick an asset from the symbol picker or to upload a different asset.
+
