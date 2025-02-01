@@ -6,7 +6,7 @@ Let's assume you want a deck that has 4 solid color backgrounds with a shape als
 
 1. Open the JSON Editor (ctrl-J or Edit Mode on the left menu bar). Make sure you are viewing the JSON by pressing the {} JSON toolbar option on the far right of the screen. It will show just `{}` on some screens and is third from the top. It will show `{} JSON` on wider screens.
 2. On the top toolbar, press the + button to add a new widget. Then click the blank deck (the one with a holder and recall button with 0 cards in it - middle of the far-left column).
-3. Select the deck by moving the mouse over the holder and the deck circle and ctrl-clicking on the circle. Or move the mouse over the circle and look for the F-key at the top right of the screen and press it. Or click on the TREE toolbar item on the right (directly below the {} JSON) and find the deck and click on it (then click on {} JSON again). Any of these methods work. They are just demonstrated here to help you get familiar with the JSON Editor.
+3. Select the deck by moving the mouse over the holder and the deck circle and clicking on the circle. Or move the mouse over the circle and look for the F-key at the top right of the screen and press it. Or click on the TREE toolbar item on the right (directly below the {} JSON) and find the deck and click on it (then click on {} JSON again). Any of these methods work. They are just demonstrated here to help you get familiar with the JSON Editor.
 
 ![Step3](https://github.com/user-attachments/assets/b951d455-0113-40e4-94a1-2426f0ebfdba)
 
@@ -194,7 +194,7 @@ Let's assume you want a deck that has 4 solid color backgrounds with a shape als
     }
   },
 ```
-20. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room using ctrl-left click. Then you can either press the Delete button on your keyboard, or click white x on a trashcan icon on the top toolbar. The next steps are either/or depending on your preference.
+20. The last step to making the deck is to add cards. There are two ways to do that, but first you should delete the sample card in your room. Select it in the room by clicking on it. Then you can either press the Delete button on your keyboard, or click white x on a trashcan icon on the top toolbar. The next steps are either/or depending on your preference.
   * (20a). JSON method: Select the deck again. Then put your cursor anywhere in the "cardTypes." On the right, click the blue button "add one card of all 16 cardTypes".
  *  (20b). Properties method: Select the deck. Click on the Properties button at the top of the Menu on the right-hand side. This will show a graphical representation of each card with the number of each card in the room. You can add cards individually or collectively. A disadvantage of doing it this way is that initially, the pile structure is very messed up. The image below shows what this looks like after adding one card of each type.
 
@@ -362,7 +362,7 @@ And the cards will look like this:
 
 ## Customized default decks
 
-To use the deck editor to add a new deck, when the JSON Editor open, ctrl-click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards.
+To use the deck editor to add a new deck, when the JSON Editor open, click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards.
 
 After clicking on the radio button, you will get areas for choosing the suit symbols.  You can choose from 9 (but you can manually change them later).
 
@@ -372,5 +372,5 @@ Finally, at the bottom, choose from one of these 5 default card designs:
 
 ![Default](https://github.com/user-attachments/assets/0fbace37-c895-4e31-bc3c-2ddeb23c64e3)
 
-Once you are satisfied with the options, click on the green + Add to Game button. The deck will be added to the upper left hand corner (probably behind a card) and the cards will be spread out in rank order by suit. At this point, if you want to change the suit symbols, click on the {} JSON button on the right toolbar. Select the deck (remember, it is in the upper left corner, so move that card and ctrl-click on it, use the F-keys, or use the Tree. Then, for each symbol you want to change, select and highlight that entire row with your mouse and cursor and look for the blue and white button that appears in the upper right to either pick an asset from the symbol picker or to upload a different asset.
+Once you are satisfied with the options, click on the green + Add to Game button. The deck will be added to the upper left hand corner (probably behind a card) and the cards will be spread out in rank order by suit. At this point, if you want to change the suit symbols, click on the {} JSON button on the right toolbar. Select the deck (remember, it is in the upper left corner, so move that card and click on the deck, use the F-keys, or use the Tree. Then, for each symbol you want to change, select and highlight that entire row with your mouse and cursor and look for the blue and white button that appears in the upper right to either pick an asset from the symbol picker or to upload a different asset. You can manually replace every instance of the icon using cut and paste, or there is a search and replace tool in the TOOLBOX button the right side of the screen. Note that if you use the search and replace, you cannot use `/` unless you are using a regex so replace each word between the slashes in your symbol link individually.
 
