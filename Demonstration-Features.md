@@ -5,6 +5,12 @@ The room has the following demo files in its library:
 #### Autosize Hands and Holders
 Example of how to automatically increase and decrease the size of holders and hands based on the number of widgets in them.
 
+#### Card Images with CSS Classes
+An example deck with CSS classes that makes it easy to edit individual symbols and text on the cards without using unreadable URLs
+
+#### Cards on Demand
+Shows how a room with a single basic widget can use CLONE to create cards as needed.
+
 #### Chat System
 A guide on how to add a chat feature to rooms.  For more information about the chat system, see [[Chat]].
 
@@ -23,8 +29,8 @@ Use this to deal all the cards in a deck into tight rows and columns. Useful for
 #### Massive Map
 Example of how to create boards or map images that extend beyond the visual boundaries of the room.
 
-#### Reset Properties
-Example of how to use a reset button with custom properties on each widget to easily reset a room.
+#### Show card's back to other players
+This uses CSS in holders that are only visible for a single seat to show the backs of cards to other players.
 
 #### SVG Colored Cards
 Demonstrates how to turn a set of cubes (acting as a deck) into the seat color of a player.
