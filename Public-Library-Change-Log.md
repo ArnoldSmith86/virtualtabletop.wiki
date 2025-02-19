@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|February 2025|Financial Bingo<br/>|Holders: CSS Flex<br/>~~Holders: Moving-Basic~~<br/>~~Holders: Moving-Advanced~~ | |
 |January 2025|Henny's Star Buffet<br/>Hikari<br/>Escrime<br/>The Longest Run<br/>Everything Must Go<br/>Happy Landings<br/>Card Constructor<br/>|Icons, Emojis, and Symbols | |
 |December 2024|2036 Daimyo<br/>Arlo and Isla<br/>Flipz<br/>4-Letter Words<br/>CONTEST| | |
 |November 2024|Mystic Tiles<br/>District Development<br/>Green Streams| | |
