@@ -10,6 +10,7 @@
 3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game - only in the similar to name in the meta data.
 4. Upload the VTT file to the #public-library channel in Discord when ready for review and publication. If you have a room where the file is loaded, provide that link also. Or you can start a pull request in GitHub with your game if you know how to do that.
 5. Avoid external link references. If you use an image, a font, a sound, etc., it must be part of the game room and not a link to an external site.
+6. Compress the assets to reduce their file size. VTT can do this for you in the JSON Editor by clicking on the Assets toolbar on the right, then on Compress Assets and follow the prompts.
 
 ### To be included in the library, your game SHOULD follow these guidelines:
 1. Use simple control mechanisms.  The rules may be complex, but the room mechanics should be easily understood by everyone.
