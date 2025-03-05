@@ -173,4 +173,4 @@ In the client/css folder is an empty "custom.css" file. This exists to support a
 
 # Asset File Names
 
-When images, sounds, fonts, or other files are uploaded into a room through the JSON Editor, VTT assigns a unique filename to it. The filename cannot be customized or changed. The file name is a CRC23 hash of the file contents, and underscore, and the length/size of the file. The code that calculates the file name is at https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs#L396-L406.
+When images, sounds, fonts, or other files are uploaded into a room through the JSON Editor, VTT assigns a unique filename to it. The filename cannot be customized or changed. The file name is a CRC23 hash of the file contents, and underscore, and the length/size of the file. The code that calculates the file name is at https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs (look in the gameRoomHandler function for something similar to `const filename = /${CRC32.buf(content)}_${content.length};`.
