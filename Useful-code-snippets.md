@@ -36,6 +36,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Actions for different player counts|Useful-code-snippets#actions-for-different-player-counts-1]]
 
+### [[Find nearest widget|Useful-code-snippets#find-nearest-widget-1]]
+
 ***
 
 
@@ -994,3 +996,38 @@ In a room with seats, there is an easy way to take different actions depending o
       ]
     }
 ```
+
+## Find nearest widget
+This code can be used to find the nearest widget. In this example, the code is looking for a card closest to a holder called "deckHolder." The code works by creating a collection of all cards that are not in the holder.  Then it loops through each card to find the closest one by comparing the center position of the holder to the center position of the cards. Using the Pythagorean theorem, it calculates the straight-line distance between them. This uses the read only properties `_centerAbsoluteX` and `_centerAbsoluteY` which looks at the widget positions as the appear on the screen and disregards any positional relationship to a parent, if there is one. The `id` of the nearest card is stored in the `nearID` variable.
+
+```
+{
+      "func": "SELECT",
+      "type": "card",
+      "property": "_ancestor",
+      "relation": "!=",
+      "value": "deckHolder"
+    },
+    "var near = 999999",
+    {
+      "func": "FOREACH",
+      "loopRoutine": [
+        "var diffX = ${PROPERTY _centerAbsoluteX OF deckHolder} - ${PROPERTY _centerAbsoluteX OF $widgetID}",
+        "var diffY = ${PROPERTY _centerAbsoluteY OF deckHolder} - ${PROPERTY _centerAbsoluteY OF $widgetID}",
+        "var diffX = ${diffX} pow 2",
+        "var diffY = ${diffY} pow 2",
+        "var dist = ${diffX} + ${diffY}",
+        "var dist = sqrt ${dist}",
+        "var compare = ${dist} < ${near}",
+        {
+          "func": "IF",
+          "condition": "${compare}",
+          "thenRoutine": [
+            "var near = ${dist}",
+            "var nearID = ${widgetID}"
+          ]
+        }
+      ]
+    },
+```
+ 
