@@ -998,10 +998,10 @@ In a room with seats, there is an easy way to take different actions depending o
 ```
 
 ## Find nearest widget
-This code can be used to find the nearest widget. In this example, the code is looking for a card closest to a holder called "deckHolder." The code works by creating a collection of all cards that are not in the holder.  Then it loops through each card to find the closest one by comparing the center position of the holder to the center position of the cards. Using the Pythagorean theorem, it calculates the straight-line distance between them. This uses the read only properties `_centerAbsoluteX` and `_centerAbsoluteY` which looks at the widget positions as the appear on the screen and disregards any positional relationship to a parent, if there is one. The `id` of the nearest card is stored in the `nearID` variable.
+This code can be used to find the nearest widget. In this example, the code is looking for a card closest to a holder called "deckHolder." The code works by creating a collection of all cards that are not in the holder.  Then it loops through each card to find the closest one by comparing the center position of the holder to the center position of the cards. Using the Pythagorean theorem, it calculates the straight-line distance between them. This uses the read only properties `_centerAbsoluteX` and `_centerAbsoluteY` which looks at the widget positions as they appear on the screen and disregards any positional relationship to a parent, if there is one. The `id` of the nearest card is stored in the `nearID` variable.
 
 ```
-{
+   {
       "func": "SELECT",
       "type": "card",
       "property": "_ancestor",
