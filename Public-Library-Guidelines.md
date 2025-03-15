@@ -83,7 +83,9 @@ The following list of resources is provided to get you started with websites tha
 * https://gitlab.gnome.org/GNOME/aisleriot/-/tree/master/cards
 * https://heropatterns.com/
 * https://www.hiclipart.com
+* https://icones.js.org/ (various open source licenses per font group)
 * https://icons8.com/
+* https://icon-sets.iconify.design (various open source licenses per font group)
 * https://www.kenney.nl
 * https://kenney.nl/assets/board-game-icons
 * http://maps.stamen.com/
