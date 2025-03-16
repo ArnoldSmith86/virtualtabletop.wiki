@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|March 2025|Hoard the Most Fish!| | |
+|March 2025|Hoard the Most Fish!<br/>Antagony<br/>Raging Bulls| | |
 |February 2025|Financial Bingo<br/>|Holders: CSS Flex<br/>~~Holders: Moving-Basic~~<br/>~~Holders: Moving-Advanced~~ | |
 |January 2025|Henny's Star Buffet<br/>Hikari<br/>Escrime<br/>The Longest Run<br/>Everything Must Go<br/>Happy Landings<br/>Card Constructor<br/>|Icons, Emojis, and Symbols | |
 |December 2024|2036 Daimyo<br/>Arlo and Isla<br/>Flipz<br/>4-Letter Words<br/>CONTEST| | |
