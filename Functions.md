@@ -1099,6 +1099,7 @@ Parameters:
 * collection: _collection_ - specifies the collection to be created/changed (defaults to `DEFAULT` collection).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 * mode: _set_ / _add_ / _remove_ / _intersect_ - _set_ (the default) replaces the contents of _collection_ by the selected widgets. _add_ extends _collection_ by the selected widgets. _remove_ removes from _collection_ any selected widgets that are also in _collection_. Finally, _intersect_ replaces _collection_ by the set of selected widgets that are also in _collection_ (that is, it removes from _collection_ any selected widgets that are *not* in _collection_).
 * sortBy: allows to sort the collection, can be a property name, key object, or array keys (see _key_ in [[SORT|Functions#sort]]) - the collection is sorted AFTER adding elements to it
+* random: _true/false_ - when `max` is lower than the total number of widgets available, when set to true, this chooses from a random selection of the widgets to form the collection (default: false)
 
 ```JS
 {
