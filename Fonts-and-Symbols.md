@@ -153,7 +153,7 @@ About 1,900 monochrome emojis are available for selection. If you use emojis, re
 
 ## Symbols as Images
 
-To add a symbol as text, put the cursor on the "image" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search based on tags. You can combine symbols from images with regular text or symbols from text on the same widget.
+To add a symbol as an image, put the cursor on the "image" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search based on tags. You can combine symbols from images with regular text or symbols from text on the same widget.
 
 ### VTT Symbols
 
