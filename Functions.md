@@ -195,7 +195,7 @@ A _collection_ is, as its name implies, a collection of widgets. Collections are
 ```
 will set the `x` property of each of the three named widgets to 150. If any of the strings in the array following the `collection` key does not name a widget, that string is silently ignored.
 
-Once a collection is created, it can be used by most of the functions. For example, [`COUNT`](#Count), [`GET`](#Get), and [`MOVE`](#Move) all have a collections parameter which acts on the named collection.
+Once a collection is created, it can be used by most of the functions. For example, [`COUNT`](#Count), [`GET`](#Get), and [`MOVE`](#Move) all have a `collection` parameter which acts on the named collection.
 
 ---
 
