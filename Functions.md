@@ -179,8 +179,8 @@ _leaveRoutine_: Due to issues from the original coding that will probably never 
 
 ## Collections
 
-A _collection_ is, as its name implies, a collection of widgets. Collections can be created in two different ways.
-* A [`SELECT`](#Select) statement will create a collection and name it according to the `collection` parameter. If no `collection` parameter is provided, it will be named `DEFAULT`.
+A _collection_ is, as its name implies, a collection of widgets. Collections are arrays of widget `id`s. They can be created in two different ways.
+* Four functions create collections. A [`SELECT`](#Select) statement will create a collection and name it according to the `collection` parameter. If no `collection` parameter is provided, it will be named `DEFAULT`. [`CLONE`](#Clone) also creates a collection of the cloned widgets and saves the step of having to `SELECT` them. [`INPUT`](#Input) (when using the choose field) creates a collection of the chosen widgets. Finally, [`TURN`](#Turn) creates a collection of the seats whose turn it is (in most cases, this is only one seat). 
 * Alternatively, in some situations it may be preferable to create a collection "on the fly". Such a collection is an anonymous unnamed collection, and is available only within the statement in which it is defined. For example
 ```
   {
@@ -194,6 +194,8 @@ A _collection_ is, as its name implies, a collection of widgets. Collections can
   }
 ```
 will set the `x` property of each of the three named widgets to 150. If any of the strings in the array following the `collection` key does not name a widget, that string is silently ignored.
+
+Once a collection is created, it can be used by most of the functions. For example, [`COUNT`](#Count), [`GET`](#Get), and [`MOVE`](#Move) all have a collections parameter which acts on the named collection.
 
 ---
 
