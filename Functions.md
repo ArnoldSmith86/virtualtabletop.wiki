@@ -974,9 +974,9 @@ Please note that the moved widgets can form _piles_ as if they were moved by pla
 
 ## RECALL
 
-### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-recall-and-shuffle)
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-recall)
 
-This functions moves cards back into the holder they are associated with via _deck_. All cards belonging to that deck will be moved to the holder. _Do not use this operation on holders that have no deck!_
+This function moves cards back into the holder they are associated with via _deck_. All cards belonging to that deck will be moved to the holder. _Do not use this operation on holders that have no deck._ Cards are recalled in the order they appear in the DOM.
 
 Note that cards are the only widgets with a deck property. In case you add this property to other widgets, they would be affected by this operation as well.
 
@@ -985,6 +985,7 @@ Parameters:
 * holder: _holderID_ (or an array)- specifies the holder that contains the cards to recall.
 * inHolder: _true/false_ - determines whether cards that are not in holders are affected as well. The default is _true_ causing all cards to be recalled. If set to _false_, cards that are in holders will not be recalled.
 * owned: _true/false_ - determines whether cards owned by a player (the "owner" property is not null) are affected as well. The default is _true_, causing all cards of the deck to be recalled. If _false_ then cards owned by players are not recalled.
+* byDistance _true/false_.  Defaults to _false_ meaning that cards are recalled in the order they appear in the DOM. If _true_, cards are returned to the holder in order of proximity to the holder.
 
 ```JS
 {
@@ -1215,18 +1216,29 @@ However, if the more complex object contains a predefined variable, such as `thi
 }
 ```
 
-
 ## SHUFFLE
 
-### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-recall-and-shuffle)
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-shuffle)
 
-This function "shuffles" widgets, i.e. randomizes their stacking order (_z position_)
+This function "shuffles" widgets, i.e. randomizes their stacking order (_z_ position)
 
 If widgets with various rotations and types happen to be in a holder, they will simply end up in a different order but not re-aligned. It is recommended to use this operation on holders that auto-align their content. If the holder parameter is a seat, then only the widgets belonging to that seat's hand will be shuffled. The hand is usually a holder with `id` of "hand", but that can be changed on the seat.
 
 Parameters:
 * holder: _holderID_ or _seatID_ (or an array) - specifies the holder that contains the widgets to shuffle
 * collection: _collection_ - specifies the collection of widgets to shuffle (defaults to DEFAULT collection)
+* mode: _overhand, reverse, riffle, seeded, true random_ - specifies the type of shuffle to be used (defaults to _true random_)
+     * overhand: simulates the overhand technique by slicing the array into a few small random packets and then reversing the order of the packets
+     * reverse: reverses the order of the widgets
+     * riffle: simulates interleaving by splitting the array into about half and then merging them back together with some randomness
+     * seeded: uses a true random shuffle technique, but given the same starting order of the same widgets and the same seed number, the result will be the same
+     * true random (default): a fully randomized Yates-Fisher shuffle
+* modeValue: _number_ - used by some of the _mode_ parameters as follows (default: 1):
+     * overhand: the number of overhand shuffles
+     * reverse: _modeValue_ is ignored
+     * riffle: the number of riffle shuffles
+     * seeded: the seed number
+     * true random: _modeValue_ is ignored
 
 ```JS
 {
