@@ -52,12 +52,13 @@ Variables can also be set to the property value of a widget. This requires the u
 "var c = ${PROPERTY $prop_name OF $prop_widget} // sets c to the x value of widget with id 'abcd'",
 ```
 
-Expressions can use a single common operator such as `+ / - / * / etc.` for simple computations of 2 operands
+Expressions can use multiple math operators such as `+`, `-`, `*`, and `/` for computations
 ```
 "var a = 1 + 2 // sets variable a to 3",
 "var b = 'read' + 'me' // sets variable b to 'readme'",
 "var c = 100 / 2 // sets variable c to 50",
 "var b = ${small} * ${big} // sets variable b to the product of the two variables"
+"var d = 1 + 2 + (3 * 5) // sets variable d to 18",
 ```
 
 Expressions allow for comparisons using `== / != / < / <= / > / >=` as well as logical operations (&& / || / !)
@@ -66,6 +67,7 @@ Expressions allow for comparisons using `== / != / < / <= / > / >=` as well as l
 "var b = ${small} < ${big} // sets variable a to true if variable small is less than variable big",
 "var c = $a && $b // sets variable c to true if both variable a and b are true",
 "var d = ! $c // sets variable d to true if variable c is false (or to false in the other case)"
+"var e = ${w} && !${x} || ${y} && ${z}" is a valid syntax
 ```
 
 Expressions can use a single operator keyword for advanced computations, using 1-3 operands in the form of `op1 operation op2 op3`
