@@ -2,6 +2,8 @@ This page contains step-by-step demonstrations of how to build a basic deck of [
 
 ## Deck from scratch
 
+### Note: the completed deck is available in the [svgReplaces tutorial](https://virtualtabletop.io/tutorial/svgreplaces).
+
 Let's assume you want a deck of square cards that has 4 solid color backgrounds with a symbol for each color/suit. Each color/suit will also have a card valued from 1 to 4, so this deck will have 16 cards. If you have not already done so, review [[Cards and Decks]] for an overview of the various parts that make up a deck widget.
 
 1. Open the JSON Editor (ctrl-J or Edit Mode on the left menu bar). Make sure you are viewing the JSON by pressing the {} JSON toolbar option on the far right of the screen. It will show just `{}` on some screens and is third from the top. It will show `{} JSON` on wider screens.
