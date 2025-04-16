@@ -277,18 +277,16 @@ Each `CALL` returns both a variable and a collection. The variable to be returne
 Parameters:
 * routine: _routine name_ - specifies the name of the routine to execute (routine names must end with "Routine")
 * widget: _widget id_ - specifies the widget that contains the routine (defaults to the current widget)
-* variable: _variable name_ - this variable stores the value passed from the called sub-routine (defaults to "result") 
+* variable: _variable name_ - this variable stores the value passed from the called sub-routine (defaults to "result"). The variable name in the `CALL`ed routine must still be "result").
 * return: _true/false_ - if set to _false_, execution of subsequent statements in the routine containing the `CALL` will be skipped. That is, it will be as if the `CALL` had been the last statement in its routine. The default is _true_, so that execution will proceed normally after the `CALL`. Note that this execution process does not work for `enterRoutines`
 * arguments: _JSON object_ - any properties of this object are passed as variables to the called routine (optional)
 
 ```JS
-{
-  "type": "button",
-  "text": "Click me",
   "clickRoutine": [
     {
       "func": "CALL",
       "routine": "randomValueRoutine",
+      "variable": "degrees",
       "arguments": { 
         "min": -90,
         "max": 90
@@ -298,7 +296,7 @@ Parameters:
       "func": "ROTATE",
       "holder": "<holderID>",
       "count": 999,
-      "angle": "${result}"
+      "angle": "${degrees}"
     }
   ],
   "randomValueRoutine": [
@@ -306,12 +304,7 @@ Parameters:
     "var r = random",
     "var r = ${r} * ${range}",
     "var result = ${r} + ${min}"
-  ],
-  "x": 758,
-  "y": 721,
-  "z": 11,
-  "id": "2zye"
-}
+  ]
 ```
 
 This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it back to the _clickRoutine_, in which it is then used for the ROTATE operation.  Note: for integer values, randInt or randRange would be easier to use.
