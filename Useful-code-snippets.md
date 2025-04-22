@@ -12,7 +12,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Remove duplicates from an array|Useful-code-snippets#remove-duplicates-from-an-array-1]]
 
-### [[Count duplicate values in array|Useful-code-snippets#cout-duplicate-values-in-array-1]]
+### [[Count duplicate values in array|Useful-code-snippets#count-duplicate-values-in-array-1]]
 
 ### [[Autosize holder|Useful-code-snippets#autosize-holder-1]]
 
