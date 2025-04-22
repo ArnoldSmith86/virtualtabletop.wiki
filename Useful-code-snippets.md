@@ -12,6 +12,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Remove duplicates from an array|Useful-code-snippets#remove-duplicates-from-an-array-1]]
 
+### [[Count duplicate values in array|Useful-code-snippets#cout-duplicate-values-in-array-1]]
+
 ### [[Autosize holder|Useful-code-snippets#autosize-holder-1]]
 
 ### [[Counteract leaveRoutine activating twice|Useful-code-snippets#counteract-leaveRoutine-activating-twice-1]]
@@ -264,6 +266,36 @@ Given an array in `array`, this code returns a de-duplicated array in `result` (
     }
   ],
 ```
+
+## Count duplicate values in array
+This builds on the previous example of removing duplicates from an array. Now lets assume you want to know how many of each value there are in the array. For example, if your original array is [3,6,9,9,12,15,15], you want to know how many 3s, how many 6s, etc. Continuing the naming convention from before where the original array is `array` and the de-duplicated array is `result`, add this after the `deDupRoutine` and the `counts` array will show the information:
+```JSON
+"var counts = []",
+ {
+   "func": "FOREACH",
+   "in": "${result}",
+   "loopRoutine": [
+     "var currentValue = ${value}",
+     "var count = 0",
+     {
+       "func": "FOREACH",
+       "in": "${array}",
+       "loopRoutine": [
+         "var check = ${value} == ${currentValue}",
+         {
+           "func": "IF",
+           "condition": "${check}",
+           "thenRoutine": [
+             "var count = ${count} + 1"
+           ]
+         }
+       ]
+     },
+     "var counts.$key = ${count}"
+   ]
+ }
+```
+In the example from above, `counts` = [1,1,2,1,2]
 
 ## Autosize holder
 
