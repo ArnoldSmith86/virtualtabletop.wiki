@@ -172,6 +172,17 @@ Note that the first character in a string has index 0.
 - `split`: Takes operand2 and uses it to split operand1 into an array of strings split at each point where operand2 occurs
 - `slice`: Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and through the index position in operand3
 - `substr`: Returns a new string consisting of the characters in operand1 starting at the index position of operand2 and continuing for the number of characters in operand3
+- Strings can also be created using the `VAR` function. For example, 
+```
+{
+  "func": "VAR",
+  "variables": {
+    "stringName1": "numbers",
+    "stringName2": "letters"
+   ]
+  }
+},
+```
   </details>
     
 <details>
@@ -235,11 +246,16 @@ Note that all array functions also work on strings.
 {
   "func": "VAR",
   "variables": {
-    "arrayName": [
+    "arrayName1": [
       3,
       6,
       9
-    ]
+    ],
+    "arrayName2": [
+     "c",
+     "f",
+     "i"
+   ]
   }
 },
 ```
