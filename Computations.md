@@ -230,7 +230,20 @@ Note that all array functions also work on strings.
 - `sort`: Returns a new array after sorting the elements of the array in operand1 lexically
 - `concatArray`: Takes the array (or string) in operand1, appends the array (or string) in operand2 and returns a new array. If both operands are simply strings, then the result is a concatenated string and not an array
 - `slice`: Returns a new array consisting of the elements of the array in operand1 from index position operand2 to index position operand3
-  </details>
+- Arrays can also be created using the `VAR` function. For example, 
+```
+{
+  "func": "VAR",
+  "variables": {
+    "arrayName": [
+      3,
+      6,
+      9
+    ]
+  }
+},
+```
+</details>
     
 <details>
 <summary>Querying arrays and selecting parts of arrays</summary>
