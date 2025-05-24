@@ -40,6 +40,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Find nearest widget|Useful-code-snippets#find-nearest-widget-1]]
 
+### [[Deal cards to holders in order modulo|Deal cards to holders in order modulo-1]]
+
 ***
 
 
@@ -1061,5 +1063,34 @@ This code can be used to find the nearest widget. In this example, the code is l
         }
       ]
     },
+```
+
+## Deal cards to holders in order modulo
+This code can be used to deal cards to holders in order. This would be useful, for example, if the number of cards was not evenly divisible by the number of players and the starting order of the deal matters. In this example using seats, a holder with cards called "tempHolder" and holders called "holder1", "holder2", "holder3", etc., the deal starts with the player in the next seat after the one pressing the button. To use this example, first `SELECT` a randomized group of cards into a collection called "toDeal".
+
+```JSON
+"var counter = ${seatIndex}",
+"var numPlayers = ${activeSeats} length",
+{
+  "func": "GET",
+  "collection": "${activeSeats}",
+  "property": "index",
+  "aggregation": "array",
+  "variable": "seatIndexArray"
+},
+{
+  "func": "FOREACH",
+  "collection": "toDeal",
+  "loopRoutine": [
+    "var dealID = ${counter} % ${numPlayers}",
+    "var playerID = ${seatIndexArray} getIndex ${dealID}",
+    {
+      "func": "MOVE",
+      "to": "holder${playerID}",
+      "count": 1
+    },
+    "var counter = ${counter} + 1"
+  ]
+}
 ```
  
