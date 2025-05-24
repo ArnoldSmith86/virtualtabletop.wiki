@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-| May 2025 |Moroccan Moolah<br/>Diamond Dilemma<br/>Scotland Hills<br/>Score Keeper<br/>~~Safari Scramble~~ (renamed as World Food Buffet)<br/>Bao Huang<br/>Secret Street|Arrays (Overview)|
+| May 2025 |Moroccan Moolah<br/>Diamond Dilemma<br/>Scotland Hills<br/>Score Keeper<br/>~~Safari Scramble~~ (renamed as World Food Buffet)<br/>Bao Huang<br/>Secret Street<br/>Wild Escapse|Arrays (Overview)|
 |April 2025|Floor of City<br/>blob<br/>Cheery Chimp<br/>Hare Trigger<br/>Stairs<br/>Etna<br/>Pike Pier<br/>Snail Trafficking<br/>Marble Mania|131 Working with Variables<br/>121 Fundamental Widget Properties<br/>svgReplaces<br/>~~Icons, Symbols, and Emojis: svgReplaces~~ | |
 |March 2025|Hoard the Most Fish!<br/>Antagony<br/>Raging Bulls<br/>Line Fight<br/>From now we float<br/>Gingham<br/>Magical Traders<br/>Symphony<br/>Summit<br/>Sahara<br/>Merchant Ships<br/>Castellers<br/>Beffroi|100 Tutorials Overview<br/>110 Widget Types<br/>120 Widget Properties Overview<br/>130 Variables and Collections<br/>140 Functions Overview| |
 |February 2025|Financial Bingo<br/>|Holders: CSS Flex<br/>~~Holders: Moving-Basic~~<br/>~~Holders: Moving-Advanced~~ | |
