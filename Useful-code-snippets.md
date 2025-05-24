@@ -40,7 +40,7 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Find nearest widget|Useful-code-snippets#find-nearest-widget-1]]
 
-### [[Deal cards to holders in order modulo|Deal cards to holders in order modulo-1]]
+### [[Deal cards to holders in order modulo|Useful-code-snippets#deal-cards-to-holders-in-order-modulo-1]]
 
 ***
 
