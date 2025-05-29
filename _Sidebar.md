@@ -42,5 +42,6 @@
  - **[[Config.json file|config.json]]**
 
 ### 6. Changes
+ - **[[Legacy Mode]]**
  - **[[Version Upgrades]]**
  - **[[Public Library Change Log]]**
