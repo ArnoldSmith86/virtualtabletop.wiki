@@ -42,6 +42,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Deal cards to holders in order modulo|Useful-code-snippets#deal-cards-to-holders-in-order-modulo-1]]
 
+### [[Create array of seats in order|Useful-code-snippets#create-array-of-seats-in-order-1]]
+
 ***
 
 
@@ -1093,4 +1095,33 @@ This code can be used to deal cards to holders in order. This would be useful, f
   ]
 }
 ```
+
+## Create array of seats in order
+If you need to know which seats are in which order, you can create an array. This snippet does that, starting with the seat whose turn it currently is. If needed, you could also reverse the order at the end by adding `"var reverse = reverse ${activeSeatsInTurnOrder}",`
+
+```JSON
+{
+      "func": "SELECT",
+      "source": "activeSeats",
+      "sortBy": "index"
+    },
+    {
+      "func": "GET",
+      "aggregation": "array",
+      "variable": "activeSeats"
+    },
+    {
+      "func": "SELECT",
+      "property": "turn",
+      "value": true,
+      "type": "seat"
+    },
+    {
+      "func": "GET"
+    },
+    "var activeIndex = ${activeSeats} indexOf ${id}",
+    "var before = ${activeSeats} slice 0 ${activeIndex}",
+    "var after = ${activeSeats} slice ${activeIndex} 999",
+    "var activeSeatsInTurnOrder = ${after} concat ${before}",
+
  
