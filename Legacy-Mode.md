@@ -17,7 +17,7 @@ Be careful when copying or editing games that have one or more Legacy Mode featu
 ### Convert numeric `var` parameters to numbers
 **Problem:** Whenever you used a string in a var expression that consisted of only digits, it was converted to a number.
 
-A common pitfall was storing a widget id in an array and later trying to SELECT it using the stored id. Because ids are randomly generated alphanumeric strings, this would fail for some unlucky widgets that received an all-numeric id.
+A common pitfall was storing a widget `id` in an array and later trying to `SELECT` it using the stored `id`. Because `id`s are randomly generated alphanumeric strings, this would fail for some unlucky widgets that received an all-numeric `id`.
 
 **Change:** Numbers in strings remain strings and are not converted to numbers. Exception: all basic math operations (`+`, `-`, `*`, `/`, `**`, and `%`) will still convert numbers as strings to numbers.
 
