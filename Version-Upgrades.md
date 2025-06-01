@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v18 (implemented PENDING)
+Breaking Changes / Required Actions: **Review the new wiki entry for [[Legacy Mode]]**<br>
+Pull Request: [#2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581)
+
+Implements [[Legacy Mode]]. Also adds the first two features to Legacy Mode: numbers as strings are left as strings and null or undefined parameters get a value of 0.
+
 ## v17 (implemented 2025-01-09)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#2432](https://github.com/ArnoldSmith86/virtualtabletop/pull/2432)
