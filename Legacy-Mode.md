@@ -59,7 +59,7 @@ _New result:_ `0` and an error message
 
 _Example 2:_
 ```
-var b = 'This is a string' slice ${someVariableThatDoesNotExist},
+var b = 'This is a string' slice ${someVariableThatDoesNotExist}
 ```
 
 _Old result:_ `""`<br>
