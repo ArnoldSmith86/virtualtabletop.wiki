@@ -895,7 +895,7 @@ Next, you need a widget with a function to create and store the arrays. You shou
     {
       "func": "IF",
       "operand1": "${arrayLen}",
-      "operand2": ${resetStates},
+      "operand2": "${resetStates}",
       "thenRoutine": [
         "var resetArray = remove 0 1"
       ]
