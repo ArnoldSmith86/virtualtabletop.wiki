@@ -943,6 +943,7 @@ Parameters:
 * from: _holderID_ (or an array) - specifies the holder that contains the widgets to move
 * ~~collection: _collection_~~ - _not yet supported_
 * count: _number_ - limits the amount of moved widgets (defaults to 1). Can be 0 to move none, "all" to move every selected widget, a positive number to move that many of the selected widgets, or a negative number to leave that many of the selected widgets not moved.
+* face: _number_ - optionally sets the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
 * x: _number_ - the x position on the surface (defaults to 0)
 * y: _number_ - the y position on the surface (defaults to 0)
 * resetOwner: _true/false_ - specifies whether the _owner_ property of the widget is reset to null (defaults to true)
