@@ -250,7 +250,7 @@ Parameters:
     {
       "func": "AUDIO",
       "source": "https://website.org/sounds/soundfile.mp3",
-      "volume": 1,
+      "maxVolume": 1,
       "player": "${playerName}"
     }
 ```
@@ -259,7 +259,7 @@ An example with an array for player.  Only the 2 players in the array would hear
     {
       "func": "AUDIO",
       "source": "https://website.org/sounds/soundfile.mp3",
-      "volume": 1,
+      "maxVolume": 1,
       "player": ["${playerName}", "guest321"]
     }
 ```
