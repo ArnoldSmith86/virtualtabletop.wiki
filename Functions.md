@@ -947,6 +947,7 @@ Parameters:
 * x: _number_ - the x position on the surface (defaults to 0)
 * y: _number_ - the y position on the surface (defaults to 0)
 * resetOwner: _true/false_ - specifies whether the _owner_ property of the widget is reset to null (defaults to true)
+* snapToGrip: _true/false_ - overrides the x/y if necessary to make the widget align to the nearest grid system location based on the widget's grid property (defaults to true)
 
 The parameter _z_ can optionally set the z-order of the widget. If omitted, the z-order will be determined automatically.
 
