@@ -727,6 +727,7 @@ Parameters:
 * `cancelButtonText`:  _text_ - text shown in cancel button (defaults to "Cancel"). If both `cancelButtonText` and `cancelButtonIcon` are explicitly set to `null`, then the cancel button will not be display.
 * `confirmButtonIcon`: _name of VTT-Symbol_ - specifies an icon to be displayed on confirm button (defaults to null).  Must match name of a [[VTT-Symbol|Fonts-and-Symbols#vtt-symbols]]. If used simultaneously with text, appears before text.
 * `confirmButtonText`: _text_ - text shown in cancel button (defaults to "Go"). Can be used simultaneously with icon.
+* `css`: _css_ - modifies the css of the field areas other than title and subtitle. For example, `"css": "background-color:green"`. You can also add css parameters as part of the subtitle and title fields.
 * `header`: _text_ - specifies the header text displayed at the top of the overlay. Appears above a title, if used. Cannot be customized with css. Mainly retained for backwards compatibility.
 * `fields`: _array of field definitions_ - specifies what `type` of input field to display and where to store the returned input if any.
 
