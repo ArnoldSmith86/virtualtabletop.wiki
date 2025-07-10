@@ -111,7 +111,7 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [[Editing widgets|Edit-Mode#Editing-widgets]] section below.
 
-![JSON1](https://github.com/user-attachments/assets/3edd455f-2fa2-4bc7-be7e-198360b15933)
+![JSON1](https://github.com/user-attachments/assets/91c0088b-66bc-4da8-835b-c232df668e98)
 
 Across the top of the Text Area where the JSON has been opened are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
@@ -171,7 +171,7 @@ If multiple widgets have been selected, the editing area will show their widget 
 
 Once you have selected a widget, the Widget Toolbar will appear, usually directly below the widget. If you have multiple widgets selected, the toolbar is for the most recently selected widget.
 
-![Widget Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/1257d8c3-2700-4db7-9b7e-5f70e63d306b)
+![WidgetToolbar](https://github.com/user-attachments/assets/8e862108-3001-4abf-b4ad-af1c78363be6)
 
 The buttons on this toolbar perform the following functions:
 
@@ -183,7 +183,11 @@ The buttons on this toolbar perform the following functions:
 
 ![4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/dc886aa2-1eee-48d1-af93-eaa8fa606773) Drag to rotate the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging left/right (or up/down) to rotate the widgets left and right. Release the button when the desired rotation angle is attained.
 
-![5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/eed647e6-97e1-4cf3-b089-7f86d211c1a4) Drag to move the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging to move the widgets. Release the button when the widgets are in the desired location. While dragging, a pop up will show how far the widget has changed from its previous x/y coordinates. Note, these are not the current widget coordinates, but the change since you started dragging. The pop up also shows the distance from the play area boundaries.
+![5](https://github.com/user-attachments/assets/298d74bd-7d50-493f-ba43-c6b93f68e524) Drag to resize the selected widget(s).
+
+![6](https://github.com/user-attachments/assets/8ae72227-3ccb-4840-9513-56ec2396ebad) Drage to resize the selected widget(s) and the aspect ratio will be maintained
+
+![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/eed647e6-97e1-4cf3-b089-7f86d211c1a4) Drag to move the selected widgets. Once the desired widget(s) is/are selected, click and hold this button while dragging to move the widgets. Release the button when the widgets are in the desired location. While dragging, a pop up will show how far the widget has changed from its previous x/y coordinates. Note, these are not the current widget coordinates, but the change since you started dragging. The pop up also shows the distance from the play area boundaries.
 
 ## Editing widgets
 
