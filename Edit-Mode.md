@@ -1,4 +1,4 @@
-Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine debug information that can help you diagnose problems.
+Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine debug information that can help you diagnose problems. The images on this page show a mix of light mode and dark mode screen shots.
 
 
 * [[Overview|Edit-Mode#Overview]]
@@ -12,14 +12,13 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 ## Overview
 From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this (note that the content in red in this graphic is a guide to the sections below describing the different areas, and does not appear in the actual editor):
-![Overview](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab207925-3206-4867-a4c1-a88bad8c1e70)
+![Overview](https://github.com/user-attachments/assets/bf015697-2672-41fe-bf2e-f6878b6a52c2)
 
 
 As you can see, the room with the Game Area takes up the left-hand portion of the screen. Above it is the Top Toolbar with a blue background and white icons. To its right is the Text Display Area, which is currently empty. Following that is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. On the far right is the Menu. Each of these areas is described below.
 
 ## Top Toolbar
-
-![Top Toolbar](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/aa0a878f-4091-40d1-94b2-eae72b18ac55)
+![Top Toolbar](https://github.com/user-attachments/assets/3edc6292-8fba-45d9-af75-61174634554d)
 
 Across the top of the screen are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
@@ -71,12 +70,15 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![20](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ee18d9c7-232a-4519-8ab2-59afd49eb17a) Group the selected widgets by inserting an invisible parent widget. Each of the selected widgets will become the child (in the same relative position) of a newly created parent widget.
 
+![21](https://github.com/user-attachments/assets/14a0e81e-c7cd-44e8-b872-60d203f1cf5a) Open tutorials
+
+![22](https://github.com/user-attachments/assets/a026824f-bd7c-45c0-b8a6-0188819c7588) Open wiki
+
 ## Menu
 
 When clicking on a Menu button, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
-![Menu](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/cf634864-baf2-433c-aff1-c4c7e47810a4)
-
+![Menu](https://github.com/user-attachments/assets/f82f69ac-1630-4ecc-b733-ecfdab7d6f8f)
 
 * ![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual images, groups of images, or tiles of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
@@ -100,9 +102,10 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 * ![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size. After compression, remember to save your variant for the changes to become permanent.
 
-* ![Menu7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Has 2 features.
+* ![Menu7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Has 3 features.
 1. The first allows you to save the currently selected widget(s) and all of the child widgets to a buffer to transfer them to a different room. To use, go to the room with the widgets you want and select them in the Editor. Then click on the Toolbox menu button. On the following pop-up screen, click on the Save Widgets to Buffer button. Then go to the room you want (using the same browser, but it can be in a different tab), then click the Put Widgets into the Game button. If you click it more than once, the widgets will not be duplicated.
 2. The second allows you to search and replace text on all widgets in the room. Use this to change the name of a property or its value every place it appears in the room. Match case and Match whole word are checked by default. Use caution making changes without those buttons checked as you could inadvertently make changes in places you did not intend. You should usually be able to use the history Menu button to undo the changes.
+3. The third allows you to align a group of selected widgets in a circle.
 
 ## JSON Editor
 
