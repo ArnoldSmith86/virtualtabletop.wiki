@@ -83,16 +83,17 @@ _cardTypes_ contains properties that only apply to a specific type of card (e.g.
 
 Each _cardType_ will often contain specific images.  For example, a `dynamicProperties` reference in a _faceTemplates_ object may be `"nest": "/assets/-1177660470_1251"`.  "Nest" is the variable and that assets reference is the link to an image uploaded into VTT. In a different card, the nest might reference a difference asset image. Another (more complicated, but easier to adjust once completed) method is demonstrated in the [Demo Library](https://virtualtabletop.io/DemoLibrary) in the Card Images with CSS Classes room. Using the methods demonstrated there, you could do something like `"nest": "bigNest"` and `"nest": "littleNest"`. In that case bigNest and littleNest would have the asset links on the card deck and changes to the image would be applied across all the cards.
 
-## _faceTemplates_
+## _faceTemplates_: text, image, icon
 
 _faceTemplates_ is used to define the layout for each face of the cards. 
+
+The _objects_ within each face are the components that are displayed on the face from the bottom up in the order listed. The object types can be text, image, icon, or html. The first three are discussed here and html types are discussed in the next section.
 
 Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), and a value that refers to the url of the image if desired.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in `css` in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
 
 The second _faceTemplate_ in the default deck specifies that the face of each card will have a different image, by using _dynamicProperties_. For this _faceTemplate_, `"dynamicProperties":{"value":"image"}` says use the value of the card's "image" property (stored in _cardTypes_) for the object's "value" property.
 
-Each card in the default deck has two faces, so there are two _faceTemplates_ defined.
-In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if the value is set directly in the object element. _dynamicProperties_ is used to map card properties to object properties. Each key of `dynamicProperties` specifies the name of an object property to provide. The value of that key is the name of the property of the card to use. Consider the following `faceTemplates` specification:
+Each card in the default deck has two faces, so there are two _faceTemplates_ defined. In general, however, a _faceTemplate_ can be an array of objects, one for each face. Each object contains an array , `"objects"`. Each element of the `"objects"` array specifies a property of the corresponding face. A property is the same for all cards if the value is set directly in the object element. _dynamicProperties_ is used to map card properties to object properties. Each key of `dynamicProperties` specifies the name of an object property to provide. The value of that key is the name of the property of the card to use. Consider the following `faceTemplates` specification:
 
 ```json
   "faceTemplates": [
@@ -101,22 +102,22 @@ In general, however, a _faceTemplate_ can be an array of objects, one for each f
         {
           "type": "image",
           "color": "blue",
-          "width": 140,
-          "height": 127
+          "width": 103,
+          "height": 160
         }
       ],
       "border": 4
     },
     {
       "objects": [
-       {
-          "type": "image",
-          "width": 10,
-          "height": 10,
-          "css": "background:red;border-radius:100%;border:2px solid darkred",
+        {
+          "type": "icon",
+          "x": 25,
+          "y": 55,
+          "size": 50,
           "dynamicProperties": {
-            "x": "x2",
-            "y": "y2"
+            "value": "iconShape",
+            "color": "iconColor"
           }
         },
         {
@@ -125,17 +126,40 @@ In general, however, a _faceTemplate_ can be an array of objects, one for each f
           "y": 0,
           "fontSize": 20,
           "textAlign": "center",
-          "width": 140,
+          "width": 103,
           "dynamicProperties": {
             "value": "city",
-            "css": "fontColor"
+            "color": "textColor"
           }
         }
-      ]
+      ],
+      "border": 1,
+      "radius": 8
     }
   ]
 ```
-This provides face templates for a deck in which each card contains two faces. The first face is blue for all cards, with the given width and height, and a 4 pixel border. The contents of the second face depend on the card. The second face has two elements on it. The first is a 10x10 pixel image, specified by the `css` to be a red circular dot. It is placed on each card at position `(x2, y2)`, where `x2` and `y2` are properties of the card itself. The second element on the face is text with fontSize 20, positioned at the upper left corner of the card (at `(0,0)`) and centered. The text on each card is given by the `city` property of the card and the color of the text is the `fontColor` property of the card. If using css in a `faceTemplate` object, you must use the simple (string) form of css. For example, in this case, in a specific card in `cardTypes` you could specify `"fontColor":"color:red"` and red would be applied to the text on that card and in another card it could be `"fontColor":"color:blue"`. But you cannot use the object css form in this scenario: `"fontColor":{"default":{"color":"red"}}`.
+This provides face templates for a deck in which each card contains two faces. The first face is blue for all cards, with the given width and height, and a 4 pixel border. The contents of the second face depend on the card. The second face has two elements on it. The first is an icon whose shape and color is set on each card using the `dynamicProperties` values for `iconShape` and `iconColor`. It is positioned approximately in the middle of the card and is size 50. The second element on the face is text with fontSize 20, positioned at the upper left corner of the card (at `(0,0)`) and centered. The text on each card is given by the `city` property of the card and the color of the text is the `textColor` property of the card.
+
+Example cardTypes that would work with this:
+
+```
+"cardTypes": {
+    "newYork": {
+      "city": "New York",
+      "textColor": "red",
+      "iconShape": "various-artists/infinity",
+      "iconColor": "red"
+    },
+    "london": {
+      "city": "London",
+      "textColor": "green",
+      "iconShape": "heat",
+      "iconColor": "blue"
+    }
+  },
+```
+
+Note: If using css in a `faceTemplate` object, you must use the simple (string) form of css and not the object form.
 
 In addition to defining face objects, _faceTemplates_ can set properties linked to the active face through a `"properties"` object. Properties defined in the `"properties"` object of a face become the default for that property when that face is active (overriding properties sent in _cardDefaults_ but not properties set in _cardTypes_ or directly on the card).
 
