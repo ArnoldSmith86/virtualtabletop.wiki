@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|September 2025|Bustin' at the Blue Diamond| |  |
 |August 2025|God Gauntlet<br/>Kyoga<br/>Tricky Temptations<br/>Silent Spectre| |  |
 |June 2025 |Pirate Planks<br/>Scotland's Seven Hills<br/>All Aboard<br/>Rodent Race<br/>No Monkey<br/>Good & Evil<br/>Eskalator<br/>Out of Pocket<br/>Pizza Party<br/>Floor is Lava<br/>Tres|101 JSON Syntax & Punctuation |
 | May 2025 |Moroccan Moolah<br/>Diamond Dilemma<br/>Scotland Hills<br/>Score Keeper<br/>~~Safari Scramble~~ (renamed as World Food Buffet)<br/>Bao Huang<br/>Secret Street<br/>Wild Escape<br/>Righto<br/>Herd Hero|Arrays (Overview)|
