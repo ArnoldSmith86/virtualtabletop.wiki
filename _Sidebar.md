@@ -43,5 +43,6 @@
 
 ### 6. Changes
  - **[[Legacy Mode]]**
+   - **[[Legacy Mode Features|Legacy-Mode-Features]]**
  - **[[Version Upgrades]]**
  - **[[Public Library Change Log]]**
