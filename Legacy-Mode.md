@@ -12,6 +12,8 @@ Legacy Mode is one of the ways VTT is able to continuously evolve without breaki
 
 Be careful when copying or editing games that have one or more Legacy Mode features active. The changes can be subtle and difficult to detect when just copying and pasting code. Test and test again. If in doubt, it is okay to leave the same Legacy Mode features checked in the new or modified game.
 
+If you have made changes to a game with Legacy Mode features, tested it, and are confident that it will work without Legacy Mode, uncheck the box for that mode under Game Settings and click the red and white Remove button. This will remove that Legacy Mode setting from the game forever. This cannot be undone.
+
 ## Legacy Mode Features
 
 > ### Convert numeric `var` parameters to numbers
