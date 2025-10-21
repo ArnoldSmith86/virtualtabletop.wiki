@@ -8,7 +8,7 @@ PR #2581 will improve buggy code and will create a Legacy Mode to prevent existi
 Click on the list below or scroll down to see a list of the available Legacy Mode features:
 
 * [Convert numeric var parameters to numbers](#Convert-numeric-var-parameters-to-numbers)
-* [CALL](#call) to execute a (sub-)routine
+* [Use 1 as default for var parameters](#Use-1-as-default-for-var-parameters)
 
 ## Convert numeric `var` parameters to numbers
 **Problem:** Whenever you used a string in a var expression that consisted of only digits, it was converted to a number.
