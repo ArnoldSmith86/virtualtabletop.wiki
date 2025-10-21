@@ -5,7 +5,7 @@ PR #2581 will improve buggy code and will create a Legacy Mode to prevent existi
 
 
 # List of Legacy Mode Features
-Click on the list below or scroll down to see a list of the available Legacy Mode features:
+Review the wiki for [[Legacy Mode]]. Click on the list below or scroll down to see a list of the available Legacy Mode features. They are listed in the order they were added to Legacy Mode.
 
 * [Convert numeric var parameters to numbers](#Convert-numeric-var-parameters-to-numbers)
 * [Use 1 as default for var parameters](#Use-1-as-default-for-var-parameters)
