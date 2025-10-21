@@ -7,7 +7,7 @@ PR #2581 will improve buggy code and will create a Legacy Mode to prevent existi
 # List of Legacy Mode Features
 Click on the list below or scroll down to see a list of the available Legacy Mode features:
 
-* [Convert numeric `var` parameters to numbers](#audio) to play a sound
+* [Convert numeric var parameters to numbers](#Convert-numeric-var-parameters-to-numbers)
 * [CALL](#call) to execute a (sub-)routine
 
 ## Convert numeric `var` parameters to numbers
