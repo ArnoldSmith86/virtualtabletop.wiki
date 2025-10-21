@@ -9,7 +9,7 @@ We will try our best to make the migration process painless for you, so existing
 Breaking Changes / Required Actions: **Review the new wiki entry for [[Legacy Mode]]**<br>
 Pull Request: [#2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581)
 
-Implements [[Legacy Mode]]. Also adds the first two features to Legacy Mode: numbers as strings are left as strings and null or undefined parameters get a value of 0.
+Implements [[Legacy Mode]]. Also adds the first two features to Legacy Mode: (1) numbers as strings are left as strings and (2) null or undefined parameters get a value of 0.
 
 ## v17 (implemented 2025-01-09)
 Breaking Changes / Required Actions: **none**<br>
