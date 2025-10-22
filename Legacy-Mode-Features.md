@@ -1,9 +1,3 @@
-# This page is still being drafted. Nothing in here is effective yet
-
-PR #2581 will improve buggy code and will create a Legacy Mode to prevent existing games from breaking. This page will be updated when that PR is merged.
-
-
-
 # List of Legacy Mode Features
 Review the wiki for [[Legacy Mode]]. Click on the list below or scroll down to see a list of the available Legacy Mode features. They are listed in the order they were added to Legacy Mode.
 
