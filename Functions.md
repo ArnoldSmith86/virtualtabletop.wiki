@@ -16,6 +16,7 @@ Then you can learn about the specific functions (listed in alphabetical order):
 * [CLONE](#clone) to duplicate a widget
 * [COUNT](#count) to determine the number of widgets in a _collection_ or holder
 * [DELETE](#delete) to delete a widget
+* [DELAY](#delay) to pause a routine execution for a specified period of time
 * [FLIP](#flip) to flip widgets to their next face
 * [FOREACH](#foreach) to iterate over an object, array, string, range of values, or collection
 * [GET](#get) to get the property value of widgets
@@ -513,6 +514,22 @@ where `myCollection` contains the widgets `holder1`, `deck1`, and `holder2`, wil
 }
 ```
 will count the number of children of each of these widgets that match their `dropTarget` specification and return that value.
+
+## DELAY
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-delay)
+This function creates a delay of specified duration during routine execution.
+
+Parameters:
+
+* milliseconds: _number_ - the length of delay, in milliseconds (defaults to 0)
+
+```JS
+{
+  "func": "DELAY",
+  "milliseconds": 250
+}
+```
 
 ## DELETE
 
