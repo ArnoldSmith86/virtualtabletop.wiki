@@ -190,3 +190,42 @@ Each time the button is clicked, the property of `clickCount` is changed.  That 
 ```
 
 All clients that were connected when the change occurred will see the change, but newly connected clients will not, even if the duration of the change is long enough that other clients are still showing it. If late joining clients should still see the change, a timer widget should be used instead.
+
+## Global Room Settings
+All of the discussion above relates to css on widgets using JSON. There is a way to apply css globally to the entire game variant and/or to all widgets of a certain type. This is done in Edit Mode on the right-hand sidebar. Click on "Game Settings" (gear icon). Look for the header with Global Room CSS and a text entry box. There you can put regular css (not JSON-formatted css). See the [CSS Tutorial](https://virtualtabletop.io/tutorial/appearance-css) variant for Global Room CSS. An example of css from that tutorial:
+
+```
+/* Holder modifications */
+
+.holder {
+  background: #c0c0c0;
+}
+
+/* Button font */
+
+.button {
+  color: #000000;
+  background: #66cdaa;
+  border-color: #008080;
+  font-size: 18px
+}
+
+.button:hover {
+  color: #ffffff;
+  background: #008080;
+  border-color: #66cdaa;
+  cursor: pointer;
+  text-decoration: underline;
+  font-style: italic;
+}
+
+/* Card transitions */
+
+.customTransitionClass {
+  transition: transform 600ms
+}
+
+.customTransitionClass.dragging {
+  transition: none
+}
+```
