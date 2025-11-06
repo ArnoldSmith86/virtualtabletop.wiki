@@ -114,7 +114,7 @@ Note that child widgets can also be targeted by starting the selector with a spa
 
 ## VTT Specific CSS Variables
 
-Also note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color ([Click to see tutorial](https://virtualtabletop.io/tutorial/button-appearance)), or dice as described below). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
+Also note that some widgets use css variables that are system-defined (for example, _Buttons_ can use `--wcMain` or `--wcMainOH` to control the button color and the on-hover color ([Click to see tutorial](https://virtualtabletop.io/tutorial/appearance-buttons)), or dice as described below). While these css variables can still be used and modified, in general the functionality provided by the compound object form allow for a more intuitive and more general way to represent these ideas.
 
 ## Dice
 
