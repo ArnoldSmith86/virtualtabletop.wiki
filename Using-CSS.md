@@ -2,8 +2,6 @@
 
 ### [Click to see tutorial on CSS](https://virtualtabletop.io/tutorial/css)
 
-### [Click to see tutorial on changing cursors with CSS](https://virtualtabletop.io/tutorial/cursors)
-
 The `css` widget property can be set to a string, a simple object, or a compound object. Using a string or a simple object are functionally equivalent, while compound objects provide more functionality. For more information on the structure of css itself, see [here](https://www.w3schools.com/css/). That site also provides links to more detailed css documentation.
 
 If `css` is a string or a simple object, its contents will be applied to the style attribute of the widget as inline css. Note that some widgets have css-specific properties (for example, `width`, `height`, `rotation`, `scale`, `borderRadius` as well as others); css properties corresponding to these additional widget properties are added to the widget's inline styles by the game engine.
