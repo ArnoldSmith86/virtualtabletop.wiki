@@ -118,7 +118,7 @@ Also note that some widgets use css variables that are system-defined (for examp
 
 ## Dice
 
-### [Click to see tutorial](https://virtualtabletop.io/tutorial/dice)
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/types-dice)
 
 Like some other widgets, [[dice|Widgets#dice]] have their own set of css values that can be changed.  The easiest way is using the "faceCSS" property.  It works as a property on the dice for all faces or as an individual parameter on specific faces. 
 
@@ -153,7 +153,9 @@ For the full css styling including classes, pseudo-elements, etc. of dice or any
 
 ## `animatePropertyChange`
 
-`animatePropertyChange` can be applied to any widget type.  It can be used to set or change css properties for designated periods of time. It sets a class on a widget temporarily when a delta contains the property. The default class name is animate_ followed by the property name escaped with the same method used for widget DOM ids ([0-9A-Za-z] not changed, underscore doubled, other characters escaped as hex codes formatted like _x####_). The property can use string form to state the property that will be changed (using a default time of 1000ms), or it can be in object form.  Consider the following JSON on a button:
+`animatePropertyChange` can be applied to any widget type.  It can be used to set or change css properties for designated periods of time. It sets a class on a widget temporarily when a delta contains the property. The [CSS Tutorial](https://virtualtabletop.io/tutorial/appearance-css) has a variant for `animatePropertyChange`.
+
+The default class name is animate_ followed by the property name escaped with the same method used for widget DOM ids ([0-9A-Za-z] not changed, underscore doubled, other characters escaped as hex codes formatted like _x####_). The property can use string form to state the property that will be changed (using a default time of 1000ms), or it can be in object form.  Consider the following JSON on a button:
 
 ```
 "animatePropertyChange": [
