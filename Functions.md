@@ -319,15 +319,15 @@ This function simplifies the control of canvas widgets using routines. the mode 
 Parameters:
 * canvas: _canvas id_ (or an array)- specifies the target canvas (defaults to null)
 * collection: _collection_ - specifies the collection of widgets to make changes to (defaults to DEFAULT collection)
-* color: _string_ - ONLY used in mode "change" as the input of the new color (defaults to vtt blue)
+* color: _string_ - ONLY used in mode "change" as the input of the new color (defaults to VTT blue)
 * mode: _set/ inc/ dec/ change/ reset/ setPixel_ - specifies the mode to be applied to the canvas (the other parameters may be ignored depending on the mode)
-    * set: uses the _value_ to choose the active color of the color map with which the player can draw. Note that 0 is the first color in the color map used as the background color (it will loop in the color map if necessary) (color does not work in this mode)
-    * inc / dec: uses "value" to choose the active color of the color map with which the player can draw (it will loop in the color map if necessary)
-    * change: uses "color" as the new value for the color of index "value" in the color map (it will loop in the color map if necessary). If the canvas already contains pixels of the old color they will all be replaced by the new color
-    * reset: set all pixels to the the first color of the color map erasing the canvas
-    * setPixel: Add one pixel in position "x", "y" with the color of index "value" (color does not work in this mode). 
-* value: _number_ - only used as a reference to the index of a color in the color map (defaults to 1) 
-* x and y: _number_ - only used in mode setPixel to locate the place to draw pixel (defaults to 0). Must be positive number on the canvas based on the `resolution`. The max value of x and y is the same as `resolution`.
+    * set: uses the "value" parameter to choose the active color of the `colorMap` with which the player can draw. Note that 0 is the first color in the `colorMap` used as the background color (it will loop in the `colorMap` if necessary). The "color" parameter is not used in this mode. Updates the `activeColor` property on the canvas.
+    * inc / dec: uses the "value" parameter to choose the active color of the `colorMap` with which the player can draw (it will loop in the color map if necessary). Updates the `activeColor` property on the canvas.
+    * change: uses the "color" parameter as the new value for the `colorMap` that corresponds to the index of the "value" parameter (it will loop in the `colorMap` if necessary). It does not update the `activeColor` property on the canvas.
+    * reset: set all pixels to the first color of the color map erasing the canvas.
+    * setPixel: Add one pixel in position "x", "y" with the color corresponding to the `colorMap` index of the "value" parameter. The "color" parameter is not used in this mode. 
+* value: _number_ - only used as a reference to the index of a color in the `colorMap` (defaults to 1) 
+* x and y: _number_ - only used in mode "setPixel" to locate the place to draw pixel (defaults to 0). Must be positive number on the canvas based on the `resolution`. The max value of x and y is the same as `resolution`.
 
 
 Mode `change` example:
