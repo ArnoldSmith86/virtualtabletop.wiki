@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v19 (implementation pending)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
+
+Adds text, image, and icon support to holders. Activates legacy mode for older games that had text, image, or icon properties on holders.
+
 ## v18 (implemented 2025-10-22)
 Breaking Changes / Required Actions: **Review the new wiki entry for [[Legacy Mode]]**<br>
 Pull Request: [#2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581)
