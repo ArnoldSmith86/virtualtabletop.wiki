@@ -3,6 +3,7 @@ Review the wiki for [[Legacy Mode]]. Click on the list below or scroll down to s
 
 * [Convert numeric var parameters to numbers](#Convert-numeric-var-parameters-to-numbers)
 * [Use 1 as default for var parameters](#Use-1-as-default-for-var-parameters)
+* [Disable holder image widget](#Disable-holder-image-widget) PENDING APPROVAL (NOT IMPLEMENTED)
 
 ## Convert numeric `var` parameters to numbers
 **Problem:** Whenever you used a string in a var expression that consisted of only digits, it was converted to a number.
@@ -11,7 +12,7 @@ A common pitfall was storing a widget `id` in an array and later trying to `SELE
 
 **Change:** Numbers in strings remain strings and are not converted to numbers. Exception: all basic math operations (`+`, `-`, `*`, `/`, `**`, and `%`) will still convert numbers as strings to numbers.
 
-**Implemented:** (date) with [PR #2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581))
+**Implemented:** [PR #2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581)
 
 _Example 1:_
 
@@ -38,7 +39,7 @@ Use `concat` when you want to combine one or more strings instead of using `+`. 
 
 **Change:** Parameters that are not provided (or are null or undefined) are set to 0.
 
-**Implemented:** (date) with [PR #2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581))
+**Implemented:** [PR #2581](https://github.com/ArnoldSmith86/virtualtabletop/pull/2581)
 
 _Example 1:_
 ```
@@ -55,3 +56,17 @@ var b = 'This is a string' slice ${someVariableThatDoesNotExist}
 
 _Old result:_ `""`<br>
 _New result:_ `"This is a string"`
+
+## Disable holder image widget
+**Problem:** Holders now support image, icon, and text properties natively, but some games manually implemented this functionality before it was supported and may break with the new behavior.
+
+**Change:** Older games with image, icon, or text properties have this legacy mode feature active.
+
+**Implemented:** PENDING APPROVAL. NOT IMPLEMENTED [PR #2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
+
+_Example 1:_
+The following is supported on holder widgets:
+```
+  "icon": "👣",
+  "text": "Bigfoot"
+```
