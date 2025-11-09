@@ -7,11 +7,13 @@ This page holds small CSS snippets that you might find useful when building a ga
 
 https://github.com/user-attachments/assets/5d89fe57-05a3-4f46-adb5-11ff1c7eeb3f
 
-Use this with a button that has a DELAY that adds the "mixing" class to the dice and then removes them.
+Use this with a button that has a DELAY that adds the "mixing" class to the dice and then removes the class. Dice in VTT already have a "shaking" class that is used when they are clicked so that functionality should be retained.
 
 CSS:
 
 ```
+/* Dice shaking */
+
 @property --dx {
   syntax: "<length>";
   inherits: true;
@@ -38,20 +40,13 @@ CSS:
 .mixing:nth-child(3n)   { animation-delay: 0.12s; }
 
 @keyframes diceMix {
-  /* Large jitter */
   0%   { --dx: 0px;   --dy: 0px; }
   10%  { --dx: -25px; --dy:  20px; }
   20%  { --dx:  25px; --dy: -25px; }
-
-  /* Medium jitter */
   35%  { --dx: -18px; --dy: -12px; }
   50%  { --dx:  15px; --dy:  15px; }
-
-  /* Small jitter */
   65%  { --dx: -10px; --dy:  10px; }
   80%  { --dx:  8px;  --dy: -8px; }
-
-  /* Settle to rest */
   90%  { --dx: 4px;   --dy: 2px; }
   100% { --dx: 0px;   --dy: 0px; }
 }
