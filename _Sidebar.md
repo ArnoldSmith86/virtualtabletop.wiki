@@ -27,6 +27,7 @@
  - **[[Available icons, card backs, button styles, and other images|assets]]**
  - **[[Demonstration Features]]**
  - **[[Useful Code Snippets]]**
+ - **[[Useful Global CSS Snippets]]**
 
 ### 4. Usage Guidelines and Copyrights
  - **[[Guidelines for Use and Privacy Policy]]**
