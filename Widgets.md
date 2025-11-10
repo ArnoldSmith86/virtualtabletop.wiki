@@ -391,7 +391,7 @@ The `seats` parameter can have several forms. If it is of the form
 ```JSON
 "seats": [ "Seat1", "Seat2", "Seat3" ]
 ```
-where `"Seat?"` is a seat widget id, then these three seats will be included in the scoreboard display. (If `seats` is null, all seats in the room will be included). Alternatively, `"seast": "Seat1"` is shorthand for `"seats": [ "Seat1" ]`.
+where `"Seat?"` is a seat widget id, then these three seats will be included in the scoreboard display. (If `seats` is null, all seats in the room will be included). Alternatively, `"seats": "Seat1"` is shorthand for `"seats": [ "Seat1" ]`.
 
 If instead `seats` is of the form
 ```JSON
