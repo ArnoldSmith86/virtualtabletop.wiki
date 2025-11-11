@@ -100,6 +100,7 @@ https://github.com/user-attachments/assets/38ee601f-5f10-44a5-bb86-ef29120234b9
 Use this with a basic widget that has `"classes": "borderfx"`. The css of the basic widget can set the button color with `--baseColor` and the moving light around the edge with `--lightColor` like the following example. Other css is standard, such as color and font-size:
 
 ```
+  "classes": "borderfx",
   "css": {
     "--baseColor": "#152f5f",
     "--lightColor": "white",
