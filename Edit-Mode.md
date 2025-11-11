@@ -107,11 +107,18 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 2. The second allows you to search and replace text on all widgets in the room. Use this to change the name of a property or its value every place it appears in the room. Match case and Match whole word are checked by default. Use caution making changes without those buttons checked as you could inadvertently make changes in places you did not intend. You should usually be able to use the history Menu button to undo the changes.
 3. The third allows you to align a group of selected widgets in a circle.
 
+* ![Menu8](https://github.com/user-attachments/assets/135303f7-8bd1-49c1-ac4e-d01015edb37f) Has 3 features.
+1. If [[Legacy Mode]] is active for the current game, a Legacy Mode section will be displayed. The yellow circle notification next to the gear icon shows how many legacy modes are currently active.
+2. UI settings allows you to change how other players' cursor indicators appear for the game variant. The same setting is used for all players.
+3. Global Room CSS allows custom CSS to be applied throughout the game variant. This uses traditional CSS syntax rather than the syntax needed for JSON. You can see samples of this at [[Useful Global CSS Snippets]].
+
+
+
 ## JSON Editor
 
 When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [[Editing widgets|Edit-Mode#Editing-widgets]] section below.
 
-![JSON1](https://github.com/user-attachments/assets/91c0088b-66bc-4da8-835b-c232df668e98)
+![JSON1](https://github.com/user-attachments/assets/fa30ee82-a92b-4b09-94f7-d1a1a812ce4e)
 
 Across the top of the Text Area where the JSON has been opened are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
@@ -147,6 +154,8 @@ The advantage to using this button over the grid (see the [[Widget Toolbar|Edit-
 
 ![9](https://github.com/user-attachments/assets/b3333db7-f5e9-4ce9-b323-80cacd6c498c) Show colors in SVG image. When a basic widget with an SVG image is selected, this button becomes active. Note, it will not work with decks or other situations where the `image` property is inside an array or object and is not directly on the widget. Click it to open a display listing the colors in the SVG widget that can be modified by `svgReplaces`. Click on a color to create a placeholder within the `svgReplaces` property.
 
+Below that group of buttons and before the long list of wide rectangular buttons is an area that says "Press or hold `Tab` to search." If the cursor is in the JSON edit text area, then pressing or holding the `tab` button on the keyboard or clicking that visual indication of the `tab` button will bring up a filter. Typing when `tab` is activated will search for other widget `id`s in the room, will search the currently active widget for JSON text, and will filter the list of available buttons.
+
 ## Selecting widgets
 
 There are several ways to select a widget for editing:
@@ -162,6 +171,8 @@ There are several ways to select a widget for editing:
 * If you click on a widget in the tree (or a sub-set of the tree list created using the filter), that widget will be selected. To select multiple widgets using the tree, use Shift-click (PC and Mac).
 
 * If you are examining a widget's JSON in the editing area, you can highlight the id of a referenced widget (for example, its parent); at that point, a button labeled "open widget by ID" will appear in the context commands panel. Clicking that button will select the referenced widget and display it in the editing area instead of the current widget.
+
+* Use the `tab` mode mentioned above to type the name of a widget and it will appear as a button that may be selected.
 
 Once a widget is selected, the JSON for that widget will be displayed in the editing area if it is the only widget selected. Additionally, the selected widget will be highlighted in the tree, if the tree is being displayed.
 
