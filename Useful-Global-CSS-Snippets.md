@@ -130,7 +130,6 @@ This is the global CSS:
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 15px 30px;
   border-radius: 12px;
   border: 2px outset var(--borderRaised);
   background: linear-gradient(160deg, var(--baseTop), var(--baseBottom));
