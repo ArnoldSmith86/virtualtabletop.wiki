@@ -3,8 +3,8 @@ Review the wiki for [[Legacy Mode]]. Click on the list below or scroll down to s
 
 * [Convert numeric var parameters to numbers](#Convert-numeric-var-parameters-to-numbers)
 * [Use 1 as default for var parameters](#Use-1-as-default-for-var-parameters)
+* [Use iframes for card face HTML objects](#Use-iframes-for-card-face-HTML-objects)
 * [Disable holder image widget](#Disable-holder-image-widget) PENDING APPROVAL (NOT IMPLEMENTED)
-* [Use iframes for card face HTML objects](#Use-iframes-for-card-face-HTML-objects) PENDING APPROVAL (NOT IMPLEMENTED)
 
 ## Convert numeric `var` parameters to numbers
 **Problem:** Whenever you used a string in a var expression that consisted of only digits, it was converted to a number.
@@ -58,6 +58,13 @@ var b = 'This is a string' slice ${someVariableThatDoesNotExist}
 _Old result:_ `""`<br>
 _New result:_ `"This is a string"`
 
+## Use iframes for card face HTML Objects
+**Problem:** Cards using html in the `faceTemplates` now render directly in the DOM instead of inside an iframe.
+
+**Change:** Older games that used HTML in cards have this legacy mode feature active to preserve their original display characteristics. There is no change to JSON syntax or structure, just increased flexibility for developers, especially using global room css.
+
+**Implemented:** [PR #2729](https://github.com/ArnoldSmith86/virtualtabletop/pull/2729)
+
 ## Disable holder image widget
 **Problem:** Holders now support image, icon, and text properties natively, but some games manually implemented this functionality before it was supported and may break with the new behavior.
 
@@ -71,11 +78,4 @@ The following is supported on holder widgets:
   "icon": "👣",
   "text": "Bigfoot"
 ```
-
-## Use iframes for card face HTML Objects
-**Problem:** Cards using html in the `faceTemplates` now render directly in the DOM instead of inside an iframe.
-
-**Change:** Older games that used HTML in cards have this legacy mode feature active to preserve their original display characteristics. There is no change to JSON syntax or structure, just increased flexibility for developers, especially using global room css.
-
-**Implemented:** PENDING APPROVAL. NOT IMPLEMENTED [PR #2729](https://github.com/ArnoldSmith86/virtualtabletop/pull/2729)
 
