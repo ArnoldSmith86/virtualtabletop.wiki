@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|November 2025|Fragrant Lilies<br/>| |  |
 |October 2025|Field Trip<br/>Topping Thief<br/>Ad Populum<br/>Shooting Star Sighting| |  |
 |September 2025|Bustin' at the Blue Diamond| |  |
 |August 2025|God Gauntlet<br/>Kyoga<br/>Tricky Temptations<br/>Silent Spectre| |  |
