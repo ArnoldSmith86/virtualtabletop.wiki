@@ -313,18 +313,18 @@ This example shows the use of a sub-routine to calculate a random value in a giv
 
 ## CANVAS
 
-### [Click to see tutorial](https://virtualtabletop.io/tutorial/canvas)
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-canvas)
 
 This function simplifies the control of canvas widgets using routines. the mode parameter is what will determine which kind of automation is going to be executed. The CANVAS function allows you to choose a color to draw with, change colors in the color map and draw using automations.
 
 Parameters:
-* canvas: _canvas id_ (or an array)- specifies the target canvas (defaults to null)
+* canvas (DEPRECATED): _canvas id_ (or an array)- specifies the target canvas (defaults to null). This function is DEPRECATED. It is still available but use `collection` instead.
 * collection: _collection_ - specifies the collection of widgets to make changes to (defaults to DEFAULT collection)
 * color: _string_ - ONLY used in mode "change" as the input of the new color (defaults to VTT blue)
 * mode: _set/ inc/ dec/ change/ reset/ setPixel_ - specifies the mode to be applied to the canvas (the other parameters may be ignored depending on the mode)
     * set: uses the "value" parameter to choose the active color of the `colorMap` with which the player can draw. Note that 0 is the first color in the `colorMap` used as the background color (it will loop in the `colorMap` if necessary). The "color" parameter is not used in this mode. Updates the `activeColor` property on the canvas.
     * inc / dec: uses the "value" parameter to choose the active color of the `colorMap` with which the player can draw (it will loop in the color map if necessary). Updates the `activeColor` property on the canvas.
-    * change: uses the "color" parameter as the new value for the `colorMap` that corresponds to the index of the "value" parameter (it will loop in the `colorMap` if necessary). It does not update the `activeColor` property on the canvas.
+    * change: uses the "color" parameter as the new value for the `colorMap` that corresponds to the index of the "value" parameter (it will loop in the `colorMap` if necessary). It does not update the `activeColor` property on the canvas however using this mode will immediately replace all of the old color pixels with the new color.
     * reset: set all pixels to the first color of the color map erasing the canvas.
     * setPixel: Add one pixel in position "x", "y" with the color corresponding to the `colorMap` index of the "value" parameter. The "color" parameter is not used in this mode. 
 * value: _number_ - only used as a reference to the index of a color in the `colorMap` (defaults to 1) 
@@ -335,7 +335,7 @@ Mode `change` example:
 ```JS
  {   
       "func": "CANVAS",
-      "canvas": "k8ek",
+      "collection": ["k8ek"],
       "mode": "change",
       "color": "silver",
       "value": 3
@@ -346,73 +346,14 @@ Mode `setPixel` example:
 
 ```JS
  {
-      "canvas": "k8ek",
+      "func": "CANVAS",
+      "collection": ["k8ek"],
       "mode": "setPixel",
       "x": 50,
       "y": 50,
-      "value": 3
+      "value": 1
   }
 ```
-
-### Code for the reset button in the composed widget:
-```JS
-{
-  "type": "button",
-  "id": "tqvl-Reset",
-  "parent": "tqvl",
-  "x": -50,
-  "y": 0,
-  "width": 50,
-  "height": 50,
-  "movable": false,
-  "movableInEdit": false,
-  "clickRoutine": [
-    {
-      "func": "CANVAS",
-      "canvas": "${PROPERTY parent}",
-      "mode": "reset"
-    }
-  ],
-  "css": "border-radius: 50% 0% 0% 0%;  border-width: 1px;  --wcBorder: #555; --wcBorderOH: black; --wcMainOH: #0d2f5e; ",
-  "text": "Reset"
-}
-```
-
-
-### Code for the color selection button in the composed widget:
-```JS
-{
-  "type": "button",
-  "id": "tqvl-Color",
-  "parent": "tqvl",
-  "x": -50,
-  "y": 50,
-  "width": 50,
-  "height": 50,
-  "movable": false,
-  "movableInEdit": false,
-  "clickRoutine": [
-    "var parent = ${PROPERTY parent}",
-    {
-      "func": "CANVAS",
-      "canvas": "${parent}",
-      "mode": "inc",
-      "value": 1
-    },
-    "var color = ${PROPERTY colorMap OF $parent} getIndex ${PROPERTY activeColor OF $parent}",
-    {
-      "func": "SET",
-      "collection": "thisButton",
-      "property": "color",
-      "value": "${color}"
-    }
-  ],
-  "color": "#1F5CA6",
-  "css": "border-radius: 0% 0% 0% 50%;  border-width: 1px; background-color: var(--color);  --wcBorder: #555; --wcBorderOH: black  "
-}
-```
-
-> This section still lacks examples for setPixel mode and change mode. Set mode works pretty similar to inc and dec
 
 ## CLICK
 
