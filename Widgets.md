@@ -211,15 +211,16 @@ This widget is intended to reflect actions that a player might take during a gam
 
 A canvas is a surface upon which players may do free-form drawing. The resolution of the canvas is 100x100 pixels which gets scaled to the size of the widget. It supports 64 colors that can be defined in the property _colorMap_ (only the first 6 are currently defined by default). When drawing it uses the color at index _activeColor_.
 
-[Click to see tutorial](https://virtualtabletop.io/tutorial/canvas)
+[Click to see tutorial](https://virtualtabletop.io/tutorial/tutorial/types-canvas)
   
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
-| activeColor | 1                 | The default color is VirtualTableTop blue (#1F5CA6).    |
-| artist | null                 | Indicates the `playerName` of the player or players that can use the canvas.  It can accept a single `playerName` (`e.g. "artist": "guest1234"`) or an array of `playerName` (`e.g. "artist": ["guest1234", "guest2222"]`).  The default value `null` allows anyone to use the canvas. |
-| c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used.    |
-| colorMap | [ ] |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. The array values may be also be custom modified as desired. To make the drawing surface transparent, add 'transparent' as the first item in the `colorMap` array.  |
+| activeColor | 1                 | The default color is VirtualTableTop blue (#1F5CA6).  Can be changed with the CANVAS function using modes "set", "inc", or "dec".  |
+| artist | null                 | Indicates the `playerName` of the player or players that can use the canvas.  It can accept a single `playerName` (`e.g. "artist": "guest1234"`) or an array of `playerName` (`e.g. "artist": ["guest1234", "guest2222"]`).  The default value `null` allows anyone to use the canvas. To change `playerName` dynamically, use SET.|
+| c00 - c99 | null                 | Canvas encodes pixels and colors into properties labeled c00 to c99. These change dynamically as the canvas is used. Can be set with the CANVAS function using mode "setPixel". All values are erased using CANVAS mode "reset".   |
+| colorMap | [ ] |  A button cycles through the default color palette in the following order: #1F5CA6, #000000, #FF0000, #008000, #FFFF00, #FFA500, #FFC0CB, #800080, #A52A2A,#F0F0F0. The array values may be also be custom modified as desired. To make the drawing surface transparent, add 'transparent' as the first item in the `colorMap` array. Can be changed with the CANVAS function using mode "change". |
 | clickable | true                | This is the default.  Setting it to `false` prevents changes to the canvas drawing, but does not prevent using the Reset or color change buttons.|
+| lineWidth | 1             | This is the default.  Must be a positive number. The larger the number, the larger the size of the brush. Also related to resolution as `lineWidth` of 1 on a `resolution` 100 canvas will be larger than on a canvas with `resolution` 500. To change `lineWidth` dynamically, use SET.|
 | resolution | 100                 | Controls size of pixels displayed on the canvas. The larger the number, the finer the detail.   |
 | typeClasses | "widget canvas"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives a canvas its default appearance. You should not alter this property or the canvas widget might break. |
 | width, height | 400, 400         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Although the default values are 400x400, the composed widget that is added through the Add Widget button is 800x800.|
