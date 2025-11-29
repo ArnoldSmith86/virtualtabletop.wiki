@@ -24,7 +24,6 @@
 ### 3. Available Resources
  - **[[Publicly available games|games]]**
  - **[[Tutorials]]**
- - **[[Available icons, card backs, button styles, and other images|assets]]**
  - **[[Demonstration Features]]**
  - **[[Useful Code Snippets]]**
  - **[[Useful Global CSS Snippets]]**
