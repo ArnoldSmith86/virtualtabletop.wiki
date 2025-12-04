@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|December 2025|Fossil Fight<br/>Candy Camels<br/>Cube Conveyor<br/>Castaway<br/>| |  |
+|December 2025|Fossil Fight<br/>Candy Camels<br/>Cube Conveyor<br/>Castaway<br/>Vara<br/>| |  |
 |November 2025|Fragrant Lilies<br/>|~Decks: HTML~ |  |
 |October 2025|Field Trip<br/>Topping Thief<br/>Ad Populum<br/>Shooting Star Sighting| |  |
 |September 2025|Bustin' at the Blue Diamond| |  |
