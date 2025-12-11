@@ -5,11 +5,17 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
-## v20 (implementation pending)
+## v21 (implementation pending)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
 
 Adds text, image, and icon support to holders. Activates legacy mode for older games that had text, image, or icon properties on holders.
+
+## v20 (implemented 2025-12-11)
+Breaking Changes / Required Actions: **Review potential spacing problems if using the JSON Editor to automatically convert html formatting to new style**<br>
+Pull Request: [#2738](https://github.com/ArnoldSmith86/virtualtabletop/pull/2738)
+
+Adds `white-space: collapse` to basic widget and card css. This should only impact widgets with html properties. The reason for making the change was to support better html editor formatting in [#2736](https://github.com/ArnoldSmith86/virtualtabletop/pull/2736).
 
 ## v19 (implemented 2025-11-15)
 Breaking Changes / Required Actions: **none**<br>
