@@ -11,11 +11,11 @@ Pull Request: [#2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634
 
 Adds text, image, and icon support to holders. Activates legacy mode for older games that had text, image, or icon properties on holders.
 
-## v20 (implemented 2025-12-11)
+## v20 (implemented 2025-12-11; updated 2025-12-14)
 Breaking Changes / Required Actions: **Review potential spacing problems if using the JSON Editor to automatically convert html formatting to new style**<br>
 Pull Request: [#2738](https://github.com/ArnoldSmith86/virtualtabletop/pull/2738)
 
-Adds `white-space: collapse` to basic widget and card css. This should only impact widgets with html properties. The reason for making the change was to support better html editor formatting in [#2736](https://github.com/ArnoldSmith86/virtualtabletop/pull/2736).
+Adds `white-space: collapse` to basic widget and card css. This should only impact widgets with html properties. The reason for making the change was to support better html editor formatting in [#2736](https://github.com/ArnoldSmith86/virtualtabletop/pull/2736). File updated updated to fix certain games in [#2773](https://github.com/ArnoldSmith86/virtualtabletop/pull/2773)
 
 ## v19 (implemented 2025-11-15)
 Breaking Changes / Required Actions: **none**<br>
