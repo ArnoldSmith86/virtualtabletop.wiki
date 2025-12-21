@@ -1100,9 +1100,12 @@ This code can be used to deal cards to holders in order. This would be useful, f
 If you need to know which seats are in which order, you can create an array. This snippet does that, starting with the seat whose turn it currently is. If needed, you could also reverse the order at the end by adding `"var reverse = reverse ${activeSeatsInTurnOrder}",`
 
 ```JSON
-{
+    {
       "func": "SELECT",
       "source": "activeSeats",
+      "property": "id",
+      "relation": "!=",
+      "value": null,
       "sortBy": "index"
     },
     {
