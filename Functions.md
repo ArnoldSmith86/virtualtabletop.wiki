@@ -1295,7 +1295,7 @@ Important: The property referenced in _key_ applies a standard string comparison
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-swaphands)
 
-This function swap cards in the hands of the given collection of seats. This avoids the need for an intermediate location and to manage the MOVE of the cards manually.
+This function swaps cards in the hands of the given collection of seats. This avoids the need for an intermediate location and to manage the MOVE of the cards manually. It swaps entire holders/hands and cannot be used without modification to swap a subset of the cards in the holder.
 
 When SWAPHANDS involves more than two seats, it is instead a rotation with each player passing their cards to the next player in order.
 
