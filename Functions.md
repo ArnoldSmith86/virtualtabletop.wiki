@@ -1365,7 +1365,7 @@ Parameters:
 In a game with several seat widgets, this function can be used to change whose turn it is.
 
 Parameters:
-* turn: This parameter, which should be an integer or one of the values `"first"` or `"last"`, is used as specified below under `turnCycle` to choose the next player to move.
+* turn: This parameter, which should be an integer, the `id` of a seat, `"first"`, or `"last"`, is used as specified below under `turnCycle` to choose the next player to move.
 * turnCycle: This string parameter specifies the way in which the next player will be selected:
     * forward or backward: the active players from among the seats being considered (see _source_, below) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of _backward_) the value in _turn_. Computations are done modulo the length of the list.
     * random: chooses a player at random from among active seats. _turn_ is ignored.
