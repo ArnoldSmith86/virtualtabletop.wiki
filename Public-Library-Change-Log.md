@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|January 2026|Henny's Herd Hoard<br>Collude for Food<br>Illuminati<br>Loot the Louvre<br>Clever Connections| |  |
 |December 2025|Fossil Fight<br/>Candy Camels<br/>Cube Conveyor<br/>Castaway<br/>Vara<br/>Trajectory<br/>Marble Maneuvers<br/>Hueas<br/>Tatakai| |  |
 |November 2025|Fragrant Lilies<br/>|~Decks: HTML~ |  |
 |October 2025|Field Trip<br/>Topping Thief<br/>Ad Populum<br/>Shooting Star Sighting| |  |
