@@ -398,7 +398,7 @@ These modes may be used, for example, to have a widget that is not clickable by 
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-clone-and-delete)
 
-This function creates copies of all widgets in a given collection, replicating all properties of the original (except for _id_). Optionally, new properties can be added to each clone, and the location of the clones can be offset from the location of the original.
+This function creates copies of all widgets in a given collection, replicating all properties of the original (except for _id_). Optionally, new properties can be added to each clone, and the location of the clones can be offset from the location of the original. Note that if the widget being cloned is parented to a holder with `"alignChildren":true`, then setting x/y or offsetting x/y will not work.
 
 In addition, each clone is given a property `clonedFrom: <id of original>`.
 
