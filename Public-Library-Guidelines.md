@@ -39,7 +39,7 @@ If you have created, or have **permission to use**, images, designs, cards, dice
 
 ## Background
 
-UN games are games that have no text (or almost no text) in any language.  Many games can be developed using these guidelines and it is our hope that developers will consider using symbols, colors, and images to guide users without the need for text when the game allows.  Specifically, we have designed our own custom icons for most common game mechanics below and encourage game creators to use those.
+UN games are games that have no text (or almost no text) in any language.  Many games can be developed using these guidelines and it is our hope that developers will consider using symbols, colors, and images to guide users without the need for text when the game allows.  Specifically, we have designed our own custom icons for common game mechanics and have included thousands of other icons from other sources. We encourage game creators to use those.
 
 ## Importance
 
@@ -49,7 +49,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 
 ## Key Principles
 * Use cards and other game pieces with little to no text
-* Use the VirtualTabletop.io custom icons instead of text
+* Use the icons available on VirtualTabletop.io instead of text
 * Color-code players when possible
 * Keep in mind limitations of those who are color-blind and consider also providing numbers or simple shapes (such as square, circle, diamond, cross, heart, etc.) to differentiate players. For additional information about making games that are color-blind friendly, see https://jfly.uni-koeln.de/color/ and https://www.color-blindness.com/coblis-color-blindness-simulator/. You can generate your own color-blind friendly palettes here: https://venngage.com/tools/accessible-color-palette-generator.
 * Keep the game mechanics as simple as possible so that explanatory notes are not needed
@@ -60,7 +60,7 @@ Making UN games when possible allows for the maximum number of people to have ac
 * Small details in game pieces or boards that are not essential to the game being played (but avoid if possible as the players may not know that the text is trivial)
 
 ## Universal Game Symbols Characters
-VTT has created custom glyphs that can be used instead of text to represent many of the common activities. The glyphs can be used as text or as images that accept svgReplaces to alter the color. Examples of all the symbols are at [https://virtualtabletop.io/Symbols](https://virtualtabletop.io/Symbols). For more information about how to use them, see [[Fonts|Fonts]].
+The JSON Editor gives you easy access to the VTT-created glyphs as well as those from game-icons.net, Google Material Icons, and emojis.
 
 # Resources
 
