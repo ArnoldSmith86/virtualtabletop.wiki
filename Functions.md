@@ -135,7 +135,7 @@ Each routine begins with a number of predefined variables:
 
 * `activeColors` - Array of color values for every connected player in the room
 * `activePlayers` - Array of name values for every connected player in the room
-* `activeSeats` - Array of seat _id_s for occupied seats (see _activeSeats_ collection)
+* `activeSeats` - Array of seat _id_ s for occupied seats (see _activeSeats_ collection)
 * `mouseCoords` - Array of the coordinates ([x,y]) of the mouse/cursor position of the Invoking Player at the time the routine activated
 * `playerColor` - The color value of the Invoking Player
 * `playerName` - The name value of the Invoking Player
