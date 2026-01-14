@@ -129,21 +129,24 @@ Previously, debugging was done using the _debug_ property of each widget. The _d
 
 ### Predefined Variables
 
+For the following, the Invoking Player is the player that triggered the routine.
+
 Each routine begins with a number of predefined variables:
-* `activeColors` - array of colors of active players in the room
-* `activePlayers` - array of active players' names in the room
-* `activeSeats` - array of the _id_ of every seat in the room with a seated player
-* `mouseCoords` - [x,y] array of mouse/cursor coordinates of player clicking the widget
-* `playerColor` - color of player clicking the widget
-* `playerName` - name of the player clicking the widget
-* `seatID` - _id_ of the first seat the active player is in. Set to _null_ if the player is not in a seat
-* `seatIndex` - _index_ number of the _seatID_. Set to _null_ if the player is not in a seat
-* `thisID` - _id_ of the widget that contains the routine
+
+* `activeColors` - Array of color values for every connected player in the room
+* `activePlayers` - Array of name values for every connected player in the room
+* `activeSeats` - Array of seat _id_s for occupied seats (see _activeSeats_ collection)
+* `mouseCoords` - Array of the coordinates ([x,y]) of the mouse/cursor position of the Invoking Player at the time the routine activated
+* `playerColor` - The color value of the Invoking Player
+* `playerName` - The name value of the Invoking Player
+* `seatID` - A seat _id_ from the collection of every seat occupied by the Invoking Player (see _playerSeats_ collection). If the Invoking Player is in multiple seats, then this is the _id_ of the one with the lowest _index_ value. If the player is not in a seat, then this is _null_.
+* `seatIndex` - The _index_ value of the same seat from _seatID_ (or _null_ if the Invoking Player is not in a seat)
+* `thisID` - The _id_ of the widget that activated the routine (see _thisButton_)
 
 Each routine begins with these predefined collections:
-* `activeSeats` - a collection consisting of all the seat _id_`s occupied by any player
-*  `playerSeats` - a collection consisting of all the seat _id_`s that the active player is in
-* `thisButton` - a collection consisting of the widget that contains the routine
+* `activeSeats` - A collection of every occupied seat (see _activeSeats_ array)
+* `playerSeats` - A collection of every seat occupied by the Invoking Player
+* `thisButton` - A collection of a single widget--the one that activated the routine (see _thisID_)
 
 ### Predefined Routines
 
