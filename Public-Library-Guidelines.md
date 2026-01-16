@@ -118,6 +118,7 @@ The following list of resources is provided to get you started with websites tha
 * https://unsplash.com (Unsplash license)
 * https://www.vecteezy.com
 * https://designer.abstractplay.com/ (MIT license for most of it except some of the glpys.  See https://github.com/AbstractPlay/renderer.) You can use this site to generate simple abstract boards. To save as an SVG file: rightclick the image, click "Inspect". Then in the HTML go up the tree until you're at the <svg> tag. Right-click that one, copy "outer HTML", paste it in a text editor and save as an SVG file.
+* https://molotovcockatiel.com/hex-map-maker/ A hex map maker. It creates SVGs
 
 **Word Lists**
 * http://frequencylists.blogspot.com
