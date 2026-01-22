@@ -1388,10 +1388,6 @@ Parameters:
 * fileTypes: _file extansion_ - used to filter the types of file type extensions show to the user when the fila upload dialog prompt opens (defaults to `[".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".json", ".mp3", ".wav", ".ogg", ".m4a"]`).
 * variable: _variable name_ - specifies the variable to store the file in (defaults to "uploadedFileName"). The value will be something like "/assets/607202618_223159" which is a hash of the files contents and the file size following the underscore.
 
-**Predefined Routines on Functions page**
-
-* _addToRoomRoutine_ : Used when saving widgets to local storage using the JSON Editor. The routine activates when the widget is added to the room and then gets deleted. This routine is for game designers only and not for use during game play.
-
 ## VAR
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/var)
