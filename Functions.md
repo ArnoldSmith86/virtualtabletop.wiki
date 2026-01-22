@@ -36,6 +36,7 @@ Then you can learn about the specific functions (listed in alphabetical order):
 * [SWAPHANDS](#swaphands) to swap widgets in a collection of seats
 * [TIMER](#timer) to execute automations related to the timer widget *
 * [TURN](#turn) to change whose turn it is in a game from among participating seats *
+* [UPLOAD](#upload) to upload an image, sound, or JSON file for use in a game *
 * [VAR](#var) to set one or more variables directly *
 
 *[CANVAS](#canvas), [SCORE](#score), [TIMER](#timer), and [TURN](#turn) are functions directly related to one specific widget type. They were created according to the need of the composed widgets created for canvas, scoreboards, timers, and seats.
@@ -1376,6 +1377,20 @@ Parameters:
     * seat: sets the turn to the specified `id` of a seat
 * source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all occupied seats at the table are considered when deciding whose turn it is next. If a seat has `"skipTurn":true`, then that seat will not be included in TURN operation even if the seat is part of the source. If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used as the source.
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
+
+## UPLOAD
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/upload)
+
+This function can be used to allow a player to upload a file (image, sound, or JSON) that can be used in the game.
+
+Parameters:
+* fileTypes: _file extansion_ - used to filter the types of file type extensions show to the user when the fila upload dialog prompt opens (defaults to `[".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".json", ".mp3", ".wav", ".ogg", ".m4a"]`).
+* variable: _variable name_ - specifies the variable to store the file in (defaults to "uploadedFileName"). The value will be something like "/assets/607202618_223159" which is a hash of the files contents and the file size following the underscore.
+
+**Predefined Routines on Functions page**
+
+* _addToRoomRoutine_ : Used when saving widgets to local storage using the JSON Editor. The routine activates when the widget is added to the room and then gets deleted. This routine is for game designers only and not for use during game play.
 
 ## VAR
 
