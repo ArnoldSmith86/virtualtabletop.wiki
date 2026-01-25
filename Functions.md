@@ -276,7 +276,7 @@ An example with an array for player.  Only the 2 players in the array would hear
 
 This function allows the execution of a custom routine defined in the same or another widget. It is most useful for "bundling" a sequence of operations that you want to use several times in order to avoid redundancy and improve readability. 
 
-All collections and variables that exist at the time when the call is made are inherited by the sub-routine. Additional variables can be set ad-hoc using the _arguments_ parameter.
+All collections and variables that exist at the time when the call is made are inherited by the sub-routine. The called routine will also have the collection _caller_ which is a collection of a single widget consisting of the _id_ of the widget that used the `CALL` function. Additional variables can be set ad-hoc using the _arguments_ parameter.
 
 Each `CALL` returns both a variable and a collection. The variable to be returned from the called routine is the variable named _result_ within that routine. It is returned as the variable _result_ in the caller unless the _variable_ parameter (see below) is provided in the call. The collection returned from the called routine is always the collection _result_. Note that if the caller routine already has a collection named _result_, if the callee does not change _result_ collection, it will be unchanged after the call completes. Conversely, if the callee does change _result_ collection, the previous definition in the caller will have been overwritten upon return.
 
