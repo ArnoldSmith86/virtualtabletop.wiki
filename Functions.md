@@ -647,7 +647,14 @@ Parameters:
 * thenRoutine: _routine_ - the routine to execute if the condition evaluated as true
 * elseRoutine: _routine_ - the routine to execute if the condition evaluated as false
 
-Note: when evaluating _condition_ the following will be evaluated as false: `undefined` (although that may not be possible in VTT), `null`, `0`, an empty string ( `""` ), and `false`. For example, a variable that is not defined, such as `"${PROPERTY nonsense}",` will be null. Everything else is true, including an empty array ( `[]` ) and string forms of the falsely values such as `"null"`, `"false"`, or `"0"`.
+Note: when evaluating _condition_ the following are "falsey" and will be evaluated as false:
+* `undefined` (for example, using a variable that is not defined). An undefined parameter value actually causes the operation to fail and neither the _thenRoutine_ nor the _elseRoutine_ will be triggered.
+* `null` (for example, a variable for a property that is not set such as `"${PROPERTY nonsense}"`
+* `0`
+* an empty string ( `""` )
+* `false`
+
+Everything else is "truthy" and is treated as true, including an empty array ( `[]` ) and string forms of the falsely values such as `"null"`, `"false"`, or `"0"`.
 
 ```JS
 "clickRoutine": [
