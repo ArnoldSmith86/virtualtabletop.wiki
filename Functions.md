@@ -647,6 +647,8 @@ Parameters:
 * thenRoutine: _routine_ - the routine to execute if the condition evaluated as true
 * elseRoutine: _routine_ - the routine to execute if the condition evaluated as false
 
+Note: when evaluating _condition_ the following be evaluated as false: undefined (although that may not be possible in VTT), null, 0, an empty string ( "" ), and false. Everything else is true, including an empty array ( [] ) and string forms of the falsely values such as "null", "false", or "0".
+
 ```JS
 "clickRoutine": [
     {
