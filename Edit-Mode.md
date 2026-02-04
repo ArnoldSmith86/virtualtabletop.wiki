@@ -12,10 +12,9 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 ## Overview
 From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this (note that the content in red in this graphic is a guide to the sections below describing the different areas, and does not appear in the actual editor):
-![Overview](https://github.com/user-attachments/assets/bf015697-2672-41fe-bf2e-f6878b6a52c2)
+![Overview](https://github.com/user-attachments/assets/3f12d6a0-bdf5-468a-ab8e-68e53c7dd875)
 
-
-As you can see, the room with the Game Area takes up the left-hand portion of the screen. Above it is the Top Toolbar with a blue background and white icons. To its right is the Text Display Area, which is currently empty. Following that is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. On the far right is the Menu. Each of these areas is described below.
+The room with the Game Area takes up the left-hand portion of the screen. Above it is the Top Toolbar with a blue background and white icons. To its right is the Text Display Area, which is currently empty. Following that is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. On the far right is the Menu. Each of these areas is described below.
 
 ## Top Toolbar
 ![Top Toolbar](https://github.com/user-attachments/assets/3edc6292-8fba-45d9-af75-61174634554d)
@@ -78,7 +77,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 When clicking on a Menu button, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
-![Menu](https://github.com/user-attachments/assets/f82f69ac-1630-4ecc-b733-ecfdab7d6f8f)
+![Menu](https://github.com/user-attachments/assets/88f07d1b-ee29-42f5-9b72-543751895c88)
 
 * ![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual images, groups of images, or tiles of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
@@ -112,13 +111,11 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 2. UI settings allows you to change how other players' cursor indicators appear for the game variant. The same setting is used for all players.
 3. Global Room CSS allows custom CSS to be applied throughout the game variant. This uses traditional CSS syntax rather than the syntax needed for JSON. You can see samples of this at [[Useful Global CSS Snippets]].
 
-
-
 ## JSON Editor
 
 When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [[Editing widgets|Edit-Mode#Editing-widgets]] section below.
 
-![JSON1](https://github.com/user-attachments/assets/fa30ee82-a92b-4b09-94f7-d1a1a812ce4e)
+![JSON1](https://github.com/user-attachments/assets/b3e6e02c-0f91-445f-8f9f-7aff91345188)
 
 Across the top of the Text Area where the JSON has been opened are icons that perform a variety of functions. If an icon is greyed out, it is currently not available (most likely due to the widgets you have selected or not selected). The functions of the icons are described below in icon order from left to right.
 
@@ -126,7 +123,7 @@ Across the top of the Text Area where the JSON has been opened are icons that pe
 
 ![2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/726d6e45-d9f5-45b8-a886-17ff50aae7ff) Macro. This button brings up a JavaScript code snippet in the editing area:
 
-[[/images/macro.png|Macros]]
+![Macro](https://github.com/user-attachments/assets/0a155894-f485-40dd-abf6-3a536b2a28a8)
 
 As noted in the comment in the screen, any macro defined here will be executed for each widget in the room. This allows you to code an arbitrarily complex set of actions to take on various widgets. Pressing the macro button again (which now appears as ▶) will execute the macro. [**NOTE: Macro execution will proceed without a request for confirmation. It is very easy to completely mess up your room. We strongly suggest that you back up your VTT file before executing a macro. It should be obvious that some knowledge of JavaScript and the code base would be useful if you want to use this feature.**]
 
@@ -216,9 +213,9 @@ The coloring conventions used are as follows; you can compare these with the scr
 * Blue: used for `true`, `false`, and `null`.
 * White: Once you type or paste something in the editing area, it will automatically be colorized in most situations. If it is invalid JSON, it will remain white, and an error indication will appear in the context panel (see below for more information). There are also cases where the JSON is valid but cannot be interpreted properly by the colorization code, and it will remain white. In this case, reselecting the widget should solve the problem.
 
-When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel. In the screenshot below, the "K" key was selected, either by Ctrl-clicking on it or by clicking "letterK" in the tree display. Then, the cursor was placed in the highlighted area. (Note: you do not need to highlight information to use the context-dependent menus. All you need do is to click where you want to edit. The screenshot highlighted this area to make it easier to describe where the cursor was.)
+When you place the cursor at some point in the JSON, a set of commands will appear in the context commands panel. In the screenshot below, the "K" key was selected, either by Ctrl-clicking on it or by clicking "letterK" in the tree display. Then, the cursor was placed in the highlighted area in the fist function where it says "clickable". (Note: you do not need to highlight information to use the context-dependent menus. All you need do is to have the cursor on the line or in the function where you want to edit. The screenshot highlighted this area to make it easier to describe where the cursor was.)
 
-![JSON 1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/ab48cb44-ebfd-480f-b947-7b49ec123033)
+![JSON 1](https://github.com/user-attachments/assets/2263c4dc-c881-44d8-a213-e5d67699d37a)
 
 The actions you are likely to want to take are divided into several sections, with the most local (deeply nested) section first. The first section, then, presents several likely replacements for the value of the `property` key. The second section gives additional properties you might wish to add to the `SET` function, and the third gives additional functions that you might want to add to the `thenRoutine`. There are additional sections further down, reachable by scrolling, that contain information for outer contexts.
 
@@ -238,7 +235,7 @@ When this happens, entering Ctrl-space will move the cursor to the most likely l
 
 If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Then make sure the Debug button on the Menu is active. Uncheck the box in the top right that says "Clear after each interaction." Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
 
-![JSON2](https://github.com/user-attachments/assets/f17f49bc-20bd-4340-9fc5-9e1256125376)
+![JSON2](https://github.com/user-attachments/assets/80a6078f-45ac-4af5-bd2f-aacff06df856)
 
 The first line indicates that what follows is the `clickRoutine` for the `1Pbtn` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. The information on each line tells you what was done, and what the results were. 
  After the lines of that `clickRoutine`, you can see the `clickRoutine` for the `letter J` widget. Since you activated 2 clickRoutines for this example, the Debug shows the output of both of them. Take a look at the `letter J` entry. The first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection. At the end of the line, in grey, is the time in milliseconds that it took to complete the operation. If you notice lag time in your room during routine execution, you can look at these times to get an idea of where the slowdown is taking place.
@@ -272,9 +269,11 @@ Finally, suppose that your JSON contained some error. For example, if you change
 
 From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
 
-Below the routine execution area there is a game validation table. The table checks for a variety of possible errors that may not show up when playing a game or when examining routine debug statements. In this game, there are multiple reports of "unrecognized and seemingly unused) property. This means that there are properties on the identified widgets that are not used by any routine. That is not necessarily a problem, but it would be a good practice to remove those unnecessary properties. The messages in the table will indicate various types of problems that may exist. For example: there could be an undefined collection or variable, there may be cards in the deck that have not been added to the room, widgets that are mentioned in routines but are missing, properties in deck "faceTemplates" that are both directly set and in the "dynamicProperties", and other problems. Also, if you have both the debug and the JSON menu buttons selected and are looking at both at the same time, then clicking on a widget in the table will take you to that widget and to the line with the problem.
+Below the routine execution area there is a game validation table. The table checks for a variety of possible errors that may not show up when playing a game or when examining routine debug statements. In this game, there are multiple reports of "unrecognized and seemingly unused) property. This means that there are properties on the identified widgets that are not used by any routine. That is not necessarily a problem, but it would be a good practice to remove those unnecessary properties. Many games that were implemented before 2026, like Hangman in this example, will have validation issues like this that do not impact the operation of the game.
 
-The validation table is updated as changes are made in the room. However, if the validation code starts to slow things down, you will see a button like the one below instead. Press it to run the validation code and update the table.
+The messages in the table will indicate various types of problems that may exist. For example: there could be an undefined collection or variable, there may be cards in the deck that have not been added to the room, widgets that are mentioned in routines but are missing, properties in deck "faceTemplates" that are both directly set and in the "dynamicProperties", and other problems. Also, if you have both the debug and the JSON menu buttons selected and are looking at both at the same time, then clicking on a widget in the table will take you to that widget and to the line with the problem.
+
+The validation table is updated as changes are made in the room. However, if the validation code starts to slow things down it will detect that and you will see a button like the one below instead. Press it to run the validation code and update the table.
 
 ![Debug Validation Button](https://github.com/user-attachments/assets/0349beed-65fe-4a88-8b3f-cecbc611a34e)
 
