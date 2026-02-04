@@ -3,7 +3,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 * [[Overview|Edit-Mode#Overview]]
 * [[Top Toolbar|Edit-Mode#Top-toolbar]]
-* [[Menu|Edit-Mode#Menu]]
+* [[Menu (Right Sidebar)|Edit-Mode#Menu-(Right-Sidebar)]]
 * [[JSON Editor|Edit-Mode#JSON-editor]]
 * [[Selecting widgets|Edit-Mode#Selecting-widgets]]
 * [[Widget Toolbar|Edit-Mode#Widget-toolbar]]
@@ -73,9 +73,9 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![22](https://github.com/user-attachments/assets/a026824f-bd7c-45c0-b8a6-0188819c7588) Open wiki
 
-## Menu
+## Menu (Right Sidebar)
 
-When clicking on a Menu button, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
+When clicking on a Menu button in the Right Sidebar, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
 ![Menu](https://github.com/user-attachments/assets/88f07d1b-ee29-42f5-9b72-543751895c88)
 
