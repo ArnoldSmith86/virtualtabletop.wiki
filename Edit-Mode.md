@@ -95,6 +95,8 @@ When clicking on a Menu button in the Right Sidebar, the Text Area will be fille
 
 * ![Menu3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e625e3a2-461b-4bc1-9fae-1efe3fd82ee4) Displays the JSON for the selected widget. More details on viewing and editing JSON are in several of the following sections.
 
+* ![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) This is a method for adding widgets to the room and for saving to local storage widgets and groups of widgets that are frequently used. More on this at the bottom of this section.
+
 * ![Menu4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5bf3c9b2-f993-4328-8be5-c90e41ebf59e) Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. Also, you can filter by properties. For example, type "text:small" will filter to only those widgets with a text property containing the word small. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple. A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
 
 * ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
@@ -110,6 +112,26 @@ When clicking on a Menu button in the Right Sidebar, the Text Area will be fille
 1. If [[Legacy Mode]] is active for the current game, a Legacy Mode section will be displayed. The yellow circle notification next to the gear icon shows how many legacy modes are currently active.
 2. UI settings allows you to change how other players' cursor indicators appear for the game variant. The same setting is used for all players.
 3. Global Room CSS allows custom CSS to be applied throughout the game variant. This uses traditional CSS syntax rather than the syntax needed for JSON. You can see samples of this at [[Useful Global CSS Snippets]].
+
+### Widgets Menu Item
+
+When you click on ![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) you get a system for adding and managing widgets that looks like the following:
+
+![Widgets Overview](https://github.com/user-attachments/assets/f8fdb435-842e-44c3-881f-f8c38139c3ba)
+
+At the top, you get a legend explaining the orange lightning bolt and the red star. The red star is just a visual reminder that normally there will only be one of those kinds of widgets in a room. The orange lightening bolt means that a routine will be triggered when the widget is added to the room. For example, game pieces trigger a routine to choose a color. Also at the top is a "Filter" search bar. Typing in that bar will limit the results displayed. The filter works on both the name of the widget and the type of widget. Finally, next to the search bar are 4 icons. The first one displays the widgets in a list, as in the image above. The second icon displays the widgets in a grid, as in the following:
+
+![Widget Grid](https://github.com/user-attachments/assets/af6d2413-9f99-46db-944f-15366e06eb97)
+
+The third icon in the top area ![Save](https://github.com/user-attachments/assets/a3d71274-6cd1-4b00-a816-35033b0757b3) will save whatever widget or widgets are currently selected. The last icon allows editing of widget information as well as uploading and downloading of widgets. When clicked, the display changes to something like this:
+
+![Widget Edit](https://github.com/user-attachments/assets/e771c0ed-cadf-480c-9df3-8ff53b226fea)
+
+Below the top area are two large blue bars: "On The Server" and "In Local Storage". The widgets on the server are the same ones that can be added from the Add Widget overlay. You cannot edit or change these in any way. If you have clicked the pen edit icon, you can download them using the download button to the right of the widget.
+
+Widgets that you have saved or uploaded from saved files are in the "In Local Storage" area. At the right edge of that blue bar are sort buttons that allow you to sort widgets by time, name, or type in ascending or descending order. You can also create a group of widgets that will be arranged and maintained within their own group. To create a group, drag and drop a widget from the list onto the "+ New Group" label and give the group a name. To add more widgets to that group, drag and drop them from the list onto the group name. Groups will be indicated with dark gray bars. A double line separates the last group from the individual widgets. Once a widget is in a group, it can be dragged to another group but cannot be put back into the list of individual widgets. When sorting, groups are sorted in the same way with the buttons, but will always be listed at the top before individual widgets.
+
+When the pen edit icon is pressed, for widgets in local storage you get several options. You can change the name of a group or widget by typing a new name, you can check the box as a reminder that the widget is "Unique" (and give it a red star in the display). You can delete the widget from the saved widgets (but not the room!) by clicking on the trash can icon. You can download an individual widget to a .json file by clicking on the download arrow icon to the right of the widget. You can download all of the widgets in local storage to a single .json file by clicking on the download arrow icon at the right of the blue bar for "In Local Storage". Finally, you can upload a .json file by clicking on the upload arrow icon.
 
 ## JSON Editor
 
