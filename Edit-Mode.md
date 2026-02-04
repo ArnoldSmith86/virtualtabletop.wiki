@@ -3,7 +3,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 * [[Overview|Edit-Mode#Overview]]
 * [[Top Toolbar|Edit-Mode#Top-toolbar]]
-* [[Menu (Right Sidebar)|Edit-Mode#Menu-(Right-Sidebar)]]
+* [[Menu (Right Sidebar)|Edit-Mode#Menu-right-sidebar]]
 * [[JSON Editor|Edit-Mode#JSON-editor]]
 * [[Selecting widgets|Edit-Mode#Selecting-widgets]]
 * [[Widget Toolbar|Edit-Mode#Widget-toolbar]]
