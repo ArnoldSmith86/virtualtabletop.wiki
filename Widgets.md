@@ -196,7 +196,7 @@ This widget is intended to reflect actions that a player might take during a gam
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]] and [[Dynamic Expressions]]. |
 | color |  null  | Has no effect on buttons.   |
-| icon     |   null    |  Adds an icon or emoji from a curated list (or custom image uploaded by the user) to the widget. The value can be just text that is automatically inserted by the JSON Editor. Or using advanced settings, the icon can be an object with the following key value pairs (with the default value following in parenthesis): name (the name of the icon), scale (1), offsetX (0), offsetY (0), rotation (0), color (""), strokeColor (""), strokeWidth (0), hoverColor (""), hoverStrokeColor (""), hoverStrokeWidth (null)  | [icon](https://virtualtabletop.io/tutorial/properties-icon) |
+| icon     |   null    |   Same property as in [the Basic Widget](#basic-widget) |
 | image |  null  | Adds an image to the button, for example '"image": "/assets/-1499118311_13369"'.   |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the button below cards/tokens. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
