@@ -9,7 +9,7 @@ We will try our best to make the migration process painless for you, so existing
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
 
-Adds text, image, and icon support to holders. Activates legacy mode for older games that had text, image, or icon properties on holders.
+Adds text, image, and icon support to holders. Implements a new [[Legacy Mode]] for older games that had text, image, or icon properties on holders.
 
 ## v20 (implemented 2025-12-11; updated 2025-12-14)
 Breaking Changes / Required Actions: **Review potential spacing problems if using the JSON Editor to automatically convert html formatting to new style**<br>
