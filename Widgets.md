@@ -176,7 +176,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 | image     |   ""    |  Adds an image to the widget, for example '"image": "/assets/-1499118311_13369"'.   |
 | layer     | 1                   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the widget above cards (assuming this will be used mostly for tokens / game pieces).<br />If you add a board using the "Upload board" button on the "Add widget" overlay, the generated widget will have its layer set to -4. |
 | svgReplaces     | {}         | Use to change the color of SVG images. You must know the color(s) used in the SVG image.  For example, most VirtualTabletop assets use `currentColor` so the color can be changed by `"svgReplaces": {"currentColor": "myColor"}` and then by setting the property `myColor` to the desired color.  Can be used to change multiple colors in the image.  For example, `"svgReplaces": {"topColor": "newTop", "leftColor": "newLeft"}` will replace the colors `topColor` and `leftColor` in the SVG image with the colors that are in the properties `newTop` and `newLeft`.   | [svgReplaces](https://virtualtabletop.io/tutorial/properties-svgreplaces)|
-| text      | ""                  | Text that will be displayed on the widget. Use _css_ to change size and other properties.<br />See the unicode images at the bottom of the "Game Pieces" column in the "Add widget" overlay as examples. |
+| text      | ""                  | Text that will be displayed on the widget. Use _css_ to change size and other properties. If using text in connection with an icon, use the _css_ class `.symbolText` |
 
 # Button
 
