@@ -196,7 +196,7 @@ This widget is intended to reflect actions that a player might take during a gam
 | classes   | ""                  | The same global default. But buttons support a "transparent" class here that removes the default white background. |
 | clickRoutine | []               | This is what happens when you click the button. See [[Functions]] and [[Dynamic Expressions]]. |
 | color |  null  | Has no effect on buttons.   |
-| icon     |   null    |   Same property as in [the Basic Widget](#basic-widget) |
+| icon     |   null    |   Same property as in [the BasicWidget](#basicwidget) |
 | image |  null  | Adds an image to the button, for example '"image": "/assets/-1499118311_13369"'.   |
 | layer     | -1                  | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Puts the button below cards/tokens. |
 | movable   | false               | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value.|
