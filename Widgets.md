@@ -366,8 +366,8 @@ Scoreboard widgets work in connection with [Seats](#seat) to display information
 
 [Click to see tutorial](https://virtualtabletop.io/tutorial/types-scoreboard)
 
-| Property  | Default value       | Description           | Tutorial              |
-| --------  | ------------------- | --------------------- | --------------------- |
+| Property  | Default value       | Description           | 
+| --------  | ------------------- | --------------------- | 
 | autosizeColumns| true| When true (default), the various column sizes will all be equalized so that the entire table fits in the width of the widget (the widget may still scroll vertically). Note that this may result in crowding if there are too many players, in which case the game designer should adjust the widget width. When false, the column sizes will be whatever the default rendering assigns them.
 | currentRound| null| If set to a number, the corresponding round in the table will be highlighted in a different color (default `#fdf5e6`, governed by `.scoreboard .currentRound`). If the value is not a number, or there is no round corresponding to its value, it is ignored.
 | editPaneTitle| 'Set score'| Sets the title of the overlay opened when clicking on a scoreboard.
