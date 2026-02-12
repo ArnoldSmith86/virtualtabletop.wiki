@@ -70,7 +70,7 @@ _New result:_ `"This is a string"`
 
 **Change:** Older games with image, icon, or text properties have this legacy mode feature active.
 
-**Implemented:** PENDING APPROVAL. NOT IMPLEMENTED [PR #2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
+**Implemented:** [PR #2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
 
 _Example 1:_
 The following is supported on holder widgets:
