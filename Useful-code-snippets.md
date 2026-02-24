@@ -44,6 +44,8 @@ This page holds small code snippets that you might find useful when building a g
 
 ### [[Create array of seats in order|Useful-code-snippets#create-array-of-seats-in-order-1]]
 
+### [[Make the equivalent of a Do While loop|Useful-code-snippets#make-the-equivalent-of-a-do-while-loop-1]]
+
 ***
 
 
@@ -1126,5 +1128,62 @@ If you need to know which seats are in which order, you can create an array. Thi
     "var before = ${activeSeats} slice 0 ${activeIndex}",
     "var after = ${activeSeats} slice ${activeIndex} 999",
     "var activeSeatsInTurnOrder = ${after} concat ${before}",
+```
 
- 
+## Make the equivalent of a Do While loop
+VTT does not have a function similar to JavaScript's `do...while`. However, using `IF` and `CALL` can do something similar. For example, suppose you want to keep dealing cards from "deckHolder" to "hand" until a face card turns up. You could use the structure in the code below. The mechanism for doing the check is not that important. What matters is that the code to be repeated is in its own routine and if the condition fails, the routine `CALL`s itself. In this case that is named "doWhileRoutine", but it could have any name that ends with "Routine".
+
+```JSON
+  "clickRoutine": [
+    "// Put any functions you want before the loop. When ready for the loop, add the following:",
+    {
+      "func": "CALL",
+      "routine": "doWhileRoutine"
+    },
+    "// Put any other functions you want after the loop."
+  ],
+  "doWhileRoutine": [
+    {
+      "func": "MOVE",
+      "from": "deckHolder",
+      "to": "hand"
+    },
+    "// SELECT all cards in the hand and sort by reverse z",
+    {
+      "func": "SELECT",
+      "property": "parent",
+      "value": "hand",
+      "collection": "DEFAULT",
+      "sortBy": {
+        "key": "z",
+        "reverse": true
+      }
+    },
+    "// SELECT one card, which will be the last one dealt",
+    {
+      "func": "SELECT",
+      "source": "DEFAULT",
+      "property": "id",
+      "relation": "!=",
+      "value": null
+    },
+    "// GET that card's rank",
+    {
+      "func": "GET",
+      "property": "rank"
+    },
+    "// If the card is not a face card, start over",
+    {
+      "func": "IF",
+      "operand1": "${rank}",
+      "relation": "<=",
+      "operand2": "10",
+      "thenRoutine": [
+        {
+          "func": "CALL",
+          "routine": "doWhileRoutine"
+        }
+      ]
+    }
+  ]
+```
