@@ -727,7 +727,7 @@ The field types are listed below, along with field-specific parameters. In addit
        * `value`: _string_ - the value that will be set to the variable when this option was selected by the player
        * `text`: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
        * `select`: _boolean_ - if set to _true_, that option will be the default value, and will be displayed in the input dialog.
-  * `slider`: _displays a slider bar_ - stores a number by default but may store or boolean.
+  * `slider`: _displays a slider bar_ - stores a number by default but may also store strings or boolean when `fields` is used.
     * `min`: _number_ - the lowest allowed value (defaults to 0)
     * `max`: _number_ - the highest allowed value (defaults to 10)
     * `step`: _number_ - the value by which the slider will increase when dragged (defaults to 1)
