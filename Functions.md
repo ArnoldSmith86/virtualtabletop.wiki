@@ -727,6 +727,12 @@ The field types are listed below, along with field-specific parameters. In addit
        * `value`: _string_ - the value that will be set to the variable when this option was selected by the player
        * `text`: _string_ - the text that will be shown to the player for this option (the entry in the dropdown) - if omitted the `value` will be displayed instead
        * `select`: _boolean_ - if set to _true_, that option will be the default value, and will be displayed in the input dialog.
+  * `slider`: _displays a slider bar_ - stores a number by default but may store or boolean.
+    * `min`: _number_ - the lowest allowed value (defaults to 0)
+    * `max`: _number_ - the highest allowed value (defaults to 10)
+    * `step`: _number_ - the value by which the slider will increase when dragged (defaults to 1)
+    * `unit`: _string_ - the text that displays adjacent to the slider value (defaults to null)
+    * `fields`: _array_ - (defaults to null). If used, this overrides, `min`, `max`, and `step`, and `unit`. These are the specific values, in order, that the slider will display when dragged. The array can contain, strings, numbers, or boolean values.
   * `string`: _displays a text input field_ - stores a string. Optionally may add a Javascript regular expression
     * `regex`: _regex_ - will limit the user to responses that match the regular expression. For example, `^[0-9]+$` forces an entry consisting only of numbers.
      * `regexHint`: _text_ - this is the prompt that players see if the response does not meet the regex criteria. If no hint is provided, a default prompt shows the regex and informs the player that the string needs to comply with it.
