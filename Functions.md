@@ -691,7 +691,7 @@ This example checks if the variable aNumber is equal or greater than 4. If yes, 
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-input)
 
-This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, the routine stops complete there and no further commands in that JSON routine are executed. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection or using the escape key.
+This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If the user presses the cancel button, _that_ routine stops no further commands in that JSON routine are executed. This means that if a cancelled INPUT is in a `clickRoutine`, everything after that stops. If the cancelled INPUT is in a CALLed routine, then the CALLed routine stops executing but the CALLing routine will continue as if the CALLed routine completed. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection or using the escape key.
 
 Parameters:
 
