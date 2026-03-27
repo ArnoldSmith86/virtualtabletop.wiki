@@ -116,12 +116,10 @@ In addition to using `icon` or `image` properties, it is possible to use CSS. Fo
 
 ## Add holders to every card in a deck
 
-If you are making a board game and need a lot of holders for the game pieces as they move around the board, you might consider this technique.  Create a deck of "cards" that contain whatever visual image you want for the spaces on the board.  Place the "cards" as tiles or in a circle or in whatever shape is needed for the board.  Then create a holder that is the size and shape you want it to be.  Finally, use the following code to put a make a button that will put a holder on each card.  When done, you can delete the button. At the bottom of the code, change `"targetDeck"` and `"targetHolder"` to the names of your deck and holder.
+If you are making a board game and need cards to have a holder, first create the deck and add all the cards. Then create a master holder that has no property except for `"parent"` and set the parent to some widget that you will hide off screen. Finally, add a button to the room temporarily and use the following code.  Change `"targetDeck"` and `"targetHolder"` wherever they appear (including under `"inheritFrom"` to the names of your deck and master holder. Click the button. Once the button is clicked, you can delete the button. Then go to your master holder and make whatever changes you want. Since the holders were cloned using `inheritFrom` they will inherit whatever changes you make to the master.
 
 ```
 {
-  "type": "button",
-  "id": "holderButton",
   "clickRoutine": [
     {
       "func": "SELECT",
@@ -131,7 +129,7 @@ If you are making a board game and need a lot of holders for the game pieces as 
     {
       "func": "SELECT",
       "property": "id",
-      "value": "${PROPERTY targetHolder}",
+      "value": "${PROPERTY masterHolder}",
       "collection": "holder"
     },
     {
@@ -141,16 +139,21 @@ If you are making a board game and need a lot of holders for the game pieces as 
           "func": "CLONE",
           "source": "holder",
           "properties": {
-            "x": 0,
-            "y": 0,
-            "parent": "${widgetID}"
+            "parent": "${widgetID}",
+            "inheritFrom": {
+              "masterHolder": "!parent"
+            }
           }
+        },
+        {
+          "func": "SET",
+          "collection": "DEFAULT",
+          "property": "clonedFrom",
+          "value": null
         }
       ]
     }
-  ],
-  "targetDeck": "nameofDeck",
-  "targetHolder": "nameofHolder"
+  ]
 }
 ```
 
