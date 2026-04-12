@@ -17,7 +17,6 @@
    - **[[Step By Step Example|Step-by-Step-Example-to-Build-Deck]]**
  - **[[Editing JSON]]**
    - **[[Edit Mode|Edit-Mode]]**
-   - **[[Historical Edit Mode|Historical-Edit-Mode]]**
  - **[[Using CSS]]**
  - **[[Fonts and Symbols]]**
 
