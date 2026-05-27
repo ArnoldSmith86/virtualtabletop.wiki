@@ -166,7 +166,7 @@ This is a somewhat generic widget. It can be used to add an image but it also ha
 
 | Property  | Default value       | Description           | Tutorial |
 | --------  | ------------------- | --------------------- | -------- |
-| activeFace | 0                  | The index of the _faces_ array that is currently active. This is what changes when you click the widget. |
+| activeFace | 0                  | The _faces_ array index of the face that is currently active. This is what changes when you click the widget. |
 | classes   | ""                  | The same global default. Supported classes the default game pieces are: "classicPiece", "checkersPiece" and "pinPiece". |
 | color     | "black"             | The color can be any value supported by CSS. It is exposed as the CSS variable `--color` and is used by the game piece classes. |
 | faceCycle  | "ordered"          | Can be "ordered" or "random". The "ordered" faceCycle allows to iteratively cycle through the faces |
@@ -317,7 +317,7 @@ Holders are marked areas on a board you can put cards (or other widgets if you o
 | onEnter   | {}       | A set of properties that is applied to new children when they enter this holder.<br />For example setting the _activeFace_ to 1 so cards flip to their front face when putting them into the hand. To perform some type of automation when a widget enters the holder, use [enterRoutine](Functions#predefined-routines).|
 | onLeave   | {}        | See _onEnter_. Only applied when the child leaves the holder. To perform some type of automation when a widget enters the holder, use [leaveRoutine](Functions#predefined-routines).|
 | preventPiles | false | If set to true, cards in this holder will not form a pile, so they won't have a handle to move all of them at once. (Note however that if a pile was already present and then this property is changed to _true_ programmatically, the pile will remain.)|
-| showInactiveFaceToSeat |null  |  When set to a seat `id` (or array of `id`s), the inactive face of a card will be displayed to the specified seats. This only works with cards, not basic widget faces. This will produce strange results if the card has more than 2 faces. This does not work as described on holders with `childrenPerOwner` set to true since the other players will not see any visual representation of cards not owned by them. | 
+| showInactiveFaceToSeat |null  |  When set to a seat `id` (or array of `id`s), the holder will display the inactive face of cards it holds to the specified seats. This only works with cards, not basic widgets, and will produce strange results if the cards have more than 2 faces. This does not work as described for holders with `childrenPerOwner: true` since the holder will display its children only to their owners and will not show them at all to other players. | 
 | stackOffsetX, stackOffsetY | 0  | If _alignChildren_ is true, the first child will get _dropOffsetX_ as its _x_; the second child will get _dropOffsetX_+_stackOffsetX_ as its _x_ and so forth. So this is the offset between children (cards) for example in the _hand_. See _overlap_ for an exception. |
 | text     |   ""    |   Same property as in [the BasicWidget](#basicwidget). |
 | typeClasses | "widget holder"   | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the holder its default appearance. No guarantees if you change this. |
