@@ -8,7 +8,7 @@ VTT offers several functions for use in [_routines_](#Routines). Routines may be
 * [Comments](#comments)
 
 Then you can learn about the specific functions (listed in alphabetical order):
-
+<a name="toc"></a>
 * [AUDIO](#audio) to play a sound
 * [CALL](#call) to execute a (sub-)routine
 * [CANVAS](#canvas) to execute automations related to the canvas widget *
@@ -235,7 +235,7 @@ VTT supports comments inside of routines of all types and inside of functions. B
   ]
 ```
 
-
+[↑](#toc)
 ## AUDIO
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-audio) 
@@ -270,6 +270,7 @@ An example with an array for player.  Only the 2 players in the array would hear
     }
 ```
 
+[↑](#toc)
 ## CALL
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-call) 
@@ -315,6 +316,7 @@ Parameters:
 
 This example shows the use of a sub-routine to calculate a random value in a given range (expressed by _min_ and _max_) and then rotate all widgets in the given holder by this random value. Note that in the last step of the _randomValueRoutine_, the random value is stored in the variable "result" in order to pass it back to the _clickRoutine_, in which it is then used for the ROTATE operation.  Note: for integer values, randInt or randRange would be easier to use.
 
+[↑](#toc)
 ## CANVAS
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-canvas)
@@ -359,6 +361,7 @@ Mode `setPixel` example:
   }
 ```
 
+[↑](#toc)
 ## CLICK
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-click)
@@ -398,6 +401,7 @@ These modes may be used, for example, to have a widget that is not clickable by 
     }
 ```
 
+[↑](#toc)
 ## CLONE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-clone-and-delete)
@@ -431,6 +435,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## COUNT
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-count)
@@ -461,6 +466,7 @@ where `myCollection` contains the widgets `holder1`, `deck1`, and `holder2`, wil
 ```
 will count the number of children of each of these widgets that match their `dropTarget` specification and return that value.
 
+[↑](#toc)
 ## DELAY
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-delay)
@@ -477,6 +483,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## DELETE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-clone-and-delete)
@@ -496,6 +503,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## FLIP
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-flip)
@@ -526,6 +534,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## FOREACH
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-foreach)
@@ -604,6 +613,7 @@ As another example, suppose `${myArray}` is an array of strings.
   ```
 invokes the routine named `myRoutine` in the current widget, passing it in turn each widget in the collection `myCollection`.
 
+[↑](#toc)
 ## GET
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-get)
@@ -629,6 +639,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## IF
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-if)
@@ -687,6 +698,7 @@ Everything else is "truthy" and is treated as true, including an empty array ( `
 ```
 This example checks if the variable aNumber is equal or greater than 4. If yes, it selects widget "flipThis", else widget "flipThat". It then flips the selected widget.
 
+[↑](#toc)
 ## INPUT
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-input)
@@ -859,6 +871,7 @@ A complete example of an input statement follows:
 }
 ```
 
+[↑](#toc)
 ## LABEL
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-label)
@@ -885,6 +898,7 @@ The _value_ parameter can be a string or a number and if left out, it will defau
 }
 ```
 
+[↑](#toc)
 ## MOVE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-move)
@@ -912,6 +926,7 @@ If the `dropTarget` property (when moving to a holder) does not match the widget
 }
 ```
 
+[↑](#toc)
 ## MOVEXY
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-movexy)
@@ -946,6 +961,7 @@ Please note that the moved widgets can form _piles_ as if they were moved by pla
 }
 ```
 
+[↑](#toc)
 ## RECALL
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-recall)
@@ -969,6 +985,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## RESET
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-reset)
@@ -1006,6 +1023,7 @@ If "parent" is one of the properties being reset, the order it appears in the ob
 
 If you set x/y first, the widget moves to those coordinates in the room, then the parent is set and the widget's x/y position is not relative to the parent.
 
+[↑](#toc)
 ## ROTATE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-rotate)
@@ -1029,6 +1047,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## SCORE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-score)
@@ -1058,6 +1077,7 @@ As an example, to add 1 to the scores in round 2 for seats `Seat3` and `Seat5`, 
 
 It is not necessary to use `SCORE` when using a scoreboard. The scoreboard has a built-in scoring overlay that activates by default when the scoreboard is clicked. When using automation to change the scoreboard values, use `SCORE`.
 
+[↑](#toc)
 ## SELECT
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-select)
@@ -1124,6 +1144,7 @@ The following example shows how to SELECT all the piles in a room:
 }
 ```
 
+[↑](#toc)
 ## SET
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-set)
@@ -1190,6 +1211,7 @@ However, if the more complex object contains a predefined variable, such as `thi
 }
 ```
 
+[↑](#toc)
 ## SHUFFLE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-shuffle)
@@ -1221,6 +1243,7 @@ Parameters:
 }
 ```
 
+[↑](#toc)
 ## SORT
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-sort)
@@ -1310,6 +1333,7 @@ Important: The property referenced in _key_ applies a standard string comparison
 }
 ```
 
+[↑](#toc)
 ## SWAPHANDS
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-swaphands)
@@ -1335,6 +1359,7 @@ Example usage:
 }
 ```
 
+[↑](#toc)
 ## TIMER
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/timer)
@@ -1377,6 +1402,7 @@ Parameters:
   ]
 ```
 
+[↑](#toc)
 ## TURN
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/seats)
@@ -1393,6 +1419,7 @@ Parameters:
 * source: _all_ or _collection_ - specifies the collection of widgets from which the set of seats to be considered is taken. The default is _all_; that is, all occupied seats at the table are considered when deciding whose turn it is next. If a seat has `"skipTurn":true`, then that seat will not be included in TURN operation even if the seat is part of the source. If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used as the source.
 * collection: _collection name_ - returns a collection containing the seat whose turn it is now (defaults to TURN).  Note that this must be a named collection - an anonymous collection (array) does not make sense since this is an output collection.
 
+[↑](#toc)
 ## UPLOAD
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/upload)
@@ -1403,6 +1430,7 @@ Parameters:
 * fileTypes: _file extansion_ - used to filter the types of file type extensions show to the user when the fila upload dialog prompt opens (defaults to `[".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".json", ".mp3", ".wav", ".ogg", ".m4a"]`).
 * variable: _variable name_ - specifies the variable to store the file in (defaults to "uploadedFileName"). The value will be something like "/assets/607202618_223159" which is a hash of the files contents and the file size following the underscore.
 
+[↑](#toc)
 ## VAR
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/var)
@@ -1431,6 +1459,7 @@ Parameters:
     }
 ```
 
+[↑](#toc)
 ## skip
 
 _skip_ is deprecated and should not be used in new games; [IF](#if) should be used in its place. Some existing games may still use _skip_.
