@@ -14,9 +14,10 @@
 
 2. Make sure that the **metadata** is as complete as possible. Be sure to provide a 2-3 sentence summary of the game in the *empty game description field* right under the game name. Update the *time* to play (from boardgamegeek.com) and the *mode* (vs, solo, coop, etc.). The *skill* field is optional. Upload a picture of your game (1:1 ratio, small file size preferably .webp < 50kb). The *similar to* and year field come from boardgamegeek.com and the *game details link* is the link to the page on boardgamegeek.com. *Designer*, *awards* and *rules overview* fields are optional but encouraged. The *how to play the game* field is also optional, but you should explain how the VTT game mechanics work in the *how to use this implementation field*.
 3. **If** you built a game that's similar to a published game, make sure **not to use its real name** in the game - only in the similar to name in the meta data.
-4. Upload the VTT file to the #public-library channel in Discord when ready for review and publication. If you have a room where the file is loaded, provide that link also. Or you can start a pull request in GitHub with your game if you know how to do that.
-5. Avoid external link references. If you use an image, a font, a sound, etc., it must be part of the game room and not a link to an external site.
-6. Compress the assets to reduce their file size. VTT can do this for you in the JSON Editor by clicking on the Assets toolbar on the right, then on Compress Assets and follow the prompts.
+4. The library image must be cropped to a pixel-perfect square, reduced in size to less than 50kb, and saved in .webp format. You may use https://squoosh.app/editor or similar to change the file type and compress it. 
+5. Upload the VTT file to the #public-library channel in Discord when ready for review and publication. If you have a room where the file is loaded, provide that link also. Or you can start a pull request in GitHub with your game if you know how to do that.
+6. Avoid external link references. If you use an image, a font, a sound, etc., it must be part of the game room and not a link to an external site.
+7. Compress the assets to reduce their file size. VTT can do this for you in the JSON Editor by clicking on the Assets toolbar on the right, then on Compress Assets and follow the prompts.
 
 ### To be included in the library, your game SHOULD follow these guidelines:
 1. Use simple control mechanisms.  The rules may be complex, but the room mechanics should be easily understood by everyone.
