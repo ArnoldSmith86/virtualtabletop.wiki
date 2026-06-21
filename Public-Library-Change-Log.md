@@ -5,7 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|June 2026|Mutation<br/>Marble Markets<br/>Temple Trek| | |
+|June 2026|Mutation<br/>Marble Markets<br/>Temple Trek<br/>Antebellum Rails| | |
 |May 2026|Buy the Block<br/>Shell Game<br/>Feta<br/>Grocery Hurry-Scurry<br/>Ocean Crossing<br/>Flower Fields<br/>Building Buildings<br/>| | |
 |April 2026|The Gong<br/>Shape Shifter<br/>Myco Meld| | |
 |March 2026|Star Star<br/>Furious Farmers<br/>Sneaky Sheep<br/>Too Many Roads<br/>Mirage<br/>Dice Coin<br/>Hunt & Gather<br/>Landgrab<br>Six Slimy Sailor<br>Merchant Fleet<br>Turtle Tower<br>Irrigation<br>Rocky Rails<br>Clear the Kitchen<br>Insect Parade<br>Pile of Cats| |  |
