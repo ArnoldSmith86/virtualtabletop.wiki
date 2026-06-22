@@ -83,7 +83,7 @@ The following list of resources is provided to get you started with websites tha
 * https://flickr.com
 * https://www.fontspace.com
 * https://freeimages.com (FreeImages.com License)
-* https://www.freepik.com/ (Freepik License)
+* https://www.magnific.com/ (Magnific License) (formerly Freepik)
 * https://freesvg.org
 * https://freesvgclipart.com
 * https://game-icons.net
