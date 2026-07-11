@@ -21,9 +21,29 @@ If you set this to `"/vtt"`, a random room URL would look like `http://example.c
 
 If this is set to true, all Javascript will be minified when starting the server. This saves a bit of bandwidth to the clients but it makes debugging using the browser tools (F12) nearly impossible.
 
+# forceTracing
+
+If set to true (explanation forthcoming)
+
+# simulateServerLag
+
+If set to higher than 0, it delays messages to clients (in milliseconds) to make it easier to test conflict resolution in a local environment.
+
+# customTab
+
+If set to a string then that will be displayed in open tabs. However, this is essentially deprecated by using `serverName` which is a better place for this information.
+
+# roomNamesCaseSensitive
+
+If set to false, then VTT ignores the case in room names 
+
 # allowPublicLibraryEdits
 
 If this is set to true, you will be able to make changes to public library games on a local instance of the VTT engine. This is necessary to create pull requests for changing the public library.
+
+# adminURL
+
+If set to /admin, your VTT server will output administration information using that URL. Currently it shows all active rooms with the loaded game, active players, and the latest deltaID.
 
 # directories.library
 
@@ -36,6 +56,14 @@ Same thing as `directories.library` but for the save directory. The save directo
 # directories.assets
 
 The user uploaded assets are usually inside the save directory. If you run multiple instances of VTT on the same machine, this is a good candidate for pointing all of them to the same assets directory because it can become quite big.
+
+# libraries.Games
+
+This is the name of the group of VTT files intended to be playable as games.
+
+# libraries.Tutorials
+
+This is the name of the group of VTT files intended to be used as tutorials.
 
 # betaServers
 
