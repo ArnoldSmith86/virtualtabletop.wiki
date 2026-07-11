@@ -8,7 +8,7 @@
 * [[JSON editor internals|Internals#json-editor]]
 * [[Editing VTT Symbols Font|Internals#editing-vtt-symbols-font]]
 * [[Editing Public Library|Internals#editing-public-library]]
-* [[Editing Custom CSS|Internals#editing-custom-CSS]]
+* [[Editing Custom CSS|Internals#editing-custom-css]]
 * [[Asset File Names|Internals#asset-file-names]]
 
 # Node.js, NPM and nodemon
@@ -169,8 +169,8 @@ In the file config.json in the main directory, set `"allowPublicLibraryEdits": t
 
 # Editing Custom CSS
 
-In the client/css folder is an empty "custom.css" file. This exists to support a particular use case of someone running a custom server. If you want to run your own server and customize the css, you can add that in this file and it will be applied to your server. You could use custom fonts, colors, or logos; limit the visibility of parts of the user interface; and do almost anything else that css can do.
+In the client/css folder is an empty "custom_template.css" file (custom.* is git ignored). This exists to support a particular use case of someone running a custom server. If you want to run your own server and customize the css, you can add that in this file and it will be applied to your server. You could use custom fonts, colors, or logos; limit the visibility of parts of the user interface; and do almost anything else that css can do.
 
 # Asset File Names
 
-When images, sounds, fonts, or other files are uploaded into a room through the JSON Editor, VTT assigns a unique filename to it. The filename cannot be customized or changed. The file name is a CRC23 hash of the file contents, and underscore, and the length/size of the file. The code that calculates the file name is at https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs (look in the gameRoomHandler function for something similar to `const filename = /${CRC32.buf(content)}_${content.length};`.
+When images, sounds, fonts, or other files are uploaded into a room through the JSON Editor, VTT assigns a unique filename to it. The filename cannot be customized or changed. The file name is a CRC32 hash of the file contents, and underscore, and the length/size of the file. The code that calculates the file name is at https://github.com/ArnoldSmith86/virtualtabletop/blob/main/server.mjs (look in the gameRoomHandler function for something similar to `const filename = /${CRC32.buf(content)}_${content.length};`.
