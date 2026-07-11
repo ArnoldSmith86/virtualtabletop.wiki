@@ -4,7 +4,7 @@ Review the wiki for [[Legacy Mode]]. Click on the list below or scroll down to s
 * [Convert numeric var parameters to numbers](#Convert-numeric-var-parameters-to-numbers)
 * [Use 1 as default for var parameters](#Use-1-as-default-for-var-parameters)
 * [Use iframes for card face HTML objects](#Use-iframes-for-card-face-HTML-objects)
-* [Disable holder image widget](#Disable-holder-image-widget) PENDING APPROVAL (NOT IMPLEMENTED)
+* [Disable holder image widget](#Disable-holder-image-widget)
 
 ## Convert numeric `var` parameters to numbers
 **Problem:** Whenever you used a string in a var expression that consisted of only digits, it was converted to a number.
