@@ -1,10 +1,21 @@
 This page describes both running and developing virtualtabletop in a Docker container.
 
+> **The repository now ships its own Docker tooling** — you usually don't need the hand-written instructions below:
+> * An **official pre-built image** is published to Docker Hub as [`arnoldsmith86/virtualtabletop`](https://hub.docker.com/r/arnoldsmith86/virtualtabletop) and rebuilt for every commit on `main`. See [`README-DOCKER.md`](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/README-DOCKER.md) for run examples, all environment variables (`EXTERNALURL`, `URLPREFIX`, …), an nginx reverse-proxy config, and how to host a custom public library.
+> * The repo's own [`Dockerfile`](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/Dockerfile) is what builds that image, if you'd rather `docker build` from a checkout.
+> * For development, the repo includes a [`.devcontainer/`](https://github.com/ArnoldSmith86/virtualtabletop/tree/main/.devcontainer) config, so you can open the project in **GitHub Codespaces** or **VS Code Dev Containers** and get a ready-to-run environment with no manual setup (see [Developing virtualtabletop in a container](#developing-virtualtabletop-in-a-container) below).
+>
+> The self-contained instructions below still work and are kept for reference / customization.
+
 # Running virtualtabletop in a Docker container
 
-This section explains how to _run_ virtualtabletop in a [Docker](https://www.docker.com/) container. Hopefully we can get this into the [Docker Hub](https://hub.docker.com/) but for now this is how you get it up and running:
+The quickest way to run the server is the official image — no build step needed:
 
-Save this as `Dockerfile` in an empty directory (I use `/path/to/vtt` as an example):
+`docker run -p 8272:8272 arnoldsmith86/virtualtabletop`
+
+See [`README-DOCKER.md`](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/README-DOCKER.md) for the full list of options (external URL, reverse proxy, custom library, environment variables). The rest of this section explains how to _build and run_ your own image from scratch instead of using the published one.
+
+Save this as `Dockerfile` in an empty directory (I use `/path/to/vtt` as an example) — note the repository already contains a [`Dockerfile`](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/Dockerfile) you can build directly if you have a checkout:
 
 ```dockerfile
 FROM node:18-alpine
@@ -35,6 +46,8 @@ Afterwards you can run it in a new container (also named `virtualtabletop`) like
 * `-p` makes the internal port `8272` available from the outside of the machine as port `80`.
 
 # Developing virtualtabletop in a container
+
+> **Easiest option:** the repository ships a [`.devcontainer/`](https://github.com/ArnoldSmith86/virtualtabletop/tree/main/.devcontainer) configuration ([`devcontainer.json`](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/.devcontainer/devcontainer.json) + [`setup.sh`](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/.devcontainer/setup.sh)). Open the repo in **GitHub Codespaces** (Code → Codespaces → *Create codespace*) or locally in **VS Code** with the *Dev Containers* extension (*Reopen in Container*), and it automatically installs dependencies, generates a `config.json`, forwards port `8272` (and the `9229` Node debugger), and starts the server. The manual `docker-compose` setup below is an alternative if you'd rather not use dev containers.
 
 This is an example setup to isolate node environment just for developing virtualtabletop.
 
