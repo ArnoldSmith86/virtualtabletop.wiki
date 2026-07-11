@@ -77,7 +77,7 @@ services:
     #command: tail -F /dev/null
 ```
 
-Then you can use `docker-copmose up` to bring up the container. You can edit the files directly in `virtualtabletop/code` from the host system.
+Then you can use `docker-compose up` to bring up the container. You can edit the files directly in `virtualtabletop/code` from the host system.
 
 ## Shell access
 If you need to run specific commands in the container, access its shell by:
