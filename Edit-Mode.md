@@ -59,7 +59,7 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![15](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/8e528040-e16f-4a45-bf9e-1fdc790d4c65) Align the selected widgets to the center. All selected widgets will be aligned to the average y value of the widgets.
 
-![16](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/093219d9-1427-4f0c-b737-a542461087fc) Align the selected widgets to the top. All selected widgets will be aligned to the highest y value of the widgets (same as pressing the hotkey ArrowDown).
+![16](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/093219d9-1427-4f0c-b737-a542461087fc) Align the selected widgets to the bottom. All selected widgets will be aligned to the highest y value of the widgets (same as pressing the hotkey ArrowDown).
 
 ![17](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/748dbb70-3d6b-4bcf-90c0-035b6e1d9837) Equalize the spacing between the selected widgets horizontally (same as pressing the hotkey h). Use this to create an even horizontal distribution across the selected widgets. This uses the far left and the far right widgets as anchor points that will not be moved. 
 
