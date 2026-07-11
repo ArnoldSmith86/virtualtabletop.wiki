@@ -274,7 +274,7 @@ Note that all array functions also work on strings.
   
 - `isArray`: Returns true if operand1 is an array; even if the array is empty, this will still return as true
 - `length`: Returns the number of elements in an array
-- `getIndex`: Returns the element in the array in operand1 at index position operand2. If the value at the element is `null`, returns the value 0. If the value at the element does not exists, then it returns nothing.
+- `getIndex`: Returns the element in the array in operand1 at index position operand2. If the value at the element is `null` or does not exist, then it returns nothing.
 - `in`: Returns true if the string in operand1 is included in the array in operand2
 - `includes`: Returns true if the array in operand1 contains the string in operand2
 - `indexOf`: Returns the first index number of the array in operand1 that contains the string in operand2, or -1 if no match
