@@ -6,6 +6,7 @@ You can provide a JSON object with several properties to the URL to control the 
 | css         | A URL to a CSS file that gets applied on the site level. When embedding VTT into a site, this can be used to make the look and feel of overlays consistent with the parent site. |
 | hideToolbar | If set to true the toolbar will be completely hidden. This is useful if VTT shows a fixed game in an iFrame. |
 | load        | A URL to a VTT file that gets loaded if the current room is empty. |
+| trace       | Start tracing as soon as the user connects. The room records extra details about what happens, such as player actions, room updates, random results, and error information. |
 
 # Tutorial example
 
