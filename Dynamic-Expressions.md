@@ -35,18 +35,18 @@ A variable can be assigned to a value of most common JavaScript types:
 
 Variables can be set to the value of another variable. This requires the use of the syntax `${variable_name.index}`:
 ```
-"var a = 'foo'","
-"var b = ${a} // sets b to 'foo' (value of variable a)","
-"var c = ${a.1} // sets c to 'o' (index 1 of variable a)",
+"var a = 'foo'",
+"var b = ${a} // sets b to 'foo' (value of variable a),
+"var c = ${a.1} // sets c to 'o' (index 1 of variable a),
 "var d = 1",
-"var c = ${a.$d} // sets c to 'o' (index 1 of variable a)"
+"var c = ${a.$d} // sets c to 'o' (index 1 of variable a)
 ```
 Note that while referencing a variable on the left-hand side of an assignment uses the syntax `$variable_name`, on the right-hand side you must use brackets: `${variable_name}`. However, inner variable references (such as `$d` in the last line above) do not use nested brackets.
 
 Variables can also be set to the property value of a widget. This requires the use of the syntax `${PROPERTY name OF 'widget_id'}`:
 ```
 "var a = ${PROPERTY x} // sets a to the x value of this widget",
-"var b = ${PROPERTY x OF abcd} // sets a to the x value of widget with id 'abcd'",
+"var b = ${PROPERTY x OF abcd} // sets b to the x value of widget with id 'abcd'",
 "var prop_name = 'x'",
 "var prop_widget = 'abcd'",
 "var c = ${PROPERTY $prop_name OF $prop_widget} // sets c to the x value of widget with id 'abcd'",
