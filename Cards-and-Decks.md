@@ -217,16 +217,23 @@ The _faceTemplate_ examples discussed in the previous section objects consisting
         {
           "type": "html",
           "css": {
-            "body": { "display": "flex"; "flex-direction": "column" },
-            ".desc": { "flex": 1 },
-            ".footer": { "font-size": "12px" },
-          }
+            "body": {
+              "display": "flex",
+              "flex-direction": "column"
+            },
+            ".desc": {
+              "flex": 1
+            },
+            ".footer": {
+              "font-size": "12px"
+            }
+          },
           "x": 0,
           "y": 60,
           "width": 140,
           "height": 64,
           "value": "<div class=desc>${PROPERTY description}</div><div class=footer>${PROPERTY summary}</div>"
-        },
+        }
       ]
     }
   ]
