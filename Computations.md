@@ -197,7 +197,7 @@ Note that the first character in a string has index 0.
 - `indexOf`: Searches operand1 and returns the first index position of the string in operand2; returns -1 if not found
 - `lastIndexOf`: Searches operand1 and returns the last index position of the string in operand2; returns -1 if not found
 - `length`: Returns an integer reflecting the length of the string operand1; empty strings have length 0. Note: if the string contains uncommon UTF-16 characters, the length may not match the actual number of characters in the string as some uncommon ones use up two length units.
-- `localeCompare`: Compares operand1 with operand2 and returns a negative number if operand2 comes before operand1 alphabetically, returns a positive number if operand2 is before operand1, and 0 if they are the same
+- `localeCompare`: Compares operand1 with operand2. Returns a negative number if operand1 comes before operand2 alphabetically, returns a positive number if operand2 is before operand1, and 0 if they are the same
 - `match`: Searches operand1 for the string in operand2 and returns the result as an array consisting of operand2, or null if no match was found (use flags in operand3, such as 'g' for a global search that returns all occurrences)
 - `search`: Searches operand1 for the first occurrence of the string in operand2 and returns the index position, or -1 if no match was found
 - `startsWith`: Returns true if operand1 starts with the string in operand2
