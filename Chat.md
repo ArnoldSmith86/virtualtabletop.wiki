@@ -12,7 +12,7 @@ After choosing a color, the user can begin typing in the white text box. After p
 
 While using the chat system, users can alter some settings by pressing the "Options" button.  This allows the user to change several CSS settings that change the visual appearance of the text or window.  The user can also choose between a full and half height window.
 
-They window can be easily moved around the screen by dragging the side button.  Clicking on the button instantly "docks" the system at the nearest left or right boundary.  When it gets close to the left or right border, the window will also snap to a grid.  Pushing past the grid point will also dock the window. Docking hides everything except the blue side button so as to keep the chat system out of the way when not being used.  The button can be dragged to or docked in almost any edge boundary (except near the corners) on the screen.  While the system is docked, the button will turn red if any other player posts a message.  The button will stay red until the system is undocked.
+The window can be easily moved around the screen by dragging the side button.  Clicking on the button instantly "docks" the system at the nearest left or right boundary.  When it gets close to the left or right border, the window will also snap to a grid.  Pushing past the grid point will also dock the window. Docking hides everything except the blue side button so as to keep the chat system out of the way when not being used.  The button can be dragged to or docked in almost any edge boundary (except near the corners) on the screen.  While the system is docked, the button will turn red if any other player posts a message.  The button will stay red until the system is undocked.
 
 ### How To Install
 
