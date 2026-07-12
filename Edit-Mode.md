@@ -97,7 +97,7 @@ When clicking on a Menu button in the Right Sidebar, the Text Area will be fille
 
 * ![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) This is a method for adding widgets to the room and for saving to local storage widgets and groups of widgets that are frequently used. More on this at the bottom of this section in [[Widgets Menu Item|Edit-Mode#widgets-menu-item]].
 
-* ![Menu4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5bf3c9b2-f993-4328-8be5-c90e41ebf59e) Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. Also, you can filter by properties. For example, type "text:small" will filter to only those widgets with a text property containing the word small. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple. A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
+* _The separate Tree menu button has been removed._ The widget tree is now built into the JSON Editor's widget switcher bar — open it with the tree button at the top of the JSON display (see [[JSON Editor|Edit-Mode#json-editor]] below).
 
 * ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
 
@@ -137,6 +137,14 @@ To add a widget to the room, you can click on the plus icon to the right of the 
 
 ## JSON Editor
 
+### Widget switcher (breadcrumbs, history and tree)
+
+At the very top of the JSON display is a widget switcher bar that keeps the current widget's context visible and makes it quick to jump between widgets:
+
+* **Breadcrumbs** show the ancestry of the current widget as `… › grandparent › parent › id` (a leading `…` appears when the chain is deeper than three levels). The current widget is shown in bold; clicking any ancestor crumb selects that widget. This replaces the former "Open parent" button. When multiple widgets are selected, the bar shows `N widgets selected` instead.
+* **Back / forward buttons** (or `Tab`+`Left` / `Tab`+`Right`) navigate through the history of widgets you have opened in the JSON editor. Widgets that were deleted in the meantime are skipped, and a button is disabled when there is nowhere to go in that direction.
+* **The tree button** opens the widget tree as a dropdown below the bar. The tree lists all widgets in the room. It is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar at the top limits the displayed widgets to those matching the typed text; the filter matches the widget id and type, so typing "button" shows any widgets of the `type` button or that have "button" anywhere in their `id`. You can also filter by properties — for example, "text:small" filters to only those widgets with a text property containing the word small. The tree displays the widget id in yellow and, in parentheses after that, the type in green and the x,y coordinates in purple; a widget with children has a white arrow next to it that you click to expand or collapse its child list. Picking a widget selects it and closes the dropdown; Shift-click selects multiple widgets and keeps the dropdown open. A **pin button** keeps the tree open alongside the JSON instead of closing it after each pick.
+
 When JSON is one of the selected Menu items, then a few icons along with text buttons will be displayed in the Text Area. If no widget is selected, then the blue and white button text allows you to instantly add a widget of the listed type (as shown in the image below). When a widget is selected, the buttons change and become context sensitive. See the [[Editing widgets|Edit-Mode#Editing-widgets]] section below.
 
 ![JSON1](https://github.com/user-attachments/assets/b3e6e02c-0f91-445f-8f9f-7aff91345188)
@@ -167,7 +175,7 @@ The advantage to using this button over the grid (see the [[Widget Toolbar|Edit-
 * _X offset_ and _Y offset_ each default to `0`. Change this (to a positive or negative number) to make the copied widgets appear in a different location on the screen. For example, if the x value is set to 25 and you are making 3 copies of a widget at x coordinate 100, the first copy will be at 125, the second at 150, and the third at 175.
 * _# Copies X_ and _# Copies Y_:  _X_ defaults to 1 and _Y_ defaults to 0.  Use this to set the number of copies across (x) or up/down (y).  If you set a value in both x and y, a grid of copies will be made.
 
-![6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/076b5dc4-98b4-40e5-90eb-9f4857ce33e5) Open parent. This button selects the parent of the selected widget. It is disabled if the selected widget has no parent, or if more than one widget is selected.
+![6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/076b5dc4-98b4-40e5-90eb-9f4857ce33e5) Open parent. _This button has been removed._ To select the parent (or any ancestor) of the current widget, click the corresponding crumb in the breadcrumb bar at the top of the JSON display (see [[Widget switcher|Edit-Mode#json-editor]] above).
 
 ![7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/9b54e6e9-6942-423f-b252-edf370d5a1d9) Toggle wide editor. This button does not work. Its function has been replaced by the magnifying glass button on the Top Toolbar.
 
