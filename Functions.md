@@ -703,10 +703,11 @@ This example checks if the variable aNumber is equal or greater than 4. If yes, 
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-input)
 
-This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If a player cancels an INPUT, it stops only the routine it is directly in. If that INPUT is in the main routine, the rest of the main routine stops. If it is inside an IF, CALL, or FOREACH, only that inside part stops, and the rest of the outside routine keeps going. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection or using the escape key.
+This function shows an overlay with input controls so you can ask the user for input. If the user presses the confirm button, the routine will continue and user input will be stored in the designated variables.  If any player cancels an INPUT, it stops only the routine it is directly in. If that INPUT is in the main routine, the rest of the main routine stops. If it is inside an IF, CALL, or FOREACH, only that inside part stops, and the rest of the outside routine keeps going. If both `cancelButtonIcon` and `cancelButtonText` are explicitly set to `null`, then the cancel button will be hidden and players cannot exit out of the overlay without making a selection or using the escape key.
 
 Parameters:
 
+* `block`: _boolean_ - if true, displays a message to all players (defaults to false). The message informs players of which other players currently have an INPUT overlay open and prevents players from interacting with widgets until all INPUT overlays are closed. If any player uses the Cancel button, the INPUT terminates for all players. A player using the esc key, refreshing the browser, or using the Game Shelf or other areas on the left side bar will close the block message without action and will not see it again.
 * `cancelButtonIcon`: _name of VTT-Symbol_ - specifies an icon to be displayed on cancel button (defaults to null).  Must match name of a [[VTT-Symbol|Fonts-and-Symbols#vtt-symbols]]. If used simultaneously with text, appears before text.
 * `cancelButtonText`:  _text_ - text shown in cancel button (defaults to "Cancel"). If both `cancelButtonText` and `cancelButtonIcon` are explicitly set to `null`, then the cancel button will not be display.
 * `confirmButtonIcon`: _name of VTT-Symbol_ - specifies an icon to be displayed on confirm button (defaults to null).  Must match name of a [[VTT-Symbol|Fonts-and-Symbols#vtt-symbols]]. If used simultaneously with text, appears before text.
@@ -714,19 +715,20 @@ Parameters:
 * `css`: _css_ - modifies the css of the field areas other than title and subtitle. For example, `"css": "background-color:green"`. You can also add css parameters as part of the subtitle and title fields.
 * `header`: _text_ - specifies the header text displayed at the top of the overlay. Appears above a title, if used. Cannot be customized with css. Mainly retained for backwards compatibility.
 * `fields`: _array of field definitions_ - specifies what `type` of input field to display and where to store the returned input if any.
+* `player`: _playerName or array of playerName_ - specifies which player(s) see the overlay (defaults to null).
 
 The field types are listed below, along with field-specific parameters. In addition, there are parameters that are common to a group of fields; these are described below.
 * `type`: 
   * `checkbox`: _displays a checkbox_ - stores true or false
   *  `choose`: _displays images or faces of a widget_ - stores result as variable and as a collection
-     * `collection`: _text_ - the name of collection the widgets will be stored in
+     * `collection`: _text_ - the name of collection the widgets will be stored in. If `player` is an array, then player specific collections can be keyed by a numeric index (that is linked to the array, not the seat) in the player array. For example, `{"0": "selected0", "1": "selected1"}`.
      * `faces`: _array_ - if the mode is set to "faces", then this array limits the faces shown to the player
      * `holder`: _`id` or array of `id`s_ - widgets in this holder will be displayed for players to choose from
      * `max`: _number_ - the maximum number of selections the player can make
      * `mode`: _"widgets" or "faces" (defaults to "widgets) - specifies whether individual widgets or the faces on widgets will be displayed for players
      * `propertyOverride`: _object_ - used to set a specific property/properties while the widgets are displayed. For example: `{"activeFace": 1}` can be used to show the face up side of cards that are face down in the room
      * `scale`: _number_ - alters the size of the widgets as they are displayed in the overlay.
-     * `source`: _`id` or array of `id`s or a named collection_ - widgets to be displayed for players to choose from. If both `source` and `holder` paramaters are included, the `source` parameter will be ignored.
+     * `source`: _`id` or array of `id`s or a named collection_ - widgets to be displayed for players to choose from. If both `source` and `holder` paramaters are included, the `source` parameter will be ignored. If `player` is an array, then player specific sources can be keyed by a numeric index (that is linked to the array, not the seat) in the player array. For example, `{"0": "owned0", "1": "owned1"}`.
      * `visibleChildWidgets`: _boolean or "all"_ - determines which child widgets of the source or holder widgets will be displayed. Defaults to false. When true, will display child widgets except those in a holder and matching the holder's `dropTarget`. When "all", will display all child widgets.
   * `color`: _displays a color picker_ - stores a hex color code (e.g. for coloring gaming pieces or player colors). Note that the appearance of the color picker may vary among browsers and/or operating systems.
   * `number`: _displays a number input field_ - stores numeric value
@@ -756,7 +758,7 @@ The field types are listed below, along with field-specific parameters. In addit
 For those field types that accept input and return a value (`checkbox`, `choose`, `color`, `number`, `string`, `select`, and `switch`), the following additional parameters can be used.
   * `label`: _string_ - to be displayed next to the input field
   * `value`: _various_ the initial value for the input field (for `checkbox`: true = checked, false = not-checked; defaults to false; for `choose` the widget that is selected when the overlay opens; for `switch`: left = off, right = "on"; defaults to "off"; for `select`, specifies the initial value of the dropdown)
-  * `variable`: _variable name_ - specifies the variable in which to store the value/result (defaults to "undefined").
+  * `variable`: _variable name_ - specifies the variable in which to store the value/result (defaults to "undefined"). If `player` is an array, then the variable is stored as an object in a form like `{"playerName1": value1, "playerName2": value2}`.
 
 For the `select` field, there is also an `options` field that defines the possibilities for what the user can scroll and select. The `options` field is an array of objects, and each object specifies an entry in the dropdown. An entry consists of a `value`, which specifies the string to be placed in the `variable` if that option is selected, together with the `text` to be displayed for that option. In addition, you can indicate which option will initially be displayed by declaring `"selected": true` inside that option. Note that if both `"selected": true` and `value` are used to define the starting option, then the information in `value` overrides `"selected": true`. The following example helps illustrate the point except that you would normally only use either `"value": "en-US"` or `"selected": true` and not both unless you use a dynamic property as the value and programmatically override the selected option:
 
