@@ -1,4 +1,4 @@
-This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch) and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
+This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch), how to add a [ready-made traditional deck](#Ready-made-traditional-decks) with one click, and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
 
 ## Deck from scratch
 
@@ -361,6 +361,14 @@ Let's assume you want a deck of square cards that has 4 solid color backgrounds 
 And the cards will look like this:
 
 ![Cards](https://github.com/user-attachments/assets/18f85317-29ad-4145-8517-6720454b563e)
+
+## Ready-made traditional decks
+
+If you just want a complete, standard deck without configuring it yourself, the deck editor can add one ready-made. When the JSON Editor is open, click anywhere there is not a widget, click on the PROPERTIES toolbar on the far right, and then choose the **Traditional deck** radio button (the first option).
+
+You will see a preview of each available deck. Currently there are eight: standard playing cards (52 plus 2 jokers), Spanish, German and Swiss (Jass) suited cards, tarot, hanafuda, mahjong tiles, and double-six dominoes. Click a preview to select it, and its name, a short description and its attribution will appear below. Then click the green **Add to Game** button to add the deck widget together with all of its cards (with the correct per-tile counts, e.g. for mahjong).
+
+These decks work offline like all other bundled assets, and you can edit them afterwards exactly like any other deck (see the sections below and [[Cards and Decks]]).
 
 ## Customized default decks
 

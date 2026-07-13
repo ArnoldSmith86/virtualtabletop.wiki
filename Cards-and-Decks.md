@@ -243,7 +243,7 @@ The _faceTemplate_ examples discussed in the previous section objects consisting
 
 Some of the information below is duplicated from the [[Edit-Mode]] discussion about the Properties section of the Menu.
 
-You can start a new deck by uploading cards (or picking from some pre-defined suits) by using the Properties button in the JSON Editor.
+You can start a new deck by using the Properties button in the JSON Editor. From there you can add a [ready-made traditional deck](Step-by-Step-Example-to-Build-Deck#Ready-made-traditional-decks) (standard playing cards, Spanish/German/Swiss suited cards, tarot, hanafuda, mahjong tiles or dominoes) with one click, generate a custom deck by picking suits and ranks, or upload your own card images.
 
 Once a deck is created, decks and cards can be edited in two different ways.
 
