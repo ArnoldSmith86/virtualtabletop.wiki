@@ -16,6 +16,8 @@ From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit M
 
 The room with the Game Area takes up the left-hand portion of the screen. Above it is the Top Toolbar with a blue background and white icons. To its right is the Text Display Area, which is currently empty. Following that is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. On the far right is the Menu. Each of these areas is described below.
 
+When zoomed in, hold the Spacebar and drag with the primary mouse button to pan the Game Area. You can start the drag anywhere, including over a movable widget; the widget will not move and a selection rectangle will not be created.
+
 ## Top Toolbar
 ![Top Toolbar](https://github.com/user-attachments/assets/3edc6292-8fba-45d9-af75-61174634554d)
 
@@ -312,4 +314,3 @@ The validation table is updated as changes are made in the room. However, if the
 Finally, if there are no validation errors being reported, you get this message:
 
 ![Debug Validation Green](https://github.com/user-attachments/assets/2ac19693-06cd-4c9f-9eb4-78d8ad2a83d1)
-
