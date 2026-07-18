@@ -1,4 +1,4 @@
-This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch), how to add a [ready-made traditional deck](#Ready-made-traditional-decks) with one click, and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
+This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch), how to add a [ready-made traditional deck](#Ready-made-traditional-decks) with one click, how to [import-tabletop-simulator](#Import-Tabletop-Simulator) deck, and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
 
 ## Deck from scratch
 
@@ -370,9 +370,15 @@ You will see a preview of each available deck. Currently there are eight: standa
 
 These decks work offline like all other bundled assets, and you can edit them afterwards exactly like any other deck (see the sections below and [[Cards and Decks]]).
 
+## Import Tabletop Simulator decks
+
+Click anywhere there is not a widget, click on the PROPERTIES toolbar on the far right, and then choose the **Import from Tabletop Simulator** radio button (the last option).
+
+Enter the link to a TTS Steam Workshop item and click on the Find Decks button. Then choose the deck(s) you want to import and press the Add to Game button.
+
 ## Customized default decks
 
-To use the deck editor to add a new deck, when the JSON Editor open, click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards.
+To use the deck editor to add a new deck, when the JSON Editor open, click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards (the second option)
 
 After clicking on the radio button, you will get areas for choosing the suit symbols.  You can choose from 9 (but you can manually change them later).
 
