@@ -1,4 +1,4 @@
-This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch), how to add a [ready-made traditional deck](#Ready-made-traditional-decks) with one click, how to [import-tabletop-simulator](#Import-Tabletop-Simulator) deck, and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
+This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch), how to add a [ready-made traditional deck](#Ready-made-traditional-decks) with one click, how to [import-tabletop-simulator](#Import-tabletop-simulator) deck, and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
 
 ## Deck from scratch
 
