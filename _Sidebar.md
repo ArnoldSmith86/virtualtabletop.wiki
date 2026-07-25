@@ -15,6 +15,7 @@
  - **[[Math, string, array, color, JSON functions|Computations]]**
  - **[[Cards and Decks]]**
    - **[[Step By Step Example|Step-by-Step-Example-to-Build-Deck]]**
+   - **[[Deck Editor Step By Step Example (work in progress)|Example-with-Deck-Editor]]**
  - **[[Editing JSON]]**
    - **[[Edit Mode|Edit-Mode]]**
  - **[[Using CSS]]**
