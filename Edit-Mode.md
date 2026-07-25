@@ -85,7 +85,7 @@ When clicking on a Menu button in the Right Sidebar, the Text Area will be fille
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual images, groups of images, or tiles of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
 2. When a widget is selected.
 
-   a. If the widget selected is anything but a card or a deck, the Text Area will display key attributes in table form about each selected widget. You can directly change those attributes by changing the text displayed for each attribute.
+   a. If the widget selected is anything but a card or a deck, the Text Area displays a type-aware Properties editor. It groups commonly used settings into sections such as Basic, Content, Appearance, Behavior, links to other widgets, and CSS; use the inputs, checkboxes, sliders, pickers, and drop-downs to change them directly. Less common or custom settings remain available in the Other properties section. The editor also provides controls for assigning a parent widget and for choosing the sources and properties used by `inheritFrom`.
 
    b. If the widget selected is a card, you see the card properties, which can be changed directly. It also shows information about the card type. There you can immediately add or remove the count of that type of card in the room or click on the edit button below the card to make additional changes to the details from the card's faceTemplate.
 
