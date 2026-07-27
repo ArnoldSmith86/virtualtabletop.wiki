@@ -1350,7 +1350,7 @@ Parameters:
   - forward or backward: the active players from among the seats being considered (see [[seats|Widgets#seat]]) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of backward) the value in turn. Computations are done modulo the length of the list.
   - random: the order of the seats is randomized with each seat passing to one other
 - source: _all_ or _collection_ - specifies the collection of seats involved in the swap (default is all). If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used.
-- keepOrder: _boolean_ - when true, each hand's cards arrive at the next seat in the exact order they were in, instead of the order the card widgets were created in (defaults to false, keeping the behaviour of existing games unchanged)
+- keepOrder: _boolean_ - when true, each hand's cards arrive at the next seat in the exact order they were in, instead of the semi-unorganized order the card widgets were added to the room (defaults to false)
 
 The `hand` property on each seat in the given collection of `source` is used to identify the cards which will be passed, and also as the destination for cards which are received by that seat.
 
