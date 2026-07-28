@@ -36,6 +36,7 @@ VirtualTabletop offers the following widgets (in alphabetical order):
 - [Dice](#dice)
 - [Holder](#holder)
 - [Label](#label)
+- [Line](#line)
 - [Pile](#pile)
 - [Scoreboard](#scoreboard)
 - [Seat](#seat)
@@ -106,7 +107,7 @@ And keep in mind that any of these properties (except _type_ and read-only prope
 | parent    | null                | This is null if the widget is directly on the main room surface. Otherwise it is the _id_ of another widget. |[X, Y, and Parent](https://virtualtabletop.io/tutorial/fundamental-widget-properties) |
 | rotation  | 0                   | Rotation of the widget in degrees (any value should work - even below -360 or above 360) around the center (can be changed using "transform-origin" in the _css_ property).<br />It is worth noting that children "inherit" this because they become part of their parent. So if you create a holder with a 15° rotation, any cards put into it will be rotated 15° (plus their own rotation value). |[Rotation](https://virtualtabletop.io/tutorial/fundamental-widget-properties)|
 | scale     | 1                   | Scale factor of the widget.<br />The same inheritance as for _rotation_ applies. So if you scale the hand by 2, all cards in it will be displayed at twice their normal size.<br />As with _rotation_ the origin is the center of the widget and can be changed using "transform-origin" in the _css_ property). Scale can also be expressed in terms of x/y like `"scale": "-1,1"`. That would flip the widget on its horizontal axis and "1,-1" would flip it on the vertical axis. |[Width, Height, and Scale](https://virtualtabletop.io/tutorial/fundamental-widget-properties) |
-| type      |                     | This is a special value that determines what class the widget instantiates. See below for further properties of the different types. Valid values are: "button", "canvas", "card", "deck", "dice", "holder", "label", "pile", "scoreboard", "seat", "spinner", and "timer" (no capital letters allowed). If no value (or any other value) is given, it will become a _BasicWidget_. |
+| type      |                     | This is a special value that determines what class the widget instantiates. See below for further properties of the different types. Valid values are: "button", "canvas", "card", "deck", "dice", "holder", "label", "line", "pile", "scoreboard", "seat", "spinner", and "timer" (no capital letters allowed). If no value (or any other value) is given, it will become a _BasicWidget_. |
 | typeClasses | "widget"          | Further CSS classes that will be added to the widget. These are the internal ones: "widget" and the ones specific to the widget type.<br />Not intended to be changed. |
 | width, height | 100             | The width and height of the widget in pixels. |[Width, Height, and Scale](https://virtualtabletop.io/tutorial/fundamental-widget-properties) |
 | x, y      | 0                   | The left and top offsets in pixels relative to the parent widget. |[X, Y, and Parent](https://virtualtabletop.io/tutorial/fundamental-widget-properties) |
@@ -342,6 +343,33 @@ A label provides the ability to place arbitrary text on the game board. The text
 | text      | ""                  | The text displayed on the label. |
 | twoRowBottomAlign | false       | This is a pretty hack way to make the label resemble playingcards.io holder labels. If the text does not span two rows, a padding-top value is applied to make it bottom aligned. The problem is that labels are always a \<textarea\>. That will probably change. |
 | typeClasses | "widget label"    | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. Without "label" it will be weird. Because _editable_. |
+
+# Line
+
+A line draws a straight or curved path between two points and can carry an ordered list of "stops" - other widgets that ride along the path - as well as connect to other lines or widgets. This makes it useful for building connected routes/networks (e.g. the taxi/bus/subway lines of a Scotland Yard style map) or ticket-to-ride style tracks. Like a holder, a line can also be a drop target that widgets become children of.
+
+| Property  | Default value       | Description           |
+| --------  | ------------------- | --------------------- |
+| autoSpaceStops | true            | If true, the stops in the _stops_ list are distributed evenly along the path. |
+| connectEnd | null                | Glues the line's end point onto another line or widget: `{ "line": <id>, "position": 0..1, "offset": 0 }`. Line targets attach along their path at `position`; other widgets attach along a horizontal path through their midpoint. Cycles between mutually connected lines are guarded against. |
+| connectStart | null              | Same as _connectEnd_, but for the line's start point. |
+| controlEnd | null                | The Bezier control point for the end of the line, relative to the widget position. If either this or _controlStart_ is set, the line becomes a cubic curve instead of a straight line. |
+| controlStart | null              | The Bezier control point for the start of the line, relative to the widget position. See _controlEnd_. |
+| dropTarget | []                  | Same global property as in [holder](#holder), but a line's default is an empty list, so a line accepts no widgets until it is given a _dropTarget_ (e.g. `{ "type": null }`). A widget dropped near the path becomes a child of the line and is added to _stops_ at the position where it landed. |
+| lineColor | "#1f5ca6"            | The color of the line (and, for the "ellipse" _lineShape_, its outline). |
+| lineDash  | null                | If set, the line is drawn dashed. Uses the same value format as the SVG `stroke-dasharray` attribute, e.g. `"8 4"`. |
+| lineEnd   | { x: 400, y: 30 }   | The end point of the line, relative to the widget position. For the "ellipse" _lineShape_, this and _lineStart_ are opposite corners of the ellipse's bounding box. |
+| lineShape | "line"              | Either "line" (a straight or curved path between _lineStart_ and _lineEnd_) or "ellipse" (a closed circle/oval inscribed in the box formed by _lineStart_ and _lineEnd_). |
+| lineStart | { x: 0, y: 30 }     | The start point of the line, relative to the widget position. See _lineEnd_. |
+| lineWidth | 5                   | The thickness of the line, in pixels. |
+| onEnter   | {}                  | Same as the _onEnter_ property of a [holder](#holder): a set of properties applied to a widget when it becomes a stop on this line. |
+| onLeave   | {}                  | Same as the _onLeave_ property of a [holder](#holder): a set of properties applied to a widget when it stops being a stop on this line. |
+| rotateStops | true              | If true, landscape stops are rotated to follow the direction of the line at their position. Portrait and square stops keep their own rotation. |
+| stops     | []                  | The ordered list of widgets riding on this line: `[ { "widget": <id>, "position": 0..1 }, ... ]`. A stop does not have to be a child of the line. Each stop keeps its own position so it stays put as the line curves, moves, expands or contracts. |
+| typeClasses | "widget line"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the line its default appearance. |
+| width, height | 400, 60         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. The widget box is automatically resized to wrap the path as its points are edited. |
+
+In edit mode, selecting a line shows a dedicated properties panel with shape presets, color/width pickers, a reorderable list of stops (with an "Add stop" menu), and controls to connect the start/end point to another line or widget. When selected, the end points and control points show draggable handles.
 
 # Pile
 
