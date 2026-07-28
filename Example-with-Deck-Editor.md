@@ -1,5 +1,3 @@
-## Note: this is a draft wiki entry for a feature that is not available on VTT yet. You can use the feature to build a deck at https://test.virtualtabletop.io/PR-3024/. Anything you build there is fully exportable to the main VTT site. Features and layout are subject to change at any time as we finish development of the deck editor.
-
 Let's assume you want a deck of square cards that has 4 solid color backgrounds with a symbol for each color/suit. Each color/suit will also have a card valued from 1 to 4, so this deck will have 16 cards. If you have not already done so, review [Cards and Decks](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Cards-and-Decks) for an overview of the various parts that make up a deck widget.
 
 1. Start in a blank room. Go into Edit Mode (ctrl-J or Edit Mode on the left menu bar). Click the deck editor button (third from the right; the one next to the tutorial cap).
