@@ -346,7 +346,7 @@ A label provides the ability to place arbitrary text on the game board. The text
 
 # Line
 
-A line draws a straight or curved path between two points and can carry an ordered list of "stops" - other widgets that ride along the path - as well as connect to other lines or widgets. This makes it useful for building connected routes/networks (e.g. the taxi/bus/subway lines of a Scotland Yard style map) or ticket-to-ride style tracks. Like a holder, a line can also be a drop target that widgets become children of.
+A line draws a straight or curved path between two points and can carry an ordered list of "stops" - other widgets that ride along the path - as well as connect to other lines or widgets. This makes it useful for building connected routes/networks. Like a holder, a line can also be a drop target that widgets become children of. It is safest not to make lines with scale or rotation or connect or parent them to widgets that do.
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
@@ -355,7 +355,7 @@ A line draws a straight or curved path between two points and can carry an order
 | connectStart | null              | Same as _connectEnd_, but for the line's start point. |
 | controlEnd | null                | The Bezier control point for the end of the line, relative to the widget position. If either this or _controlStart_ is set, the line becomes a cubic curve instead of a straight line. |
 | controlStart | null              | The Bezier control point for the start of the line, relative to the widget position. See _controlEnd_. |
-| dropTarget | []                  | Same global property as in [holder](#holder), but a line's default is an empty list, so a line accepts no widgets until it is given a _dropTarget_ (e.g. `{ "type": null }`). A widget dropped near the path becomes a child of the line and is added to _stops_ at the position where it landed. |
+| dropTarget | []                  | Same global property as in [holder](#holder), but a line's default is an empty list, so a line accepts no widgets until it is given a _dropTarget_ (e.g. `{ }`). A widget dropped near the path becomes a child of the line and is added to _stops_ at the position where it landed. |
 | lineColor | "#1f5ca6"            | The color of the line (and, for the "ellipse" _lineShape_, its outline). |
 | lineDash  | null                | If set, the line is drawn dashed. Uses the same value format as the SVG `stroke-dasharray` attribute, e.g. `"8 4"`. |
 | lineEnd   | { x: 400, y: 30 }   | The end point of the line, relative to the widget position. For the "ellipse" _lineShape_, this and _lineStart_ are opposite corners of the ellipse's bounding box. |
@@ -367,9 +367,9 @@ A line draws a straight or curved path between two points and can carry an order
 | rotateStops | true              | If true, landscape stops are rotated to follow the direction of the line at their position. Portrait and square stops keep their own rotation. |
 | stops     | []                  | The ordered list of widgets riding on this line: `[ { "widget": <id>, "position": 0..1 }, ... ]`. A stop does not have to be a child of the line. Each stop keeps its own position so it stays put as the line curves, moves, expands or contracts. |
 | typeClasses | "widget line"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the line its default appearance. |
-| width, height | 400, 60         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. The widget box is automatically resized to wrap the path as its points are edited. |
+| width, height | 400, 60         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. The widget box is automatically resized to wrap the path as its points are edited. To resize a line, move the control points in edit mode and do not change width or height|
 
-In edit mode, selecting a line shows a dedicated properties panel with shape presets, color/width pickers, a reorderable list of stops (with an "Add stop" menu), and controls to connect the start/end point to another line or widget. When selected, the end points and control points show draggable handles.
+In edit mode, selecting a line shows a dedicated properties panel with shape presets, color/width pickers, a reorderable list of stops (with an "Add stop" menu), and controls to connect the start/end point to another line or widget. When a line is selected, the end points and control points show draggable handles.
 
 # Pile
 
