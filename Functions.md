@@ -944,10 +944,9 @@ Parameters:
 * y: _number_ - the y position on the surface (defaults to 0)
 * resetOwner: _true/false_ - specifies whether the _owner_ property of the widget is reset to null (defaults to true)
 * snapToGrip: _true/false_ - overrides the x/y if necessary to make the widget align to the nearest grid system location based on the widget's grid property (defaults to true)
+* z: _number_ - the z-order of the widget (defaults to null). If null, z-order is determined automatically
 
 The parameter _z_ can optionally set the z-order of the widget. If omitted, the z-order will be determined automatically.
-
-The parameter _face_ can optionally set the face of the moved widgets to the given value (see FLIP). If omitted, the widgets will be left as they are.
 
 Please note that the moved widgets can form _piles_ as if they were moved by players. They will NOT be placed into any _holders_ though, even if the coordinates match perfectly. Use _MOVE_ for that.
 
