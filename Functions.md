@@ -1379,8 +1379,8 @@ Parameters:
     * start: sets timer's _paused_ to false
     * toggle: toggle timer's _paused_ between true and false
     * reset: sets timer's _milliseconds_ to timer's _start_ value and sets timer's _paused_ to true
-* value: _number/string_ - value in milliseconds to be applied by _set/ inc/ dec_. If a _string_ is given, the value used will be the numeric value stored in a property with that name (thus for example `"value": "start"` will use the timer's _start_ value or `"value": "${PROPERTY number}" will use the _number_ property on the widget initiating the function`). (defaults to 0)
-* seconds: _number_ - similar to value but this parameter is converted to milliseconds by multiplying by 1000 before executing. Note that this value must be a number; there is no conversion of a string to a property name as there is for _value_. (defaults to 0) 
+* value: _number/string_ - value in milliseconds to be applied by _set/ inc/ dec_. If a _string_ is given, the value used will be the numeric value stored in a property with that name (thus for example `"value": "start"` will use the timer's _start_ value or `"value": "${PROPERTY number}" will use the _number_ property on the widget initiating the function`). (defaults to 0) A string in the format `"minutes:seconds"` or `"minutes:seconds.fraction"` (for example `"2:30"` or `"0:05.25"`) is converted to milliseconds instead of being treated as a property name. The same conversion is applied when the named property itself holds such a time string.
+* seconds: _number/string_ - similar to value but this parameter is converted to milliseconds by multiplying by 1000 before executing. A string in the format `"minutes:seconds"` or `"minutes:seconds.fraction"` (for example `"2:30"` or `"0:05.25"`) is converted to milliseconds directly; apart from that, there is no conversion of a string to a property name as there is for _value_. (defaults to 0) 
 
 
 ### Code for the reset button in the composed widget:
