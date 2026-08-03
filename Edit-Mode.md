@@ -89,7 +89,7 @@ When clicking on a Menu button in the Right Sidebar, the Text Area will be fille
 
    b. If the widget selected is a card, you see the card properties, which can be changed directly. It also shows information about the card type. There you can immediately add or remove the count of that type of card in the room or click on the edit button below the card to make additional changes to the details from the card's faceTemplate.
 
-   c. If the widget selected is a deck, you see all of the card types. There are buttons to add or remove one of every card type of each button press. Or you can individually add or remove cards or edit data from the cards' faceTemplate. The deck view also shows how each individual layer from the faceTemplate looks for each card face. Finally, you can also view and edit the cardDefaults from this deck view as well.
+   c. If the widget selected is a deck, you see an abbreviated version of the same Properties editor: an **Open deck editor** button at the top, the **Basic** section (position, size and generic settings, as for any other widget), and an **Other properties** section for everything else. The parts of a deck that the [[Deck Editor|Cards-and-Decks#deck-editor]] owns (`cardDefaults`, `cardTypes` and `faceTemplates`) are not listed here — click **Open deck editor** to edit those. Selecting a deck does not open the Deck Editor by itself.
 
 (Note:  Some changes in the deck manager are instant and some require you to push the apply changes button. Instant: adding or removing cards using +/- buttons; card default properties, and card properties if viewing a single card and not the whole deck. Button approval: card layers and edits to cardTypes properties on individual cards.
 
