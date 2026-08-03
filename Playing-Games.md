@@ -27,7 +27,7 @@ There are multiple ways to add a game to your room.
 * You can add a game to your room's Game Shelf by clicking on the white star icon in the Public Library list. This will make the game easier to find in your room as it will be in your personal, curated list of games you have starred or manually added. The starred game will be moved from the Public Library to the Game Shelf. You can remove the game from your shelf and return it to the library by clicking on the yellow star icon. This will not modify or remove any saved games.
 * You can also add a game by pressing the "Add Game" button in the upper-right, which opens a pop-up with 3 choices.
    * You can save the current active game state as a new game.
-   * You can upload a .vtt or .pcio game file directly. For .pcio files, some of its newest features may not be incorporated into virtualtabletop.io yet. Compatibility is something we are always working on. Please post a message in Discord if you notice a compatibility problem.
+   * You can upload a .vtt or .pcio game file directly. For .pcio files, some of playingcards.io's features cannot be translated into virtualtabletop.io. Anything the importer had to leave out or approximate is listed as "Import notes" in the game details (see Game Metadata, below), and such a game gets an ⓘ badge on its tile in the Game Shelf. Compatibility is something we are always working on. Please post a message in Discord if you notice a compatibility problem.
    * You can either:
      - Enter a link (given to you by someone else) of one of their games, or
      - Input a link from the Steam Tabletop Simulator Workshop available at: https://steamcommunity.com/app/286160/workshop/. This will import all of the widgets/assets from the linked game, but will not create a playable game. You can use this as a starting point with a room that already has many of the widgets you need.
@@ -47,7 +47,7 @@ The next section contains information about the variants. Each variant can have 
 
 The third section may include a different image (of the game that the Public Library game is similar to). It will also contain the name of the "similar to" game, its year of publication, and when available, a link to the game's page on the boardgamegeek.com website. Other information in that section may include awards the "similar to" games has won and a link to rules for how to play the game.
 
-The last section may include rules for how to play the game and instructions on how to actually make the game work on VTT. There is also an attribution section listing who made the game and the source files for any artwork or other copyright protected source material.
+The last section may include rules for how to play the game and instructions on how to actually make the game work on VTT. There is also an attribution section listing who made the game and the source files for any artwork or other copyright protected source material. For a game imported from a .pcio file, this section starts with "Import notes", listing everything the importer could not translate from playingcards.io (unknown widget types, skipped automation steps, layouts VTT has no equivalent for, substituted fonts, and so on) - one line per problem.
 
 ### Filters
 
