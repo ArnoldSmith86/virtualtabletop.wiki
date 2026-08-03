@@ -63,3 +63,27 @@ Let's assume you want a deck of square cards that has 4 solid color backgrounds 
 
 22. The last thing to do is to add the cards to the room. In the bottom left, above the cards is a “Card Count” area. Click the blue “- All”. This removes the one existing card of type Blue 1. It was added when the deck was created but adding new card types does not automatically add cards. Click the blue “+ All” button to add 1 card of every type. Exit out of the editor by clicking on the “X”, the 6th icon on the top row, or press ctrl-J. Now you are in the room where your cards have been put in a holder. Congratulations!
 <img width="555" height="199" alt="image" src="https://github.com/user-attachments/assets/89a6f993-f297-459c-8a3e-4edac8ff7934" />
+
+## Custom deck of cards
+
+Instead of starting from an empty deck as above, the "Add New Deck" overlay can generate a whole suit-and-rank deck for you: choose the **Custom deck of cards** option.
+
+You get one row per suit, each with its own **icon**, **name**, **color** and **ranks**. The icon picker is the same one used elsewhere in the properties sidebar, so *any* icon can be a suit: game-icons.net, Material Symbols, emoji, VTT symbols or an image you upload — use the search, the library filters or "Show all" for the full symbol picker. Nine common suit icons are offered as one-click chips next to "Add a suit:". Because the suits are a list, the same icon can be used more than once (red hearts *and* purple hearts); each suit's name is what its card types are named after, e.g. `7 of purple hearts`.
+
+Ranks are separated by commas (spaces after the commas are fine) and `2-10` is short for the whole range. Tick "Same ranks for each suit" to edit one rank list for all suits. The deck gets one card per suit and rank.
+
+Finally, at the bottom, choose one of nine card designs — each preview tile is labelled, and selecting it shows a short description:
+
+* **Playing cards** – the classic look: pips in the middle, a picture for J, Q and K
+* **Rainbow** – card in the suit color, suit icon in a white circle, rank in two corners
+* **Bold color** – card in the suit color with a big white rank and a faint suit icon
+* **Skinny** – narrow 80 wide card: rank on top, suit icon below
+* **Icon shape** – no card frame, the suit icon itself is the card, rank on top
+* **Minimal** – plain white card with the rank on top and the suit icon below
+* **Corner index** – rank and suit in two corners, works with any rank names
+* **Round token** – round chip in the suit color with the rank on it, for counters
+* **Square tile** – square tile framed in the suit color, rank top left, suit bottom right
+
+Each design only writes the card type properties it actually uses; the pip layout and the court card pictures belong to *Playing cards*, every other design just gets `suit`, `suitColor` and `rank`.
+
+Once you are satisfied with the options, click the green **+ Add to Game** button. The deck and its cards are created just like any hand-built deck, so you can keep editing suits, ranks, faces and card types in the deck editor afterwards.

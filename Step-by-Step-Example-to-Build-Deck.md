@@ -382,23 +382,7 @@ Enter the link to a TTS Steam Workshop item and click on the Find Decks button. 
 
 To use the deck editor to add a new deck, when the JSON Editor open, click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards (the second option)
 
-After clicking on the radio button, you get one row per suit, each with its own **icon**, **name**, **color** and **ranks**. The icon picker is the same one used elsewhere in the properties sidebar, so *any* icon can be a suit: game-icons.net, Material Symbols, emoji, VTT symbols or an image you upload — use the search, the library filters or "Show all" for the full symbol picker. Nine common suit icons are offered as one-click chips next to "Add a suit:". Because the suits are a list, the same icon can be used more than once (red hearts *and* purple hearts); each suit's name is what its card types are named after, e.g. `7 of purple hearts`.
-
-Ranks are separated by commas (spaces after the commas are fine) and `2-10` is short for the whole range. Tick "Same ranks for each suit" to edit one rank list for all suits. The deck gets one card per suit and rank.
-
-Finally, at the bottom, choose one of nine card designs — each preview tile is labelled, and selecting it shows a short description:
-
-* **Playing cards** – the classic look: pips in the middle, a picture for J, Q and K
-* **Rainbow** – card in the suit color, suit icon in a white circle, rank in two corners
-* **Bold color** – card in the suit color with a big white rank and a faint suit icon
-* **Skinny** – narrow 80 wide card: rank on top, suit icon below
-* **Icon shape** – no card frame, the suit icon itself is the card, rank on top
-* **Minimal** – plain white card with the rank on top and the suit icon below
-* **Corner index** – rank and suit in two corners, works with any rank names
-* **Round token** – round chip in the suit color with the rank on it, for counters
-* **Square tile** – square tile framed in the suit color, rank top left, suit bottom right
-
-Each design only writes the card type properties it actually uses; the pip layout and the court card pictures belong to *Playing cards*, every other design just gets `suit`, `suitColor` and `rank`.
+After clicking on the radio button, you get one row per suit (with its icon, name, color and ranks) and, at the bottom, a choice of card designs. Those options are described in [[Example-with-Deck-Editor]].
 
 Once you are satisfied with the options, click on the green + Add to Game button. The deck will be added to the upper left hand corner (probably behind a card) and the cards will be spread out in rank order by suit. If you want to change the suit symbols afterwards, click on the {} JSON button on the right toolbar. Select the deck (remember, it is in the upper left corner, so move that card and click on the deck, use the F-keys, or use the Tree. Then, for each symbol you want to change, select and highlight that entire row with your mouse and cursor and look for the blue and white button that appears in the upper right to either pick an asset from the symbol picker or to upload a different asset. You can manually replace every instance of the icon using cut and paste, or there is a search and replace tool in the TOOLBOX button the right side of the screen. Note that if you use the search and replace, you cannot use `/` unless you are using a regex so replace each word between the slashes in your symbol link individually.
 
