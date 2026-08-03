@@ -1,3 +1,5 @@
+### The information on this page is here for purposes of explaining how to use the JSON to edit decks.  However, a better tool is available since July 2026 in the form of a full-featured deck editor. View the information on it at [[Example-with-deck-editor]]. This page will not be kept current.
+
 This page contains step-by-step demonstrations of how to build a basic deck of [cards from scratch](#Deck-from-scratch), how to add a [ready-made traditional deck](#Ready-made-traditional-decks) with one click, how to [import Tabletop Simulator decks](#Import-tabletop-simulator-decks), and how to use the deck editor with its 5 [default configurations](#Customized-default-decks).
 
 ## Deck from scratch
