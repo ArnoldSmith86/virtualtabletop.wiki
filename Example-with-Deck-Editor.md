@@ -66,7 +66,7 @@ Let's assume you want a deck of square cards that has 4 solid color backgrounds 
 
 ## Custom deck of cards
 
-Instead of starting from an empty deck as above, the "Add New Deck" overlay can generate a whole suit-and-rank deck for you: choose the **Custom deck of cards** option.
+Instead of starting from an empty deck as above, the "Add New Deck" overlay can generate a whole suit-and-rank deck for you: open the **Create a custom deck** section and choose **Suits and ranks**.
 
 You get one row per suit, each with its own **icon**, **name**, **color** and **ranks**. The icon picker is the same one used elsewhere in the properties sidebar, so *any* icon can be a suit: game-icons.net, Material Symbols, emoji, VTT symbols or an image you upload — use the search, the library filters or "Show all" for the full symbol picker. Nine common suit icons are offered as one-click chips next to "Add a suit:". Because the suits are a list, the same icon can be used more than once (red hearts *and* purple hearts); each suit's name is what its card types are named after, e.g. `7 of purple hearts`.
 
@@ -87,3 +87,19 @@ Finally, at the bottom, choose one of nine card designs — each preview tile is
 Each design only writes the card type properties it actually uses; the pip layout and the court card pictures belong to *Playing cards*, every other design just gets `suit`, `suitColor` and `rank`.
 
 Once you are satisfied with the options, click the green **+ Add to Game** button. The deck and its cards are created just like any hand-built deck, so you can keep editing suits, ranks, faces and card types in the deck editor afterwards.
+
+## A front and a back image per card
+
+The **One image per card** option gives the whole deck one shared back image. If every card has its own back, choose **A front and a back image per card** in the same **Create a custom deck** section instead.
+
+Upload all card fronts with one button and all card backs with the other. Both lists are sorted by file name (numbers are compared numerically, so `front2` comes before `front10`) and then matched up by position, so `front1.jpg` gets `back1.jpg`. Both lists are shown numbered in exactly that pairing order, each row with a thumbnail, the file name and a delete button, so you can check the pairing before adding anything. A status line next to the button reports what will be created and, if the two lists have different lengths, says so and keeps **Add to game** disabled. Uploading a *single* back image is allowed and uses it for every card.
+
+You can also set how many copies of each card to create. Each card type carries its own `image` and `backImage` property, which the two faces render through dynamic properties, and the card width is taken from the aspect ratio of the first front image.
+
+## Text cards
+
+**Text cards** builds a deck of plain text cards, the way the Cards Against Humanity decks in the public library work. Type or paste the texts into the textarea and pick how they are cut into cards: **one card per line** (right for a pasted list) or **a blank line between cards**, which lets a single card's text span several lines.
+
+The design options are the card color, the text color, the font size, the card width and height, the number of copies of each card and an optional **deck label** — a textarea, so it can be shown across several lines large on the card backs; on the fronts it is flattened into a small footer along the bottom edge. A live preview of the first card updates as you type.
+
+Every text becomes a card type whose `text` property holds it, rendered on the front face through a dynamic property, so you can keep editing the wording, the layout and the faces in the deck editor afterwards. Card type names are derived from the text, with a running number for a line that has no usable characters.

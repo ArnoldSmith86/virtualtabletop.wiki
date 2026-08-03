@@ -366,7 +366,7 @@ And the cards will look like this:
 
 ## Ready-made traditional decks
 
-If you just want a complete, standard deck without configuring it yourself, the deck editor can add one ready-made. When the JSON Editor is open, click anywhere there is not a widget, click on the PROPERTIES toolbar on the far right, and then choose the **Traditional deck** radio button (the first option).
+If you just want a complete, standard deck without configuring it yourself, the deck editor can add one ready-made. When the JSON Editor is open, click anywhere there is not a widget, click on the PROPERTIES toolbar on the far right, and then open the **Use an existing deck** section and choose the **Traditional deck** option.
 
 You will see a preview of each available deck. Currently there are eight: standard playing cards (52 plus 2 jokers), Spanish, German and Swiss (Jass) suited cards, tarot, hanafuda, mahjong tiles, and double-six dominoes. Click a preview to select it, and its name, a short description and its attribution will appear below. Then click the green **Add to Game** button to add the deck widget together with all of its cards (with the correct per-tile counts, e.g. for mahjong).
 
@@ -374,13 +374,13 @@ These decks work offline like all other bundled assets, and you can edit them af
 
 ## Import Tabletop Simulator decks
 
-Click anywhere there is not a widget, click on the PROPERTIES toolbar on the far right, and then choose the **Import from Tabletop Simulator** radio button (the last option).
+Click anywhere there is not a widget, click on the PROPERTIES toolbar on the far right, and then open the **Use an existing deck** section and choose the **Tabletop Simulator** option.
 
 Enter the link to a TTS Steam Workshop item and click on the Find Decks button. Then choose the deck(s) you want to import and press the Add to Game button.
 
 ## Customized default decks
 
-To use the deck editor to add a new deck, when the JSON Editor open, click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right and then the radio button for a Custom deck of cards (the second option)
+To use the deck editor to add a new deck, when the JSON Editor open, click anywhere there is not a widget. Then click on the PROPERTIES toolbar on the far right, open the **Create a custom deck** section and choose **Suits and ranks**.
 
 After clicking on the radio button, you get one row per suit (with its icon, name, color and ranks) and, at the bottom, a choice of card designs. Those options are described in [[Example-with-Deck-Editor]].
 
