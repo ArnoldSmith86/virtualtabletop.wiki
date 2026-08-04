@@ -20,8 +20,8 @@ Links to sections:
 [Basic](#basic)
  - [Position](#position)
  - [Size](#size)
- - [Interaction & display](#interaction-&-display)
- - [Widget's links](#widget's-links)
+ - [Interaction & display](#interaction--display)
+ - [Widget's links](#widgets-links)
 [Content](#content)
 [Faces](#faces)
 [Appearance](#appearance)
@@ -30,8 +30,8 @@ Links to sections:
 [Automations](#automations)
 [Other properties](#other-properties)
 [Sections by widget type](#sections-by-widget-type)
-[Holders and lines: Target widgets](#Holders-and-lines:-target-widgets)
-[Cards, decks and piles](#Cards, decks and piles)
+[Holders and lines: Target widgets](#holders-and-lines-target-widgets)
+[Cards, decks and piles](#cards-decks-and-piles)
 
 [[/images/editwidgets-basic-overview.png|The Edit Widgets panel for a basic widget]]
 
