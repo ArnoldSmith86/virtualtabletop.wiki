@@ -15,6 +15,24 @@ With no widget selected the panel is just a starting point: **Add a new widget**
 
 Select a widget (click it, or drag a selection rectangle around it) and the panel fills with an editor built for that widget's type. It always starts with the widget's type and its `id` — the `id` is editable here — and is then split into blue **sections**, some of which contain grey **collapsible sub-sections**.
 
+Links to sections:
+
+[Basic](#basic)
+ - [Position](#position)
+ - [Size](#size)
+ - [Interaction & display](#interaction-&-display)
+ - [Widget's links](#widget's-links)
+[Content](#content)
+[Faces](#faces)
+[Appearance](#appearance)
+ - [css](#css)
+[Behavior](#behavior)
+[Automations](#automations)
+[Other properties](#other-properties)
+[Sections by widget type](#sections-by-widget-type)
+[Holders and lines: Target widgets](#Holders-and-lines:-target-widgets)
+[Cards, decks and piles](#Cards, decks and piles)
+
 [[/images/editwidgets-basic-overview.png|The Edit Widgets panel for a basic widget]]
 
 A collapsed sub-section previews its contents in its own header, so you can see what is set without opening it: `Position 100, 200 · grid 50 × 50 · drag limited`, `Size 100 × 100 · ×2`, `Widget's links parent (w1) · seat (seat1)`, `Interaction & display not clickable · enlarge ×2`. A header that says `none`, `off` or nothing at all has nothing but defaults behind it. Fold states are remembered while you keep working on the same widget.
