@@ -15,23 +15,31 @@ With no widget selected the panel is just a starting point: **Add a new widget**
 
 Select a widget (click it, or drag a selection rectangle around it) and the panel fills with an editor built for that widget's type. It always starts with the widget's type and its `id` — the `id` is editable here — and is then split into blue **sections**, some of which contain grey **collapsible sub-sections**.
 
-Links to sections:
+#### Links to sections:
 
 [Basic](#basic)
  - [Position](#position)
  - [Size](#size)
  - [Interaction & display](#interaction--display)
  - [Widget's links](#widgets-links)
+
 [Content](#content)
+
 [Faces](#faces)
+
 [Appearance](#appearance)
  - [css](#css)
+
 [Behavior](#behavior)
+
 [Automations](#automations)
+
 [Other properties](#other-properties)
+
 [Sections by widget type](#sections-by-widget-type)
-[Holders and lines: Target widgets](#holders-and-lines-target-widgets)
-[Cards, decks and piles](#cards-decks-and-piles)
+
+ - [Holders and lines: Target widgets](#holders-and-lines-target-widgets)
+ - [Cards, decks and piles](#cards-decks-and-piles)
 
 [[/images/editwidgets-basic-overview.png|The Edit Widgets panel for a basic widget]]
 
