@@ -17,15 +17,14 @@
    - **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]**
    - **[[JSON Editor Step By Step Example (deprecated)|Step-by-Step-Example-to-Build-Deck]]**
  - **[[Editing JSON]]**
-   - **[[Edit Mode|Edit-Mode]]**
-     - **[[Edit Widgets|Edit-Mode#edit-widgets]]**
-     - **[[History|Edit-Mode#history]]**
-     - **[[JSON|Edit-Mode#json]]**
-     - **[[Widgets|Edit-Mode#widgets]]**
-     - **[[Debug|Edit-Mode#debug]]**
-     - **[[Assets|Edit-Mode#assets]]**
-     - **[[Toolbox|Edit-Mode#toolbox]]**
-     - **[[Game Settings|Edit-Mode#game-settings]]**
+   - **[[Edit Widgets|Edit-Mode-Edit-Widgets]]**
+   - **[[History|Edit-Mode-History]]**
+   - **[[JSON|Edit-Mode-JSON]]**
+   - **[[Widgets|Edit-Mode-Widgets]]**
+   - **[[Debug|Edit-Mode-Debug]]**
+   - **[[Assets|Edit-Mode-Assets]]**
+   - **[[Toolbox|Edit-Mode-Toolbox]]**
+   - **[[Game Settings|Edit-Mode-Game-Settings]]**
  - **[[Using CSS]]**
  - **[[Fonts and Symbols]]**
 

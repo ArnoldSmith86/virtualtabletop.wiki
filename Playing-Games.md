@@ -55,7 +55,7 @@ At the top of the Game Shelf are various filters to limit the display to certain
 
 ## Active Game
 
-Active Game is the second button on the menu sidebar. When playing a game, VTT highlights the "Active Game" (and/or play arrow) button. This is the mode used to play games. The game room is 1600 x 1000 by default (or some ratio of that), but a game can define its own board size and shape in [[Edit Mode|Edit-Mode#menu-right-sidebar]] under Game Settings. The blue and white sidebar adjusts depending on the size of the screen. You can leave the active game by pressing on almost any button on the sidebar or even closing the browser. When you return to the room, the game will be in the same state it was before (unless another player changed it).
+Active Game is the second button on the menu sidebar. When playing a game, VTT highlights the "Active Game" (and/or play arrow) button. This is the mode used to play games. The game room is 1600 x 1000 by default (or some ratio of that), but a game can define its own board size and shape in Edit Mode under [[Game Settings|Edit-Mode-Game-Settings]]. The blue and white sidebar adjusts depending on the size of the screen. You can leave the active game by pressing on almost any button on the sidebar or even closing the browser. When you return to the room, the game will be in the same state it was before (unless another player changed it).
 
 ## The Player list
 

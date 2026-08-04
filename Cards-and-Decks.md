@@ -241,7 +241,7 @@ The _faceTemplate_ examples discussed in the previous section objects consisting
 
 ## Editing decks and cards
 
-Some of the information below is duplicated from the [[Edit-Mode]] discussion about the Properties section of the Menu.
+Some of the information below is duplicated from the [[Edit Widgets|Edit-Mode-Edit-Widgets]] discussion about the Properties section of the Menu.
 
 ### Deck Editor
 

@@ -47,7 +47,7 @@ Each of these widgets has a number of properties that may be configured by the g
 
 Note that there are a number of [global properties for every widget](#global-properties-for-every-widget) that provide defaults for any widget. 
 
-The VirtualTabletop room is 1600x1000px by default. It is then scaled to completely cover the browser window (while keeping the aspect ratio). All pixel values given below in the properties are relative to that room. A game can choose a different board size and shape (for example a square or portrait board) under Game Settings in [[Edit Mode|Edit-Mode#menu-right-sidebar]]; the coordinates below are then relative to that board instead.
+The VirtualTabletop room is 1600x1000px by default. It is then scaled to completely cover the browser window (while keeping the aspect ratio). All pixel values given below in the properties are relative to that room. A game can choose a different board size and shape (for example a square or portrait board) under [[Game Settings|Edit-Mode-Game-Settings]] in Edit Mode; the coordinates below are then relative to that board instead.
 
 
 # Global properties for every widget
