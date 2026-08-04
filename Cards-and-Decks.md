@@ -253,7 +253,7 @@ You can work on several face objects at once: **Ctrl/Cmd+click** an object (on t
 
 The Deck Editor is opened with the "Deck editor" toggle button on the room toolbar or the **Open deck editor** button of a selected deck or card, and closed again with that same toggle button, the **Close** button next to **Card view** in the upper right, or Escape. Edits are applied live with full undo/redo (including its own in-editor history), and everything is still just writing to the same deck JSON described above, so it stays fully compatible with direct JSON editing if you ever want to drop down a level.
 
-See **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]** for a full walkthrough that builds a 16-card deck from scratch using only the Deck Editor.
+See **[[Deck Editor|Deck-Editor]]** for an overview of the editor — how to add a deck, what each area does and what the buttons, tabs and shortcuts are — and **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]** for a full walkthrough that builds a 16-card deck from scratch using only the Deck Editor.
 
 Once a deck is created, decks and cards can be edited in a few different ways.
 

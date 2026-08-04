@@ -14,6 +14,7 @@
  - **[[Dynamic Expressions and using variables|Dynamic-Expressions]]**
  - **[[Math, string, array, color, JSON functions|Computations]]**
  - **[[Cards and Decks]]**
+   - **[[Deck Editor|Deck-Editor]]**
    - **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]**
    - **[[JSON Editor Step By Step Example|Step-by-Step-Example-to-Build-Deck]]**
  - **[[Edit Mode]]**
