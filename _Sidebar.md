@@ -19,6 +19,7 @@
    - **[[JSON Editor Step By Step Example|Step-by-Step-Example-to-Build-Deck]]**
  - **[[Edit Mode]]**
    - **[[Edit Widgets|Edit-Mode-Edit-Widgets]]**
+   - **[[Automations|Edit-Mode-Automations]]**
    - **[[History|Edit-Mode-History]]**
    - **[[JSON|Edit-Mode-JSON]]**
    - **[[Widgets|Edit-Mode-Widgets]]**
