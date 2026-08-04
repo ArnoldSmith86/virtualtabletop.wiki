@@ -1,4 +1,4 @@
-**Automations** is the section of the [[Edit Widgets|Edit-Mode-Edit-Widgets]] panel in which a widget's [[routines|Functions]] are written. It is described on a page of its own because it is a whole editor rather than a list of fields: a routine is built here as a stack of cards, each of which reads as a sentence saying what that step does, instead of as the JSON the room actually stores.
+**Automations** is the section of the [[Edit Widgets|Edit-Mode-Edit-Widgets]] panel in which a widget's [[routines|Functions]] are written. It is its own complete editor rather than a list of fields: a routine is built here as a stack of cards, each of which reads as a sentence saying what that step does, instead of as the JSON the room actually stores.
 
 Everything the section can do can also be done in the [[JSON editor|Edit-Mode-JSON]], and both edit the same properties — every card has a button that opens the routine there, and every change made here lands in the room immediately (use [[History|Edit-Mode-History]] or `Ctrl+Z` to undo). See [[Functions]] for what the operations mean, [[Dynamic Expressions|Dynamic-Expressions]] for `${...}` values and [[Computations]] for what a `var` statement can work out.
 
@@ -56,10 +56,10 @@ Below the name, the operation is written as a sentence: *Move 1 card from deck1 
 
 * The sentence starts with a **drop-down naming the way the operation works** — `FLIP` turns things face down, face up or onwards; `SET` reads *Set / Increase / Decrease / Multiply / Divide / Toggle / Append*. Picking another entry rewrites the parameters that tell the ways apart together with the wording.
 * **Optional parts are only in the sentence while they are in use.** Each carries a ⊖ that takes it back out, and **add option** at the end offers the rest — as the phrase they would add (`n times`, `ignore something`) rather than as a parameter name. Switching one on usually leaves a further drop-down in the sentence for the detail it is about.
-* **A blank says what belongs in it**, in red: a fresh `SET` reads *Set **property** of the picked widgets to **number or text*** rather than showing a `?`.
+* **A blank says what belongs in it**, in red: a fresh `SET` reads *Set **property** of the picked widgets to **number or text***.
 * Values a game usually says in seconds (a `TIMER`, stopping a sound early) are said in seconds here, with the milliseconds the engine stores converted behind the sentence.
 
-Anything the sentence cannot express is still reachable: the **`{}`** button in the corner of a card edits the whole operation as raw JSON.
+Anything the sentence cannot express (although this should be very rare and comes with a warning icon) is still reachable: the **`{}`** button in the corner of a card edits the whole operation as raw JSON.
 
 ### The colors
 
@@ -83,9 +83,9 @@ Clicking a value opens a popup that starts with **the value itself** as an edita
 * **Widgets in the room** — search by id, filter by type, or pick the widget on the table; the type filter also applies to picking (with the type set to *holder*, a click on a card selects the holder it lies on).
 * **Values the routine has** — what earlier operations remember (`COUNT`, `GET`, `VAR`, `CALL`) and the values every routine has, inserted as `${name}`.
 * **Groups of widgets the routine has** — the collections an earlier `SELECT` picked out, plus the ones every routine has.
-* **A property of a widget in the room** — a *Property `name` of `widget`* builder. The name field suggests the properties the chosen widget actually has, and an empty widget field means *this widget*, the one the routine belongs to.
+* **A property of a widget in the room** — a *Property `name` of `widget`* builder. It defaults to the current widget, but that can be changed, and the name field suggests the properties the chosen widget actually has.
 
-A drop-down in the sentence always ends in **something else…**, which is the way to a value the routine only works out while it runs.
+A drop-down in the sentence always ends in **something else…**, which is the way to create a value the routine only works out while it runs.
 
 Popups can be stacked (an ⓘ inside a parameter popup opens another one) and every one of them has a ✕; `Escape` closes only the top-most one.
 
@@ -101,7 +101,7 @@ An `INPUT` dialog is a form, and its `fields` are drawn the same way: one card p
 
 ### When the editor cannot know
 
-Any value of an operation may be a `${...}`, including the ones that decide what the operation does. Where the answer would change with what the reference comes out as, the card says so instead of guessing: an orange **!** names the reference, the parameter it would have been decided from stays visible as a value of its own, nothing is hidden as unused, and every entry of the drop-down says which reference picking it would write over. A parameter the engine no longer wants (a deprecated one) is shown with an orange **!** while a game has it, but is never offered as something to add.
+Any value of an operation may be a `${...}`, including the ones that decide what the operation does. Where the answer would change with what the reference comes out as, the card says so instead of guessing: an orange **!** names the reference, the parameter it would have been decided from stays visible as a value of its own. Nothing is hidden as unused, and every entry of the drop-down says which reference picking it would write over. A parameter the engine no longer wants (a deprecated one) is shown with an orange **!** while a game has it, but is never offered as something to add.
 
 ## Property sets
 
