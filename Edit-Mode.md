@@ -1,14 +1,19 @@
 Edit Mode provides the ability to directly edit the JSON defining all the game elements in a live visual environment. You can add, remove, or edit widgets, execute game elements, and examine debug information that can help you diagnose problems. The images on this page show a mix of light mode and dark mode screen shots.
 
-
 * [[Overview|Edit-Mode#Overview]]
 * [[Top Toolbar|Edit-Mode#Top-toolbar]]
 * [[Menu (Right Sidebar)|Edit-Mode#Menu-right-sidebar]]
-* [[JSON Editor|Edit-Mode#JSON-editor]]
+  * [[Edit Widgets|Edit-Mode#edit-widgets]]
+  * [[History|Edit-Mode#history]]
+  * [[JSON|Edit-Mode#json]]
+  * [[Widgets|Edit-Mode#widgets]]
+  * [[Debug|Edit-Mode#Debug]]
+  * [[Assets|Edit-Mode#assets]]
+  * [[Toolbox|Edit-Mode#toolbox]]
+  * [[Game Settings|Edit-Mode#game-settings]]
 * [[Selecting widgets|Edit-Mode#Selecting-widgets]]
 * [[Widget Toolbar|Edit-Mode#Widget-toolbar]]
 * [[Editing widgets|Edit-Mode#Editing-widgets]]
-* [[Debug|Edit-Mode#Debug]]
 
 ## Overview
 From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit Mode. (Another Ctrl-J will return you to normal game mode as will pressing the X in the blue toolbar at the top.) You will be presented with a screen similar to this (note that the content in red in this graphic is a guide to the sections below describing the different areas, and does not appear in the actual editor):
@@ -75,13 +80,18 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![22](https://github.com/user-attachments/assets/a026824f-bd7c-45c0-b8a6-0188819c7588) Open wiki
 
+
 ## Menu (Right Sidebar)
 
 When clicking on a Menu button in the Right Sidebar, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
 ![Menu](https://github.com/user-attachments/assets/88f07d1b-ee29-42f5-9b72-543751895c88)
 
-* ![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
+* _The separate Tree menu button has been removed._ The widget tree is now built into the JSON Editor's widget switcher bar — open it with the tree button at the top of the JSON display (see [[JSON Editor|Edit-Mode#json-editor]] below).
+
+### Edit Widgets
+
+![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual images, groups of images, or tiles of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
 2. When a widget is selected.
 
@@ -93,54 +103,17 @@ When clicking on a Menu button in the Right Sidebar, the Text Area will be fille
 
 (Note:  Some changes in the deck manager are instant and some require you to push the apply changes button. Instant: adding or removing cards using +/- buttons; card default properties, and card properties if viewing a single card and not the whole deck. Button approval: card layers and edits to cardTypes properties on individual cards.
 
-* ![Menu2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b426ccf3-1b01-4c8e-a160-a46603e7adb3) The Text Area displays the history of the changes made in the room (through Edit Mode and regular game play). The list is not infinite, but should be sufficiently long to fix most issues. Click on any numbered row (that when possible, includes which player made the change and what widget was changed) to return the room to the state after the described action. You can click on a higher numbered row to return to a later state, but only up until a new change is made after returning to a past state. WARNING: the history operation may occasionally glitch. It is a best practice to make regular backups or saved states of your room.
+### History
 
-* ![Menu3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e625e3a2-461b-4bc1-9fae-1efe3fd82ee4) Displays the JSON for the selected widget. More details on viewing and editing JSON are in several of the following sections.
+![Menu2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b426ccf3-1b01-4c8e-a160-a46603e7adb3) The Text Area displays the history of the changes made in the room (through Edit Mode and regular game play). The list is not infinite, but should be sufficiently long to fix most issues. Click on any numbered row (that when possible, includes which player made the change and what widget was changed) to return the room to the state after the described action. You can click on a higher numbered row to return to a later state, but only up until a new change is made after returning to a past state. WARNING: the history operation may occasionally glitch. It is a best practice to make regular backups or saved states of your room.
 
-* ![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) This is a method for adding widgets to the room and for saving to local storage widgets and groups of widgets that are frequently used. More on this at the bottom of this section in [[Widgets Menu Item|Edit-Mode#widgets-menu-item]].
+### JSON
 
-* _The separate Tree menu button has been removed._ The widget tree is now built into the JSON Editor's widget switcher bar — open it with the tree button at the top of the JSON display (see [[JSON Editor|Edit-Mode#json-editor]] below).
+![Menu3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e625e3a2-461b-4bc1-9fae-1efe3fd82ee4) Displays the JSON for the selected widget. More details on viewing and editing JSON are in several of the following sections.
 
-* ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
+#### JSON Editor
 
-* ![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size. After compression, remember to save your variant for the changes to become permanent.
-
-* ![Menu7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Has 3 features.
-1. The first allows you to save the currently selected widget(s) and all of the child widgets to a buffer to transfer them to a different room. To use, go to the room with the widgets you want and select them in the Editor. Then click on the Toolbox menu button. On the following pop-up screen, click on the Save Widgets to Buffer button. Then go to the room you want (using the same browser, but it can be in a different tab), then click the Put Widgets into the Game button. If you click it more than once, the widgets will not be duplicated.
-2. The second allows you to search and replace text on all widgets in the room. Use this to change the name of a property or its value every place it appears in the room. Match case and Match whole word are checked by default. Use caution making changes without those buttons checked as you could inadvertently make changes in places you did not intend. You should usually be able to use the history Menu button to undo the changes.
-3. The third allows you to align a group of selected widgets in a circle.
-
-* ![Menu8](https://github.com/user-attachments/assets/135303f7-8bd1-49c1-ac4e-d01015edb37f) Has 4 features.
-1. Board Settings lets you set the size of the play area for the game variant instead of the default 1600 × 1000. Enter a width and a height (each between 100 and 10000), or pick one of the presets (16:10, 16:9, 4:3, 1:1, 10:16), use the swap button to turn the board between landscape and portrait, and click Apply. This decides the board's *shape*, not how big it looks: the whole board is always scaled to fit each player's window, and widget `x`, `y`, `width` and `height` are measured on this grid. Existing widgets keep their coordinates, so anything past a new, smaller edge is cut off — the panel warns you which widgets that would be. The setting is saved with the game and applies immediately for everyone in the room; Reset to default removes it again. On a board whose shape closely matches the player's window, the toolbar can be hidden with a button, and a thin strip at the left edge of the window brings it back.
-2. If [[Legacy Mode]] is active for the current game, a Legacy Mode section will be displayed. The yellow circle notification next to the gear icon shows how many legacy modes are currently active.
-3. UI settings allows you to change how other players' cursor indicators appear for the game variant. The same setting is used for all players.
-4. Global Room CSS allows custom CSS to be applied throughout the game variant. This uses traditional CSS syntax rather than the syntax needed for JSON. You can see samples of this at [[Useful Global CSS Snippets]].
-
-### Widgets Menu Item
-
-When you click on ![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) you get a system for adding and managing widgets that looks like the following:
-
-![Widgets Overview](https://github.com/user-attachments/assets/f8fdb435-842e-44c3-881f-f8c38139c3ba)
-
-At the top, you get a legend explaining the orange lightning bolt and the red star. The red star is just a visual reminder that normally there will only be one of those kinds of widgets in a room. The orange lightening bolt means that a routine will be triggered when the widget is added to the room. For example, game pieces trigger a routine to choose a color. Also at the top is a "Filter" search bar. Typing in that bar will limit the results displayed. The filter works on both the name of the widget and the type of widget. Finally, next to the search bar are 4 icons. The first one displays the widgets in a list, as in the image above. The second icon displays the widgets in a grid, as in the following:
-
-![Widget Grid](https://github.com/user-attachments/assets/af6d2413-9f99-46db-944f-15366e06eb97)
-
-The third icon in the top area ![Save](https://github.com/user-attachments/assets/a3d71274-6cd1-4b00-a816-35033b0757b3) will save whatever widget or widgets are currently selected. The last icon in the top area ![Edit](https://github.com/user-attachments/assets/f50f305c-3336-4b7d-b2a2-5920a2d12427) allows editing of widget information as well as uploading and downloading of widgets. When clicked, the display changes to something like this:
-
-![Widget Edit](https://github.com/user-attachments/assets/e771c0ed-cadf-480c-9df3-8ff53b226fea)
-
-Below the top area are two large blue bars: "On The Server" and "In Local Storage". The widgets on the server are the same ones that can be added from the Add Widget overlay. You cannot edit or change these in any way. If you have clicked the pen edit icon, you can download them using the download button to the right of the widget.
-
-Widgets that you have saved or uploaded from saved files are in the "In Local Storage" area. At the right edge of that blue bar are sort buttons that allow you to sort widgets by time, name, or type in ascending or descending order. You can also create a group of widgets that will be arranged and maintained within their own group. To create a group, drag and drop a widget from the list onto the "+ New Group" label and give the group a name. To add more widgets to that group, drag and drop them from the list onto the group name. Groups will be indicated with dark gray bars. A double line separates the last group from the individual widgets. Once a widget is in a group, it can be dragged to another group but cannot be put back into the list of individual widgets. When sorting, groups are sorted in the same way with the buttons, but will always be listed at the top before individual widgets. Note that these groups are for organizing how the widgets are displayed, like a folder. The widgets still must be individually added to a room. If you want several widgets actually combined into a single widget for purposes of adding to a room, select multiple widgets in the editor before pressing the save icon. They will be listed as a single widget (you should consider changing the name to reflect this), but all of them get added to the room together.
-
-When the pen edit icon is pressed, for widgets in local storage you get several options. You can change the name of a group or widget by typing a new name. You can check the box as a reminder that the widget is "Unique" (and give it a red star in the display). You can delete the widget from the saved widgets (but not the room!) by clicking on the trash can icon. You can download an individual widget to a .json file by clicking on the download arrow icon to the right of the widget. You can download all of the widgets in local storage to a single .json file by clicking on the download arrow icon at the right of the blue bar for "In Local Storage". You can upload a .json file by clicking on the upload arrow icon.
-
-To add a widget to the room, you can click on the plus icon to the right of the widget. This will place the widget in the room at pre-defined coordinates; for custom widgets, this is the x/y values when the widget was saved. You can also drag and drop a widget to any location you want. Widgets get an `id` based on the `id` of the widget as it was saved. If more than one widget of the same type is added, then subsequent widgets get a 1, 2, 3, etc. added to the end of their `id`. If you want to create a widget that triggers a routine when it is added to the room in edit mode, put a `editorAddToRoomRoutine` on the widget before you save it. It will appear in orange in the JSON unlike other routines. It will be saved with the widget in local storage, but `editorAddToRoomRoutine` will trigger and then erased from the widget when it is put into the room. This routine type is only for edit mode and not for play mode.
-
-## JSON Editor
-
-### Widget switcher (breadcrumbs, history and tree)
+##### Widget switcher (breadcrumbs, history and tree)
 
 At the very top of the JSON display is a widget switcher bar that keeps the current widget's context visible and makes it quick to jump between widgets:
 
@@ -187,6 +160,105 @@ The advantage to using this button over the grid (see the [[Widget Toolbar|Edit-
 ![9](https://github.com/user-attachments/assets/b3333db7-f5e9-4ce9-b323-80cacd6c498c) Show colors in SVG image. When a basic widget with an SVG image is selected, this button becomes active. Note, it will not work with decks or other situations where the `image` property is inside an array or object and is not directly on the widget. Click it to open a display listing the colors in the SVG widget that can be modified by `svgReplaces`. Click on a color to create a placeholder within the `svgReplaces` property.
 
 Below that group of buttons and before the long list of wide rectangular buttons is an area that says "Press or hold `Tab` to search." If the cursor is in the JSON edit text area, then pressing or holding the `tab` button on the keyboard or clicking that visual indication of the `tab` button will bring up a filter. Typing when `tab` is activated will search for other widget `id`s in the room, will search the currently active widget for JSON text, and will filter the list of available buttons.
+
+### Widgets
+
+![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) This is a method for adding widgets to the room and for saving to local storage widgets and groups of widgets that are frequently used. More on this at the bottom of this section in [[Widgets Menu Item|Edit-Mode#widgets-menu-item]].
+
+#### Widgets Menu Item
+
+When you click on ![Widgets](https://github.com/user-attachments/assets/d1db7a92-8675-4c73-8fbf-3741c4b383d2) you get a system for adding and managing widgets that looks like the following:
+
+![Widgets Overview](https://github.com/user-attachments/assets/f8fdb435-842e-44c3-881f-f8c38139c3ba)
+
+At the top, you get a legend explaining the orange lightning bolt and the red star. The red star is just a visual reminder that normally there will only be one of those kinds of widgets in a room. The orange lightening bolt means that a routine will be triggered when the widget is added to the room. For example, game pieces trigger a routine to choose a color. Also at the top is a "Filter" search bar. Typing in that bar will limit the results displayed. The filter works on both the name of the widget and the type of widget. Finally, next to the search bar are 4 icons. The first one displays the widgets in a list, as in the image above. The second icon displays the widgets in a grid, as in the following:
+
+![Widget Grid](https://github.com/user-attachments/assets/af6d2413-9f99-46db-944f-15366e06eb97)
+
+The third icon in the top area ![Save](https://github.com/user-attachments/assets/a3d71274-6cd1-4b00-a816-35033b0757b3) will save whatever widget or widgets are currently selected. The last icon in the top area ![Edit](https://github.com/user-attachments/assets/f50f305c-3336-4b7d-b2a2-5920a2d12427) allows editing of widget information as well as uploading and downloading of widgets. When clicked, the display changes to something like this:
+
+![Widget Edit](https://github.com/user-attachments/assets/e771c0ed-cadf-480c-9df3-8ff53b226fea)
+
+Below the top area are two large blue bars: "On The Server" and "In Local Storage". The widgets on the server are the same ones that can be added from the Add Widget overlay. You cannot edit or change these in any way. If you have clicked the pen edit icon, you can download them using the download button to the right of the widget.
+
+Widgets that you have saved or uploaded from saved files are in the "In Local Storage" area. At the right edge of that blue bar are sort buttons that allow you to sort widgets by time, name, or type in ascending or descending order. You can also create a group of widgets that will be arranged and maintained within their own group. To create a group, drag and drop a widget from the list onto the "+ New Group" label and give the group a name. To add more widgets to that group, drag and drop them from the list onto the group name. Groups will be indicated with dark gray bars. A double line separates the last group from the individual widgets. Once a widget is in a group, it can be dragged to another group but cannot be put back into the list of individual widgets. When sorting, groups are sorted in the same way with the buttons, but will always be listed at the top before individual widgets. Note that these groups are for organizing how the widgets are displayed, like a folder. The widgets still must be individually added to a room. If you want several widgets actually combined into a single widget for purposes of adding to a room, select multiple widgets in the editor before pressing the save icon. They will be listed as a single widget (you should consider changing the name to reflect this), but all of them get added to the room together.
+
+When the pen edit icon is pressed, for widgets in local storage you get several options. You can change the name of a group or widget by typing a new name. You can check the box as a reminder that the widget is "Unique" (and give it a red star in the display). You can delete the widget from the saved widgets (but not the room!) by clicking on the trash can icon. You can download an individual widget to a .json file by clicking on the download arrow icon to the right of the widget. You can download all of the widgets in local storage to a single .json file by clicking on the download arrow icon at the right of the blue bar for "In Local Storage". You can upload a .json file by clicking on the upload arrow icon.
+
+To add a widget to the room, you can click on the plus icon to the right of the widget. This will place the widget in the room at pre-defined coordinates; for custom widgets, this is the x/y values when the widget was saved. You can also drag and drop a widget to any location you want. Widgets get an `id` based on the `id` of the widget as it was saved. If more than one widget of the same type is added, then subsequent widgets get a 1, 2, 3, etc. added to the end of their `id`. If you want to create a widget that triggers a routine when it is added to the room in edit mode, put a `editorAddToRoomRoutine` on the widget before you save it. It will appear in orange in the JSON unlike other routines. It will be saved with the widget in local storage, but `editorAddToRoomRoutine` will trigger and then erased from the widget when it is put into the room. This routine type is only for edit mode and not for play mode.
+
+### Debug
+
+![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
+
+
+If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Then make sure the Debug button on the Menu is active. Uncheck the box in the top right that says "Clear after each interaction." Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
+
+![JSON2](https://github.com/user-attachments/assets/80a6078f-45ac-4af5-bd2f-aacff06df856)
+
+The first line indicates that what follows is the `clickRoutine` for the `1Pbtn` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. The information on each line tells you what was done, and what the results were. 
+ After the lines of that `clickRoutine`, you can see the `clickRoutine` for the `letter J` widget. Since you activated 2 clickRoutines for this example, the Debug shows the output of both of them. Take a look at the `letter J` entry. The first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection. At the end of the line, in grey, is the time in milliseconds that it took to complete the operation. If you notice lag time in your room during routine execution, you can look at these times to get an idea of where the slowdown is taking place.
+
+You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line in the `letter J` debug information produces:
+
+![JSON 3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4f7bcb05-fbe9-4ea3-9cc4-534faeb441d5)
+
+Here you can see what happened when the `letter J` routine caused a click on each button in the `DEFAULT` collection (in this case, the `mainCheck` button). The purpose of this routine is to check if the guessed letter is in fact in the word, and to fill the appropriate blanks with the letter if it matches.
+
+Next, note that the `CLICK` function in the `letter J` `clickRoutine` has no explicit parameters. To see how this function was interpreted, click on the line labeled "Original and applied operation". This shows you the function as it appears in the JSON together with the fully expanded version:
+
+![JSON 4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/f69c22bd-efb0-4d16-9d74-2ee201b17187)
+
+If the original function invocation had had a variable expansion, for example
+```
+    {
+      "func": "CLICK",
+      "count": "${number}"
+    }
+```
+then the applied operation would show you what value had been substituted for `${number}`.
+
+If you also click on the final line in the `CLICK` function invocation, labeled "Variables and collections afterwards", you will see all the variables and collections that are defined at the end of that function invocation:
+
+![JSON 5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/38f25985-c1df-4167-8893-edf867d8a33f)
+
+Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `SET` function of the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
+
+![JSON 6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b3c059e6-ae32-473f-9df0-044675e76f7a)
+
+From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
+
+Below the routine execution area there is a game validation table. The table checks for a variety of possible errors that may not show up when playing a game or when examining routine debug statements. In this game, there are multiple reports of "unrecognized and seemingly unused) property. This means that there are properties on the identified widgets that are not used by any routine. That is not necessarily a problem, but it would be a good practice to remove those unnecessary properties. Many games that were implemented before 2026, like Hangman in this example, will have validation issues like this that do not impact the operation of the game.
+
+The messages in the table will indicate various types of problems that may exist. For example: there could be an undefined collection or variable, there may be cards in the deck that have not been added to the room, widgets that are mentioned in routines but are missing, properties in deck "faceTemplates" that are both directly set and in the "dynamicProperties", and other problems. Also, if you have both the debug and the JSON menu buttons selected and are looking at both at the same time, then clicking on a widget in the table will take you to that widget and to the line with the problem.
+
+The validation table is updated as changes are made in the room. However, if the validation code starts to slow things down it will detect that and you will see a button like the one below instead. Press it to run the validation code and update the table.
+
+![Debug Validation Button](https://github.com/user-attachments/assets/0349beed-65fe-4a88-8b3f-cecbc611a34e)
+
+Finally, if there are no validation errors being reported, you get this message:
+
+![Debug Validation Green](https://github.com/user-attachments/assets/2ac19693-06cd-4c9f-9eb4-78d8ad2a83d1)
+
+
+### Assets
+
+![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size. After compression, remember to save your variant for the changes to become permanent.
+
+### Toolbox
+
+![Menu7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Has 3 features.
+1. The first allows you to save the currently selected widget(s) and all of the child widgets to a buffer to transfer them to a different room. To use, go to the room with the widgets you want and select them in the Editor. Then click on the Toolbox menu button. On the following pop-up screen, click on the Save Widgets to Buffer button. Then go to the room you want (using the same browser, but it can be in a different tab), then click the Put Widgets into the Game button. If you click it more than once, the widgets will not be duplicated.
+2. The second allows you to search and replace text on all widgets in the room. Use this to change the name of a property or its value every place it appears in the room. Match case and Match whole word are checked by default. Use caution making changes without those buttons checked as you could inadvertently make changes in places you did not intend. You should usually be able to use the history Menu button to undo the changes.
+3. The third allows you to align a group of selected widgets in a circle.
+
+### Game Settings
+
+![Menu8](https://github.com/user-attachments/assets/135303f7-8bd1-49c1-ac4e-d01015edb37f) Has 4 features.
+1. Board Settings lets you set the size of the play area for the game variant instead of the default 1600 × 1000. Enter a width and a height (each between 100 and 10000), or pick one of the presets (16:10, 16:9, 4:3, 1:1, 10:16), use the swap button to turn the board between landscape and portrait, and click Apply. This decides the board's *shape*, not how big it looks: the whole board is always scaled to fit each player's window, and widget `x`, `y`, `width` and `height` are measured on this grid. Existing widgets keep their coordinates, so anything past a new, smaller edge is cut off — the panel warns you which widgets that would be. The setting is saved with the game and applies immediately for everyone in the room; Reset to default removes it again. On a board whose shape closely matches the player's window, the toolbar can be hidden with a button, and a thin strip at the left edge of the window brings it back.
+2. If [[Legacy Mode]] is active for the current game, a Legacy Mode section will be displayed. The yellow circle notification next to the gear icon shows how many legacy modes are currently active.
+3. UI settings allows you to change how other players' cursor indicators appear for the game variant. The same setting is used for all players.
+4. Global Room CSS allows custom CSS to be applied throughout the game variant. This uses traditional CSS syntax rather than the syntax needed for JSON. You can see samples of this at [[Useful Global CSS Snippets]].
 
 ## Selecting widgets
 
@@ -265,53 +337,3 @@ If your edits produce syntactically invalid JSON, the changes will not take effe
 [[/images/error.png|Error screen]]
 
 When this happens, entering Ctrl-space will move the cursor to the most likely location of the error. Generally this is a nesting error, or an extra or missing comma or quote mark.
-
-## Debug
-
-If you want to follow along with this portion of the documentation in a live room, load up the Hangman game from the Public Library. Click on Edit Mode. Then make sure the Debug button on the Menu is active. Uncheck the box in the top right that says "Clear after each interaction." Start a game by pressing the "1 player button" (using the mouse button that you have set to interact in game mode), then press the "J" button. You should see the screen below (this may vary slightly depending on what other Menu buttons you have active, but in the screenshot below, only the Debug button is active):
-
-![JSON2](https://github.com/user-attachments/assets/80a6078f-45ac-4af5-bd2f-aacff06df856)
-
-The first line indicates that what follows is the `clickRoutine` for the `1Pbtn` widget. Each line after that is a single function in that routine; by comparing with the text at the right, you can see that this is the case. The information on each line tells you what was done, and what the results were. 
- After the lines of that `clickRoutine`, you can see the `clickRoutine` for the `letter J` widget. Since you activated 2 clickRoutines for this example, the Debug shows the output of both of them. Take a look at the `letter J` entry. The first line inverts the `clickable` property for the widgets in `thisButton` (which contains only `letter J`), while the second line puts the widget `mainCheck` into the `DEFAULT` collection. At the end of the line, in grey, is the time in milliseconds that it took to complete the operation. If you notice lag time in your room during routine execution, you can look at these times to get an idea of where the slowdown is taking place.
-
-You can get more detail on any of these operations by clicking on a line with a triangle on it. For example, clicking on the final line in the `letter J` debug information produces:
-
-![JSON 3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/4f7bcb05-fbe9-4ea3-9cc4-534faeb441d5)
-
-Here you can see what happened when the `letter J` routine caused a click on each button in the `DEFAULT` collection (in this case, the `mainCheck` button). The purpose of this routine is to check if the guessed letter is in fact in the word, and to fill the appropriate blanks with the letter if it matches.
-
-Next, note that the `CLICK` function in the `letter J` `clickRoutine` has no explicit parameters. To see how this function was interpreted, click on the line labeled "Original and applied operation". This shows you the function as it appears in the JSON together with the fully expanded version:
-
-![JSON 4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/f69c22bd-efb0-4d16-9d74-2ee201b17187)
-
-If the original function invocation had had a variable expansion, for example
-```
-    {
-      "func": "CLICK",
-      "count": "${number}"
-    }
-```
-then the applied operation would show you what value had been substituted for `${number}`.
-
-If you also click on the final line in the `CLICK` function invocation, labeled "Variables and collections afterwards", you will see all the variables and collections that are defined at the end of that function invocation:
-
-![JSON 5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/38f25985-c1df-4167-8893-edf867d8a33f)
-
-Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `SET` function of the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
-
-![JSON 6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b3c059e6-ae32-473f-9df0-044675e76f7a)
-
-From this, you can find, from the red text, the offending statement, together with an explanation of what is wrong. If the erroneous statement is nested within some routines or other nested construct, the expandable arrows for the ancestors of that statement will be red as well. This allows you to quickly locate any erroneous statements.
-
-Below the routine execution area there is a game validation table. The table checks for a variety of possible errors that may not show up when playing a game or when examining routine debug statements. In this game, there are multiple reports of "unrecognized and seemingly unused) property. This means that there are properties on the identified widgets that are not used by any routine. That is not necessarily a problem, but it would be a good practice to remove those unnecessary properties. Many games that were implemented before 2026, like Hangman in this example, will have validation issues like this that do not impact the operation of the game.
-
-The messages in the table will indicate various types of problems that may exist. For example: there could be an undefined collection or variable, there may be cards in the deck that have not been added to the room, widgets that are mentioned in routines but are missing, properties in deck "faceTemplates" that are both directly set and in the "dynamicProperties", and other problems. Also, if you have both the debug and the JSON menu buttons selected and are looking at both at the same time, then clicking on a widget in the table will take you to that widget and to the line with the problem.
-
-The validation table is updated as changes are made in the room. However, if the validation code starts to slow things down it will detect that and you will see a button like the one below instead. Press it to run the validation code and update the table.
-
-![Debug Validation Button](https://github.com/user-attachments/assets/0349beed-65fe-4a88-8b3f-cecbc611a34e)
-
-Finally, if there are no validation errors being reported, you get this message:
-
-![Debug Validation Green](https://github.com/user-attachments/assets/2ac19693-06cd-4c9f-9eb4-78d8ad2a83d1)
