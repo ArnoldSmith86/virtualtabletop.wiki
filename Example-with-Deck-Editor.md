@@ -23,7 +23,7 @@ Let's assume you want a deck of square cards that has 4 solid color backgrounds 
 <img width="1088" height="656" alt="image" src="https://github.com/user-attachments/assets/fdf23a21-747f-4907-9bc4-0a9b4a83bd1b" />
 
 9. The previous step added the VTT logo image. Now we need to adjust it. To change the color, on the right under the “Face object 2 (icon)” use the text value field to enter “#1f5ca6”. Then you can change the position by entering 0 for “x” and “y” or by dragging the icon in the center of the screen by the drag handle (the last icon on the blue toolbar attached to the icon) until it reaches 0,0. Then you can use the increase size handle (the middle one on the toolbar) until it reaches 100 or type 100 in the “size” property. The back face of the card is complete.
-<img width="1338" height="690" alt="image" src="https://github.com/user-attachments/assets/92527d50-1d7c-499e-a066-35637b2e1ecd" />
+<img width="669" height="345" alt="image" src="https://github.com/user-attachments/assets/92527d50-1d7c-499e-a066-35637b2e1ecd" />
 
 10. On the left side, click on “Face 1 (front)”. On the right side, the “Face” tab should be highlighted. Create a 1px border with radius 8 like you did for the front.
 <img width="385" height="273" alt="image" src="https://github.com/user-attachments/assets/2957e777-0d27-4ed2-85ec-7392da04c2c0" />
