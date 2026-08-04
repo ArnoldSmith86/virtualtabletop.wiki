@@ -137,7 +137,7 @@ Only shown for the types that have behavior properties of their own: a die's rol
 
 The routines of the widget — *click*, *double-click*, *property changed*, *widget enters*, *widget leaves*, *game starts*, *any widget changed* and any custom one — and the property sets that automate a widget without a routine (`onEnter`, `onLeave`, `resetProperties`). Each routine folds open into a visual editor in which every operation is a card reading as a sentence, and every row also has a button that switches the sidebar to the [[JSON editor|Edit-Mode-JSON]] with the caret already on that routine.
 
-This section is big enough to have a page of its own: see **[[Automations|Edit-Mode-Automations]]** for how to use it, and [[Functions]] for the routine language itself.
+This section has its own page: see **[[Automations|Edit-Mode-Automations]]** for how to use it, and [[Functions]] for the routine language itself.
 
 ### Other properties
 
