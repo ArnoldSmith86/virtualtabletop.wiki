@@ -1,4 +1,4 @@
-**Edit Widgets** is the top button of the Edit Mode Menu (right sidebar). It is the visual property editor: where a widget sits, what it shows, what it looks like and what it is linked to can all be set here without editing JSON directly. What the panel shows depends entirely on what is selected, so it is described below in that order — nothing selected, one widget selected, several widgets selected.
+**Edit Widgets** is the top button of the Edit Mode Menu (right sidebar). It is the visual property editor: where a widget sits, what it shows, what it looks like and what it is linked to can all be set here without editing JSON directly. What the panel shows depends entirely on what is selected, so it is described below in that order — [nothing selected](#nothing-selected), [one widget selected](#one-widget-selected), [several widgets selected](#several-widgets-selected).
 
 The tab used to be called *Properties*, and it used to be where custom decks were generated. Both have changed: deck creation now lives in the [[Deck Editor|Cards-and-Decks#deck-editor]], and the panel is a full type-aware editor rather than a flat list of properties.
 
