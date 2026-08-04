@@ -1,6 +1,6 @@
 The **Deck Editor** is a visual tool for building and editing decks without touching the deck's JSON. Everything it does is written into the same `cardDefaults`, `cardTypes` and `faceTemplates` structures described in [[Cards and Decks]], so a deck built here stays fully editable in the [[JSON editor|Edit-Mode-JSON]] and vice versa.
 
-For hands-on walkthroughs see **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]** (builds a 16-card deck from scratch) and **[[JSON Editor Step By Step Example (deprecated)|Step-by-Step-Example-to-Build-Deck]]**.
+For hands-on walkthroughs see **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]** (builds a 16-card deck from scratch). If you want to see how this is done in raw JSON, see **[[JSON Editor Step By Step Example|Step-by-Step-Example-to-Build-Deck]]**, but that demo will not be maintained as current.
 
 ## Opening and closing the editor
 
