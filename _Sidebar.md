@@ -16,7 +16,7 @@
  - **[[Cards and Decks]]**
    - **[[Deck Editor Step By Step Example|Example-with-Deck-Editor]]**
    - **[[JSON Editor Step By Step Example (deprecated)|Step-by-Step-Example-to-Build-Deck]]**
- - **[[Editing JSON]]**
+ - **[[Edit Mode]]**
    - **[[Edit Widgets|Edit-Mode-Edit-Widgets]]**
    - **[[History|Edit-Mode-History]]**
    - **[[JSON|Edit-Mode-JSON]]**
