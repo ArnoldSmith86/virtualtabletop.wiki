@@ -131,7 +131,7 @@ A class or selector gets its own folding section — type it into the **new clas
 
 ### Behavior
 
-Only shown for the types that have behavior properties of their own: a die's roll and swap times, a holder's *Align dropped widgets* / *Prevent piles* / *Children per owner*, a pile's snap range and card stacking.
+Only shown for the types that have behavior properties of their own: a die's roll and swap times, a holder's *Align dropped widgets* / *Prevent piles* / *Children per owner*, a pile's snap range and card stacking. A widget that takes other widgets in also has its **drop limit** here (for a holder or a line it sits with *Target widgets* instead), and a pile with a limit adds *Show the limit on the handle*, which makes the handle read "2/3" instead of "2".
 
 ### Automations
 
