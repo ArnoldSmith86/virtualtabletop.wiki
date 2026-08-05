@@ -70,6 +70,8 @@ Because where a widget may end up is part of where it is, Position also contains
 
 The switches that decide how the widget behaves under the mouse and whether it is visible at all: **Clickable**, **Enlarge**, **Ignore zoom**, **Hide other players' cursors**, **Only visible in edit mode** (this is `display: false` — for a widget that is part of the game's machinery rather than something players should see), **In holder, overlap siblings** and **In holder, ignore "on leave" properties**. Only the ones that differ from the default are named in the collapsed header.
 
+Next to the *Clickable* switch — which decides whether it plays at all — sits the **Click sound** row (`clickSound`). It names the chosen sound next to a speaker chip and plays it back (▶/⏹); expanding it offers **Sound library…** (an overlay listing the sound effects that ship with VTT, grouped by pack, searchable by name and previewable before picking), **Upload sound…** and a plain url/path field, plus the usual *Remove value*. It works across a multi-selection, and the collapsed header names the sound.
+
 #### Widget's links
 
 [[/images/editwidgets-links.png|The Widget's links sub-section]]
