@@ -59,7 +59,19 @@ Active Game is the second button on the menu sidebar. When playing a game, VTT h
 
 ## The Player list
 
-The third button on the menu sidebar displays the Player List. This list shows all unique player IDs of everyone that has been in the room. Your personal player name is at the top in the area labeled "Me."  Currently active, in the room, players are in bold, bright text in the area labeled "Other Players."  The non-bold player names have been in the room, but are not currently in it. A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop-up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+The third button on the menu sidebar displays the Player List, a table of everyone that has been in the room. Each row is one connection - every browser tab that has the room open counts as one connection of a player, so a player with several tabs open has several rows sharing one name and color cell. Your own connection is highlighted, and players that are currently not in the room are greyed out as "not connected". A player can customize their name by clicking on the text by their default assigned name ("Guest" followed by 3 random numbers). Players can also change their color by clicking on the color icon by their name and then choosing a color in the pop-up screen that follows.  This color is displayed to everyone else in the room when the user moves the mouse or clicks/touches the screen.
+
+Each row has buttons for the actions of that player:
+
+* **Rename** (pencil) puts the cursor in the name field. Renaming a player also updates every reference to the old name in the game, so seats they are sitting in, widgets they own and canvases they painted on follow them to the new name.
+* **View** (eye) switches only your own browser tab to that player, without changing anything in the game - you then see the table from their perspective, including their hand and their seat. It is not offered for a player who is connected and taking part in the game, since that would reveal their hand to you.
+* **Remove** (trash can) takes a player that is not connected off the list. If parts of the game still belong to them, it asks first; what belongs to them stays in the game and is picked up again by a player of the same name.
+
+Below the table, the *Add a player* row creates an additional player that shares your device, and the *Invite* row shares the room URL so other players can join from their own device (see [[Sharing Games|Sharing-Games]]).
+
+### Hotseat play
+
+To play with several people on one device, add each of them with the *Add a player* row, then use the **View** button to switch the browser tab to whoever's turn it is: take a seat, view the next player, take their seat, and so on. Viewing never changes the game state, so it is safe in any game. If you have the room open in more than one tab, adding a player switches the current tab to them right away, so every tab can be its own player.
 
 Some games display player names in the position they have chosen to "sit" in by clicking on a seat widget or other object in the game room. Having customized player names will help identify the players to one another. In other games, players type their name in to a designated space on the screen. In that case, the player name from this player list screen will not be used.
 
