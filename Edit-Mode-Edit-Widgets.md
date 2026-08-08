@@ -11,6 +11,8 @@ Two things apply everywhere in this tab:
 
 With no widget selected the panel is just a starting point: **Add a new widget** opens the same "Add widget" overlay as the `+` button of the top toolbar, and **Open deck editor** opens the [[Deck Editor|Cards-and-Decks#deck-editor]] on the most relevant deck of the game.
 
+This is also the state Edit Mode starts in the first time you open it: the panel opens by itself so it is on screen without having to find the Menu button for it (see [[Editing JSON]]). Click a widget in the room to fill it, or close the panel with the **x** button in its top right corner.
+
 ## One widget selected
 
 Select a widget (click it, or drag a selection rectangle around it) and the panel fills with an editor built for that widget's type. It always starts with the widget's type and its `id` — the `id` is editable here — and is then split into blue **sections**, some of which contain grey **collapsible sub-sections**.
