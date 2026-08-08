@@ -10,8 +10,6 @@ From the game screens, pressing either Edit Mode or Ctrl-J will enter the Edit M
 
 The room with the Game Area takes up the left-hand portion of the screen. Above it is the Top Toolbar with a blue background and white icons. To its right is the Text Display Area, which is currently empty. Following that is a column of icons and clickable buttons with blue and white text called the Widget Buttons area. This is only displayed when showing JSON. On the far right is the Menu. Each of these areas is described below or, for the individual Menu buttons, in the other subsections of [[Editing JSON]].
 
-The very first time you enter Edit Mode, the **[[Edit Widgets|Edit-Mode-Edit-Widgets]]** panel opens by itself next to the room, so that the editor does not start out as just the room and a column of icons. It opens only as wide as it needs to be, leaving most of the screen to the room, and only where the panel and the room fit side by side — on narrow windows, or on a portrait window showing a landscape board, nothing is opened. Every module has an **x** button to close it; once you have opened or closed panels yourself, Edit Mode remembers that instead and reopens exactly what you left open.
-
 When zoomed in, hold the Spacebar and drag with the primary mouse button to pan the Game Area. You can start the drag anywhere, including over a movable widget; the widget will not move and a selection rectangle will not be created.
 
 ## Top Toolbar
