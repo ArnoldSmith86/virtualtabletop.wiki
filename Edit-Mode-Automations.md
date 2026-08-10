@@ -87,7 +87,9 @@ Clicking a value opens a popup that starts with **the value itself** as an edita
 
 A drop-down in the sentence always ends in **something else…**, which is the way to create a value the routine only works out while it runs.
 
-Popups can be stacked (an ⓘ inside a parameter popup opens another one) and every one of them has a ✕; `Escape` closes only the top-most one.
+Popups can be stacked (an ⓘ inside a parameter popup opens another one) and every one of them has a ✕; `Escape` closes only the top-most one. While a popup is open, the chip it belongs to is outlined, and the popup keeps to the space above or below it so the sentence it is about stays readable.
+
+A popup belongs to the widget being edited, so it also closes as soon as the editor moves on to another one — you click a different widget in the room, the edited widget is deleted or undone, or another game is loaded. The pickers that only write their value when the popup goes away (color, icon, sound, key/value pairs, lists of strings) still apply what was picked, to the widget it was picked on; the editor says so with a short note in the corner of the panel, which also tells you where the value was dropped because that widget is gone. **Pick in the room** is not the editor moving on: while it is armed the button reads *Click a widget in the room…* and a click in the room fills the parameter with the popup still open.
 
 ### Moving operations around
 
