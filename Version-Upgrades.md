@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v22 (implemented 2026-08-10)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#3104](https://github.com/ArnoldSmith86/virtualtabletop/pull/3104)
+
+`dragLimit` can now describe its area with expressions and conditions instead of only four fixed numbers (see [[Widgets#global-properties-for-every-widget]]). As part of that, a side written explicitly as `null` (`"dragLimit": { "minX": null }`) means "no limit on that side" rather than clamping at 0 as it used to. The file updater writes the 0 into games that were saved with such a `null`, so they keep the limit they had; only a `null` written from now on lifts the limit.
+
 ## v21 (implemented 2026-02-12)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#2634](https://github.com/ArnoldSmith86/virtualtabletop/pull/2634)
