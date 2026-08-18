@@ -370,8 +370,6 @@ If you just want a complete, standard deck without configuring it yourself, the 
 
 You will see a preview of each available deck. Currently there are eight: standard playing cards (52 plus 2 jokers), Spanish, German and Swiss (Jass) suited cards, tarot, hanafuda, mahjong tiles, and double-six dominoes. Click a preview to select it, and its name, a short description and its attribution will appear below. Then click the green **Add to Game** button to add the deck widget together with all of its cards (with the correct per-tile counts, e.g. for mahjong).
 
-The cards of the standard deck carry the same sorting properties as the standard deck from the add widget overlay: `suit`, `suitColor`, `suitAlt`, `rank`, `rankA` and `rankFixed`, with the same values, so a routine can [[SORT|Functions#sort]] a hand or a pile by suit, by suit color, by alternating suit colors or by rank (ace low, ace high, or one fixed order for the whole deck) just like the card games in the public library do. The other seven decks use their own convention instead (a numeric `suit` and `order` plus a readable `rank`), so sorting them by `rank` gives `1, 10, 11, 12, 2, …`.
-
 These decks work offline like all other bundled assets, and you can edit them afterwards exactly like any other deck (see the sections below and [[Cards and Decks]]).
 
 ## Import Tabletop Simulator decks
