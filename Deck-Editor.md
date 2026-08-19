@@ -14,7 +14,7 @@ Click **Add New Deck** in the top bar (or the **+** on the *All Cards* tab). The
 
 * **New blank deck** – an empty deck you design here. Pick a card size (Default 103×160, Small, Poker, Tarot, Large, Wide, Square tile 100×100, Token), optionally type an `id`, and click **Create empty deck**. You get two faces — face 0 (back) and face 1 (front) — and one card type.
 * **Use an existing deck** – a deck from the public library, a ready-made traditional deck (playing cards, Spanish/German/Swiss suits, tarot, hanafuda, mahjong, dominoes) or an import from Tabletop Simulator.
-* **Create a custom deck** – generate the cards from *suits and ranks*, from *one image per card*, from *a front and a back image per card*, or from *text cards*. These are described in detail on the [[Deck Editor Step By Step Example|Example-with-Deck-Editor]] page.
+* **Create a custom deck** – generate the cards from *suits and ranks*, from *one picture per card*, from *one picture with all the cards on it*, from *a front and a back image per card*, or from *text cards*. These are described in detail on the [[Deck Editor Step By Step Example|Example-with-Deck-Editor]] page.
 
 Two checkboxes at the bottom apply to all of them and are on by default: a **card holder** that the deck and its cards are put into, and a **reset button** that gathers the cards back, turns them face down and shuffles (only available together with a holder). Without a holder the cards go into a pile in the middle of the table.
 

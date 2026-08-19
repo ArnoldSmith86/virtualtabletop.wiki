@@ -88,9 +88,24 @@ Each design only writes the card type properties it actually uses; the pip layou
 
 Once you are satisfied with the options, click the green **+ Add to Game** button. The deck and its cards are created just like any hand-built deck, so you can keep editing suits, ranks, faces and card types in the deck editor afterwards.
 
+## One picture with all the cards on it
+
+A print-and-play sheet that holds a whole grid of cards is turned into a deck by **One picture with all the cards on it** in the **Create a custom deck** section. (**One picture per card** next to it is the other case: one image file per card.)
+
+Upload the sheet, then say how many cards it holds **across (columns)** and **down (rows)**. The preview draws those cut lines onto the picture and says what will be created (`20 cards of 200 × 300 pixels, 107 × 160 on the table`), so a wrong grid is visible before anything is added — click the picture to see it, with the cut lines, at window size. Each cell becomes a card type named after the file and its position (`fronts.png 1,1`), and the card size is taken from the picture: one cell is scaled so that its longer side is 160, which is why cards cut out of a landscape sheet come out landscape instead of squeezed into the default 103 × 160.
+
+Several sheets can go into one import, and they do not have to have the same shape — the first one sets the deck's `cardDefaults` and every card type cut from a differently shaped sheet carries its own `width`/`height`. **Copies of every card** says how often each cell is added.
+
+Under **Card backs**, choose where the backs come from:
+
+* **The same back on every card** – pick one from the gallery or upload it, as for *one picture per card*
+* **A second sheet with one back per card, cut with the same grid** – upload a sheet of backs with **Upload sheet of backs...**; both sheets are read with the same offsets, so a card's back is the cell its front came from. The two sheets only have to share the grid, not the resolution. With several sheets of fronts, upload one sheet of backs per sheet of fronts; they are paired in upload order, and deleting a sheet of fronts deletes the sheet of backs paired with it.
+
+A status line next to **Add to game** reports what will be created and keeps the button disabled while something is missing — a sheet still set to 1 × 1, 0 copies, or fewer sheets of backs than of fronts. A deck with paired backs has the same shape as one imported from Tabletop Simulator: each card type gets `image` and `backImage` plus the shared `offsetX`/`offsetY`/`deckWidth`/`deckHeight` that pick its cell out of the sheet.
+
 ## A front and a back image per card
 
-The **One image per card** option gives the whole deck one shared back image. If every card has its own back, choose **A front and a back image per card** in the same **Create a custom deck** section instead.
+The **One picture per card** and **One picture with all the cards on it** options give the whole deck one shared back image (the sheet mode can also pair it with a second sheet of backs). If every card has its own back and you have one image file per card, choose **A front and a back image per card** in the same **Create a custom deck** section instead.
 
 Upload all card fronts with one button and all card backs with the other. Both lists are sorted by file name (numbers are compared numerically, so `front2` comes before `front10`) and then matched up by position, so `front1.jpg` gets `back1.jpg`. Both lists are shown numbered in exactly that pairing order, each row with a thumbnail, the file name and a delete button, so you can check the pairing before adding anything. A status line next to the button reports what will be created and, if the two lists have different lengths, says so and keeps **Add to game** disabled. Uploading a *single* back image is allowed and uses it for every card.
 
