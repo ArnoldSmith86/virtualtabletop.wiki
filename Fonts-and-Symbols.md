@@ -109,9 +109,22 @@ To find and use a Google font, go to https://fonts.google.com.  Browse for the f
 
 In addition to fonts, VTT also provides easy access to thousands of symbols. Some symbols can be added in the "text" property and others are added in the "image" property.
 
+## Searching for Symbols
+
+Both the symbol picker overlay and the icon picker in the properties sidebar use the same search. Every symbol carries a set of tags describing what it actually shows, so an icon can be found by what it depicts and not only by its file name: `first aid`, `cthulhu`, `trick taking` and `oktoberfest` all give sensible results even though nothing is named that way. Hovering a symbol shows the tags it is known by.
+
+A few things are worth knowing about how a search term is matched:
+
+* It matches **the beginning of a word of the name** - typing `swor` already fills the picker with swords - and **a whole word of a tag**, so `bear` finds bears and bear traps but not a razor tagged "beard" or a compass tagged "bearing".
+* Singular and plural both work (`horses` finds the horse icons, `knives` the knife ones), accents are dropped (`épée` searches for `epee`), and British and American spellings find each other (`defence` finds everything tagged `defense`, `saber` finds `lorc/crossed-sabres`).
+* Results are ranked: symbols actually named what you typed come before symbols that are only tagged with it, so `dragon` leads with the dragons rather than with the dragonfly.
+* If nothing matches that way - a half typed word such as `cthulh`, or a pasted emoji - the search falls back to matching anywhere in the name and the tags. When that finds nothing either, the picker says so instead of showing everything.
+
+The sidebar icon picker shows the first 100 matches and says how many there are in total ("393 icons match, showing the first 100"), so add a second word to narrow the search down if what you want is not among them.
+
 ## Symbols as Text
 
-To add a symbol as text, change the "classes" property to one of the categories below. Once the "classes" property is set, put the cursor on the "text" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search based on tags. Note that as stated above, it is not possible to combine regular text with a symbol font, or symbols from different fonts. 
+To add a symbol as text, change the "classes" property to one of the categories below. Once the "classes" property is set, put the cursor on the "text" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search as described in [Searching for Symbols](#searching-for-symbols). Note that as stated above, it is not possible to combine regular text with a symbol font, or symbols from different fonts. 
 
 ### VTT-Symbols
 
@@ -153,7 +166,7 @@ About 1,900 monochrome emojis are available for selection. If you use emojis, re
 
 ## Symbols as Images
 
-To add a symbol as an image, put the cursor on the "image" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search based on tags. You can combine symbols from images with regular text or symbols from text on the same widget.
+To add a symbol as an image, put the cursor on the "image" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search as described in [Searching for Symbols](#searching-for-symbols). You can combine symbols from images with regular text or symbols from text on the same widget.
 
 ### VTT Symbols
 
