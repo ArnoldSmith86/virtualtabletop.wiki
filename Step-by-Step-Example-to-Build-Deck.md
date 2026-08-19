@@ -10,7 +10,7 @@ Let's assume you want a deck of square cards that has 4 solid color backgrounds 
 
 1. Open the JSON Editor (ctrl-J or Edit Mode on the left menu bar). Make sure you are viewing the JSON by pressing the {} JSON toolbar option on the far right of the screen. It will show just `{}` on some screens and is third from the top. It will show `{} JSON` on wider screens.
 2. On the top toolbar, press the + button to add a new widget. Then click the blank deck (the one with a holder and recall button with 0 cards in it - middle of the far-left column).
-3. Select the deck by moving the mouse over the holder and the deck circle and clicking on the circle. Or move the mouse over the circle and look for the F-key at the top right of the screen and press it. Or click on the TREE toolbar item on the right (directly below the {} JSON) and find the deck and click on it (then click on {} JSON again). Any of these methods work. They are just demonstrated here to help you get familiar with the JSON Editor.
+3. Select the deck by moving the mouse over the holder and the deck circle and clicking on the circle. Or move the mouse over the circle and press the F-key that the stack list of the selection bar shows for the deck (or click its row in that list). Or open the widget tree with the tree button of the selection bar at the top of the JSON display, find the deck and click on it. Any of these methods work. They are just demonstrated here to help you get familiar with the JSON Editor.
 
 ![Step3](https://github.com/user-attachments/assets/b951d455-0113-40e4-94a1-2426f0ebfdba)
 

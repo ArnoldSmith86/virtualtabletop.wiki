@@ -1,8 +1,9 @@
 **Edit Widgets** is the top button of the Edit Mode Menu (right sidebar). It is the visual property editor: where a widget sits, what it shows, what it looks like and what it is linked to can all be set here without editing JSON directly. What the panel shows depends entirely on what is selected, so it is described below in that order — [nothing selected](#nothing-selected), [one widget selected](#one-widget-selected), [several widgets selected](#several-widgets-selected).
 
-Two things apply everywhere in this tab:
+Three things apply everywhere in this tab:
 
 * **Everything is applied immediately.** There is no "apply changes" button — as soon as you type a value, tick a box or pick a color, the widget in the room changes. Use [[History|Edit-Mode-History]] or `Ctrl+Z` to undo.
+* **The selection bar sits at the very top of the panel.** Breadcrumbs, back and forward, the room tree, the list of the widgets under the pointer and the highlight switch are the same control the JSON editor carries, and it is how you get at a widget that lies underneath another one — see [[Selection bar|Edit-Mode-JSON#selection-bar-breadcrumbs-history-tree-and-the-widget-stack]].
 * **Almost every label has an ⓘ button.** Hovering it peeks at an explanation of that property, clicking pins it, Escape closes it. That is usually faster than looking the property up in [[Widgets]].
 
 ## Nothing selected
@@ -11,7 +12,7 @@ Two things apply everywhere in this tab:
 
 With no widget selected the panel is just a starting point: **Add a new widget** opens the same "Add widget" overlay as the `+` button of the top toolbar, and **Open deck editor** opens the [[Deck Editor|Cards-and-Decks#deck-editor]] on the most relevant deck of the game.
 
-This is also the state Edit Mode starts in the first time you open it: the panel opens by itself so it is on screen without having to find the Menu button for it (see [[Editing JSON]]). Click a widget in the room to fill it, or close the panel with the **x** button in its top right corner.
+This is also the state Edit Mode starts in the first time you open it: the panel opens by itself so it is on screen without having to find the Menu button for it (see [[Editing JSON]]). Click a widget in the room to fill it, or close the panel by pressing its **Edit Widgets** button in the Menu again.
 
 ## One widget selected
 
