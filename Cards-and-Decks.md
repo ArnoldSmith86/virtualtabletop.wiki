@@ -87,7 +87,7 @@ Each _cardType_ will often contain specific images.  For example, a `dynamicProp
 
 _faceTemplates_ is used to define the layout for each face of the cards. 
 
-The _objects_ within each face are the components that are displayed on the face from the bottom up in the order listed. The object types can be text, image, icon, or html. The first three are discussed here and html types are discussed in the next section.
+The _objects_ within each face are the components that are displayed on the face from the bottom up in the order listed. The object types can be text, image, icon, write, or html. The first three are discussed here; write objects (text players can type into while playing) and html types are discussed in the sections that follow.
 
 Most decks have playing cards with identical back sides.  In the default deck the back side is the only object in the top face.  It is given a type of `image` (because it is an image), and a value that refers to the url of the image if desired.  The `x` and `y` given are relative to the card, so an image object with a `y` of 50 would appear 50 pixels below the top of the card. For images, the color is what will show through transparent portions of the image, and for text it is the text color.  Background color would need to be set in `css` in either _cardDefaults_, or in _faceTemplates_ (in the same spot where `border` and `radius` are set in the default deck).
 
@@ -238,6 +238,37 @@ The _faceTemplate_ examples discussed in the previous section objects consisting
     }
   ]
 ```
+
+## _faceTemplates_: write
+
+A `write` object is a text object that players can type into while playing, so a game does not need a label widget parked on top of a card to let players write on it. What a player types is stored **on the card**, in the card property that the object's value is bound to through _dynamicProperties_. Because it ends up in a normal widget property it syncs to every player, is part of the room state and its [[history|Edit-Mode-History]], is still there after a room reload, triggers the card's `changeRoutine`, and can be read and written by routines like any other property (`${PROPERTY note}`, `SET`).
+
+That binding is what makes the text persistent, so it is required: a `write` object without `"dynamicProperties": { "value": ... }` — or one with a static `value`, which would override the binding — simply renders as read-only text. Binding it to a property the engine itself owns (`type`, `parent`, `x`, `width`, ...) is refused as well, since every keystroke would overwrite it. The [[debug|Edit-Mode-Debug]] table reports both cases.
+
+```json
+{
+  "type": "write",
+  "placeholder": "write your note here…",
+  "x": 12,
+  "y": 40,
+  "width": 176,
+  "height": 88,
+  "fontSize": 14,
+  "dynamicProperties": {
+    "value": "note"
+  }
+}
+```
+
+On top of the properties a text object has (`x`, `y`, `width`, `height`, `fontSize`, `textAlign`, `color`, `css`, ...), a `write` object has:
+
+* `placeholder` — the hint shown in the box while the bound card property is still empty. It is what tells a player that the card can be written on at all, and it is also what the Deck Editor and the card previews show for the object, since those are read-only copies that cannot be typed into.
+* `backgroundColor` — fills the box, without needing a `css` object. Default `transparent`.
+* `borderColor` — outlines the box, so players can see where they can write. Defaults to `currentColor`, the object's own text color, so the outline stays readable on a dark card face too; set it to `transparent` for an invisible box.
+* `spellCheck` — whether the browser underlines misspelled words in what players type. Off by default, like on a label.
+* `editable` — `true` by default; a `write` object is writable by definition and this property exists to take that away again. Bound per card (`"dynamicProperties": { "editable": "unlocked" }`) it lets a routine lock a card once it has been filled in. A locked object is rendered as plain text: its text overflows the object like every other text object instead of being clipped into a box nobody can scroll, it keeps its background and border so the card does not change looks, and clicks and drags on it flip and move the card again. A locked box that was never written on is not outlined at all.
+
+While a box can be written on, its text is clipped into the box and scrolls, the way a text field does. Only the active face is interactive, and clicking the card next to a writable box still flips and drags it as before — but a card cannot be dragged or flipped *by* a write box, so leave a strip of card free for players to grab. Card previews (the Deck Editor, the card choosers of `INPUT`, ...) render the text as plain text, since they are not part of the room state.
 
 ## Editing decks and cards
 

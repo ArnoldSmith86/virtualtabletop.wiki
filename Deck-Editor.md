@@ -49,7 +49,9 @@ The toolbar above the tree acts on whatever level is selected:
 * **Show all areas** – outline every face object on the card at once, so you can see where each one sits.
 * **Save/export** – print the deck, save it as a PDF, or export/import the card types as CSV.
 
-Clicking **+** opens the **Add to:** submenu, where you first choose whether the new object is **All Cards** (blue, the same on every card) or **Card Type** (amber, a *dynamic property* that can differ per card type — the editor creates the card type property and the binding for you). Then click **Text**, **Image**, **Icon** or **Color** (a solid color box, e.g. as a background). Image and Icon open the symbol picker. The new object is inserted directly after the selected one.
+Clicking **+** opens the **Add to:** submenu, where you first choose whether the new object is **All Cards** (blue, the same on every card) or **Card Type** (amber, a *dynamic property* that can differ per card type — the editor creates the card type property and the binding for you). Then click **Text**, **Write box**, **Image**, **Icon** or **Color** (a solid color box, e.g. as a background). Image and Icon open the symbol picker. The new object is inserted directly after the selected one.
+
+**Write box** adds a [[write object|Cards-and-Decks#facetemplates-write]] — a box players can type into while playing, whose text is kept on the card. It is only offered in the *Card Type* mode, since such an object always stores its text in a card property; the editor creates that property and the binding in one step. The new box is placed below the text already on the face and leaves a strip of card free below itself, because a card cannot be dragged or flipped by a write box — the sidebar warns you when the boxes on a face leave no such strip. Its row in the tree edits the box's `placeholder` rather than a card property, since the text itself is whatever a player types on that one card, and that placeholder is what the editor shows in the preview.
 
 ### Center: the card preview
 
