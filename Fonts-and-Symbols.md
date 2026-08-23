@@ -117,7 +117,7 @@ A few things are worth knowing about how a search term is matched:
 
 * It matches **the beginning of a word of the name** - typing `swor` already fills the picker with swords - and **a whole word of a tag**, so `bear` finds bears and bear traps but not a razor tagged "beard" or a compass tagged "bearing".
 * Singular and plural both work (`horses` finds the horse icons, `knives` the knife ones), accents are dropped (`épée` searches for `epee`), and British and American spellings find each other (`defence` finds everything tagged `defense`, `saber` finds `lorc/crossed-sabres`).
-* Results are ranked: symbols actually named what you typed come before symbols that are only tagged with it, so `dragon` leads with the dragons rather than with the dragonfly.
+* Results are ranked: symbols actually named what you typed come before symbols that are only tagged with it, so `dragon` leads with the dragons rather than with the dragonfly. The symbol whose name is *exactly* what you typed leads them all, in whichever number or spelling you typed it, so `soul` and `souls` both start with `delapouite/soul` and not with `delapouite/soul-vessel`.
 * If nothing matches that way - a half typed word such as `cthulh`, or a pasted emoji - the search falls back to matching anywhere in the name and the tags. When that finds nothing either, the picker says so instead of showing everything.
 
 The sidebar icon picker shows the first 100 matches and says how many there are in total ("393 icons match, showing the first 100"), so add a second word to narrow the search down if what you want is not among them.
