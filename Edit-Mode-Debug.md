@@ -28,9 +28,11 @@ If the original function invocation had had a variable expansion, for example
 ```
 then the applied operation would show you what value had been substituted for `${number}`.
 
-If you also click on the final line in the `CLICK` function invocation, labeled "Variables and collections afterwards", you will see all the variables and collections that are defined at the end of that function invocation:
+If you also click on the final line in the `CLICK` function invocation, labeled "Variables, collections and delta afterwards", you will see the variables and collections that are defined at the end of that function invocation:
 
 ![JSON 5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/38f25985-c1df-4167-8893-edf867d8a33f)
+
+The variables that every routine starts with anyway - `playerName`, `playerColor`, `seatID`, `seatIndex`, `thisID`, `mouseCoords`, `activePlayers`, `activeColors` and `activeSeats` - are not part of that list, since they would repeat unchanged on every single operation. They sit behind a **Built-in variables** expander below it instead, so what you see first are the variables the routine itself works with. If a routine assigns a variable that happens to have one of those names, it stays in the main list, where you can see the value it was given.
 
 Finally, suppose that your JSON contained some error. For example, if you change the `relation` in the `SET` function of the `letter J` `clickRoutine` to `"no such relation"` and click the button, the debug information, after a little bit of expansion, looks like this:
 
