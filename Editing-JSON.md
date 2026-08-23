@@ -69,6 +69,8 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![22](https://github.com/user-attachments/assets/a026824f-bd7c-45c0-b8a6-0188819c7588) Open wiki
 
+Feedback. Opens the same feedback window as the Feedback button on the game toolbar, so you can send a suggestion or a bug report without leaving Edit Mode (see [[Troubleshooting|Playing-Games#troubleshooting]]).
+
 ## Menu (Right Sidebar)
 
 When clicking on a Menu button in the Right Sidebar, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
