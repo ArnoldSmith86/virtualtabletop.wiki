@@ -5,6 +5,12 @@ We will try our best to make the migration process painless for you, so existing
 
 (*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
 
+## v23 (implemented 2026-08-23)
+Breaking Changes / Required Actions: **none**<br>
+Pull Request: [#3028](https://github.com/ArnoldSmith86/virtualtabletop/pull/3028)
+
+Replaces the `SWAPHANDS` operation with [[SHIFT|Functions#shift]], which passes the contents of any list of holders and seats on instead of only the hands of the seats around the table. The file updater rewrites every `SWAPHANDS` as the `SHIFT` it always was (adding `"keepOrder": false`, since that was the old default, and a `SELECT` where `source` listed the seats explicitly), so games keep behaving the way they did. `SWAPHANDS` no longer does anything if it is written by hand into a game that is already at version 23.
+
 ## v22 (implemented 2026-08-10)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#3104](https://github.com/ArnoldSmith86/virtualtabletop/pull/3104)

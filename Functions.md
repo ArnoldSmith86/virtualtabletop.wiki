@@ -31,9 +31,9 @@ Then you can learn about the specific functions (listed in alphabetical order):
 * [SCORE](#score) to change the score in one or more seats *
 * [SELECT](#select) to create a _collection_ of widgets for subsequent operations
 * [SET](#set) to change the property value of widgets
+* [SHIFT](#shift) to pass the contents of holders and seat hands on to the next holder or seat
 * [SHUFFLE](#shuffle) to rearrange the stacking order of widgets randomly
 * [SORT](#sort) to rearrange the stacking order of widgets by order
-* [SWAPHANDS](#swaphands) to swap widgets in a collection of seats
 * [TIMER](#timer) to execute automations related to the timer widget *
 * [TURN](#turn) to change whose turn it is in a game from among participating seats *
 * [UPLOAD](#upload) to upload an image, sound, or JSON file for use in a game *
@@ -1213,6 +1213,42 @@ However, if the more complex object contains a predefined variable, such as `thi
 ```
 
 [↑](#toc)
+## SHIFT
+
+### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-shift)
+
+This function passes the contents of a list of holders and seats on: each entry hands its widgets to the next entry in the list and receives the widgets of the entry before it. This avoids the need for an intermediate location and for managing the MOVE of the widgets manually. A seat hands on the holder given by its `hand` property, and the widgets are moved to the receiving *seat*, so they end up owned by the player sitting there.
+
+Parameters:
+- holders: _array of holderIDs/seatIDs_ or _collection_ - the holders and seats the widgets travel along, in the order given. If a _collection_ is named instead of a list, its widgets take part with the seats among them in seat `index` order and every other holder in the place the collection has it. A seat nobody sits on is skipped: it neither contributes nor receives widgets. Defaults to every occupied seat, sorted by the [[seat|Widgets#seat]] `index` property, so a bare SHIFT passes each hand on to the seat with the next index. With fewer than two entries there is nothing to shift.
+- widgets: _all/top/collection_ - which widgets of each entry are passed on: all of them, only the top-most one, or only those in the named _collection_ (defaults to **all**)
+- interval: _integer_ - how many positions along `holders` each entry's widgets are passed (defaults to 1)
+- direction: _forward/backward/random_ - applied to the list of holders itself: **forward** walks it in the order given, **backward** the other way round, and **random** shuffles it, so each entry hands its widgets to an arbitrary other one (defaults to **forward**)
+- wrap: _boolean_ - when false, widgets that would be passed beyond either end of `holders` stay at that end instead of wrapping around to the other end (defaults to true)
+- keepOrder: _boolean_ - when true, the widgets keep the order of the holder they come from; when false they arrive in the order the widgets were created (defaults to true)
+
+Example usage - pass every occupied seat's hand on to the seat with the next index:
+
+```
+{
+  "func": "SHIFT"
+}
+```
+
+Writing the list out spells out the cycle to use, and holders and seats can be mixed:
+
+```
+{
+  "func": "SHIFT",
+  "holders": [ "seat1", "seat2", "seat3", "seat4" ],
+  "widgets": "all",
+  "interval": 1
+}
+```
+
+Note: SHIFT replaced the former SWAPHANDS function in [[file version 23|Version Upgrades]]. Existing games are migrated automatically, so no game has to be changed by hand.
+
+[↑](#toc)
 ## SHUFFLE
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-shuffle)
@@ -1331,33 +1367,6 @@ Important: The property referenced in _key_ applies a standard string comparison
   "options": {
     "numeric": true
   }
-}
-```
-
-[↑](#toc)
-## SWAPHANDS
-
-### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-swaphands)
-
-This function swaps cards in the hands of the given collection of seats. This avoids the need for an intermediate location and to manage the MOVE of the cards manually. It swaps entire holders/hands and cannot be used without modification to swap a subset of the cards in the holder.
-
-When SWAPHANDS involves more than two seats, it is instead a rotation with each player passing their cards to the next player in order.
-
-Parameters:
-- interval: _integer_ - Used as specified below under `direction` to indicate how many positions each seat's hand is passed around the table (defaults to 1)
-- direction: _forward/backward/random_ - specifies the way that the "next player" that each hand is passed to will be identified:
-  - forward or backward: the active players from among the seats being considered (see [[seats|Widgets#seat]]) are sorted into a list in index order. The position of the next player in the list is the position of the current player in the list plus (or minus, in the case of backward) the value in turn. Computations are done modulo the length of the list.
-  - random: the order of the seats is randomized with each seat passing to one other
-- source: _all_ or _collection_ - specifies the collection of seats involved in the swap (default is all). If the collection is named "all" but does not actually contain all occupied seats then all occupied seats will still be used.
-- keepOrder: _boolean_ - when true, each hand's cards arrive at the next seat in the exact order they were in, instead of the semi-unorganized order the card widgets were added to the room (defaults to false)
-
-The `hand` property on each seat in the given collection of `source` is used to identify the cards which will be passed, and also as the destination for cards which are received by that seat.
-
-Example usage:
-
-```
-{
-  "func": "SWAPHANDS"
 }
 ```
 
