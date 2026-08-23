@@ -3,13 +3,13 @@ Some changes to VTT require all added games to be upgraded/migrated to a newer v
 
 We will try our best to make the migration process painless for you, so existing games don't break. With each version upgrade, we will explain the change and explicitly tell you what actions (if any) you may want to take. If you do notice any unexpected problems after an upgrade, let us know in Discord. 
 
-(*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v2 game in an environment that still runs v1.
+(*) If all you do is make and play games on the virtualtabletop.io website, you don't have to worry about version compatibility. You may only experience issues if you try to play a v23 game in an environment that still runs v19 for example.
 
 ## v23 (implemented 2026-08-23)
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#3028](https://github.com/ArnoldSmith86/virtualtabletop/pull/3028)
 
-Replaces the `SWAPHANDS` operation with [[SHIFT|Functions#shift]], which passes the contents of any list of holders and seats on instead of only the hands of the seats around the table. The file updater rewrites every `SWAPHANDS` as the `SHIFT` it always was (adding `"keepOrder": false`, since that was the old default, and a `SELECT` where `source` listed the seats explicitly), so games keep behaving the way they did. `SWAPHANDS` no longer does anything if it is written by hand into a game that is already at version 23.
+Replaces the `SWAPHANDS` operation with [[SHIFT|Functions#shift]], which passes the contents of any list of holders and seats on instead of only the hands of the seats around the table. The file updater rewrites every `SWAPHANDS` as the `SHIFT` it always was (adding `"keepOrder": false`, since that was the old default, and a `SELECT` where `source` listed the seats explicitly), so games keep behaving the way they did.
 
 ## v22 (implemented 2026-08-10)
 Breaking Changes / Required Actions: **none**<br>
