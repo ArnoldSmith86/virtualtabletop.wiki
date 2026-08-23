@@ -1217,13 +1217,13 @@ However, if the more complex object contains a predefined variable, such as `thi
 
 ### [Click to see tutorial](https://virtualtabletop.io/tutorial/functions-shift)
 
-This function passes the contents of a list of holders and seats on: each entry hands its widgets to the next entry in the list and receives the widgets of the entry before it. This avoids the need for an intermediate location and for managing the MOVE of the widgets manually. A seat hands on the holder given by its `hand` property, and the widgets are moved to the receiving *seat*, so they end up owned by the player sitting there.
+This function passes the contents of a list of holders and seats on: each entry hands its widgets to the next entry in the list and receives the widgets of the entry before it. This avoids the need for an intermediate location and for managing the MOVE of the widgets manually. A seat uses the holder given by its `hand` property, and the widgets are moved to the receiving *seat*.
 
 Parameters:
-- holders: _array of holderIDs/seatIDs_ or _collection_ - the holders and seats the widgets travel along, in the order given. If a _collection_ is named instead of a list, its widgets take part with the seats among them in seat `index` order and every other holder in the place the collection has it. A seat nobody sits on is skipped: it neither contributes nor receives widgets. Defaults to every occupied seat, sorted by the [[seat|Widgets#seat]] `index` property, so a bare SHIFT passes each hand on to the seat with the next index. With fewer than two entries there is nothing to shift.
+- holders: _array of holderIDs/seatIDs_ or _collection_ - the holders and seats the widgets travel along, in the order given. If a _collection_ is named instead of a list, its widgets take part with the seats among them in seat `index` order and every other holder in the place the collection has it. A seat nobody sits on is skipped: it neither contributes nor receives widgets (defaults to every occupied seat, sorted by the [[seat|Widgets#seat]] `index` property).
 - widgets: _all/top/collection_ - which widgets of each entry are passed on: all of them, only the top-most one, or only those in the named _collection_ (defaults to **all**)
 - interval: _integer_ - how many positions along `holders` each entry's widgets are passed (defaults to 1)
-- direction: _forward/backward/random_ - applied to the list of holders itself: **forward** walks it in the order given, **backward** the other way round, and **random** shuffles it, so each entry hands its widgets to an arbitrary other one (defaults to **forward**)
+- direction: _forward/backward/random_ - applied to the list of holders itself: **forward** moves it in the order listed in the _holders_ property, **backward** the other way round, and **random** shuffles it, so each entry hands its widgets to an arbitrary other one (defaults to **forward**)
 - wrap: _boolean_ - when false, widgets that would be passed beyond either end of `holders` stay at that end instead of wrapping around to the other end (defaults to true)
 - keepOrder: _boolean_ - when true, the widgets keep the order of the holder they come from; when false they arrive in the order the widgets were created (defaults to true)
 
@@ -1246,7 +1246,7 @@ Writing the list out spells out the cycle to use, and holders and seats can be m
 }
 ```
 
-Note: SHIFT replaced the former SWAPHANDS function in [[file version 23|Version Upgrades]]. Existing games are migrated automatically, so no game has to be changed by hand.
+Note: SHIFT replaced the former SWAPHANDS function in [[file version 23|Version Upgrades]].
 
 [↑](#toc)
 ## SHUFFLE
