@@ -9,7 +9,7 @@ We will try our best to make the migration process painless for you, so existing
 Breaking Changes / Required Actions: **none**<br>
 Pull Request: [#3152](https://github.com/ArnoldSmith86/virtualtabletop/pull/3152)
 
-Clicking a scoreboard now opens a control for the cell that was clicked, and the new `scoreEntry` property says which control (see [[Widgets#entering-scores]]). Its default is `auto`, so the file updater writes `"scoreEntry": "pane"` into every scoreboard of an older game — `pane` is the pop-up edit pane those games were built around, so they keep behaving the way they did, and the new behaviour applies to boards written from now on. The one board the updater cannot reach is one a game *builds* at runtime (an `ADD` with `"type": "scoreboard"`, or a `CLONE` of a JSON template rather than of an existing board): it is created after the file has been updated and so takes the new default. Add `"scoreEntry": "pane"` to the operation if you want the edit pane there. The scoreboards in the public library were all set to `"scoreEntry": "auto"` as part of the change.
+Clicking a scoreboard now opens a control for the cell that was clicked, and the new `scoreEntry` property says which control (see [[Widgets#entering-scores]]). Its default is `auto`, so the file updater writes `"scoreEntry": "pane"` into every scoreboard of an older game — `pane` is the pop-up edit pane those games were built around, so they keep behaving the way they did. The scoreboards in the public library were all set to `"scoreEntry": "auto"` as part of the change.
 
 ## v23 (implemented 2026-08-23)
 Breaking Changes / Required Actions: **none**<br>
