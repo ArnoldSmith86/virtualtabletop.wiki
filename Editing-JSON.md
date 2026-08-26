@@ -85,7 +85,7 @@ Each of those buttons has its own subsection listed under this page in the sideb
 * **[[Widgets|Edit-Mode-Widgets]]** — add widgets to the room and keep a personal collection of frequently used widgets.
 * **[[Debug|Edit-Mode-Debug]]** — the execution details of recently activated routines and the game validation table.
 * **[[Assets|Edit-Mode-Assets]]** — download and compress the images used by the game.
-* **[[Toolbox|Edit-Mode-Toolbox]]** — copy widgets between rooms, search and replace, and arrange widgets in a circle.
+* **[[Toolbox|Edit-Mode-Toolbox]]** — copy widgets between rooms, and search and replace.
 * **[[Game Settings|Edit-Mode-Game-Settings]]** — board size and shape, legacy modes, UI settings, and Global Room CSS.
 
 ## Alternative Editing Methods
