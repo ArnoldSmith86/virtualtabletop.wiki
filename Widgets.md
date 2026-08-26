@@ -429,11 +429,12 @@ Scoreboard widgets work in connection with [Seats](#seat) to display information
 | --------  | ------------------- | --------------------- | 
 | autosizeColumns| true| When true (default), the various column sizes will all be equalized so that the entire table fits in the width of the widget (the widget may still scroll vertically). Note that this may result in crowding if there are too many players, in which case the game designer should adjust the widget width. When false, the column sizes will be whatever the default rendering assigns them.
 | currentRound| null| If set to a number, the corresponding round in the table will be highlighted in a different color (default `#fdf5e6`, governed by `.scoreboard .currentRound`). If the value is not a number, or there is no round corresponding to its value, it is ignored.
-| editPaneTitle| 'Set score'| Sets the title of the overlay opened when clicking on a scoreboard.
+| editPaneTitle| 'Set score'| Sets the title of the edit pane (the overlay described under _Entering scores_ below).
 | firstColWidth| 50| Sets the width, in pixels, of the first column.
 | playersInColumns| true| When true, player scores are displayed in columns with the player name in the top header row. When false, player scores are displayed in rows with the player names in the far left column.
 | roundLabel| 'Round'| The text for the column or row of round names.
 | rounds| null| When null, the rounds are filled out with consecutive whole numbers starting with 1. Otherwise, this should be an array containing the names of the various scoring rounds. If there are fewer rounds in this array than there are scoring rounds, subsequent round names will be blank.
+| scoreEntry| 'auto'| Says which control a click on a score cell opens. `auto` lets the device decide (a touch device gets the keypad, a keyboard gets typing in the cell) and lets each player overrule it; `type` makes the cell an input; `keypad` opens a keypad beside the table; `pane` opens the pop-up edit pane, which is what every scoreboard did before this property existed. It has no effect on a board that is not clickable, on one with its own `clickRoutine`, or on one whose `seats` defines teams. See _Entering scores_ below.
 | scoreProperty| 'score'| Says which field in the associated `seat`s will be displayed in the scoreboard. Each seat with an active player should have an array or scalar property with this name. If it is an array, the elements of the array will be used for scoring the various rounds. Otherwise, if it is just a number, that value will be used for the total and no round-by-round scoring will be done for that player. Strings are converted to numbers if possible (for example, "7" is converted to 7). Non-numbers displayed as-is but are treated as 0 for purposes of computing totals.
 | seats| null| This is used to specify seats, or alternatively to define teams, that will be displayed in the scoreboard. When null, all seats are included. See below for a more detailed discussion. See also `showAllSeats`.
 | showAllRounds| false| When false, only the first _n_ round names are displayed in the scoreboard, where _n_ is the length of the largest score array for the scoreboard. When true, all round names from the `round` array will be shown, even if there is no score in those rounds.
@@ -468,7 +469,24 @@ In all forms, the seats that are actually displayed are also modified by the `sh
 
 If `seats` specifies an array of seats (or is null), then the `_totals` property is an array as described above. If it specifies teams, then `_totals` is an array whose zeroth entry is null and whose subsequent entries are the total score for each team in turn, again in the same order as specified in the `seats` parameter. In all cases, if `showTotals` is false, `_totals` will be null.
 
-Clicking on a scoreboard will bring up a dialog that allows the user to set the score of any existing round (or to add a new round) of any player in that scoreboard (or, if the scoreboard shows totals only, to set the total for any player). Note that the current value of the player's score is *not* populated in the edit field. However, the `playerName` and `currentRound are pre-selected in the drop-down menu.
+## Entering scores
+
+Clicking a score cell opens a control for **that** cell. The `scoreEntry` property says which control:
+
+* **Type in the cell** (`type`): the cell becomes an input. `Enter` writes the score and moves on to the next player, `Tab` to the next round of the same player (`shift-Tab` back), and `Esc` leaves the cell as it was. The text is read as an expression, so `10+15+8-5` enters 28.
+* **Keypad** (`keypad`): a keypad beside the table, with the digits, `.`, `+`, `−`, a backspace, `C` to clear and ✓ to enter. It also takes what a physical keyboard types, so a device with both works either way.
+* **Edit pane** (`pane`): the pop-up overlay that scoreboards have always used, with drop-downs for the player and the round and a field for the value. It now opens with the player, the round and the current value of the clicked cell already filled in. On a scoreboard that shows totals only, the round drop-down offers the totals row instead.
+* **Automatic** (`auto`, the default): the keypad on a device with a coarse pointer, typing in the cell otherwise. Only where the board says `auto` does the open control carry a small button that switches this browser to the other control; that choice is remembered in the browser, and it never overrules a board that named a control itself.
+
+An entry left empty erases the cell, which goes back to the blank shown for a round nobody has scored. That holds for all three controls, including an empty *Value* in the edit pane.
+
+On a board that scores are entered into (`auto`, `type` or `keypad`), the table shows the rounds that have been scored, and a **+ Round** button below it — labelled with `roundLabel`, so a board that counts *Deals* offers **+ Deal** — adds the next round as an empty row (or column). `Tab` and `Enter` past the last round ask for it the same way. Nothing is written to any seat until a score is entered into the new round, so a round added by mistake costs the table nothing. The button is left out on a board that asks for the edit pane (its round drop-down already offers the next round), on one whose `rounds` are all shown already, on a totals-only board, on a board of teams, and on a board with no editable cells.
+
+A click that does not land on a score cell — next to the grid, on a header, on a computed total, or coming from a hotkey or a `CLICK` operation — opens the edit pane as before, with the seat of the clicked column or row pre-selected where there was one.
+
+A scoreboard with `clickable` set to false, or with its own `clickRoutine`, has no editable cells at all: it is a printed table, or the game answers the click itself.
+
+Every score cell carries `data-seat` (the seat's id) and `data-round` (1-based), a totals cell carries `data-total`, and a cell a score can be entered into also has the class `scoreCell`, so a game's own CSS can address them. A board whose `seats` defines teams shows a column per team rather than per seat, so its cells are not addressed and every click on it opens the edit pane.
 
 # Seat
 
