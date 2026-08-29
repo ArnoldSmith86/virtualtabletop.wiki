@@ -68,7 +68,7 @@ Let's assume you want a deck of square cards that has 4 solid color backgrounds 
 
 Instead of starting from an empty deck as above, the "Add New Deck" overlay can generate a whole suit-and-rank deck for you: open the **Create a custom deck** section and choose **Suits and ranks**.
 
-You get one row per suit, each with its own **icon**, **name**, **color** and **ranks**. The icon picker is the same one used elsewhere in the properties sidebar, so *any* icon can be a suit: game-icons.net, Material Symbols, emoji, VTT symbols or an image you upload — use the search, the library filters or **Browse more...** for the full symbol picker. Nine common suit icons are offered as one-click chips next to "Add a suit:". Because the suits are a list, the same icon can be used more than once (red hearts *and* purple hearts); each suit's name is what its card types are named after, e.g. `7 of purple hearts`.
+You get one row per suit, each with its own **icon**, **name**, **color** and **ranks**. The icon picker is the same one used elsewhere in the properties sidebar, so *any* icon can be a suit: game-icons.net, Material Symbols, emoji, VTT symbols or an image you upload — use the search, the library filters or "Show all" for the full symbol picker. Nine common suit icons are offered as one-click chips next to "Add a suit:". Because the suits are a list, the same icon can be used more than once (red hearts *and* purple hearts); each suit's name is what its card types are named after, e.g. `7 of purple hearts`.
 
 Ranks are separated by commas (spaces after the commas are fine) and `2-10` is short for the whole range. Tick "Same ranks for each suit" to edit one rank list for all suits. The deck gets one card per suit and rank.
 
