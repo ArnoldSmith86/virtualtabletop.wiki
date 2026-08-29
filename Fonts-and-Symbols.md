@@ -122,6 +122,12 @@ A few things are worth knowing about how a search term is matched:
 
 The sidebar icon picker shows the first 100 matches and says how many there are in total ("393 icons match, showing the first 100"), so add a second word to narrow the search down if what you want is not among them.
 
+The sidebar picker's **Browse more...** button, below the icon list, opens the fullscreen symbol picker on what you were already looking at: the search term and the **Libraries:** checkboxes are carried over, so nothing has to be typed twice and the big picker can no longer answer a search with icons from libraries that were switched off. The term arrives selected, so typing another search replaces it right away.
+
+The picker then says how far the list is narrowed down in a status line under its search field - `32 of 13361 icons match "dragon"`, or `304 of 13361 icons from 4 of 5 libraries match "flag"` when libraries came over as well - with a **Show all icons** button next to it that drops both filters at once. The line is only there while something is filtered. A search hides the category headings, because it ranks its matches across the whole list; a library filter leaves the list in its own order and keeps the headings of the sections it did not empty.
+
+Opened from an image property, the picker is worded for images throughout: **Pick image**, and "29 of 6095 images match ...".
+
 ## Skin Tones
 
 The picker lists one entry per emoji, but the people, hands and couples among them also exist in the five Unicode skin tones. Those are marked with a small **blue corner triangle**, both in the fullscreen symbol picker and on the icon chips of the properties sidebar and the deck editor.
