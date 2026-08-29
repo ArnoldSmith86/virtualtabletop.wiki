@@ -122,16 +122,6 @@ A few things are worth knowing about how a search term is matched:
 
 The sidebar icon picker shows the first 100 matches and says how many there are in total ("393 icons match, showing the first 100"), so add a second word to narrow the search down if what you want is not among them.
 
-## Skin Tones
-
-The picker lists one entry per emoji, but the people, hands and couples among them also exist in the five Unicode skin tones. Those are marked with a small **blue corner triangle**, both in the fullscreen symbol picker and on the icon chips of the properties sidebar and the deck editor.
-
-Clicking a marked icon opens a flyout with that emoji's complete set and does nothing else - it does not pick the icon and does not close the picker. Clicking a tone in the flyout is what picks one. The flyout shows a row of five tones for a single person (👍 → 👍🏻 👍🏼 👍🏽 👍🏾 👍🏿), or the full 5x5 matrix where two people can be toned separately (the couples, the kiss, people holding hands and the handshake). It also has a **No tone** cell for the plain yellow form, which is how a tone is taken back off again. An icon that already carries a tone opens the same flyout with its own cell marked, so a tone can be changed as well as chosen. The flyout is dismissed by clicking its icon again, by clicking anywhere else, by pressing Escape, or by scrolling the list it hangs off.
-
-Once a search has narrowed the result down far enough, the tones are shown in the list itself instead, right behind the icon they belong to: searching `thumbs` lists the three thumb emoji and their five tones each, `handshake` the whole matrix. There is then no corner marker and no flyout - every icon of the list is picked by a single click like any other. The limit is 50 icons in the symbol picker overlay and the usual 100 in the sidebar and deck editor pickers.
-
-Material Symbols already have separate outlined and filled entries in the list and deliberately get no flyout.
-
 ## Symbols as Text
 
 To add a symbol as text, change the "classes" property to one of the categories below. Once the "classes" property is set, put the cursor on the "text" property. A "pick an asset from the symbol picker" button will appear at the top of the JSON Editor buttons. Click that and you can view icons by category or search as described in [Searching for Symbols](#searching-for-symbols). Note that as stated above, it is not possible to combine regular text with a symbol font, or symbols from different fonts. 
