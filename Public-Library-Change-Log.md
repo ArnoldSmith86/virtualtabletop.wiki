@@ -5,8 +5,8 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
-|August 2026|Crossed Circuits|Decks (write example)| |
-|July 2026|London Detectives| | |
+|August 2026|Crossed Circuits<br/>Wildwood|grid (Condition Limit)<br/>Decks (write example)<br/>~~SHIFT~~<br/>SWAPHANDS| |
+|July 2026|London Detectives|INPUT (Other Players)<br/>Line | |
 |June 2026|Mutation<br/>Marble Markets<br/>Temple Trek<br/>Rails Before the War<br/>Marriage Routes<br/>Mesoamerica<br/>Rolling Monarch| | |
 |May 2026|Buy the Block<br/>Shell Game<br/>Feta<br/>Grocery Hurry-Scurry<br/>Ocean Crossing<br/>Flower Fields<br/>Building Buildings<br/>| | |
 |April 2026|The Gong<br/>Shape Shifter<br/>Myco Meld| | |
