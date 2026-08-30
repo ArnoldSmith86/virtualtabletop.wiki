@@ -101,7 +101,9 @@ You cannot edit the metadata of a public library game that is in your Game Shelf
 
 ### Working with Variants
 
-You can also edit variant information (for games that are not in the public library) using the blue and white Edit button next to each variant. Use the button to change the notes, language, or player count. But you also use the button to update the variant from the current room state (very useful when developing games) or to move the variant up or down in the variant list.
+You can also edit variant information (for games that are not in the public library) using the blue and white Edit button next to each variant. Use the button to change the notes, language, or player count. But you also use the button to update the variant from the current room state (very useful when developing games) or to move the variant up or down in the variant list, or to delete it.
+
+A game needs at least one variant to be playable, so deleting all of them removes the game itself. If you delete the last variant and then press the green Save button, a pop-up asks you to confirm that the whole game should go. Confirming deletes the game and takes you back to the Game Shelf, while going back to editing lets you add a variant instead.
 
 Finally, that is also where you can add a new variant. Pressing New Variant will display a pop-up with three options.  You can save the current room state.  You can upload a .vtt or .pcio file. Or you can select a game and variant from the public library to import in as a new variant.
 
