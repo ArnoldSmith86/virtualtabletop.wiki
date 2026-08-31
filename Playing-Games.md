@@ -113,6 +113,12 @@ Click the hamburger (3-lines) icon.  Then click on the Download button.  You wil
 
 You should keep offline files of everything that is important to you. Anybody can come into your room and change or delete things.
 
+## Status display
+
+The bottom left corner of the room is used for short status messages. They fade in when there is something to report and disappear again on their own. Most of them are about the other people in the room: a player joining, leaving or renaming, "X is in Edit Mode", and "X has an input window open".
+
+The same corner also reports the state of your connection. Every change you make is confirmed by the server, and if that confirmation does not arrive, the display escalates: a small pulsing icon after 5 seconds, "No response from server." after 10, and after 20 seconds a countdown warning that the page will reload - which it then does after 30 seconds, so that a browser tab that has silently lost its connection cannot keep collecting changes nobody else will ever see. Time in which your device was asleep or the tab was frozen does not count towards those delays, so waking a phone up never lands on an unannounced reload. If the connection itself drops, the corner shows "Connection lost. Reconnecting..." until it is back. When it comes back with a room state that no longer contains what you did in the meantime, you get "Connection restored. Your last changes could not be saved." so you know to do them again. A server update is a different matter - that page is not getting its connection back - and still shows the full "The server was updated" screen with a "Reload now" button.
+
 ## Troubleshooting
 
 Have you tried turning it off and on? Seriously, sometimes just refreshing the browser will fix a few simple problems. If that doesn't work, you can ask for assistance in the #help channel of our Discord server. If you have not yet joined the server, see the link in [[Guidelines for Use and Privacy Policy]] or by using the About button in any VTT room.
