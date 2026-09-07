@@ -388,8 +388,8 @@ A line draws a straight or curved path between two points and can carry an order
 | lineWidth | 5                   | The thickness of the line, in pixels. |
 | onEnter   | {}                  | Same as the _onEnter_ property of a [holder](#holder): a set of properties applied to a widget when it becomes a stop on this line. |
 | onLeave   | {}                  | Same as the _onLeave_ property of a [holder](#holder): a set of properties applied to a widget when it stops being a stop on this line. |
-| rotateStops | true              | If true, every stop is rotated to follow the direction of the line at its position, whatever its shape - a square, round or portrait stop is turned just like a landscape one. If false, each stop keeps the rotation it has. |
-| rotationOffset | 0                | An angle in degrees added to the direction of the line for every automatically rotated stop (see _rotateStops_), for stops whose artwork does not point along their own width. |
+| rotateStops | true              | If true, stops are rotated to follow the direction of the line as the line moves. If false, each stop keeps the rotation it has. |
+| rotationOffset | 0                | An angle in degrees added to the direction of the line for every automatically rotated stop (see _rotateStops_), for stops whose artwork needing a different rotation. |
 | stops     | []                  | The ordered list of widgets riding on this line: `[ { "widget": <id>, "position": 0..1 }, ... ]`. A stop does not have to be a child of the line. Each stop keeps its own position so it stays put as the line curves, moves, expands or contracts. |
 | typeClasses | "widget line"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the line its default appearance. |
 | width, height | 400, 60         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. The widget box is automatically resized to wrap the path as its points are edited. To resize a line, move the control points in edit mode and do not change width or height|
