@@ -373,7 +373,7 @@ A line draws a straight or curved path between two points and can carry an order
 
 | Property  | Default value       | Description           |
 | --------  | ------------------- | --------------------- |
-| autoSpaceStops | true            | If true, the stops in the _stops_ list are distributed evenly along the path. |
+| autoSpaceStops | true            | If true, the stops in the _stops_ list are distributed evenly along the path: the gaps between their edges are equal, measured as distance along the path, so equally sized stops end up equally far apart however the line curves between them. A single stop is placed in the middle of the path (on a closed shape it keeps the position it has). |
 | connectEnd | null                | Glues the line's end point onto another line or widget: `{ "line": <id>, "position": 0..1, "offset": 0 }`. Line targets attach along their path at `position`; other widgets attach along a horizontal path through their midpoint. Cycles between mutually connected lines are guarded against. |
 | connectStart | null              | Same as _connectEnd_, but for the line's start point. |
 | controlEnd | null                | The Bezier control point for the end of the line, relative to the widget position. If either this or _controlStart_ is set, the line becomes a cubic curve instead of a straight line. |
@@ -388,12 +388,13 @@ A line draws a straight or curved path between two points and can carry an order
 | lineWidth | 5                   | The thickness of the line, in pixels. |
 | onEnter   | {}                  | Same as the _onEnter_ property of a [holder](#holder): a set of properties applied to a widget when it becomes a stop on this line. |
 | onLeave   | {}                  | Same as the _onLeave_ property of a [holder](#holder): a set of properties applied to a widget when it stops being a stop on this line. |
-| rotateStops | true              | If true, landscape stops are rotated to follow the direction of the line at their position. Portrait and square stops keep their own rotation. |
+| rotateStops | true              | If true, every stop is rotated to follow the direction of the line at its position, whatever its shape - a square, round or portrait stop is turned just like a landscape one. If false, each stop keeps the rotation it has. |
+| rotationOffset | 0                | An angle in degrees added to the direction of the line for every automatically rotated stop (see _rotateStops_), for stops whose artwork does not point along their own width. |
 | stops     | []                  | The ordered list of widgets riding on this line: `[ { "widget": <id>, "position": 0..1 }, ... ]`. A stop does not have to be a child of the line. Each stop keeps its own position so it stays put as the line curves, moves, expands or contracts. |
 | typeClasses | "widget line"     | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. This gives the line its default appearance. |
 | width, height | 400, 60         | Same property as in [the global properties](#global-properties-for-every-widget) but with a different default value. The widget box is automatically resized to wrap the path as its points are edited. To resize a line, move the control points in edit mode and do not change width or height|
 
-In edit mode, selecting a line shows a dedicated properties panel with shape presets, color/width pickers, a reorderable list of stops (with an "Add stop" menu), and controls to connect the start/end point to another line or widget. When a line is selected, the end points and control points show draggable handles.
+In edit mode, selecting a line shows a dedicated properties panel with shape presets, color/width pickers, a **Turn stops to follow the line** toggle with a **Rotation offset** next to it, a **Distribute evenly** toggle, a reorderable list of stops (with an "Add stop" menu), and controls to connect the start/end point to another line or widget. When a line is selected, the end points and control points show draggable handles.
 
 # Pile
 
