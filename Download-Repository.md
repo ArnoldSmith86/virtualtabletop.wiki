@@ -36,6 +36,16 @@ If you use "GitHub Desktop" you should follow these steps:
 4. Go to Repository -> Open in Command Prompt.
 5. Do `npm install` so Node.js downloads all the dependencies of the project.
 
+### Android
+
+To run the server on an Android phone without another computer, download the [VirtualTabletop APK](https://github.com/ArnoldSmith86/virtualtabletop/raw/main/.android/VirtualTabletop.apk) and open it on the phone. The app supports Android 7.0 and newer.
+
+1. Tap **Install** to download Node.js, git, and VirtualTabletop. This step needs internet access and about 1.1 GB of storage.
+2. Tap **Start server**. Keep the phone on with the app running while people play.
+3. Connect the other devices to the same WiFi network as the phone, or to its hotspot, and open the address shown in the app's notification in their browsers. After installation, you can play without internet access.
+
+Use **Quit** in the app or its notification to save the rooms and stop the server. The app's **Update** button fetches newer server files when you have internet access. See the [Android app README](https://github.com/ArnoldSmith86/virtualtabletop/blob/main/.android/README.md) for more details.
+
 ## Starting the server
 
 Now you can start the server by typing:
