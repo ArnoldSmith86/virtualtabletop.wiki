@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|September 2026|Rent Circuit| | |
 |August 2026|Crossed Circuits<br/>Wildwood<br/>Four Crowns|grid (Condition Limit)<br/>Decks (write example)<br/>~~SHIFT~~<br/>SWAPHANDS| |
 |July 2026|London Detectives|INPUT (Other Players)<br/>Line | |
 |June 2026|Mutation<br/>Marble Markets<br/>Temple Trek<br/>Rails Before the War<br/>Marriage Routes<br/>Mesoamerica<br/>Rolling Monarch| | |
