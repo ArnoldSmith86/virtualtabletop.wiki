@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|November 2026|Potion Express<br/>Valley Hopping<br/> | |
 |October 2026|Wayfare<br/>Outrun<br/>Yacht Club<br/>Sussy Baka<br/>Eat the Leftovers<br/>Veto That| | |
 |September 2026|Rent Circuit| | |
 |August 2026|Crossed Circuits<br/>Wildwood<br/>Four Crowns|grid (Condition Limit)<br/>Decks (write example)<br/>~~SHIFT~~<br/>SWAPHANDS| |
