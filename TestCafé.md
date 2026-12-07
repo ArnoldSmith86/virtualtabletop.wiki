@@ -14,6 +14,8 @@ This example loads the game `Dice` (a tutorial) from the public library, opens v
 
 # Running the tests
 
+TestCafé requires Node.js 20 or newer. Use Node.js 22 to match CI; see [[Download Repository]] for setup instructions.
+
 You can look at the output of the tests for nearly all commits to the repository by clicking at the green checkmark, yellow dot or red cross next a commit and selecting the TestCafe test.
 
 You can run them on your local copy like this (note local server should be running in debug mode, use `npm run debug` in another terminal):

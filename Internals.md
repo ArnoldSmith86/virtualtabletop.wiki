@@ -25,12 +25,14 @@ The main command for starting the server in a development environment is `npm ru
 
 # Downloading this repository and dealing with dependencies
 
+Use Node.js 22 for development, matching CI. TestCafé requires Node.js 20 or newer.
+
 ## Linux
 
 This assumes a Debian based Linux. Find Node.js repositories for other Linux distributions at https://node.dev/node-binary. Consult your distribution's documentation for how to install the git and nodejs packages if your distribution does not use apt.
 
 ```
-    curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -                         # adds a repository for Node.js v16
+    curl -sL https://deb.nodesource.com/setup_22.x | sudo -E bash -                         # adds a repository for Node.js v22
     sudo apt install -y git nodejs                                                          # installs the required software
     git clone --recurse-submodules https://github.com/ArnoldSmith86/virtualtabletop.git     # downloads everything in this repository
     cd virtualtabletop                                                                      # changes to the newly created directory
