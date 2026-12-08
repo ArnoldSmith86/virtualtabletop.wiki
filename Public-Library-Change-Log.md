@@ -5,6 +5,7 @@ The date entries on the page are listed in reverse chronological order. Within e
 
 | Month/Year|Library|Tutorial|Asset|
 | -------- | ------------ | ----------- | ----------- |
+|December 2026|Sea Floor Fracas<br/>Brave Brewing<br/>La Galería de Arte<br/> | |
 |November 2026|Potion Express<br/>Valley Hopping<br/> | |
 |October 2026|Wayfare<br/>Outrun<br/>Yacht Club<br/>Sussy Baka<br/>Eat the Leftovers<br/>Veto That| | |
 |September 2026|Rent Circuit| | |
