@@ -125,6 +125,8 @@ The buttons on this toolbar perform the following functions:
 
 Widget JSON displayed in the editing area is color-coded to make it easier for the user to interpret.  Further, commands are made available in the context-specific area that correspond to the place in the JSON where the cursor is. Note that syntax highlighting and command context detection work best when the JSON is formatted like the editor does when loading a widget. If you are having issues in this regard, try reselecting the widget.
 
+With the cursor inside a `CALL` operation, **open called routine** selects the target widget and highlights the routine's property name without running it. This also works for calls nested inside `IF` or `FOREACH` blocks. The command appears only when the widget and routine are literal references (or use the `CALL` defaults) and the routine is stored directly on the target widget; missing targets, `${...}` references and inherited routines cannot be followed. A call in a deck's `cardDefaults` with no widget specified cannot be followed either. The [[Automations editor|Edit-Mode-Automations#the-sentence]] offers the same navigation through an Open arrow on the `CALL` card.
+
 The coloring conventions used are as follows; you can compare these with the screenshot below to see how the various elements appear:
 
 * Gray: used to indicate a default property and value, or the `var` keyword.

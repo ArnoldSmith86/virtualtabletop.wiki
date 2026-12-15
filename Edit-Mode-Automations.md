@@ -61,6 +61,10 @@ Below the name, the operation is written as a sentence: *Move 1 card from deck1 
 
 Anything the sentence cannot express (although this should be very rare and comes with a warning icon) is still reachable: the **`{}`** button in the corner of a card edits the whole operation as raw JSON.
 
+A `CALL` card also has an **Open** arrow beside its JSON button when the called routine can be found. Its tooltip names the destination, for example *Open ctl.backTurnRoutine*. Clicking it selects the target widget and expands and scrolls to the called routine without running it. Clicking the routine name in the sentence still edits the name.
+
+The arrow is available only for literal widget ids and routine names (or the `CALL` defaults: the current widget and `clickRoutine`), and only when the routine is stored directly on the target widget. Missing targets, `${...}` references and inherited routines do not offer navigation. In a deck's `cardDefaults`, a call with no widget specified cannot be followed, since its caller is a card rather than the deck.
+
 ### The colors
 
 Every value in a sentence is colored by the kind of thing it is. The 🎨 button in the header of every routine holds the key:
